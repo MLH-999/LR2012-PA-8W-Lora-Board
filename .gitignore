@@ -1,0 +1,19 @@
+# 嘉立创EDA 工程临时文件
+*.eprj3.tmp
+output/
+
+# 编译产物
+firmware/build/
+firmware/*.o
+firmware/*.elf
+firmware/*.hex
+firmware/*.bin
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
