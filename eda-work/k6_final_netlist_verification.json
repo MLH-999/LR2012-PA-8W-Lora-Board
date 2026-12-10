@@ -1,0 +1,174 @@
+{
+  "pass": true,
+  "failures": [],
+  "p21V4": {
+    "mismatches": [],
+    "unmatchedActualNets": {},
+    "expectedNetCount": 32,
+    "actualP21NetCount": 32
+  },
+  "p22PinCount": 49,
+  "checks": {
+    "PA_IN": {
+      "ok": true,
+      "actualNet": "PA_IN",
+      "pins": [
+        "C10-2",
+        "C40-2",
+        "L14-2",
+        "L5-2"
+      ]
+    },
+    "PA_OUT": {
+      "ok": true,
+      "actualNet": "PA_OUT",
+      "pins": [
+        "C43-1",
+        "C48-2",
+        "U4-11"
+      ]
+    },
+    "PA_EN": {
+      "ok": true,
+      "actualNet": "PA_EN",
+      "pins": [
+        "Q3-3",
+        "R23-1"
+      ]
+    },
+    "DIO7": {
+      "ok": true,
+      "actualNet": "DIO7",
+      "pins": [
+        "J2-6",
+        "R1-2",
+        "R20-1",
+        "U3-11"
+      ]
+    },
+    "3V6": {
+      "ok": true,
+      "actualNet": "3V6",
+      "pins": [
+        "C44-2",
+        "C45-2",
+        "C47-2",
+        "J2-2",
+        "L23-1"
+      ]
+    },
+    "P3V3": {
+      "ok": true,
+      "actualNet": "P3V3",
+      "pins": [
+        "C13-2",
+        "C14-2",
+        "C15-2",
+        "J1-2",
+        "Q3-2",
+        "R26-1",
+        "R4-2",
+        "U3-17",
+        "U4-8",
+        "U4-9"
+      ]
+    },
+    "input_series_1": {
+      "ok": true,
+      "actualNet": "$22N2",
+      "pins": [
+        "C40-1",
+        "L20-1"
+      ]
+    },
+    "input_series_2": {
+      "ok": true,
+      "actualNet": "$22N3",
+      "pins": [
+        "C42-1",
+        "L20-2"
+      ]
+    },
+    "input_shunt": {
+      "ok": true,
+      "actualNet": "$22N4",
+      "pins": [
+        "C41-1",
+        "C42-2",
+        "L21-1"
+      ]
+    },
+    "bias_midpoint": {
+      "ok": true,
+      "actualNet": "$22N8",
+      "pins": [
+        "L21-2",
+        "R22-1",
+        "R23-2",
+        "R24-1"
+      ]
+    },
+    "Q1_gate": {
+      "ok": true,
+      "actualNet": "$22N10",
+      "pins": [
+        "Q1-1",
+        "R22-2"
+      ]
+    },
+    "8050_base": {
+      "ok": true,
+      "actualNet": "$22N15",
+      "pins": [
+        "R20-2",
+        "R21-1",
+        "T1-1"
+      ]
+    },
+    "2301P_gate": {
+      "ok": true,
+      "actualNet": "$22N74",
+      "pins": [
+        "Q3-1",
+        "R25-1",
+        "R26-2",
+        "T1-3"
+      ]
+    },
+    "Q1_drain": {
+      "ok": true,
+      "actualNet": "$22N31",
+      "pins": [
+        "C46-1",
+        "L22-1",
+        "L23-2",
+        "Q1-3"
+      ]
+    },
+    "output_series": {
+      "ok": true,
+      "actualNet": "$22N33",
+      "pins": [
+        "C48-1",
+        "L22-2"
+      ]
+    },
+    "GND_PA": {
+      "ok": true,
+      "actualNet": "GND",
+      "pins": [
+        "C41-2",
+        "C43-2",
+        "C44-1",
+        "C45-1",
+        "C46-2",
+        "C47-1",
+        "Q1-2",
+        "R21-2",
+        "R24-2",
+        "R25-2",
+        "T1-2"
+      ]
+    }
+  }
+}
