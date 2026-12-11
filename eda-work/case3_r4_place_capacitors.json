@@ -1,0 +1,1469 @@
+{
+  "added": {
+    "C56": {
+      "ok": true,
+      "value": {
+        "primitiveId": "0179b9d3fd817358",
+        "designator": "C56"
+      }
+    },
+    "C57": {
+      "ok": true,
+      "value": {
+        "primitiveId": "abc5eed2b7518f10",
+        "designator": "C57"
+      }
+    },
+    "C58": {
+      "ok": true,
+      "value": {
+        "primitiveId": "19d9e8025f9dd5e7",
+        "designator": "C58"
+      }
+    },
+    "C59": {
+      "ok": true,
+      "value": {
+        "primitiveId": "445a1c1e2b013f89",
+        "designator": "C59"
+      }
+    },
+    "C60": {
+      "ok": true,
+      "value": {
+        "primitiveId": "737e1a3f84bea1ca",
+        "designator": "C60"
+      }
+    },
+    "C61": {
+      "ok": true,
+      "value": {
+        "primitiveId": "9bb0109aee546d4b",
+        "designator": "C61"
+      }
+    },
+    "C62": {
+      "ok": true,
+      "value": {
+        "primitiveId": "0c3ce24dd5bd370d",
+        "designator": "C62"
+      }
+    },
+    "C63": {
+      "ok": true,
+      "value": {
+        "primitiveId": "b58f3c697ac37f2b",
+        "designator": "C63"
+      }
+    },
+    "C64": {
+      "ok": true,
+      "value": {
+        "primitiveId": "7aa3fae11177a490",
+        "designator": "C64"
+      }
+    },
+    "C65": {
+      "ok": true,
+      "value": {
+        "primitiveId": "f002378835ab4664",
+        "designator": "C65"
+      }
+    },
+    "C66": {
+      "ok": true,
+      "value": {
+        "primitiveId": "70b71d4f162c9b59",
+        "designator": "C66"
+      }
+    },
+    "C67": {
+      "ok": true,
+      "value": {
+        "primitiveId": "9c03ffc4a1c7f8ea",
+        "designator": "C67"
+      }
+    },
+    "C68": {
+      "ok": true,
+      "value": {
+        "primitiveId": "515e01ff357c5182",
+        "designator": "C68"
+      }
+    },
+    "C69": {
+      "ok": true,
+      "value": {
+        "primitiveId": "f8ca722ed3c36e0f",
+        "designator": "C69"
+      }
+    },
+    "C70": {
+      "ok": true,
+      "value": {
+        "primitiveId": "7858578641bb6a2e",
+        "designator": "C70"
+      }
+    }
+  },
+  "errors": [],
+  "attributes": {
+    "C56": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C57": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C58": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C59": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C60": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C62": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C61": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C63": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C65": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C64": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C67": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C68": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C69": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C70": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "C66": {
+      "valueVisible": true,
+      "nameHidden": true
+    }
+  },
+  "designatorAudit": {
+    "P21": [
+      "C10",
+      "C11",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C4",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C7",
+      "C8",
+      "C9",
+      "D3",
+      "FB1",
+      "FB2",
+      "FB3",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J_ANT",
+      "L14",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "U3",
+      "U4",
+      "Y2"
+    ],
+    "P22": [
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "L20",
+      "L22",
+      "L23",
+      "Q1",
+      "Q3",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R5",
+      "R6",
+      "T1"
+    ],
+    "P23": [
+      "FB4",
+      "Q_PA2"
+    ]
+  },
+  "readback": {
+    "C56": {
+      "primitiveId": "0179b9d3fd817358",
+      "designator": "C56",
+      "x": 200,
+      "y": 400,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "GRM1885C1H101JA01D.1",
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C56",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge623",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "0179b9d3fd817358-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 185,
+          "y": 400
+        },
+        {
+          "pinId": "0179b9d3fd817358-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 215,
+          "y": 400
+        }
+      ]
+    },
+    "C57": {
+      "primitiveId": "abc5eed2b7518f10",
+      "designator": "C57",
+      "x": 300,
+      "y": 370,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H150JA01D.1",
+      "properties": {
+        "LCSC Part Name": "15pF ±5% 50V",
+        "Supplier Part": "C71651",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H150JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H150JA01D/72759.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6b2dceb17a17baa3",
+        "Designator": "C57",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "15pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "0d9690c115a80c2a",
+        "Unique ID": "gge624",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "abc5eed2b7518f10-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 300,
+          "y": 350
+        },
+        {
+          "pinId": "abc5eed2b7518f10-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 300,
+          "y": 390
+        }
+      ]
+    },
+    "C58": {
+      "primitiveId": "19d9e8025f9dd5e7",
+      "designator": "C58",
+      "x": 380,
+      "y": 370,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H150JA01D.1",
+      "properties": {
+        "LCSC Part Name": "15pF ±5% 50V",
+        "Supplier Part": "C71651",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H150JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H150JA01D/72759.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6b2dceb17a17baa3",
+        "Designator": "C58",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "15pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "0d9690c115a80c2a",
+        "Unique ID": "gge625",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "19d9e8025f9dd5e7-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 380,
+          "y": 350
+        },
+        {
+          "pinId": "19d9e8025f9dd5e7-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 380,
+          "y": 390
+        }
+      ]
+    },
+    "C59": {
+      "primitiveId": "445a1c1e2b013f89",
+      "designator": "C59",
+      "x": 710,
+      "y": 270,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H220JA01D.1",
+      "properties": {
+        "LCSC Part Name": "22pF ±5% 50V",
+        "Supplier Part": "C77031",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H220JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H220JA01D/78158.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "b6354e72286f67fd",
+        "Designator": "C59",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "22pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "a11ebc6fc8678d7d",
+        "Unique ID": "gge626",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "445a1c1e2b013f89-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 710,
+          "y": 250
+        },
+        {
+          "pinId": "445a1c1e2b013f89-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 710,
+          "y": 290
+        }
+      ]
+    },
+    "C60": {
+      "primitiveId": "737e1a3f84bea1ca",
+      "designator": "C60",
+      "x": 780,
+      "y": 270,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H220JA01D.1",
+      "properties": {
+        "LCSC Part Name": "22pF ±5% 50V",
+        "Supplier Part": "C77031",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H220JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H220JA01D/78158.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "b6354e72286f67fd",
+        "Designator": "C60",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "22pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "a11ebc6fc8678d7d",
+        "Unique ID": "gge627",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "737e1a3f84bea1ca-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 780,
+          "y": 250
+        },
+        {
+          "pinId": "737e1a3f84bea1ca-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 780,
+          "y": 290
+        }
+      ]
+    },
+    "C61": {
+      "primitiveId": "9bb0109aee546d4b",
+      "designator": "C61",
+      "x": 910,
+      "y": 270,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H8R0DA01D.1",
+      "properties": {
+        "LCSC Part Name": "±0.5pF 8pF 50V",
+        "Supplier Part": "C469531",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H8R0DA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H8R0DA01D/475696.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "fb2f89d5367d2c31",
+        "Designator": "C61",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "8pF",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:8pF;额定电压:50V;温度系数:C0G;",
+        "Device": "2b0636058f6b4f86",
+        "Unique ID": "gge628",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "9bb0109aee546d4b-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 910,
+          "y": 250
+        },
+        {
+          "pinId": "9bb0109aee546d4b-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 910,
+          "y": 290
+        }
+      ]
+    },
+    "C62": {
+      "primitiveId": "0c3ce24dd5bd370d",
+      "designator": "C62",
+      "x": 980,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "GRM1885C1H101JA01D.1",
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C62",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge629",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "0c3ce24dd5bd370d-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 965,
+          "y": 300
+        },
+        {
+          "pinId": "0c3ce24dd5bd370d-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 995,
+          "y": 300
+        }
+      ]
+    },
+    "C63": {
+      "primitiveId": "b58f3c697ac37f2b",
+      "designator": "C63",
+      "x": 400,
+      "y": 620,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM31CR61H106KA12L.1",
+      "properties": {
+        "LCSC Part Name": "10uF ±10% 50V",
+        "Supplier Part": "C77092",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM31CR61H106KA12L",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM31CR61H106KA12L/78219.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "fc01bf6a954797e5",
+        "Designator": "C63",
+        "Footprint": "0dbe090c61bfe970",
+        "3D Model": "e4be705b945545a48e666415e3682bd8",
+        "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+        "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Value": "10uF/50V",
+        "Tolerance": "±10%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+        "Device": "bfa5d2c18262066a",
+        "Unique ID": "gge630",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "b58f3c697ac37f2b-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 400,
+          "y": 600
+        },
+        {
+          "pinId": "b58f3c697ac37f2b-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 400,
+          "y": 640
+        }
+      ]
+    },
+    "C64": {
+      "primitiveId": "7aa3fae11177a490",
+      "designator": "C64",
+      "x": 460,
+      "y": 620,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H102JA01D.1",
+      "properties": {
+        "LCSC Part Name": "1nF ±5% 50V",
+        "Supplier Part": "C77026",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H102JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "3ce76e5fef783aa8",
+        "Designator": "C64",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "1nF",
+        "Tolerance": "±5%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+        "Device": "917202e7552b5a7f",
+        "Unique ID": "gge631",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "7aa3fae11177a490-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 460,
+          "y": 600
+        },
+        {
+          "pinId": "7aa3fae11177a490-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 460,
+          "y": 640
+        }
+      ]
+    },
+    "C65": {
+      "primitiveId": "f002378835ab4664",
+      "designator": "C65",
+      "x": 520,
+      "y": 620,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H101JA01D.1",
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C65",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge632",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "f002378835ab4664-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 520,
+          "y": 605
+        },
+        {
+          "pinId": "f002378835ab4664-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 520,
+          "y": 635
+        }
+      ]
+    },
+    "C66": {
+      "primitiveId": "70b71d4f162c9b59",
+      "designator": "C66",
+      "x": 360,
+      "y": 200,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "CL31B475KAHNNNE.1",
+      "properties": {
+        "LCSC Part Name": "4.7uF ±10% 25V",
+        "Supplier Part": "C1872",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL31B475KAHNNNE",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL31B475KAHNNNE/2224.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "0c6b2e449b698042",
+        "Designator": "C66",
+        "Footprint": "0dbe090c61bfe970",
+        "3D Model": "e4be705b945545a48e666415e3682bd8",
+        "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+        "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Value": "4.7uF/50V",
+        "Tolerance": "±10%",
+        "Voltage Rating": "25V",
+        "Temperature Coefficient": "X7R",
+        "Name": "={Value}",
+        "Description": "容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X7R;",
+        "Device": "936afb625fede1e7",
+        "Unique ID": "gge633",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "70b71d4f162c9b59-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 360,
+          "y": 185
+        },
+        {
+          "pinId": "70b71d4f162c9b59-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 360,
+          "y": 215
+        }
+      ]
+    },
+    "C67": {
+      "primitiveId": "9c03ffc4a1c7f8ea",
+      "designator": "C67",
+      "x": 410,
+      "y": 200,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H102JA01D.1",
+      "properties": {
+        "LCSC Part Name": "1nF ±5% 50V",
+        "Supplier Part": "C77026",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H102JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "3ce76e5fef783aa8",
+        "Designator": "C67",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "1nF",
+        "Tolerance": "±5%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+        "Device": "917202e7552b5a7f",
+        "Unique ID": "gge634",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "9c03ffc4a1c7f8ea-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 410,
+          "y": 180
+        },
+        {
+          "pinId": "9c03ffc4a1c7f8ea-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 410,
+          "y": 220
+        }
+      ]
+    },
+    "C68": {
+      "primitiveId": "515e01ff357c5182",
+      "designator": "C68",
+      "x": 460,
+      "y": 200,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H101JA01D.1",
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C68",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge635",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "515e01ff357c5182-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 460,
+          "y": 185
+        },
+        {
+          "pinId": "515e01ff357c5182-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 460,
+          "y": 215
+        }
+      ]
+    },
+    "C69": {
+      "primitiveId": "f8ca722ed3c36e0f",
+      "designator": "C69",
+      "x": 510,
+      "y": 370,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H101JA01D.1",
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C69",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "NC(DNP)",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge636",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "f8ca722ed3c36e0f-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 510,
+          "y": 355
+        },
+        {
+          "pinId": "f8ca722ed3c36e0f-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 510,
+          "y": 385
+        }
+      ]
+    },
+    "C70": {
+      "primitiveId": "7858578641bb6a2e",
+      "designator": "C70",
+      "x": 640,
+      "y": 250,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1885C1H101JA01D.1",
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C70",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "NC(DNP)",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge637",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "7858578641bb6a2e-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 640,
+          "y": 235
+        },
+        {
+          "pinId": "7858578641bb6a2e-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 640,
+          "y": 265
+        }
+      ]
+    }
+  },
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "171e6d3a3209ab1c",
+          "sheet": "87d3349289e30d13",
+          "name": "$21N158"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22($22I7)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "70b71d4f162c9b59",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I15)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "e45e0ea565762e71-p1",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.1"
+        },
+        {
+          "primitiveId": "e45e0ea565762e71-p2",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.2"
+        },
+        {
+          "primitiveId": "e45e0ea565762e71-p3",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.3"
+        },
+        {
+          "primitiveId": "0ade148e05189902-e7",
+          "sheet": "8dffb45725eac925",
+          "designator": "FB4",
+          "name": "1"
+        },
+        {
+          "primitiveId": "0ade148e05189902-e11",
+          "sheet": "8dffb45725eac925",
+          "designator": "FB4",
+          "name": "2"
+        },
+        {
+          "primitiveId": "0179b9d3fd817358-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C56",
+          "name": "1"
+        },
+        {
+          "primitiveId": "0179b9d3fd817358-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C56",
+          "name": "2"
+        },
+        {
+          "primitiveId": "abc5eed2b7518f10-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C57",
+          "name": "1"
+        },
+        {
+          "primitiveId": "abc5eed2b7518f10-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C57",
+          "name": "2"
+        },
+        {
+          "primitiveId": "19d9e8025f9dd5e7-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C58",
+          "name": "1"
+        },
+        {
+          "primitiveId": "19d9e8025f9dd5e7-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C58",
+          "name": "2"
+        },
+        {
+          "primitiveId": "445a1c1e2b013f89-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C59",
+          "name": "1"
+        },
+        {
+          "primitiveId": "445a1c1e2b013f89-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C59",
+          "name": "2"
+        },
+        {
+          "primitiveId": "737e1a3f84bea1ca-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C60",
+          "name": "1"
+        },
+        {
+          "primitiveId": "737e1a3f84bea1ca-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C60",
+          "name": "2"
+        },
+        {
+          "primitiveId": "0c3ce24dd5bd370d-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C62",
+          "name": "1"
+        },
+        {
+          "primitiveId": "0c3ce24dd5bd370d-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C62",
+          "name": "2"
+        },
+        {
+          "primitiveId": "9bb0109aee546d4b-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C61",
+          "name": "1"
+        },
+        {
+          "primitiveId": "9bb0109aee546d4b-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C61",
+          "name": "2"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C63",
+          "name": "1"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C63",
+          "name": "2"
+        },
+        {
+          "primitiveId": "f002378835ab4664-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C65",
+          "name": "1"
+        },
+        {
+          "primitiveId": "f002378835ab4664-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C65",
+          "name": "2"
+        },
+        {
+          "primitiveId": "7aa3fae11177a490-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C64",
+          "name": "1"
+        },
+        {
+          "primitiveId": "7aa3fae11177a490-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C64",
+          "name": "2"
+        },
+        {
+          "primitiveId": "9c03ffc4a1c7f8ea-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C67",
+          "name": "1"
+        },
+        {
+          "primitiveId": "9c03ffc4a1c7f8ea-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C67",
+          "name": "2"
+        },
+        {
+          "primitiveId": "515e01ff357c5182-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C68",
+          "name": "1"
+        },
+        {
+          "primitiveId": "515e01ff357c5182-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C68",
+          "name": "2"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C69",
+          "name": "1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "f8ca722ed3c36e0f-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C69",
+          "name": "2"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C70",
+          "name": "1"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C70",
+          "name": "2"
+        },
+        {
+          "primitiveId": "70b71d4f162c9b59-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C66",
+          "name": "1"
+        },
+        {
+          "primitiveId": "70b71d4f162c9b59-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C66",
+          "name": "2"
+        }
+      ]
+    }
+  ],
+  "saved": true
+}
