@@ -1,0 +1,191 @@
+{
+  "componentCount": 88,
+  "duplicateDesignators": [],
+  "missingFootprint": [],
+  "outsideBoard": [],
+  "placementRecords": 88,
+  "missingPlacementRecords": [],
+  "placementMismatches": [],
+  "netMismatchesFromImport": [],
+  "criticalNets": {
+    "PA_OUT": {
+      "actual": [
+        "C43.1",
+        "C48.2",
+        "C56.1"
+      ],
+      "requiredSubset": [
+        "C43.1",
+        "C48.2",
+        "C56.1"
+      ],
+      "pass": true
+    },
+    "$22N49": {
+      "actual": [
+        "C46.1",
+        "L22.1",
+        "L23.2",
+        "Q1.3"
+      ],
+      "requiredSubset": [
+        "L22.1",
+        "Q1.3"
+      ],
+      "pass": true
+    },
+    "$22N76": {
+      "actual": [
+        "C48.1",
+        "L22.2"
+      ],
+      "requiredSubset": [
+        "C48.1",
+        "L22.2"
+      ],
+      "pass": true
+    },
+    "$23N75": {
+      "actual": [
+        "C56.2",
+        "C57.2",
+        "C58.2",
+        "L30.1"
+      ],
+      "requiredSubset": [
+        "C56.2",
+        "L30.1"
+      ],
+      "pass": true
+    },
+    "$23N76": {
+      "actual": [
+        "C69.2",
+        "L30.2",
+        "Q_PA2.1",
+        "R30.2"
+      ],
+      "requiredSubset": [
+        "L30.2",
+        "Q_PA2.1"
+      ],
+      "pass": true
+    },
+    "$23N62": {
+      "actual": [
+        "C59.2",
+        "C60.2",
+        "C70.2",
+        "L31.1",
+        "L32.2",
+        "Q_PA2.3"
+      ],
+      "requiredSubset": [
+        "L31.1",
+        "Q_PA2.3"
+      ],
+      "pass": true
+    },
+    "$23N63": {
+      "actual": [
+        "C61.2",
+        "C62.1",
+        "L31.2"
+      ],
+      "requiredSubset": [
+        "C62.1",
+        "L31.2"
+      ],
+      "pass": true
+    },
+    "PA2_OUT": {
+      "actual": [
+        "C62.2",
+        "U4.11"
+      ],
+      "requiredSubset": [
+        "C62.2",
+        "U4.11"
+      ],
+      "pass": true
+    },
+    "$21N109": {
+      "actual": [
+        "D3.2",
+        "J31",
+        "J_ANT.2",
+        "U4.2"
+      ],
+      "requiredSubset": [
+        "J31",
+        "J_ANT.2",
+        "U4.2"
+      ],
+      "pass": true
+    }
+  },
+  "halfHoleCount": 20,
+  "halfHoleErrors": [],
+  "checked0402LikeComponents": 52,
+  "minimum0402PadClearanceMm": {
+    "a": "C2",
+    "b": "L2",
+    "padClearanceMm": 0.5308599999999994
+  },
+  "tenSmallest0402PadClearances": [
+    {
+      "a": "C2",
+      "b": "L2",
+      "padClearanceMm": 0.5308599999999994
+    },
+    {
+      "a": "L2",
+      "b": "U3",
+      "padClearanceMm": 0.5448299999999997
+    },
+    {
+      "a": "C48",
+      "b": "L22",
+      "padClearanceMm": 0.5791200000000046
+    },
+    {
+      "a": "L22",
+      "b": "Q1",
+      "padClearanceMm": 0.6146800000000011
+    },
+    {
+      "a": "C7",
+      "b": "L4",
+      "padClearanceMm": 0.6451600000000023
+    },
+    {
+      "a": "C7",
+      "b": "C8",
+      "padClearanceMm": 0.6604000000000058
+    },
+    {
+      "a": "Q3",
+      "b": "R23",
+      "padClearanceMm": 0.6819900000000005
+    },
+    {
+      "a": "C43",
+      "b": "U4",
+      "padClearanceMm": 0.6937560266404872
+    },
+    {
+      "a": "C40",
+      "b": "L5",
+      "padClearanceMm": 0.6959599999999994
+    },
+    {
+      "a": "C55",
+      "b": "U3",
+      "padClearanceMm": 0.7226299999999997
+    }
+  ],
+  "clearanceViolationsBelow0_5Mm": [],
+  "trackCount": 0,
+  "viaCount": 0,
+  "pass": true
+}

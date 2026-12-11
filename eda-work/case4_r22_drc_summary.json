@@ -1,0 +1,35 @@
+{
+  "source": "case4_r22_drc_four_layers.json",
+  "boardState": "42x32mm board outline, 88 placed footprints, 20 independent half-hole pads, four active copper layers, no tracks or vias",
+  "passed": false,
+  "groups": [
+    {
+      "name": "Clearance Error",
+      "count": 40,
+      "classification": {
+        "Board Outline to TH Pad": 20,
+        "Board Outline to Hole": 20
+      },
+      "disposition": "Deliberate half-hole-on-outline construction. Requires a half-hole-only exception; global board-edge clearance relaxation is forbidden."
+    },
+    {
+      "name": "Connection Error",
+      "count": 238,
+      "classification": {
+        "SMD Pad disconnected": 218,
+        "TH Pad disconnected": 20
+      },
+      "disposition": "Expected before routing and copper pouring; not a layout-geometry pass claim."
+    },
+    {
+      "name": "Netlist Error",
+      "count": 1,
+      "classification": {
+        "Import Changes": 1
+      },
+      "disposition": "J1-J4 ordinary connector footprints were intentionally replaced by independent manual half-hole pads. Requires an explicit manual-half-hole netlist exception or user-approved connector implementation; schematic pages remain frozen."
+    }
+  ],
+  "otherErrors": 0,
+  "routingStarted": false
+}
