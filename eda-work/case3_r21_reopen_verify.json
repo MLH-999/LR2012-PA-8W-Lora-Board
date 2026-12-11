@@ -1,0 +1,422 @@
+{
+  "saved": {
+    "P21": true,
+    "P22": true,
+    "P23": true
+  },
+  "closed": {
+    "P21": true,
+    "P22": true,
+    "P23": true
+  },
+  "pages": {
+    "P21": {
+      "partCount": 44,
+      "designators": [
+        "C2",
+        "C4",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C52",
+        "C53",
+        "C54",
+        "C55",
+        "D3",
+        "FB1",
+        "FB2",
+        "FB3",
+        "J_ANT",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L14",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "U3",
+        "U4",
+        "Y2"
+      ],
+      "wireCount": 107,
+      "U3": {
+        "primitiveId": "a4ac519b9dddd20f",
+        "x": 330,
+        "y": 330,
+        "rotation": 0,
+        "pinCount": 33,
+        "pin0Count": 0,
+        "ep": {
+          "pinId": "a4ac519b9dddd20f-p15",
+          "pinNumber": "33",
+          "pinName": "GND(EP)",
+          "x": 380,
+          "y": 225
+        },
+        "properties": {
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Designator": "U3",
+          "Footprint": "27e3a224243496fd",
+          "Name": "",
+          "Symbol": "ae905844c11b7a50",
+          "Device": "17e42b80b998f976",
+          "Unique ID": "gge511",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Value": "LR2012IMLTRT"
+        }
+      }
+    },
+    "P22": {
+      "partCount": 25,
+      "designators": [
+        "C40",
+        "C41",
+        "C42",
+        "C43",
+        "C44",
+        "C45",
+        "C46",
+        "C47",
+        "C48",
+        "C49",
+        "C50",
+        "C51",
+        "L20",
+        "L22",
+        "L23",
+        "Q1",
+        "Q3",
+        "R5",
+        "R6",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "T1"
+      ],
+      "wireCount": 29
+    },
+    "P23": {
+      "partCount": 23,
+      "designators": [
+        "C56",
+        "C57",
+        "C58",
+        "C59",
+        "C60",
+        "C61",
+        "C62",
+        "C63",
+        "C64",
+        "C65",
+        "C66",
+        "C67",
+        "C68",
+        "C69",
+        "C70",
+        "FB4",
+        "L30",
+        "L31",
+        "L32",
+        "Q_PA2",
+        "R30",
+        "R31",
+        "R32"
+      ],
+      "wireCount": 25,
+      "L30": {
+        "primitiveId": "36aa40496b842156",
+        "x": 460,
+        "y": 400,
+        "rotation": 0,
+        "pins": [
+          {
+            "pinId": "36aa40496b842156-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 480,
+            "y": 400
+          },
+          {
+            "pinId": "36aa40496b842156-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 440,
+            "y": 400
+          }
+        ],
+        "properties": {
+          "LCSC Part Name": "5.6nH",
+          "Supplier Part": "C341695",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW18AN5N6D00D",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW18AN5N6D00D/318820.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "279125c33e2b27e8",
+          "Designator": "L30",
+          "Footprint": "a21773452a6de179",
+          "3D Model": "2cc1877b71fe47aabc07836e2f50a14a",
+          "3D Model Title": "IND-SMD_L1.7-W1.0",
+          "3D Model Transform": "65.748,39.764,0,0,0,0,0,0,0",
+          "Value": "5.6nH",
+          "Current Rating": "750mA",
+          "Current - Saturation(Isat)": "-",
+          "DC Resistance(DCR)": "82mΩ",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:5.6nH;额定电流:750mA;饱和电流(Isat):-;",
+          "Device": "be26f687f6edf704",
+          "Unique ID": "gge652",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": ""
+        }
+      }
+    }
+  },
+  "persistBeforeClose": {
+    "ok": true,
+    "value": {
+      "notApplicable": true,
+      "waitedMs": 0
+    }
+  },
+  "openedProject": true,
+  "projectReady": true,
+  "duplicateDesignators": [],
+  "expectedCounts": {
+    "P21": true,
+    "P22": true,
+    "P23": true,
+    "unique": true,
+    "U3_EP33": true,
+    "U3_geometry": true
+  },
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22,R30($22I7)"
+        },
+        {
+          "primitiveId": "edec09f231ad4137",
+          "sheet": "8dffb45725eac925",
+          "name": "R22,R30($23I26)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        },
+        {
+          "primitiveId": "34246c2be658a803",
+          "sheet": "8dffb45725eac925",
+          "name": "R31($23I27)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e9bef63f6711aefb",
+          "sheet": "8dffb45725eac925",
+          "name": "R32($23I56)"
+        },
+        {
+          "primitiveId": "6e8eaaa6a9be8488",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I57)"
+        },
+        {
+          "primitiveId": "a9eca4c8c111a4d8",
+          "sheet": "8dffb45725eac925",
+          "name": "L32($23I69)"
+        }
+      ]
+    }
+  ],
+  "persistAfterReopen": {
+    "ok": true,
+    "value": {
+      "notApplicable": true,
+      "waitedMs": 0
+    }
+  },
+  "pass": true
+}

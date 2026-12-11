@@ -1,0 +1,54 @@
+{
+  "changeCount": 2,
+  "changes": [
+    {
+      "id": "a674e7fe0629e160",
+      "beforeType": null,
+      "afterType": "ATTR",
+      "fields": {
+        "key": {
+          "before": "<missing>",
+          "after": "NO_CONNECT"
+        },
+        "parentId": {
+          "before": "<missing>",
+          "after": "p15"
+        },
+        "partId": {
+          "before": "<missing>",
+          "after": "1591c23719be6aa9"
+        },
+        "value": {
+          "before": "<missing>",
+          "after": "no"
+        },
+        "x": {
+          "before": "<missing>",
+          "after": 50
+        },
+        "y": {
+          "before": "<missing>",
+          "after": 105
+        },
+        "zIndex": {
+          "before": "<missing>",
+          "after": 80
+        }
+      }
+    },
+    {
+      "id": "m15",
+      "beforeType": "ATTR",
+      "afterType": "ATTR",
+      "fields": {
+        "value": {
+          "before": "0",
+          "after": "33"
+        }
+      }
+    }
+  ],
+  "strictSingleRecordChange": false,
+  "onlyEPNumberChanged": true,
+  "note": "The added NO_CONNECT=no attribute is explicit default state: no marker and no electrical change."
+}
