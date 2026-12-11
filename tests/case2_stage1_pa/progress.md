@@ -1,11 +1,11 @@
 # 进度：LR2012 一级原理图与一级 PA（执行模型：K3.1 Pro）
 
-## 当前状态：电源整改 R1～R3 及 VPAX 修正 R4 已完成（2026-12-11）
+## 当前状态：电源整改及 R21 EP33 引脚封装映射已完成，ERC 清零（2026-12-11）
 
 - 工程：`major_pcb/LR2012一级原理图`；P21 为 LR2012 主体，P22 为一级 PA。
 - 三轮均执行“写入→`waitForAllDocsConsistent`→读回→ERC→Protel2 网表→截图→在线保存”。未重画整页，未改动 SPI/BUSY/NRESET 等控制口的直连方式。
 - 最终在线保存后，P21、P22 均关闭并重开；P21=43 个器件、P22=25 个器件。重开前后均为 44 个网络、68 个器件，网络和器件内容语义一致；C52～C55 容值显示也保持。
-- 最终 ERC：`type=error` 为 0，无新增 `MISSDEVICE`；唯一 `fatalError` 仍是用户自行处理的 U3 `MISSFOOTPRINT`。其余为既有警告。
+- R4 当时唯一 `fatalError` 是用户自行处理的 U3 `MISSFOOTPRINT`；R21 已补齐目标器件封装关联并修正 EP33，当前 ERC `error=0`、`fatalError=0`，其余为既有警告。
 - R1～R3 证据：`eda-work/k9_finalize.net`、`eda-work/k9_finalize_result.json`、`eda-work/k9_finalize_checks.json`、`eda-work/k9_online_reopen.net`、`eda-work/k9_online_reopen_result.json`、`eda-work/k9_online_reopen_compare.json`、`docs/p21_power_final_k31pro.png`。
 - **R4 最新证据**：`eda-work/k10_fix_vpax.net`、`eda-work/k10_fix_vpax_result.json`、`eda-work/k10_fix_vpax_checks.json`、`docs/p21_vpax_fixed_k31pro.png`。R4 已在线保存；快速 ERC、网表、PA 回归及截图检查全部通过。
 
@@ -41,13 +41,20 @@
 - 快速检查：ERC error=0、无新增 MISSDEVICE；VDCC、VBAT、31/32 NC 及 PA 网络均未回退；截图确认布局和标注。
 - 已在线保存。证据：`eda-work/k10_fix_vpax_result.json`、`eda-work/k10_fix_vpax.net`、`eda-work/k10_fix_vpax_checks.json`、`docs/p21_vpax_fixed_k31pro.png`。
 
+### R21：LR2012 EP33 映射（当前版本）
+
+- 封装 `QFN32_L5.0-W5.0-P0.5-EP3.6` 原本就有 1～32 和 33 共 33 个焊盘；将目标符号的 EP 从 0 改为 33，未新增封装或重画 P21。
+- 目标器件 `LR2012IMLTRT` 已关联上述符号与封装；U3 保持原 primitiveId、位置、方向和全部其它引脚连接。
+- 三页在线保存、关闭重开后，U3 共 33 个引脚，EP33 位于原坐标 `(380,225)` 并接 GND；ERC error/fatalError=0。
+- 网表与 R20 相比仅 GND 的 `U3-0 → U3-33`，其它网络及 92 个器件记录不变。证据：`eda-work/case3_r21_reopen_verify.json`、`eda-work/case3_r21_online_reopen.net`、`eda-work/case3_r21_netcheck_final.json`、`docs/p21_u3_ep33_r21_k31pro.png`。
+
 ## LR2012 逐脚核对表
 
 依据：`docs/LR20xx_Datasheet.pdf` 第 31～36 页、第 127 页、第 233 页，以及 `docs/LR2012_eval_module_sch_layout.pdf` 的 ANT_LF SubGHz 页。R1～R3 逐脚结果见 `eda-work/k9_pin_audit.json`；R4 后实时连接以 `eda-work/k10_fix_vpax.net` 和 `eda-work/k10_fix_vpax_checks.json` 为准。
 
 | 引脚 | 名称 | 当前实时连接 | 核对结论 |
 |---|---|---|---|
-| 0 | EP/GND | GND | [x] 接地完整 |
+| 33 | EP/GND | GND | [x] R21 已统一符号引脚与封装焊盘编号，接地完整 |
 | 1 | VR_PA | L6-2、C18=1nF、C11=470pF；两电容另一端接 GND | [x] 去耦齐全，470pF 在 VR_PA 而非射频链路 |
 | 2 | VPAX2 | 与 C55=2.2µF、FB3-2 同网；C55 另一端接 GND | [x] 按 R4 完成，经 FB3 接 VPAX1 |
 | 3 | NTC | 悬空 | [x] 未使用 NTC；规格书第 233 页明确可悬空 |

@@ -1,0 +1,10 @@
+const pageUuid = '8dffb45725eac925';
+const tab = await eda.dmt_EditorControl.openDocument(pageUuid);
+await eda.dmt_EditorControl.waitForDocumentReady(tab || pageUuid, 30000);
+await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 60000 });
+await new Promise(r => setTimeout(r, 1000));
+const f = await eda.sch_ManufactureData.getPngFile('case3_r20_l30_series', { width: 2400, height: 1700 });
+if (!f) return { err: 'no image' };
+const b = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1] || ''); r.onerror = rej; r.readAsDataURL(f); });
+globalThis.__CASE3_R20_IMG = b;
+return { total: b.length, chunk: b.slice(0, 300000) };
