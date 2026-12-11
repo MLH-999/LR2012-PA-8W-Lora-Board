@@ -1,0 +1,31 @@
+const projectUuid = 'd68c5dab861e46ecb125114904b982b4';
+const schematicUuid = '2102d0b36fd87724';
+const out = { added: {}, errors: [] };
+const project = await eda.dmt_Project.getCurrentProjectInfo();
+if (!project || project.uuid !== projectUuid) throw new Error('Unexpected project');
+let infos = await eda.dmt_Schematic.getAllSchematicsInfo();
+let schematic = (infos || []).find(s => s.uuid === schematicUuid);
+let page = schematic && (schematic.page || []).find(p => p.name === 'P23');
+if (!page) {
+  const uuid = await eda.dmt_Schematic.createSchematicPage(schematicUuid);
+  if (!uuid) throw new Error('createSchematicPage returned undefined');
+  await eda.dmt_Project.waitForReady();
+  await new Promise(r => setTimeout(r, 1500));
+  infos = await eda.dmt_Schematic.getAllSchematicsInfo();
+  schematic = (infos || []).find(s => s.uuid === schematicUuid);
+  page = schematic && (schematic.page || []).find(p => p.uuid === uuid);
+  out.created = uuid;
+}
+if (!page) throw new Error('P23 not found after creation');
+if (page.name !== 'P23') throw new Error('New page is not named P23: ' + JSON.stringify(page));
+out.page = { name: page.name, uuid: page.uuid, titleBlockData: page.titleBlockData };
+const tab = await eda.dmt_EditorControl.openDocument(page.uuid);
+await eda.dmt_EditorControl.waitForDocumentReady(tab || page.uuid, 30000);
+await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 60000 });
+await new Promise(r => setTimeout(r, 1200));
+out.readback = ((await eda.sch_PrimitiveComponent.getAll()) || []).map(c => ({ designator: c.designator, componentType: c.componentType }));
+out.erc = await eda.sch_Drc.check(false, false, true);
+const file = await eda.sch_ManufactureData.getNetlistFile('case3_r1_create_p23', 'Protel2');
+out.netlist = await file.text();
+out.saved = await eda.sch_Document.save();
+return out;

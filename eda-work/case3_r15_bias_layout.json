@@ -1,0 +1,620 @@
+{
+  "removed": {
+    "R32_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "7157a3154c7b003d"
+      }
+    },
+    "R32_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "3c2e49edd0d91aaa"
+      }
+    },
+    "C66_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "0be7501c556d8110"
+      }
+    },
+    "C66_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "48082f95bf27c8f2"
+      }
+    },
+    "C67_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "6163c246bc380ee9"
+      }
+    },
+    "C67_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "f4ff33ba0504bf63"
+      }
+    },
+    "C68_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "cc6e1e269ac05a20"
+      }
+    },
+    "C68_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "b276cc8abecde151"
+      }
+    },
+    "PA2_VGG_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "42faa03fd8864a25"
+      }
+    },
+    "R32": {
+      "ok": true,
+      "value": {
+        "primitiveId": "970c0172c52d32c9",
+        "removedWires": 0
+      }
+    },
+    "C66": {
+      "ok": true,
+      "value": {
+        "primitiveId": "efa773aa07f9559f",
+        "removedWires": 0
+      }
+    },
+    "C67": {
+      "ok": true,
+      "value": {
+        "primitiveId": "1e3bdceb2efbe2c1",
+        "removedWires": 0
+      }
+    },
+    "C68": {
+      "ok": true,
+      "value": {
+        "primitiveId": "3193a317469b2c0d",
+        "removedWires": 0
+      }
+    },
+    "SKY_NOTE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "3ffbc8d2cede8e54"
+      }
+    }
+  },
+  "added": {
+    "R32": {
+      "ok": true,
+      "value": {
+        "primitiveId": "e9bef63f6711aefb",
+        "designator": "R32"
+      }
+    },
+    "C66": {
+      "ok": true,
+      "value": {
+        "primitiveId": "6e8eaaa6a9be8488",
+        "designator": "C66"
+      }
+    },
+    "C67": {
+      "ok": true,
+      "value": {
+        "primitiveId": "dea27ff485a7d9db",
+        "designator": "C67"
+      }
+    },
+    "C68": {
+      "ok": true,
+      "value": {
+        "primitiveId": "d18b0baf9ff064c1",
+        "designator": "C68"
+      }
+    },
+    "PA2_VGG_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "04ccef83a0fd2b53",
+        "net": ""
+      }
+    },
+    "R32_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "b026ed9df5d9e4df",
+        "net": ""
+      }
+    },
+    "R32_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "b3606c636db5f579"
+      }
+    },
+    "C66_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "2b7350b54a851534",
+        "net": ""
+      }
+    },
+    "C66_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "924973245345e41a"
+      }
+    },
+    "C67_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "4a3519154655bd65",
+        "net": ""
+      }
+    },
+    "C67_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "32ec3bf319a5266d"
+      }
+    },
+    "C68_GND_WIRE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "0fc452472fe5c519",
+        "net": ""
+      }
+    },
+    "C68_GND": {
+      "ok": true,
+      "value": {
+        "primitiveId": "58ee7b9fd9452179"
+      }
+    },
+    "SKY_NOTE": {
+      "ok": true,
+      "value": {
+        "primitiveId": "0ee7df660950de9e"
+      }
+    }
+  },
+  "readback": {
+    "R32": {
+      "primitiveId": "e9bef63f6711aefb",
+      "x": 300,
+      "y": 235,
+      "properties": {
+        "LCSC Part Name": "2.87kΩ ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C113479",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF2871TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF2871TCE/114714.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "937c580c977da10f",
+        "Designator": "R32",
+        "Footprint": "0da343e16ca9efb6",
+        "3D Model": "98c88bc2b9094f218f3a3e30a7012738",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "厚膜电阻",
+        "Value": "2.87k",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "电阻类型:厚膜电阻;阻值:2.87kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "Device": "a4a65e8f9155157c",
+        "Unique ID": "gge646",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "e9bef63f6711aefb-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 300,
+          "y": 215
+        },
+        {
+          "pinId": "e9bef63f6711aefb-e8",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 300,
+          "y": 255
+        }
+      ]
+    },
+    "C66": {
+      "primitiveId": "6e8eaaa6a9be8488",
+      "x": 370,
+      "y": 235,
+      "properties": {
+        "LCSC Part Name": "4.7uF ±10% 25V",
+        "Supplier Part": "C1872",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL31B475KAHNNNE",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL31B475KAHNNNE/2224.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "0c6b2e449b698042",
+        "Designator": "C66",
+        "Footprint": "0dbe090c61bfe970",
+        "3D Model": "e4be705b945545a48e666415e3682bd8",
+        "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+        "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Value": "4.7uF/25V",
+        "Tolerance": "±10%",
+        "Voltage Rating": "25V",
+        "Temperature Coefficient": "X7R",
+        "Name": "={Value}",
+        "Description": "容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X7R;",
+        "Device": "936afb625fede1e7",
+        "Unique ID": "gge647",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "6e8eaaa6a9be8488-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 370,
+          "y": 220
+        },
+        {
+          "pinId": "6e8eaaa6a9be8488-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 370,
+          "y": 250
+        }
+      ]
+    },
+    "C67": {
+      "primitiveId": "dea27ff485a7d9db",
+      "x": 450,
+      "y": 235,
+      "properties": {
+        "LCSC Part Name": "1nF ±5% 50V",
+        "Supplier Part": "C77026",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H102JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "3ce76e5fef783aa8",
+        "Designator": "C67",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "1nF",
+        "Tolerance": "±5%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+        "Device": "917202e7552b5a7f",
+        "Unique ID": "gge648",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "dea27ff485a7d9db-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 450,
+          "y": 215
+        },
+        {
+          "pinId": "dea27ff485a7d9db-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 450,
+          "y": 255
+        }
+      ]
+    },
+    "C68": {
+      "primitiveId": "d18b0baf9ff064c1",
+      "x": 530,
+      "y": 235,
+      "properties": {
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C71664",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1885C1H101JA01D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2637ae9df693e5f6",
+        "Designator": "C68",
+        "Footprint": "8dcf5f1fa51f6cc5",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "={Value}",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "79e89f0ef166d0ab",
+        "Unique ID": "gge649",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "d18b0baf9ff064c1-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 530,
+          "y": 220
+        },
+        {
+          "pinId": "d18b0baf9ff064c1-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 530,
+          "y": 250
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "R32": {
+      "valuePositioned": true,
+      "designatorPositioned": true,
+      "nameHidden": true
+    },
+    "C66": {
+      "valuePositioned": true,
+      "designatorPositioned": true,
+      "nameHidden": true
+    },
+    "C67": {
+      "valuePositioned": true,
+      "designatorPositioned": true,
+      "nameHidden": true
+    },
+    "C68": {
+      "valuePositioned": true,
+      "designatorPositioned": true,
+      "nameHidden": true
+    }
+  },
+  "errors": [],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22,R30($22I7)"
+        },
+        {
+          "primitiveId": "edec09f231ad4137",
+          "sheet": "8dffb45725eac925",
+          "name": "R22,R30($23I26)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        },
+        {
+          "primitiveId": "34246c2be658a803",
+          "sheet": "8dffb45725eac925",
+          "name": "R31($23I27)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e9bef63f6711aefb",
+          "sheet": "8dffb45725eac925",
+          "name": "R32($23I56)"
+        },
+        {
+          "primitiveId": "6e8eaaa6a9be8488",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I57)"
+        }
+      ]
+    }
+  ],
+  "saved": true,
+  "persist": {
+    "ok": true,
+    "value": {
+      "notApplicable": true,
+      "waitedMs": 0
+    }
+  }
+}

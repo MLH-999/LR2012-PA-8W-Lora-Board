@@ -1,0 +1,1763 @@
+{
+  "mode": "READ_ONLY_NO_SAVE_NO_SOURCE_WRITE",
+  "project": {
+    "uuid": "d68c5dab861e46ecb125114904b982b4",
+    "name": "major_pcb/LR2012一级原理图"
+  },
+  "schematics": [
+    {
+      "itemType": "Schematic",
+      "uuid": "2102d0b36fd87724",
+      "page": [
+        {
+          "itemType": "Schematic Page",
+          "uuid": "87d3349289e30d13",
+          "name": "P21",
+          "parentSchematicUuid": "2102d0b36fd87724",
+          "showTitleBlock": true,
+          "titleBlockData": {}
+        },
+        {
+          "itemType": "Schematic Page",
+          "uuid": "8176075c0e165cd6",
+          "name": "P22",
+          "parentSchematicUuid": "2102d0b36fd87724",
+          "showTitleBlock": true,
+          "titleBlockData": {}
+        }
+      ],
+      "parentProjectUuid": "d68c5dab861e46ecb125114904b982b4",
+      "parentBoardName": "Board1",
+      "name": "Schematic1"
+    }
+  ],
+  "pages": {
+    "P21": {
+      "uuid": "87d3349289e30d13",
+      "tabId": "87d3349289e30d13@d68c5dab861e46ecb125114904b982b4",
+      "partCount": 44,
+      "parts": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "designator": "U3",
+          "name": "",
+          "x": 330,
+          "y": 330,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "bf43cdfbdc537dcc",
+          "designator": "U4",
+          "name": "={Manufacturer Part}",
+          "x": 860,
+          "y": 600,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "8d5c5ae29223b1a7",
+          "designator": "L6",
+          "name": "={Value}",
+          "x": 370,
+          "y": 750,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "c9a6f94d037d9aa1",
+          "designator": "L2",
+          "name": "={Value}",
+          "x": 450,
+          "y": 720,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "dbf68a1a25e73b65",
+          "designator": "C2",
+          "name": "={Value}",
+          "x": 500,
+          "y": 720,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "db16a0fd2d0f1d02",
+          "designator": "C22",
+          "name": "={Value}",
+          "x": 530,
+          "y": 700,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "ed64e1ac91a4c9cd",
+          "designator": "L3",
+          "name": "={Manufacturer Part}",
+          "x": 575,
+          "y": 720,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "13e65bd687da46bc",
+          "designator": "C4",
+          "name": "={Value}",
+          "x": 575,
+          "y": 685,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "38c6e0856ee90009",
+          "designator": "C9",
+          "name": "={Value}",
+          "x": 620,
+          "y": 700,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "3e4b78564a81c952",
+          "designator": "L5",
+          "name": "={Manufacturer Part}",
+          "x": 655,
+          "y": 720,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "83cdcdb2ab645331",
+          "designator": "C8",
+          "name": "={Value}",
+          "x": 760,
+          "y": 490,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "31fb73b070f20a22",
+          "designator": "C7",
+          "name": "={Value}",
+          "x": 730,
+          "y": 470,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "0be857705e678eec",
+          "designator": "L4",
+          "name": "LQW15AN75NG00D",
+          "x": 690,
+          "y": 490,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "b2fb81a265957dda",
+          "designator": "D3",
+          "name": "RCLAMP2271ZC.F",
+          "x": 705,
+          "y": 580,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "bb91086ee2e880cb",
+          "designator": "C17",
+          "name": "={Value}",
+          "x": 285,
+          "y": 490,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "fd30d488fd2d0b7c",
+          "designator": "C21",
+          "name": "={Value}",
+          "x": 70,
+          "y": 430,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "5fe484f9da7875a1",
+          "designator": "C13",
+          "name": "={Value}",
+          "x": 905,
+          "y": 490,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "e5efb66172213970",
+          "designator": "C15",
+          "name": "={Value}",
+          "x": 610,
+          "y": 390,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "designator": "L7",
+          "name": "={Value}",
+          "x": 410,
+          "y": 155,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "designator": "R4",
+          "name": "={Value}",
+          "x": 70,
+          "y": 475,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "designator": "R1",
+          "name": "={Value}",
+          "x": 1045,
+          "y": 560,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "02f6ee8fe4fe6e82",
+          "designator": "Y2",
+          "name": "={Manufacturer Part}",
+          "x": 110,
+          "y": 320,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "4163e63e17368282",
+          "designator": "C18",
+          "name": "={Value}",
+          "x": 660,
+          "y": 390,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "designator": "J_ANT",
+          "name": "={Value}",
+          "x": 600,
+          "y": 545,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "0a56071f12064d59",
+          "designator": "J1",
+          "name": "={Manufacturer Part}",
+          "x": 110,
+          "y": 110,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "9d332c68afe99e55",
+          "designator": "J2",
+          "name": "={Manufacturer Part}",
+          "x": 215,
+          "y": 110,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "08c6246fac819e82",
+          "designator": "J4",
+          "name": "={Manufacturer Part}",
+          "x": 70,
+          "y": 560,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "e8386e605ca6fb97",
+          "designator": "J3",
+          "name": "={Manufacturer Part}",
+          "x": 520,
+          "y": 585,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "fbb9c2ae9d4dd05e",
+          "designator": "C19",
+          "name": "={Value}",
+          "x": 60,
+          "y": 280,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "06060a6dd08b17bd",
+          "designator": "C20",
+          "name": "={Value}",
+          "x": 165,
+          "y": 290,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "44a30be8a767c0fb",
+          "designator": "C10",
+          "name": "={Value}",
+          "x": 685,
+          "y": 705,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "842c1f3c1b434b88",
+          "designator": "C14",
+          "name": "={Value}",
+          "x": 560,
+          "y": 395,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "fbdc7f3aebd51550",
+          "designator": "C16",
+          "name": "={Value}",
+          "x": 250,
+          "y": 495,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "designator": "R2",
+          "name": "={Value}",
+          "x": 1020,
+          "y": 535,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "designator": "R3",
+          "name": "={Value}",
+          "x": 995,
+          "y": 560,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "designator": "C11",
+          "name": "CGA2B2C0G1H471J050BD",
+          "x": 340,
+          "y": 780,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "designator": "C52",
+          "name": "CGA2B2C0G1H471J050BD",
+          "x": 530,
+          "y": 230,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "59f0c1d1db285965",
+          "designator": "L14",
+          "name": "={Manufacturer Part}",
+          "x": 720,
+          "y": 700,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "4ec9104630d8315a",
+          "designator": "FB1",
+          "name": "={Manufacturer Part}",
+          "x": 340,
+          "y": 110,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "ec28dace38f874c5",
+          "designator": "FB2",
+          "name": "={Manufacturer Part}",
+          "x": 560,
+          "y": 150,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "373e753d04c4545c",
+          "designator": "C53",
+          "name": "={Value}",
+          "x": 600,
+          "y": 230,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "0f4d6435f1c175dc",
+          "designator": "FB3",
+          "name": "={Manufacturer Part}",
+          "x": 515,
+          "y": 95,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "designator": "C54",
+          "name": "CL05A225MQ5NSNC",
+          "x": 680,
+          "y": 230,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "designator": "C55",
+          "name": "CL05A225MQ5NSNC",
+          "x": 750,
+          "y": 230,
+          "rotation": 90,
+          "properties": null
+        }
+      ]
+    },
+    "P22": {
+      "uuid": "8176075c0e165cd6",
+      "tabId": "8176075c0e165cd6@d68c5dab861e46ecb125114904b982b4",
+      "partCount": 25,
+      "parts": [
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "designator": "C41",
+          "name": "CGA2B2C0G1H150J050BD",
+          "x": 380,
+          "y": 685,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "designator": "C46",
+          "name": "CGA2B2C0G1H150J050BD",
+          "x": 740,
+          "y": 635,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "designator": "R22",
+          "name": "={Value}",
+          "x": 605,
+          "y": 655,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "designator": "R23",
+          "name": "={Value}",
+          "x": 575,
+          "y": 625,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "designator": "R24",
+          "name": "={Value}",
+          "x": 575,
+          "y": 675,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "designator": "R20",
+          "name": "={Value}",
+          "x": 195,
+          "y": 475,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "c46620a68796095a",
+          "designator": "R5",
+          "name": "={Value}",
+          "x": 255,
+          "y": 550,
+          "rotation": 270,
+          "properties": null
+        },
+        {
+          "primitiveId": "d0265ace60b95762",
+          "designator": "T1",
+          "name": "={Manufacturer Part}",
+          "x": 245,
+          "y": 475,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "3d8bddd2f522bb63",
+          "designator": "Q3",
+          "name": "={Manufacturer Part}",
+          "x": 340,
+          "y": 525,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "5fe78bffde0c3773",
+          "designator": "L22",
+          "name": "={Manufacturer Part}",
+          "x": 780,
+          "y": 555,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "b6ed4ad0e0ce7c6f",
+          "designator": "C48",
+          "name": "={Value}",
+          "x": 855,
+          "y": 555,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "c2866c68ff1d24e0",
+          "designator": "L23",
+          "name": "={Value}",
+          "x": 620,
+          "y": 515,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "251b6e907603e785",
+          "designator": "C45",
+          "name": "={Manufacturer Part}",
+          "x": 560,
+          "y": 455,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "designator": "C47",
+          "name": "CGA2B2C0G1H102J050BD",
+          "x": 660,
+          "y": 455,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "designator": "C50",
+          "name": "CGA2B2C0G1H102J050BD",
+          "x": 450,
+          "y": 535,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "772c268f21612e4e",
+          "designator": "Q1",
+          "name": "",
+          "x": 680,
+          "y": 655,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "bda3f4c4423a11b7",
+          "designator": "C43",
+          "name": "={Value}",
+          "x": 920,
+          "y": 645,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "designator": "C44",
+          "name": "CGA2B2C0G1H101J050BD",
+          "x": 500,
+          "y": 455,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "designator": "C40",
+          "name": "CGA2B2C0G1H101J050BD",
+          "x": 320,
+          "y": 655,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "designator": "C51",
+          "name": "CGA2B2C0G1H101J050BD",
+          "x": 500,
+          "y": 535,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "designator": "R6",
+          "name": "={Value}",
+          "x": 290,
+          "y": 525,
+          "rotation": 180,
+          "properties": null
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "designator": "R21",
+          "name": "={Value}",
+          "x": 225,
+          "y": 450,
+          "rotation": 270,
+          "properties": null
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "designator": "C42",
+          "name": "CGA2B2C0G1H120J050BD",
+          "x": 440,
+          "y": 685,
+          "rotation": 90,
+          "properties": null
+        },
+        {
+          "primitiveId": "6b85257c04827d43",
+          "designator": "L20",
+          "name": "={Manufacturer Part}",
+          "x": 480,
+          "y": 655,
+          "rotation": 0,
+          "properties": null
+        },
+        {
+          "primitiveId": "1a789c49d2ddf688",
+          "designator": "C49",
+          "name": "={Value}",
+          "x": 400,
+          "y": 535,
+          "rotation": 90,
+          "properties": null
+        }
+      ]
+    }
+  },
+  "source": {
+    "P21.U3": {
+      "primitiveId": "a4ac519b9dddd20f",
+      "designator": "U3",
+      "x": 330,
+      "y": 330,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "LR2012IMLTRT.1",
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "U3",
+        "Footprint": "",
+        "Name": "",
+        "Symbol": "ae905844c11b7a50",
+        "Device": "17e42b80b998f976",
+        "Unique ID": "gge511",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Value": "LR2012IMLTRT"
+      },
+      "pins": [
+        {
+          "pinId": "a4ac519b9dddd20f-p1",
+          "pinNumber": "32",
+          "pinName": "NC",
+          "x": 270,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p2",
+          "pinNumber": "31",
+          "pinName": "NC",
+          "x": 290,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p3",
+          "pinNumber": "26",
+          "pinName": "VDCC2",
+          "x": 310,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p4",
+          "pinNumber": "25",
+          "pinName": "BUSY",
+          "x": 330,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p5",
+          "pinNumber": "28",
+          "pinName": "RFO_LF1",
+          "x": 350,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p6",
+          "pinNumber": "27",
+          "pinName": "RFO_LF2",
+          "x": 370,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p7",
+          "pinNumber": "29",
+          "pinName": "RFI_LF",
+          "x": 390,
+          "y": 435
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p8",
+          "pinNumber": "9",
+          "pinName": "DIO9",
+          "x": 240,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p9",
+          "pinNumber": "10",
+          "pinName": "DIO8",
+          "x": 260,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p10",
+          "pinNumber": "11",
+          "pinName": "DIO7",
+          "x": 280,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p11",
+          "pinNumber": "12",
+          "pinName": "VDCC1",
+          "x": 300,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p12",
+          "pinNumber": "13",
+          "pinName": "VPAX1",
+          "x": 320,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p13",
+          "pinNumber": "15",
+          "pinName": "GND_DCC",
+          "x": 340,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p14",
+          "pinNumber": "30",
+          "pinName": "GND",
+          "x": 360,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p15",
+          "pinNumber": "0",
+          "pinName": "GND(EP)",
+          "x": 380,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p16",
+          "pinNumber": "14",
+          "pinName": "LXB",
+          "x": 400,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p17",
+          "pinNumber": "16",
+          "pinName": "LXA",
+          "x": 420,
+          "y": 225
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p18",
+          "pinNumber": "1",
+          "pinName": "VR_PA",
+          "x": 205,
+          "y": 400
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p19",
+          "pinNumber": "2",
+          "pinName": "VPAX2",
+          "x": 205,
+          "y": 380
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p20",
+          "pinNumber": "3",
+          "pinName": "NTC",
+          "x": 205,
+          "y": 360
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p21",
+          "pinNumber": "4",
+          "pinName": "XTA",
+          "x": 205,
+          "y": 340
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p22",
+          "pinNumber": "5",
+          "pinName": "XTB",
+          "x": 205,
+          "y": 320
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p23",
+          "pinNumber": "6",
+          "pinName": "VTCXO/VNTC",
+          "x": 205,
+          "y": 300
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p24",
+          "pinNumber": "7",
+          "pinName": "DIO11",
+          "x": 205,
+          "y": 280
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p25",
+          "pinNumber": "8",
+          "pinName": "DIO10",
+          "x": 205,
+          "y": 260
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p26",
+          "pinNumber": "17",
+          "pinName": "VBAT",
+          "x": 455,
+          "y": 400
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p27",
+          "pinNumber": "18",
+          "pinName": "DIO6",
+          "x": 455,
+          "y": 380
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p28",
+          "pinNumber": "19",
+          "pinName": "DIO5",
+          "x": 455,
+          "y": 360
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p29",
+          "pinNumber": "20",
+          "pinName": "NRESET",
+          "x": 455,
+          "y": 340
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p30",
+          "pinNumber": "21",
+          "pinName": "MISO",
+          "x": 455,
+          "y": 320
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p31",
+          "pinNumber": "22",
+          "pinName": "MOSI",
+          "x": 455,
+          "y": 300
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p32",
+          "pinNumber": "23",
+          "pinName": "SCK",
+          "x": 455,
+          "y": 280
+        },
+        {
+          "pinId": "a4ac519b9dddd20f-p33",
+          "pinNumber": "24",
+          "pinName": "NSS",
+          "x": 455,
+          "y": 260
+        }
+      ]
+    },
+    "P21.U4": {
+      "primitiveId": "bf43cdfbdc537dcc",
+      "designator": "U4",
+      "x": 860,
+      "y": 600,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "SKY13330-397LF.1",
+      "properties": {
+        "LCSC Part Name": "0.1至6.0GHzSPDT射频开关",
+        "Supplier Part": "C2654715",
+        "Manufacturer": "SKYWORKS",
+        "Manufacturer Part": "SKY13330-397LF",
+        "Supplier Footprint": "QFN-12-EP(2x2)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SKY13330-397LF/2746624.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "389cb6fdaa8a13a5",
+        "Designator": "U4",
+        "Footprint": "e6241fa5eb6a3555",
+        "3D Model": "348e2740400342c9943d1d13880d719e",
+        "3D Model Title": "QFN-12_L2.0-W2.0-P0.50-BL-EP0.8",
+        "3D Model Transform": "78.74,78.74,0,0,0,0,0,0,0",
+        "Circuit": "单刀双掷",
+        "Frequency range": "100MHz~6GHz",
+        "isolation": "42dB",
+        "Insertion loss": "0.8dB",
+        "P1dB": "38.5dBm",
+        "Voltage - Supply": "2.3V~4.8V",
+        "operating temperature": "-40℃~+85℃",
+        "Features": "集成控制逻辑",
+        "Name": "={Manufacturer Part}",
+        "Description": "频率:100MHz~6GHz;隔离度:42dB;插入损耗:0.8dB;",
+        "Device": "9a8263dfff3f97ed",
+        "Unique ID": "gge512",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Value": "SKY13330-397LF"
+      },
+      "pins": [
+        {
+          "pinId": "bf43cdfbdc537dcc-e5",
+          "pinNumber": "1",
+          "pinName": "GND",
+          "x": 805,
+          "y": 610
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e9",
+          "pinNumber": "2",
+          "pinName": "RF1",
+          "x": 805,
+          "y": 600
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e13",
+          "pinNumber": "3",
+          "pinName": "GND",
+          "x": 805,
+          "y": 590
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e17",
+          "pinNumber": "4",
+          "pinName": "GND",
+          "x": 850,
+          "y": 540
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e21",
+          "pinNumber": "5",
+          "pinName": "RF3",
+          "x": 860,
+          "y": 540
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e25",
+          "pinNumber": "6",
+          "pinName": "GND",
+          "x": 870,
+          "y": 540
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e29",
+          "pinNumber": "7",
+          "pinName": "CTRL",
+          "x": 920,
+          "y": 590
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e33",
+          "pinNumber": "8",
+          "pinName": "ENABLE",
+          "x": 920,
+          "y": 600
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e37",
+          "pinNumber": "9",
+          "pinName": "VBATT",
+          "x": 920,
+          "y": 610
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e41",
+          "pinNumber": "10",
+          "pinName": "GND",
+          "x": 870,
+          "y": 660
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e45",
+          "pinNumber": "11",
+          "pinName": "RF2",
+          "x": 860,
+          "y": 660
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e49",
+          "pinNumber": "12",
+          "pinName": "GND",
+          "x": 850,
+          "y": 660
+        },
+        {
+          "pinId": "bf43cdfbdc537dcc-e53",
+          "pinNumber": "13",
+          "pinName": "EP",
+          "x": 930,
+          "y": 555
+        }
+      ]
+    },
+    "P21.C43": {
+      "ok": false,
+      "error": {
+        "code": "PRIMITIVE_NOT_FOUND",
+        "message": "未找到位号对应的器件: C43"
+      }
+    },
+    "P21.C48": {
+      "ok": false,
+      "error": {
+        "code": "PRIMITIVE_NOT_FOUND",
+        "message": "未找到位号对应的器件: C48"
+      }
+    },
+    "P22.Q1": {
+      "primitiveId": "772c268f21612e4e",
+      "designator": "Q1",
+      "x": 680,
+      "y": 655,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "HTL7G06S009P.1",
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "Q1",
+        "Footprint": "b7f8b7722b790970",
+        "Name": "",
+        "Symbol": "0583f3357f4ce7ad",
+        "Device": "1cdd4a25a7951ee4",
+        "Unique ID": "gge604",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "772c268f21612e4e-p2",
+          "pinNumber": "2",
+          "pinName": "S",
+          "x": 680,
+          "y": 710
+        },
+        {
+          "pinId": "772c268f21612e4e-p3",
+          "pinNumber": "3",
+          "pinName": "D",
+          "x": 680,
+          "y": 600
+        },
+        {
+          "pinId": "772c268f21612e4e-p1",
+          "pinNumber": "1",
+          "pinName": "G",
+          "x": 625,
+          "y": 655
+        }
+      ]
+    },
+    "P22.Q2": {
+      "ok": false,
+      "error": {
+        "code": "PRIMITIVE_NOT_FOUND",
+        "message": "未找到位号对应的器件: Q2"
+      }
+    },
+    "P22.Q3": {
+      "primitiveId": "3d8bddd2f522bb63",
+      "designator": "Q3",
+      "x": 340,
+      "y": 525,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "2301P.1",
+      "properties": {
+        "LCSC Part Name": "1个P沟道 耐压:20V 电流:2.8A",
+        "Supplier Part": "C2834502",
+        "Manufacturer": "FM(富满)",
+        "Manufacturer Part": "2301P",
+        "Supplier Footprint": "SOT-23-3",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/2301P/2996358.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "7f354d67b282b000",
+        "Designator": "Q3",
+        "Footprint": "10dec137205cc46d",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+        "Number": "1个P沟道",
+        "Drain to Source Voltage": "20V",
+        "Current - Continuous Drain(Id)": "2.8A",
+        "RDS(on)": "190mΩ@2.5V",
+        "Pd - Power Dissipation": "840mW",
+        "Gate Threshold Voltage (Vgs(th))": "1V",
+        "Gate Charge(Qg)": "3.5nC",
+        "Input Capacitance(Ciss)": "332pF",
+        "Reverse Transfer Capacitance (Crss@Vds)": "42pF",
+        "Operating Temperature": "-55℃~+150℃",
+        "Configuration": "-",
+        "Type": "P沟道",
+        "Output Capacitance(Coss)": "68pF",
+        "Vgs": "±12V",
+        "Name": "={Manufacturer Part}",
+        "Description": "数量:1个P沟道;漏源电压(Vdss):20V;连续漏极电流(Id):2.8A;导通电阻(RDS(on)):190mΩ@2.5V;耗散功率(Pd):840mW;阈值电压(Vgs(th)):1V;",
+        "Device": "f761127ecdb94d31",
+        "Unique ID": "gge592",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Value": "2301P"
+      },
+      "pins": [
+        {
+          "pinId": "3d8bddd2f522bb63-e16",
+          "pinNumber": "3",
+          "pinName": "D",
+          "x": 340,
+          "y": 545
+        },
+        {
+          "pinId": "3d8bddd2f522bb63-e20",
+          "pinNumber": "1",
+          "pinName": "G",
+          "x": 310,
+          "y": 525
+        },
+        {
+          "pinId": "3d8bddd2f522bb63-e24",
+          "pinNumber": "2",
+          "pinName": "S",
+          "x": 340,
+          "y": 505
+        }
+      ]
+    },
+    "P22.R20": {
+      "primitiveId": "e9dd8e365e8648e1",
+      "designator": "R20",
+      "x": 195,
+      "y": 475,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "0402WGF1002TCE.1",
+      "properties": {
+        "Designator": "R20",
+        "Name": "={Value}",
+        "Symbol": "97576b2613b1f6a6",
+        "Device": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF1002TCE",
+        "Supplier": "LCSC",
+        "Supplier Part": "C25744",
+        "PCB Layer": "Default",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1%",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html",
+        "Type": "厚膜电阻",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "Unique ID": "gge588",
+        "Footprint": "",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "10K",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "e9dd8e365e8648e1-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 215,
+          "y": 475
+        },
+        {
+          "pinId": "e9dd8e365e8648e1-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 175,
+          "y": 475
+        }
+      ]
+    },
+    "P22.R21": {
+      "primitiveId": "11d447fcd3e2c262",
+      "designator": "R21",
+      "x": 225,
+      "y": 450,
+      "rotation": 270,
+      "mirror": false,
+      "subPartName": "0402WGF1003TCE.1",
+      "properties": {
+        "Designator": "R21",
+        "Name": "={Value}",
+        "Symbol": "0ca15a5731c1332e",
+        "Device": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Footprint": "",
+        "PCB Layer": "Default",
+        "Channel ID": "",
+        "Group ID": "",
+        "Reuse Block": "",
+        "Description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "Operating Temperature": "-55℃~+155℃",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Voltage-Supply(Max)": "50V",
+        "Power(Watts)": "62.5mW",
+        "Tolerance": "±1%",
+        "Value": "100K",
+        "Type": "厚膜电阻",
+        "3D Model Transform": "",
+        "3D Model Title": "",
+        "3D Model": "",
+        "Supplier": "LCSC",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html",
+        "JLCPCB Part Class": "Basic Part",
+        "Supplier Footprint": "0402",
+        "Manufacturer Part": "0402WGF1003TCE",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Supplier Part": "C25741",
+        "LCSC Part Name": "厚膜电阻 100kΩ ±1%",
+        "Unique ID": "gge589"
+      },
+      "pins": [
+        {
+          "pinId": "11d447fcd3e2c262-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 225,
+          "y": 430
+        },
+        {
+          "pinId": "11d447fcd3e2c262-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 225,
+          "y": 470
+        }
+      ]
+    },
+    "P22.R22": {
+      "primitiveId": "0a8aa06740372d5b",
+      "designator": "R22",
+      "x": 605,
+      "y": 655,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "0402WGF510JTCE.1",
+      "properties": {
+        "Designator": "R22",
+        "Name": "={Value}",
+        "Symbol": "d33913b20fe2746b",
+        "Device": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF510JTCE",
+        "Supplier": "LCSC",
+        "Supplier Part": "C25125",
+        "PCB Layer": "Default",
+        "LCSC Part Name": "厚膜电阻 51Ω ±1%",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF510JTCE/25868.html",
+        "Type": "厚膜电阻",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:51Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "Unique ID": "gge585",
+        "Footprint": "",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "51R",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "0a8aa06740372d5b-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 625,
+          "y": 655
+        },
+        {
+          "pinId": "0a8aa06740372d5b-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 585,
+          "y": 655
+        }
+      ]
+    },
+    "P22.R23": {
+      "primitiveId": "fcc0990d9daa72c1",
+      "designator": "R23",
+      "x": 575,
+      "y": 625,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "0402WGF2201TCE.1",
+      "properties": {
+        "Designator": "R23",
+        "Name": "={Value}",
+        "Symbol": "6c3031f55b1a7ac9",
+        "Device": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF2201TCE",
+        "Supplier": "LCSC",
+        "Supplier Part": "C25879",
+        "PCB Layer": "Default",
+        "LCSC Part Name": "厚膜电阻 2.2kΩ ±1%",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html",
+        "Type": "厚膜电阻",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:2.2kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "Unique ID": "gge586",
+        "Footprint": "",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "2.2K",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "fcc0990d9daa72c1-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 575,
+          "y": 645
+        },
+        {
+          "pinId": "fcc0990d9daa72c1-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 575,
+          "y": 605
+        }
+      ]
+    },
+    "P22.C40": {
+      "primitiveId": "f1a92f72b35a7c11",
+      "designator": "C40",
+      "x": 320,
+      "y": 655,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "",
+      "properties": {
+        "Symbol": "ebe6a90adc80e41f",
+        "Device": "",
+        "Unique ID": "gge608",
+        "Footprint": "",
+        "Designator": "C40",
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C3882000",
+        "Manufacturer": "TDK",
+        "Manufacturer Part": "CGA2B2C0G1H101J050BD",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/231023/mlcc_automotive_epoxy_en-25241f6963bbf79c1be36ff9ad8d665f.pdf",
+        "Supplier": "LCSC",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "CGA2B2C0G1H101J050BD",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "PCB Layer": "Default"
+      },
+      "pins": [
+        {
+          "pinId": "f1a92f72b35a7c11-e1",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 340,
+          "y": 655
+        },
+        {
+          "pinId": "f1a92f72b35a7c11-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 300,
+          "y": 655
+        }
+      ]
+    },
+    "P22.C43": {
+      "primitiveId": "bda3f4c4423a11b7",
+      "designator": "C43",
+      "x": 920,
+      "y": 645,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM1555C1H240JA01D.1",
+      "properties": {
+        "Symbol": "31c63ff2d3fded93",
+        "Device": "",
+        "Designator": "C43",
+        "Name": "={Value}",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM1555C1H240JA01D",
+        "Supplier": "LCSC",
+        "Supplier Part": "C161543",
+        "PCB Layer": "Default",
+        "LCSC Part Name": "24pF ±5% 50V",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM1555C1H240JA01D/172924.html",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:24pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Unique ID": "gge605",
+        "Footprint": "",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "24pF",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "bda3f4c4423a11b7-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 940,
+          "y": 645
+        },
+        {
+          "pinId": "bda3f4c4423a11b7-e10",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 900,
+          "y": 645
+        }
+      ]
+    },
+    "P22.C48": {
+      "primitiveId": "b6ed4ad0e0ce7c6f",
+      "designator": "C48",
+      "x": 855,
+      "y": 555,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "C0402C201J5GACTU.1",
+      "properties": {
+        "Designator": "C48",
+        "Name": "={Value}",
+        "Symbol": "c778ec44e8b024a2",
+        "Device": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Manufacturer": "KEMET(基美)",
+        "Manufacturer Part": "C0402C201J5GACTU",
+        "Supplier": "LCSC",
+        "Supplier Part": "C28355712",
+        "PCB Layer": "Default",
+        "LCSC Part Name": "200pF ±5% 50V",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://item.szlcsc.com/datasheet/C0402C201J5GACTU/30096078.html",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:200pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Unique ID": "gge595",
+        "Footprint": "",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "200pF",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "b6ed4ad0e0ce7c6f-e4",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 875,
+          "y": 555
+        },
+        {
+          "pinId": "b6ed4ad0e0ce7c6f-e10",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 835,
+          "y": 555
+        }
+      ]
+    },
+    "P22.C49": {
+      "primitiveId": "1a789c49d2ddf688",
+      "designator": "C49",
+      "x": 400,
+      "y": 535,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "GRM155R61A475KEAAD.1",
+      "properties": {
+        "LCSC Part Name": "4.7uF ±10% 10V",
+        "Supplier Part": "C77004",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "GRM155R61A475KEAAD",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GRM155R61A475KEAAD/78131.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "d3603229207aff6e",
+        "Designator": "C49",
+        "Footprint": "a356935cc9b17356",
+        "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "4.7uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "10V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;",
+        "Device": "c6a8a4c10e2b9a0e",
+        "Unique ID": "gge611",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "1a789c49d2ddf688-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 400,
+          "y": 520
+        },
+        {
+          "pinId": "1a789c49d2ddf688-e9",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 400,
+          "y": 550
+        }
+      ]
+    },
+    "P22.C50": {
+      "primitiveId": "c1b4eb47fdf612b5",
+      "designator": "C50",
+      "x": 450,
+      "y": 535,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "",
+      "properties": {
+        "LCSC Part Name": "1nF ±5% 50V",
+        "Supplier Part": "C3875996",
+        "Manufacturer": "TDK",
+        "Manufacturer Part": "CGA2B2C0G1H102J050BD",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CGA2B2C0G1H102J050BD/4444523.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "9cbb056b4bed465b",
+        "Designator": "C50",
+        "Footprint": "a356935cc9b17356",
+        "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "1nF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "CGA2B2C0G1H102J050BD",
+        "Description": "容值:1nF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "Device": "550f132961475568",
+        "Unique ID": "gge612",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "c1b4eb47fdf612b5-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 450,
+          "y": 555
+        },
+        {
+          "pinId": "c1b4eb47fdf612b5-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 450,
+          "y": 515
+        }
+      ]
+    },
+    "P22.C51": {
+      "primitiveId": "354d3cb1972c7c3b",
+      "designator": "C51",
+      "x": 500,
+      "y": 535,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "",
+      "properties": {
+        "Symbol": "ebe6a90adc80e41f",
+        "Device": "",
+        "Unique ID": "gge613",
+        "Footprint": "",
+        "Designator": "C51",
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Part": "C3882000",
+        "Manufacturer": "TDK",
+        "Manufacturer Part": "CGA2B2C0G1H101J050BD",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/231023/mlcc_automotive_epoxy_en-25241f6963bbf79c1be36ff9ad8d665f.pdf",
+        "Supplier": "LCSC",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "C0G",
+        "Name": "CGA2B2C0G1H101J050BD",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "PCB Layer": "Default"
+      },
+      "pins": [
+        {
+          "pinId": "354d3cb1972c7c3b-e1",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 500,
+          "y": 515
+        },
+        {
+          "pinId": "354d3cb1972c7c3b-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 500,
+          "y": 555
+        }
+      ]
+    }
+  }
+}

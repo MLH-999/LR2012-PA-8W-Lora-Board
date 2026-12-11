@@ -1,0 +1,526 @@
+{
+  "CL10C8R0JB8NNNC": [],
+  "CC0603JRNPO9BN8R0": [],
+  "GRM1885C1H8R0D": [
+    {
+      "name": "GRM1885C1H8R0DA01D",
+      "uuid": "31e3456f727f45e684bc3d123f3730d6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0603",
+      "symbol": {
+        "name": "GRM1885C1H8R0DA01D",
+        "uuid": "01e3b2f28eae4b0b84f208a6a43863df",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0603",
+        "uuid": "76d6c29a47804db487f8a92b2621751b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ],
+  "8pF 50V 0603 C0G": [
+    {
+      "name": "C0805X100J5GAC7800",
+      "uuid": "f334f5400797411e8002891ba539d15e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0805",
+      "symbol": {
+        "name": "C0805X100J5GAC7800",
+        "uuid": "c71223e146e04a05ae895d2ccdd0e114",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0805",
+        "uuid": "ccb32feceadc4298b406326a506ce8e7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "CAPD25F10",
+      "uuid": "8fe430f636884de1bd9483aa844e9de6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+      "symbol": {
+        "name": "CAPD25F10",
+        "uuid": "7ebaa570d14d4955a8f51cf547cc3245",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+        "uuid": "6aa7c3b527dd4f989837d6e859c70b92",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "CAP_JNC_7R5MM",
+      "uuid": "d9940f2710cd4705a2cd5183e03a05c5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_L10.0-W4.0-P7.00-D0.6-S1.2",
+      "symbol": {
+        "name": "CAP_JNC_7R5MM",
+        "uuid": "665e4736fe0b43b787299cf58127be0b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_L10.0-W4.0-P7.00-D0.6-S1.2",
+        "uuid": "fbbae438a86043d797b289866f1b0167",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "RAD104J250V",
+      "uuid": "a1be2c23caae4399bfaa7a5ff8d6cdf0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_L12.0-W5.0-P10.00-D0.6",
+      "symbol": {
+        "name": "RAD104J250V",
+        "uuid": "45c13533030f43409848a3615c87e6c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_L12.0-W5.0-P10.00-D0.6",
+        "uuid": "786cd5f905494acc87415b84018505fd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "15uF 450V",
+      "uuid": "30c677ddcea64effbe9cf87a4cdb2b47",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+      "symbol": {
+        "name": "15UF 450V",
+        "uuid": "72ca8c2c3858442d9351131f11c43812",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "uuid": "9625ed407683482391c28e3522a39b82",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "QMSMT11-D",
+      "uuid": "a74596ceb289438e882b9fc4dee8beea",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "RES-SMD_L10.9-W1.6",
+      "symbol": {
+        "name": "QMSMT11-D",
+        "uuid": "337cf2fac364461d91759f7adc50adc2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "RES-SMD_L10.9-W1.6",
+        "uuid": "dab61deb0f0942ed95cbc54bf159c08a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "220uF-50V-CC10*12",
+      "uuid": "f5828ead323f4380b564bb17564c8550",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.3-FD-1",
+      "symbol": {
+        "name": "220UF-50V-CC10*12",
+        "uuid": "81694dddd4f44a4ea4526e139128b061",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.3-FD-1",
+        "uuid": "e1b29bd61f464416b19c8cbbea0151f9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "FH21L-601A1T-L2-DC12V",
+      "uuid": "f4c6025b19a34b67833d8bc6f2d52fc3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "RELAY-TH_L38.0-W16.5_FH21L-601A1T-L2-DC12V",
+      "symbol": {
+        "name": "FH21L-601A1T-L2-DC12V",
+        "uuid": "98b96e3ebfa14cddb66b05720b32a9f6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "RELAY-TH_L38.0-W16.5_FH21L-601A1T-L2-DC12V",
+        "uuid": "4e4bd9bfd6ef49a886eaf751553c9ff5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "C0805C629D5GAC7800",
+      "uuid": "e5dbab18607542c89c9bad654707d4cf",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0805",
+      "symbol": {
+        "name": "C0805C629D5GAC7800",
+        "uuid": "bdb074cb84cf415e9410565091784c99",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0805",
+        "uuid": "ccb32feceadc4298b406326a506ce8e7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "8MHz5032(2p)18pF±20ppm",
+      "uuid": "39bcaac903924ceca2a52c3335baa02c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CRYSTAL-SMD_L5.0-W3.2-1-A",
+      "symbol": {
+        "name": "8MHZ5032(2P)18PF±20PPM",
+        "uuid": "41379c4eaa57475b97fff1edc602e175",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CRYSTAL-SMD_L5.0-W3.2-1-A",
+        "uuid": "cca3bd8c74df415fb751b2e514798c12",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "LF221M1HBKJ1013VGN",
+      "uuid": "c14c082f41a8416cbd978c4fc22cf846",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "symbol": {
+        "name": "LF221M1HBKJ1013VGN",
+        "uuid": "e7ff2877da8242c397cf038b1d504ff5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+        "uuid": "00bc12d88a7845c5aba380d79ac495f1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "CRY-D3225_C2934709",
+      "uuid": "06558139f9644dd4a4296dba247f90a2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+      "symbol": {
+        "name": "CRY-D3225",
+        "uuid": "cfd155c4bd714e3aa42d0f64728bccec",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "uuid": "7ad2c95bfc5a4739a91ef8a01dcb9dc1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "CC41-0603-CG-50V-68pF-J(N)",
+      "uuid": "42ac654600154c4590ba399a5854c2de",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0603",
+      "symbol": {
+        "name": "CC41-0603-CG-50V-68PF-J(N)",
+        "uuid": "c294e0b176d04f6abe668a260b82a4b2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0603",
+        "uuid": "76d6c29a47804db487f8a92b2621751b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "0603C0G8R0C500NT",
+      "uuid": "87bbdbb17209406a80545f37a2f7e988",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0603",
+      "symbol": {
+        "name": "0603C0G8R0C500NT",
+        "uuid": "83c305caf06a45128e042f58e42f8799",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0603",
+        "uuid": "76d6c29a47804db487f8a92b2621751b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "C0603C0G1E080D030BA",
+      "uuid": "0597720be07641e7a63971265625dba1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0201",
+      "symbol": {
+        "name": "C0603C0G1E080D030BA",
+        "uuid": "81b9cbfabbac495d92d28525284a2709",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0201",
+        "uuid": "703510fd1e1b4801a052be182455cf4c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ],
+  "GRM31CR61H475KA12L": [],
+  "CL31B475KAHNNNE": [
+    {
+      "name": "CL31B475KAHNNNE",
+      "uuid": "ac371dff0e504d9e9f1a9a1962f0c1f7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1206",
+      "symbol": {
+        "name": "CL31B475KAHNNNE",
+        "uuid": "4567840d034e43c6ae3814c22be14e56",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1206",
+        "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ],
+  "4.7uF 50V 1206": [
+    {
+      "name": "CAPD25F10",
+      "uuid": "8fe430f636884de1bd9483aa844e9de6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+      "symbol": {
+        "name": "CAPD25F10",
+        "uuid": "7ebaa570d14d4955a8f51cf547cc3245",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+        "uuid": "6aa7c3b527dd4f989837d6e859c70b92",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "CAP_JNC_7R5MM",
+      "uuid": "d9940f2710cd4705a2cd5183e03a05c5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_L10.0-W4.0-P7.00-D0.6-S1.2",
+      "symbol": {
+        "name": "CAP_JNC_7R5MM",
+        "uuid": "665e4736fe0b43b787299cf58127be0b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_L10.0-W4.0-P7.00-D0.6-S1.2",
+        "uuid": "fbbae438a86043d797b289866f1b0167",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "RAD104J250V",
+      "uuid": "a1be2c23caae4399bfaa7a5ff8d6cdf0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_L12.0-W5.0-P10.00-D0.6",
+      "symbol": {
+        "name": "RAD104J250V",
+        "uuid": "45c13533030f43409848a3615c87e6c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_L12.0-W5.0-P10.00-D0.6",
+        "uuid": "786cd5f905494acc87415b84018505fd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "15uF 450V",
+      "uuid": "30c677ddcea64effbe9cf87a4cdb2b47",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+      "symbol": {
+        "name": "15UF 450V",
+        "uuid": "72ca8c2c3858442d9351131f11c43812",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "uuid": "9625ed407683482391c28e3522a39b82",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "QMSMT11-D",
+      "uuid": "a74596ceb289438e882b9fc4dee8beea",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "RES-SMD_L10.9-W1.6",
+      "symbol": {
+        "name": "QMSMT11-D",
+        "uuid": "337cf2fac364461d91759f7adc50adc2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "RES-SMD_L10.9-W1.6",
+        "uuid": "dab61deb0f0942ed95cbc54bf159c08a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "220uF-50V-CC10*12",
+      "uuid": "f5828ead323f4380b564bb17564c8550",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.3-FD-1",
+      "symbol": {
+        "name": "220UF-50V-CC10*12",
+        "uuid": "81694dddd4f44a4ea4526e139128b061",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.3-FD-1",
+        "uuid": "e1b29bd61f464416b19c8cbbea0151f9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "FH21L-601A1T-L2-DC12V",
+      "uuid": "f4c6025b19a34b67833d8bc6f2d52fc3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "RELAY-TH_L38.0-W16.5_FH21L-601A1T-L2-DC12V",
+      "symbol": {
+        "name": "FH21L-601A1T-L2-DC12V",
+        "uuid": "98b96e3ebfa14cddb66b05720b32a9f6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "RELAY-TH_L38.0-W16.5_FH21L-601A1T-L2-DC12V",
+        "uuid": "4e4bd9bfd6ef49a886eaf751553c9ff5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "C0805C629D5GAC7800",
+      "uuid": "e5dbab18607542c89c9bad654707d4cf",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0805",
+      "symbol": {
+        "name": "C0805C629D5GAC7800",
+        "uuid": "bdb074cb84cf415e9410565091784c99",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0805",
+        "uuid": "ccb32feceadc4298b406326a506ce8e7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "C0805X100J5GAC7800",
+      "uuid": "f334f5400797411e8002891ba539d15e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C0805",
+      "symbol": {
+        "name": "C0805X100J5GAC7800",
+        "uuid": "c71223e146e04a05ae895d2ccdd0e114",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C0805",
+        "uuid": "ccb32feceadc4298b406326a506ce8e7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "LF221M1HBKJ1013VGN",
+      "uuid": "c14c082f41a8416cbd978c4fc22cf846",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "symbol": {
+        "name": "LF221M1HBKJ1013VGN",
+        "uuid": "e7ff2877da8242c397cf038b1d504ff5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+        "uuid": "00bc12d88a7845c5aba380d79ac495f1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "4.7uf/250V",
+      "uuid": "641bf1e43f7e40549a508cb8a45cb526",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+      "symbol": {
+        "name": "4.7uf/250V",
+        "uuid": "e97dc925e32f49b7acccd477ad41d307",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+        "uuid": "5160339178af4a8bb8df557483bc12da",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "4.7UF50VC110GF",
+      "uuid": "e21afbe8072744329edca3d2088250ff",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+      "symbol": {
+        "name": "4.7UF50VC110GF",
+        "uuid": "e3e6ba1c9fe14803a0a0a84c9001cf1e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+        "uuid": "dea7334ff73b4567819e1d5352d4b4dd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "01EC1610SHG4.7uF450V",
+      "uuid": "760a28c91f9c4a1f8c20c4a38d3d68db",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+      "symbol": {
+        "name": "01EC1610SHG4.7UF450V",
+        "uuid": "448a9e4f904e4941a23d8120754152a8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+        "uuid": "5160339178af4a8bb8df557483bc12da",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "4.7uF450V8x12KM",
+      "uuid": "dcf228d8b78840668660e0b1ed8d447d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-TH_BD8.0-P2.50-D1.0-FD",
+      "symbol": {
+        "name": "4.7UF450V8X12KM",
+        "uuid": "6b023f90247f4541b78b26f857f5ec49",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-TH_BD8.0-P2.50-D1.0-FD",
+        "uuid": "cb956dac599643de9e11ee866f991995",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "name": "VT4.7UF50V167RV0133",
+      "uuid": "8c9c44d930a844668e888cd33bd639e6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-SMD_BD4.0-L4.3-W4.3-LS5.0-FD",
+      "symbol": {
+        "name": "VT4.7UF50V167RV0133",
+        "uuid": "6bf7324e04cb49718dab2eb7addb8bdf",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-SMD_BD4.0-L4.3-W4.3-LS5.0-FD",
+        "uuid": "71b4bdfa52474cab8b7958b98326a0d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ],
+  "GRM32ER61H475KA12L": []
+}

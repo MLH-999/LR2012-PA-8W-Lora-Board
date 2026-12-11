@@ -1,0 +1,361 @@
+{
+  "added": {
+    "Q_PA2": {
+      "ok": true,
+      "value": {
+        "primitiveId": "e45e0ea565762e71",
+        "designator": "Q_PA2"
+      }
+    }
+  },
+  "errors": [],
+  "designatorAudit": {
+    "P21": [
+      "C10",
+      "C11",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C4",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C7",
+      "C8",
+      "C9",
+      "D3",
+      "FB1",
+      "FB2",
+      "FB3",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J_ANT",
+      "L14",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "U3",
+      "U4",
+      "Y2"
+    ],
+    "P22": [
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "L20",
+      "L22",
+      "L23",
+      "Q1",
+      "Q3",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R5",
+      "R6",
+      "T1"
+    ],
+    "P23": []
+  },
+  "readback": {
+    "primitiveId": "e45e0ea565762e71",
+    "designator": "Q_PA2",
+    "x": 600,
+    "y": 400,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "HTL7G06S009P.1",
+    "properties": {
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Designator": "Q_PA2",
+      "Footprint": "b7f8b7722b790970",
+      "Name": "",
+      "Symbol": "0583f3357f4ce7ad",
+      "Device": "1cdd4a25a7951ee4",
+      "Unique ID": "gge621",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": "",
+      "Value": "HTL7G06S009P"
+    },
+    "pins": [
+      {
+        "pinId": "e45e0ea565762e71-p2",
+        "pinNumber": "2",
+        "pinName": "S",
+        "x": 600,
+        "y": 455
+      },
+      {
+        "pinId": "e45e0ea565762e71-p3",
+        "pinNumber": "3",
+        "pinName": "D",
+        "x": 600,
+        "y": 345
+      },
+      {
+        "pinId": "e45e0ea565762e71-p1",
+        "pinNumber": "1",
+        "pinName": "G",
+        "x": 545,
+        "y": 400
+      }
+    ]
+  },
+  "canvas": [
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "e45e0ea565762e71",
+      "componentType": "part",
+      "x": 600,
+      "y": 400,
+      "subPartName": "3f2a9c1e8b4d47f0",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "",
+        "uuid": "1cdd4a25a7951ee4",
+        "name": "HTL7G06S009P"
+      },
+      "symbol": {
+        "uuid": "0583f3357f4ce7ad",
+        "libraryUuid": "",
+        "name": "HTL7G06S009P"
+      },
+      "footprint": {
+        "uuid": "b7f8b7722b790970",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR"
+      },
+      "designator": "Q_PA2",
+      "name": "",
+      "uniqueId": "gge621",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "Value": "HTL7G06S009P"
+      }
+    }
+  ],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "171e6d3a3209ab1c",
+          "sheet": "87d3349289e30d13",
+          "name": "$21N158"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22($22I7)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "e45e0ea565762e71-p1",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.1"
+        },
+        {
+          "primitiveId": "e45e0ea565762e71-p2",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.2"
+        },
+        {
+          "primitiveId": "e45e0ea565762e71-p3",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.3"
+        }
+      ]
+    }
+  ],
+  "saved": true
+}

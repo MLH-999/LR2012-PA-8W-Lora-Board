@@ -1,0 +1,313 @@
+{
+  "added": [
+    {
+      "x": 90,
+      "y": 570,
+      "text": "二级PA：HTL7G06S009P，7.2V，IDQ≈200mA\n一级PA_OUT≈27dBm，目标PA2_OUT≈39dBm",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "baae2008e23e8e20"
+        }
+      }
+    },
+    {
+      "x": 90,
+      "y": 525,
+      "text": "微带等效（只备注长度，不建实体电感）：输入3/5/2/4mm，栅偏2mm\n漏极3+3/5/4mm；7V2_PA→L32为20mm，L32→漏极为4mm",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "d735f185bf2aab94"
+        }
+      }
+    },
+    {
+      "x": 680,
+      "y": 585,
+      "text": "L32：0.8mm漆包线，内径1.5mm，8匝\n打样重新调匹配并测温",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "769e0e84b7d8a280"
+        }
+      }
+    },
+    {
+      "x": 680,
+      "y": 535,
+      "text": "电源：IDD(max)≈1.852A，馈电按≥4A设计\n走线≥2.5mm或等效铺铜；主板提供7.2V",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "9eca72c99fdedceb"
+        }
+      }
+    },
+    {
+      "x": 680,
+      "y": 485,
+      "text": "热设计：预计耗散≈5.3W\nSOT-89散热盘接GND，布热过孔及大面积铺铜",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "9bdff5deb5e5fe54"
+        }
+      }
+    },
+    {
+      "x": 80,
+      "y": 205,
+      "text": "SKY13330风险：39dBm对40dBm绝对最大输入仅1dB裕量\nLoRa突发工作；打样限制连续满功率并测温",
+      "result": {
+        "ok": true,
+        "value": {
+          "primitiveId": "3ffbc8d2cede8e54"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "readbackTexts": [
+    {
+      "primitiveId": "baae2008e23e8e20",
+      "content": "二级PA：HTL7G06S009P，7.2V，IDQ≈200mA\n一级PA_OUT≈27dBm，目标PA2_OUT≈39dBm"
+    },
+    {
+      "primitiveId": "d735f185bf2aab94",
+      "content": "微带等效（只备注长度，不建实体电感）：输入3/5/2/4mm，栅偏2mm\n漏极3+3/5/4mm；7V2_PA→L32为20mm，L32→漏极为4mm"
+    },
+    {
+      "primitiveId": "769e0e84b7d8a280",
+      "content": "L32：0.8mm漆包线，内径1.5mm，8匝\n打样重新调匹配并测温"
+    },
+    {
+      "primitiveId": "9eca72c99fdedceb",
+      "content": "电源：IDD(max)≈1.852A，馈电按≥4A设计\n走线≥2.5mm或等效铺铜；主板提供7.2V"
+    },
+    {
+      "primitiveId": "9bdff5deb5e5fe54",
+      "content": "热设计：预计耗散≈5.3W\nSOT-89散热盘接GND，布热过孔及大面积铺铜"
+    },
+    {
+      "primitiveId": "3ffbc8d2cede8e54",
+      "content": "SKY13330风险：39dBm对40dBm绝对最大输入仅1dB裕量\nLoRa突发工作；打样限制连续满功率并测温"
+    }
+  ],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "1e1e4eac8c0eba20",
+          "sheet": "8dffb45725eac925",
+          "name": "$23N34"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22,R30($22I7)"
+        },
+        {
+          "primitiveId": "edec09f231ad4137",
+          "sheet": "8dffb45725eac925",
+          "name": "R22,R30($23I26)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        },
+        {
+          "primitiveId": "34246c2be658a803",
+          "sheet": "8dffb45725eac925",
+          "name": "R31($23I27)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "970c0172c52d32c9",
+          "sheet": "8dffb45725eac925",
+          "name": "R32($23I28)"
+        },
+        {
+          "primitiveId": "efa773aa07f9559f",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I29)"
+        }
+      ]
+    }
+  ],
+  "saved": true,
+  "persist": {
+    "ok": true,
+    "value": {
+      "notApplicable": true,
+      "waitedMs": 0
+    }
+  }
+}

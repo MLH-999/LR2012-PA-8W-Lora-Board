@@ -1,0 +1,396 @@
+{
+  "mode": "READ_ONLY_NO_SAVE_NO_SOURCE_WRITE",
+  "project": {
+    "uuid": "d68c5dab861e46ecb125114904b982b4",
+    "name": "major_pcb/LR2012一级原理图"
+  },
+  "pageCounts": {
+    "P21": 44,
+    "P22": 25
+  },
+  "parts": [
+    {
+      "page": "P21",
+      "designator": "C10",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C11",
+      "name": "CGA2B2C0G1H471J050BD"
+    },
+    {
+      "page": "P21",
+      "designator": "C13",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C14",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C15",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C16",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C17",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C18",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C19",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C2",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C20",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C21",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C22",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C4",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C52",
+      "name": "CGA2B2C0G1H471J050BD"
+    },
+    {
+      "page": "P21",
+      "designator": "C53",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C54",
+      "name": "CL05A225MQ5NSNC"
+    },
+    {
+      "page": "P21",
+      "designator": "C55",
+      "name": "CL05A225MQ5NSNC"
+    },
+    {
+      "page": "P21",
+      "designator": "C7",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C8",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "C9",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "D3",
+      "name": "RCLAMP2271ZC.F"
+    },
+    {
+      "page": "P21",
+      "designator": "FB1",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "FB2",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "FB3",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "J1",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "J2",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "J3",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "J4",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "J_ANT",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "L14",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "L2",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "L3",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "L4",
+      "name": "LQW15AN75NG00D"
+    },
+    {
+      "page": "P21",
+      "designator": "L5",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "L6",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "L7",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "R1",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "R2",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "R3",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "R4",
+      "name": "={Value}"
+    },
+    {
+      "page": "P21",
+      "designator": "U3",
+      "name": ""
+    },
+    {
+      "page": "P21",
+      "designator": "U4",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P21",
+      "designator": "Y2",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P22",
+      "designator": "C40",
+      "name": "CGA2B2C0G1H101J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C41",
+      "name": "CGA2B2C0G1H150J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C42",
+      "name": "CGA2B2C0G1H120J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C43",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "C44",
+      "name": "CGA2B2C0G1H101J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C45",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P22",
+      "designator": "C46",
+      "name": "CGA2B2C0G1H150J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C47",
+      "name": "CGA2B2C0G1H102J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C48",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "C49",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "C50",
+      "name": "CGA2B2C0G1H102J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "C51",
+      "name": "CGA2B2C0G1H101J050BD"
+    },
+    {
+      "page": "P22",
+      "designator": "L20",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P22",
+      "designator": "L22",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P22",
+      "designator": "L23",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "Q1",
+      "name": ""
+    },
+    {
+      "page": "P22",
+      "designator": "Q3",
+      "name": "={Manufacturer Part}"
+    },
+    {
+      "page": "P22",
+      "designator": "R20",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "R21",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "R22",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "R23",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "R24",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "R5",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "R6",
+      "name": "={Value}"
+    },
+    {
+      "page": "P22",
+      "designator": "T1",
+      "name": "={Manufacturer Part}"
+    }
+  ],
+  "keyNets": {
+    "PA_IN": [
+      "L5-2",
+      "C10-2",
+      "L14-2",
+      "C40-2"
+    ],
+    "PA_OUT": [
+      "U4-11",
+      "C48-2",
+      "C43-1"
+    ],
+    "PA_EN": [
+      "R23-1",
+      "Q3-3",
+      "C49-1",
+      "C50-1",
+      "C51-1"
+    ],
+    "DIO7": [
+      "U3-11",
+      "R1-2",
+      "J2-6",
+      "R20-1"
+    ],
+    "3V6": [
+      "J2-2",
+      "L23-1",
+      "C45-2",
+      "C47-2",
+      "C44-2"
+    ],
+    "7V2": [
+      "J2-3"
+    ]
+  },
+  "netCount": 45,
+  "netlistChars": 62423
+}

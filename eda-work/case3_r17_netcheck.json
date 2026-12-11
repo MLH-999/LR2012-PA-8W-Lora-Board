@@ -1,0 +1,182 @@
+{
+  "mode": "final",
+  "netlist": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r17_layout_reopen.net",
+  "netCount": 51,
+  "checks": {
+    "PA_OUT": {
+      "expected": [
+        "C43-1",
+        "C48-2",
+        "C56-1"
+      ],
+      "actual": [
+        "C43-1",
+        "C48-2",
+        "C56-1"
+      ],
+      "pass": true
+    },
+    "PA2_OUT": {
+      "expected": [
+        "C62-2",
+        "U4-11"
+      ],
+      "actual": [
+        "C62-2",
+        "U4-11"
+      ],
+      "pass": true
+    },
+    "PA_EN": {
+      "expected": [
+        "C49-1",
+        "C50-1",
+        "C51-1",
+        "Q3-3",
+        "R23-1",
+        "R31-1"
+      ],
+      "actual": [
+        "C49-1",
+        "C50-1",
+        "C51-1",
+        "Q3-3",
+        "R23-1",
+        "R31-1"
+      ],
+      "pass": true
+    },
+    "7V2": {
+      "expected": [
+        "FB4-1",
+        "J2-3"
+      ],
+      "actual": [
+        "FB4-1",
+        "J2-3"
+      ],
+      "pass": true
+    },
+    "7V2_PA": {
+      "expected": [
+        "C63-2",
+        "C64-2",
+        "C65-2",
+        "FB4-2",
+        "L32-1"
+      ],
+      "actual": [
+        "C63-2",
+        "C64-2",
+        "C65-2",
+        "FB4-2",
+        "L32-1"
+      ],
+      "pass": true
+    },
+    "PA2_VGG": {
+      "expected": [
+        "C66-2",
+        "C67-2",
+        "C68-2",
+        "R30-1",
+        "R31-2",
+        "R32-2"
+      ],
+      "actual": [
+        "C66-2",
+        "C67-2",
+        "C68-2",
+        "R30-1",
+        "R31-2",
+        "R32-2"
+      ],
+      "pass": true
+    },
+    "gate_input_match": {
+      "expected": [
+        "C56-2",
+        "C57-2",
+        "C58-2",
+        "C69-2",
+        "L30-2",
+        "Q_PA2-1",
+        "R30-2"
+      ],
+      "actual": [
+        "C56-2",
+        "C57-2",
+        "C58-2",
+        "C69-2",
+        "L30-2",
+        "Q_PA2-1",
+        "R30-2"
+      ],
+      "net": [
+        "$23N61"
+      ],
+      "pass": true
+    },
+    "drain_output_match": {
+      "expected": [
+        "C59-2",
+        "C60-2",
+        "C70-2",
+        "L31-1",
+        "L32-2",
+        "Q_PA2-3"
+      ],
+      "actual": [
+        "C59-2",
+        "C60-2",
+        "C70-2",
+        "L31-1",
+        "L32-2",
+        "Q_PA2-3"
+      ],
+      "net": [
+        "$23N62"
+      ],
+      "pass": true
+    },
+    "post_l31": {
+      "expected": [
+        "C61-2",
+        "C62-1",
+        "L31-2"
+      ],
+      "actual": [
+        "C61-2",
+        "C62-1",
+        "L31-2"
+      ],
+      "net": [
+        "$23N63"
+      ],
+      "pass": true
+    },
+    "GND_P23": {
+      "required": [
+        "C57-1",
+        "C58-1",
+        "C59-1",
+        "C60-1",
+        "C61-1",
+        "C63-1",
+        "C64-1",
+        "C65-1",
+        "C66-1",
+        "C67-1",
+        "C68-1",
+        "C69-1",
+        "C70-1",
+        "L30-1",
+        "Q_PA2-2",
+        "R32-1"
+      ],
+      "missing": [],
+      "pass": true
+    }
+  },
+  "pass": true
+}

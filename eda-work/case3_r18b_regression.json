@@ -1,0 +1,15 @@
+{
+  "before": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r17_layout_reopen.net",
+  "after": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r18b_standard_inductors.net",
+  "componentDifferences": [
+    "L31",
+    "L32"
+  ],
+  "networkDifferences": [],
+  "allowedComponentDifferences": [
+    "L31",
+    "L32"
+  ],
+  "pass": true,
+  "note": "Only L31/L32 device records may change; every network and every other component must remain identical."
+}
