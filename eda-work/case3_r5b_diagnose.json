@@ -1,0 +1,50 @@
+{
+  "AIR_COIL_4T_ID1.2_D0.4": {
+    "search": [
+      {
+        "uuid": "374e92754d786ef9",
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "classification": [],
+        "ordinal": 0,
+        "name": "AIR_COIL_4T_ID1.2_D0.4",
+        "symbolName": "LQW18AN5N6D00D",
+        "symbolUuid": "279125c33e2b27e8",
+        "footprintName": "AIR-COIL-SMD_4T-ID1.2-D0.4-P5.0",
+        "footprintUuid": "2d846d77090efcf9",
+        "imageUuid": "",
+        "otherProperty": {
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Designator": "L",
+          "Footprint": "2d846d77090efcf9",
+          "Name": "",
+          "Symbol": "279125c33e2b27e8",
+          "SymbolName": {
+            "name": "LQW18AN5N6D00D",
+            "uuid": "279125c33e2b27e8",
+            "source": ""
+          },
+          "FootprintName": {
+            "name": "AIR-COIL-SMD_4T-ID1.2-D0.4-P5.0",
+            "uuid": "2d846d77090efcf9",
+            "source": ""
+          }
+        },
+        "symbol": {
+          "name": "LQW18AN5N6D00D",
+          "uuid": "279125c33e2b27e8",
+          "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+        },
+        "footprint": {
+          "name": "AIR-COIL-SMD_4T-ID1.2-D0.4-P5.0",
+          "uuid": "2d846d77090efcf9",
+          "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+        }
+      }
+    ],
+    "getError": "{}"
+  },
+  "AIR_COIL_8T_ID1.5_D0.8": {
+    "search": []
+  }
+}

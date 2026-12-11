@@ -1,0 +1,1336 @@
+{
+  "P21": [
+    {
+      "primitiveId": "9004173b39b2ff11",
+      "primitiveType": "Component",
+      "componentType": "sheet",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "net": "",
+      "name": "",
+      "otherProperty": {
+        "Company": "嘉立创EDA",
+        "Drawed": "",
+        "Reviewed": "",
+        "Part Number": "",
+        "Version": "V1.0",
+        "Page Size": "A4",
+        "@Project Name": "LR2012一级原理图",
+        "@Update Date": "2026-12-11",
+        "@Create Date": "2026-12-08",
+        "@Board Name": "Board1",
+        "@Page Name": "P21",
+        "@Create Time": "12:53:05",
+        "@Page Count": "3",
+        "@Page No": "1",
+        "@Schematic Name": "Schematic1",
+        "@Update Time": "17:01:52",
+        "@Assembly Variant": "Basic",
+        "Border": "1",
+        "Title Block Position": "3",
+        "Size": "A4",
+        "Width": "1655",
+        "Height": "1170",
+        "Region Start": "1",
+        "X Region Count": "6",
+        "Y Region Count": "4",
+        "Blade Width": "10",
+        "Color": "",
+        "Title Block": "1",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "dc987963ccb016a4",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 370,
+      "y": 780,
+      "rotation": 0,
+      "net": "VR_PA",
+      "name": "VR_PA",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VR_PA",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "84554817ab52201f",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 950,
+      "y": 610,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "0a19e008c344423b",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 1000,
+      "y": 600,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "8d47492fe62995e8",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 185,
+      "y": 400,
+      "rotation": 0,
+      "net": "VR_PA",
+      "name": "VR_PA",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VR_PA",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "d777eb1dd6cf542d",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 165,
+      "y": 380,
+      "rotation": 0,
+      "net": "VPAX",
+      "name": "VPAX",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "fd9a512f9796e031",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 70,
+      "y": 505,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "e48d949fdc194a26",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 560,
+      "y": 420,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "9b6159be0f98c53c",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 610,
+      "y": 420,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "a6163d7a7fc2e0a2",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 660,
+      "y": 420,
+      "rotation": 0,
+      "net": "VR_PA",
+      "name": "VR_PA",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VR_PA",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "396494f32ae22d91",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 310,
+      "y": 450,
+      "rotation": 0,
+      "net": "VDCC",
+      "name": "VDCC",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VDCC",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "f0ed42ff42419df4",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 250,
+      "y": 515,
+      "rotation": 0,
+      "net": "VDCC",
+      "name": "VDCC",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VDCC",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "9272a5091ec094c3",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 285,
+      "y": 515,
+      "rotation": 0,
+      "net": "VDCC",
+      "name": "VDCC",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VDCC",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "6f9ff9cfa81289ce",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 905,
+      "y": 520,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "500924bdc2aac1b7",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 730,
+      "y": 720,
+      "rotation": 0,
+      "net": "PA_IN",
+      "name": "PA_IN",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "PA_IN",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "c3411bd755de9e7a",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 860,
+      "y": 700,
+      "rotation": 0,
+      "net": "PA_OUT",
+      "name": "PA_OUT",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "PA_OUT",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "15ee891b2296e31d",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 300,
+      "y": 165,
+      "rotation": 180,
+      "net": "VDCC1",
+      "name": "VDCC1",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VDCC1",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "e563fe54522d24eb",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 295,
+      "y": 110,
+      "rotation": 180,
+      "net": "VDCC1",
+      "name": "VDCC1",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VDCC1",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "8cd2abac3ae3d6a6",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 385,
+      "y": 110,
+      "rotation": 0,
+      "net": "VDCC",
+      "name": "VDCC",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VDCC",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "74a60dd4e6a8bc02",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 515,
+      "y": 150,
+      "rotation": 180,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "34ca814e3e2f5b90",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 605,
+      "y": 150,
+      "rotation": 0,
+      "net": "VBAT",
+      "name": "VBAT",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VBAT",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "058a12875705aced",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 530,
+      "y": 190,
+      "rotation": 180,
+      "net": "VBAT",
+      "name": "VBAT",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VBAT",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "d68e6c48fb19a334",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 600,
+      "y": 195,
+      "rotation": 180,
+      "net": "VBAT",
+      "name": "VBAT",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VBAT",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "103429845b670b37",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 500,
+      "y": 400,
+      "rotation": 0,
+      "net": "VBAT",
+      "name": "VBAT",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VBAT",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "52b90a00bff01098",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 530,
+      "y": 670,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "a3e5fa160fa579ae",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 620,
+      "y": 670,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "c948b577b3b3b37b",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 685,
+      "y": 670,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "da95d248cf4bf0a7",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 705,
+      "y": 550,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "e28e807837c050a7",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 730,
+      "y": 440,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "fb65d94d4c39f2b4",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 945,
+      "y": 535,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "2c7bad9f7570d5fa",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 1020,
+      "y": 505,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "e46345c151789e20",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 905,
+      "y": 460,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "f0d190a69d638cc0",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 70,
+      "y": 400,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "e8a64cb5d804a7e6",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 250,
+      "y": 465,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "0e282a08be26bbbe",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 285,
+      "y": 465,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "6969d3950ac58a17",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 340,
+      "y": 195,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "f7cc3c322a1e60e1",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 360,
+      "y": 195,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "ca20a8a67f70308b",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 380,
+      "y": 195,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "da99ea80da818d12",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 60,
+      "y": 245,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "66c8d3516e959b42",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 165,
+      "y": 260,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "c83f0490e531d57d",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 795,
+      "y": 560,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "c1e51bff6a80daef",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 140,
+      "y": 290,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "914168a6688c5275",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 560,
+      "y": 360,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "b98fff055213303d",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 610,
+      "y": 360,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "65b6c96cc81a5b86",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 660,
+      "y": 360,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "0ce6c5932ea67ec0",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 540,
+      "y": 520,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "24c4eb81b90fa6c3",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 660,
+      "y": 520,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "b35a7d5116ad926c",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 840,
+      "y": 520,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "1c8b16cfad2c539b",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 880,
+      "y": 520,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "dea37723d69afba2",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 320,
+      "y": 780,
+      "rotation": 270,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "7d2523d96711bb67",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 720,
+      "y": 670,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "f29bfadf7fed9e37",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 530,
+      "y": 270,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "913dcd7f6b8cd667",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 600,
+      "y": 265,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "5e4e4e48be932610",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 750,
+      "y": 270,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "b765d6465de6d8d8",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 320,
+      "y": 195,
+      "rotation": 180,
+      "net": "VPAX1",
+      "name": "VPAX1",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX1",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    },
+    {
+      "primitiveId": "b7f481be3c53ad0d",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 680,
+      "y": 190,
+      "rotation": 180,
+      "net": "VPAX1",
+      "name": "VPAX1",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX1",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    },
+    {
+      "primitiveId": "237ff52f5fd8be23",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 750,
+      "y": 190,
+      "rotation": 180,
+      "net": "VPAX",
+      "name": "VPAX",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    },
+    {
+      "primitiveId": "0d9a194b63ac62e9",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 470,
+      "y": 95,
+      "rotation": 180,
+      "net": "VPAX1",
+      "name": "VPAX1",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX1",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    },
+    {
+      "primitiveId": "d106564a736ef730",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 560,
+      "y": 95,
+      "rotation": 0,
+      "net": "VPAX",
+      "name": "VPAX",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    },
+    {
+      "primitiveId": "c01f0a540f1d8759",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 680,
+      "y": 270,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Description": "",
+        "Relevance": "[]"
+      }
+    }
+  ],
+  "P22": [
+    {
+      "primitiveId": "97c495a1b73a6002",
+      "primitiveType": "Component",
+      "componentType": "sheet",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "net": "",
+      "name": "",
+      "otherProperty": {
+        "Company": "嘉立创EDA",
+        "Drawed": "",
+        "Reviewed": "",
+        "Part Number": "",
+        "Version": "V1.0",
+        "Page Size": "A4",
+        "@Project Name": "LR2012一级原理图",
+        "@Update Date": "2026-12-11",
+        "@Create Date": "2026-12-10",
+        "@Board Name": "Board1",
+        "@Page Name": "P22",
+        "@Create Time": "17:53:09",
+        "@Page Count": "3",
+        "@Page No": "2",
+        "@Schematic Name": "Schematic1",
+        "@Update Time": "15:30:21",
+        "@Assembly Variant": "Basic",
+        "Border": "1",
+        "Title Block Position": "3",
+        "Size": "A4",
+        "Width": "1170",
+        "Height": "825",
+        "Region Start": "1",
+        "X Region Count": "6",
+        "Y Region Count": "4",
+        "Blade Width": "10",
+        "Color": "",
+        "Title Block": "1",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "6c76397354511108",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 285,
+      "y": 655,
+      "rotation": 90,
+      "net": "PA_IN",
+      "name": "PA_IN",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "PA_IN",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "81ee39d5a456de13",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 160,
+      "y": 475,
+      "rotation": 90,
+      "net": "DIO7",
+      "name": "DIO7",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "DIO7",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "93120000c3f3bd14",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 950,
+      "y": 555,
+      "rotation": 270,
+      "net": "PA_OUT",
+      "name": "PA_OUT",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "PA_OUT",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "4218ac0736b5db98",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 440,
+      "y": 475,
+      "rotation": 0,
+      "net": "3V6",
+      "name": "3V6",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "3V6",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "0ab3c4fecd30730c",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 340,
+      "y": 480,
+      "rotation": 180,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "06747b9a23627233",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 255,
+      "y": 570,
+      "rotation": 0,
+      "net": "P3V3",
+      "name": "P3V3",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "P3V3",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "primitiveId": "7132af56f33c3715",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 575,
+      "y": 700,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "aa68d028d1a874bc",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 255,
+      "y": 425,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "a9f3f240ce7c9ee8",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 900,
+      "y": 675,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "2dc3777a5cbe0743",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 500,
+      "y": 395,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "a4576956c03d5514",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 560,
+      "y": 405,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "7bbe40413c84414c",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 660,
+      "y": 405,
+      "rotation": 0,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "378db8b0e29bbc15",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 740,
+      "y": 685,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "28f599b31ae533ee",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 680,
+      "y": 715,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "1c19f02919b8d8b3",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 380,
+      "y": 715,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "880887982c1fd526",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 440,
+      "y": 715,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "e734fbd091046413",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 400,
+      "y": 565,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "8d9a29ce0f6b1e07",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 450,
+      "y": 565,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    },
+    {
+      "primitiveId": "5610712ebc6b78b4",
+      "primitiveType": "Component",
+      "componentType": "netflag",
+      "x": 500,
+      "y": 565,
+      "rotation": 180,
+      "net": "GND",
+      "name": "GND",
+      "designator": "",
+      "otherProperty": {
+        "Global Net Name": "GND",
+        "Relevance": "[]",
+        "Description": ""
+      }
+    }
+  ]
+}
