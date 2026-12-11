@@ -1,0 +1,785 @@
+{
+  "removed": {
+    "oldInputWire": {
+      "ok": true,
+      "value": {
+        "primitiveId": "8693bb96bdc7410f"
+      }
+    },
+    "oldGroundWire": {
+      "ok": true,
+      "value": {
+        "primitiveId": "49f26acfd726b91e"
+      }
+    },
+    "oldGround": {
+      "ok": true,
+      "value": {
+        "primitiveId": "c01f80788a3460e8"
+      }
+    },
+    "L30": {
+      "ok": true,
+      "value": {
+        "primitiveId": "926c9c0258605840",
+        "removedWires": 0
+      }
+    }
+  },
+  "added": {
+    "L30": {
+      "ok": true,
+      "value": {
+        "primitiveId": "36aa40496b842156",
+        "designator": "L30"
+      }
+    },
+    "inputWire": {
+      "ok": true,
+      "value": {
+        "primitiveId": "101188e2a54322c2",
+        "net": ""
+      }
+    },
+    "gateWire": {
+      "ok": true,
+      "value": {
+        "primitiveId": "6303e6069bd1fcdd",
+        "net": ""
+      }
+    }
+  },
+  "readback": {
+    "L30": {
+      "primitiveId": "36aa40496b842156",
+      "designator": "L30",
+      "x": 460,
+      "y": 400,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "LQW18AN5N6D00D.1",
+      "properties": {
+        "LCSC Part Name": "5.6nH",
+        "Supplier Part": "C341695",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "LQW18AN5N6D00D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/LQW18AN5N6D00D/318820.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "279125c33e2b27e8",
+        "Designator": "L30",
+        "Footprint": "a21773452a6de179",
+        "3D Model": "2cc1877b71fe47aabc07836e2f50a14a",
+        "3D Model Title": "IND-SMD_L1.7-W1.0",
+        "3D Model Transform": "65.748,39.764,0,0,0,0,0,0,0",
+        "Value": "5.6nH",
+        "Current Rating": "750mA",
+        "Current - Saturation(Isat)": "-",
+        "DC Resistance(DCR)": "82mΩ",
+        "Ratings": "-",
+        "Name": "={Value}",
+        "Description": "电感值:5.6nH;额定电流:750mA;饱和电流(Isat):-;",
+        "Device": "be26f687f6edf704",
+        "Unique ID": "gge652",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "36aa40496b842156-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 480,
+          "y": 400
+        },
+        {
+          "pinId": "36aa40496b842156-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 440,
+          "y": 400
+        }
+      ]
+    },
+    "canvasL30": {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "36aa40496b842156",
+      "componentType": "part",
+      "x": 460,
+      "y": 400,
+      "subPartName": "LQW18AN5N6D00D.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "be26f687f6edf704",
+        "name": "LQW18AN5N6D00D"
+      },
+      "symbol": {
+        "uuid": "279125c33e2b27e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LQW18AN5N6D00D"
+      },
+      "footprint": {
+        "uuid": "a21773452a6de179",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "IND-SMD_L1.7-W1.0"
+      },
+      "designator": "L30",
+      "name": "={Value}",
+      "uniqueId": "gge652",
+      "manufacturer": "muRata(村田)",
+      "manufacturerId": "LQW18AN5N6D00D",
+      "supplier": "LCSC",
+      "supplierId": "C341695",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "5.6nH",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/LQW18AN5N6D00D/318820.html",
+        "Value": "5.6nH",
+        "Current Rating": "750mA",
+        "Current - Saturation(Isat)": "-",
+        "DC Resistance(DCR)": "82mΩ",
+        "Ratings": "-",
+        "Description": "电感值:5.6nH;额定电流:750mA;饱和电流(Isat):-;"
+      }
+    },
+    "wires": [
+      {
+        "primitiveId": "821b64d39bf98e41",
+        "line": [
+          710,
+          250,
+          710,
+          230
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "4001c0a708a0cc5c",
+        "line": [
+          780,
+          250,
+          780,
+          230
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "a1eb70df4d2754b4",
+        "line": [
+          910,
+          250,
+          910,
+          230
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "f763ac6e30c5bba4",
+        "line": [
+          640,
+          235,
+          640,
+          215
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "4aca6ae663eea078",
+        "line": [
+          400,
+          600,
+          400,
+          580
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "20a36c12112c7699",
+        "line": [
+          460,
+          600,
+          460,
+          580
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "9af650ed9a48e867",
+        "line": [
+          520,
+          605,
+          520,
+          580
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "e5db54cca8c3c727",
+        "line": [
+          600,
+          455,
+          600,
+          475
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "cfbdab2435422384",
+        "line": [
+          140,
+          400,
+          185,
+          400
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "1e1e4eac8c0eba20",
+        "line": [
+          995,
+          300,
+          1030,
+          300
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "f07299163ba97a67",
+        "line": [
+          150,
+          320,
+          200,
+          320
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "33a6e9bb69fc4dd7",
+        "line": [
+          240,
+          650,
+          280,
+          650
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "eb8f3827eec7402c",
+        "line": [
+          520,
+          650,
+          580,
+          650,
+          520,
+          635,
+          520,
+          650,
+          460,
+          650,
+          520,
+          650,
+          460,
+          640,
+          460,
+          650,
+          400,
+          650,
+          460,
+          650,
+          400,
+          640,
+          400,
+          650,
+          340,
+          650,
+          400,
+          650,
+          320,
+          650,
+          340,
+          650
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "8abf3e6f9153bcce",
+        "line": [
+          780,
+          300,
+          830,
+          300,
+          780,
+          290,
+          780,
+          300,
+          710,
+          300,
+          780,
+          300,
+          710,
+          290,
+          710,
+          300,
+          710,
+          300,
+          670,
+          300,
+          670,
+          300,
+          640,
+          300,
+          640,
+          300,
+          640,
+          265,
+          600,
+          300,
+          640,
+          300,
+          600,
+          345,
+          600,
+          300,
+          670,
+          300,
+          670,
+          650,
+          620,
+          650,
+          670,
+          650
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "cd8648cfaf68ca84",
+        "line": [
+          910,
+          300,
+          965,
+          300,
+          910,
+          290,
+          910,
+          300,
+          910,
+          300,
+          910,
+          290,
+          870,
+          300,
+          910,
+          300
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "63e900170e8f4749",
+        "line": [
+          300,
+          350,
+          300,
+          345
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "8ed6416c9ba776c6",
+        "line": [
+          380,
+          350,
+          380,
+          345
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "f0ea01a5487d16a3",
+        "line": [
+          510,
+          355,
+          510,
+          345
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "b026ed9df5d9e4df",
+        "line": [
+          300,
+          215,
+          300,
+          195
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "2b7350b54a851534",
+        "line": [
+          370,
+          220,
+          370,
+          200
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "4a3519154655bd65",
+        "line": [
+          450,
+          215,
+          450,
+          195
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "86b578d2cfba36e1",
+        "line": [
+          530,
+          240,
+          530,
+          220
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "f55ef7d52955f8a5",
+        "line": [
+          530,
+          320,
+          540,
+          320,
+          530,
+          270,
+          530,
+          320,
+          450,
+          320,
+          530,
+          320,
+          450,
+          255,
+          450,
+          320,
+          370,
+          320,
+          450,
+          320,
+          370,
+          250,
+          370,
+          320,
+          300,
+          320,
+          370,
+          320,
+          300,
+          255,
+          300,
+          320,
+          260,
+          320,
+          300,
+          320,
+          240,
+          320,
+          260,
+          320,
+          260,
+          320,
+          260,
+          305
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "101188e2a54322c2",
+        "line": [
+          215,
+          400,
+          300,
+          400,
+          300,
+          400,
+          300,
+          390,
+          300,
+          390,
+          300,
+          400,
+          300,
+          400,
+          380,
+          400,
+          380,
+          400,
+          380,
+          390,
+          380,
+          390,
+          380,
+          400,
+          380,
+          400,
+          440,
+          400
+        ],
+        "net": ""
+      },
+      {
+        "primitiveId": "6303e6069bd1fcdd",
+        "line": [
+          480,
+          400,
+          510,
+          400,
+          510,
+          400,
+          510,
+          385,
+          510,
+          385,
+          510,
+          400,
+          510,
+          400,
+          540,
+          400,
+          540,
+          400,
+          540,
+          360,
+          540,
+          360,
+          540,
+          400,
+          540,
+          400,
+          545,
+          400
+        ],
+        "net": ""
+      }
+    ]
+  },
+  "checks": {},
+  "errors": [],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22,R30($22I7)"
+        },
+        {
+          "primitiveId": "edec09f231ad4137",
+          "sheet": "8dffb45725eac925",
+          "name": "R22,R30($23I26)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        },
+        {
+          "primitiveId": "34246c2be658a803",
+          "sheet": "8dffb45725eac925",
+          "name": "R31($23I27)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e9bef63f6711aefb",
+          "sheet": "8dffb45725eac925",
+          "name": "R32($23I56)"
+        },
+        {
+          "primitiveId": "6e8eaaa6a9be8488",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I57)"
+        },
+        {
+          "primitiveId": "a9eca4c8c111a4d8",
+          "sheet": "8dffb45725eac925",
+          "name": "L32($23I69)"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "rule": "PIN2PAD",
+      "primitives": []
+    }
+  ],
+  "netlist": "PROTEL NETLIST 2.0\r\n[\r\nDESIGNATOR\r\nU3\r\nFOOTPRINT\r\nQFN32_L5.0-W5.0-P0.5-EP3.6\r\nPARTTYPE\r\nLR2012IMLTRT\r\nDESCRIPTION\r\nundefined\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLR2012IMLTRT\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLR2012IMLTRT\r\nDesignator\r\nU3\r\nValue\r\nLR2012IMLTRT\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nName\r\n\r\nUnique ID\r\ngge511\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nU4\r\nFOOTPRINT\r\nQFN-12_L2.0-W2.0-P0.50-BL-EP0.8\r\nPARTTYPE\r\nSKY13330-397LF\r\nDESCRIPTION\r\n频率:100MHz~6GHz;隔离度:42dB;插入损耗:0.8dB;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nSKY13330-397LF\r\nPCB Layer\r\nDefault\r\nSymbol\r\nSKY13330-397LF\r\nDesignator\r\nU4\r\nValue\r\nSKY13330-397LF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n频率:100MHz~6GHz;隔离度:42dB;插入损耗:0.8dB;\r\nName\r\nSKY13330-397LF\r\nFeatures\r\n集成控制逻辑\r\noperating temperature\r\n-40℃~+85℃\r\nVoltage - Supply\r\n2.3V~4.8V\r\nP1dB\r\n38.5dBm\r\nInsertion loss\r\n0.8dB\r\nisolation\r\n42dB\r\nFrequency range\r\n100MHz~6GHz\r\nCircuit\r\n单刀双掷\r\n3D Model Title\r\nQFN-12_L2.0-W2.0-P0.50-BL-EP0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/SKY13330-397LF/2746624.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nQFN-12-EP(2x2)\r\nManufacturer Part\r\nSKY13330-397LF\r\nManufacturer\r\nSKYWORKS\r\nSupplier Part\r\nC2654715\r\nLCSC Part Name\r\n0.1至6.0GHzSPDT射频开关\r\nUnique ID\r\ngge512\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL6\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.5-2\r\nPARTTYPE\r\nLQW15AN22NH00D\r\nDESCRIPTION\r\n电感值:22nH;精度:±3%;额定电流:310mA;饱和电流(Isat):-;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN22NH00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN22NH00D\r\nDesignator\r\nL6\r\nValue\r\n22nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge513\r\nDescription\r\n电感值:22nH;精度:±3%;额定电流:310mA;饱和电流(Isat):-;\r\nName\r\n22nH\r\nRatings\r\n-\r\nDC Resistance(DCR)\r\n300mΩ\r\nCurrent - Saturation(Isat)\r\n-\r\nCurrent Rating\r\n310mA\r\nTolerance\r\n±3%\r\n3D Model Title\r\nIND-SMD_L1.0-W0.5-2\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN22NH00D/738551.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nLQW15AN22NH00D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC703122\r\nLCSC Part Name\r\n22nH ±3%\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL2\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.5-2\r\nPARTTYPE\r\nLQW15AN10NH00D\r\nDESCRIPTION\r\n电感值:10nH;精度:±3%;额定电流:500mA;饱和电流(Isat):-;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN10NH00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN10NH00D\r\nDesignator\r\nL2\r\nValue\r\n10nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge515\r\nDescription\r\n电感值:10nH;精度:±3%;额定电流:500mA;饱和电流(Isat):-;\r\nName\r\n10nH\r\nRatings\r\n-\r\nDC Resistance(DCR)\r\n170mΩ\r\nCurrent - Saturation(Isat)\r\n-\r\nCurrent Rating\r\n500mA\r\nTolerance\r\n±3%\r\n3D Model Title\r\nIND-SMD_L1.0-W0.5-2\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN10NH00D/318808.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nLQW15AN10NH00D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC341683\r\nLCSC Part Name\r\n10nH ±3%\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC2\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H110GA01D\r\nDESCRIPTION\r\n容值:11pF;精度:±2%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H110GA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H110GA01D\r\nDesignator\r\nC2\r\nValue\r\n11pF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge516\r\nDescription\r\n容值:11pF;精度:±2%;额定电压:50V;材质(温度系数):C0G;\r\nName\r\n11pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±2%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H110GA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC161524\r\nLCSC Part Name\r\n11pF ±2% 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC22\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H220JA01D\r\nDESCRIPTION\r\n容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H220JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H220JA01D\r\nDesignator\r\nC22\r\nValue\r\n22pF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge517\r\nDescription\r\n容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n22pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1555C1H220JA01D/78087.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H220JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC76960\r\nLCSC Part Name\r\n22pF ±5% 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL3\r\nFOOTPRINT\r\nL0402\r\nPARTTYPE\r\nLQW15AN5N1C00D\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN5N1C00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN5N1C00D\r\nDesignator\r\nL3\r\nValue\r\n5.1nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge518\r\nDescription\r\n\r\nName\r\nLQW15AN5N1C00D\r\nApplication Grade\r\n消费级\r\n3D Model Title\r\nL0402_L1.0-W0.5-H0.5_BEAD\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN5N1C00D/114352.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nLQW15AN5N1C00D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC113117\r\nLCSC Part Name\r\n5.1nH\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC4\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H5R6CA01D\r\nDESCRIPTION\r\n容值:5.6pF;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H5R6CA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H5R6CA01D\r\nDesignator\r\nC4\r\nValue\r\n5.6pF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge519\r\nDescription\r\n容值:5.6pF;额定电压:50V;温度系数:C0G;\r\nName\r\n5.6pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1555C1H5R6CA01D/87117.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H5R6CA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC85941\r\nLCSC Part Name\r\n±0.25pF 5.6pF 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC9\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H180JA01D\r\nDESCRIPTION\r\n容值:18pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H180JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H180JA01D\r\nDesignator\r\nC9\r\nValue\r\n18pF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge520\r\nDescription\r\n容值:18pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nName\r\n18pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±5%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20161108/1478586362936.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H180JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC33149\r\nLCSC Part Name\r\n18pF ±5% 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL5\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.6\r\nPARTTYPE\r\nLQW15AN7N5H00D\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN7N5H00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN7N5H00D\r\nDesignator\r\nL5\r\nValue\r\n7.5nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge521\r\nDescription\r\n\r\nName\r\nLQW15AN7N5H00D\r\n3D Model Title\r\nIND-SMD_L1.0-W0.6\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN7N5H00D/378863.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nLQW15AN7N5H00D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC397303\r\nLCSC Part Name\r\n7.5nH ±3%\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC8\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H470JA01D\r\nDESCRIPTION\r\n容值:47pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H470JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H470JA01D\r\nDesignator\r\nC8\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:47pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n47pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n47pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge525\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1555C1H470JA01D/78097.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H470JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC76970\r\nLCSC Part Name\r\n47pF ±5% 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC7\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H1R6BA01D\r\nDESCRIPTION\r\n容值:1.6pF;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H1R6BA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H1R6BA01D\r\nDesignator\r\nC7\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:1.6pF;额定电压:50V;温度系数:C0G;\r\nName\r\n1.6pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nValue\r\n1.6pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20241220/D0AFAF126C1929700C0BCD7972400352.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H1R6BA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC88923\r\nLCSC Part Name\r\n±0.1pF 1.6pF 50V\r\nUnique ID\r\ngge526\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL4\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.6\r\nPARTTYPE\r\nLQW15AN75NG00D\r\nDESCRIPTION\r\n电感值:75nH;精度:±2%;额定电流:135mA;饱和电流(Isat):-;类型:绕线电感;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN75NG00D\r\nPCB Layer\r\nDefault\r\nName\r\nLQW15AN75NG00D\r\nDesignator\r\nL4\r\nSymbol\r\nLQW15AN75NG00D\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电感值:75nH;精度:±2%;额定电流:135mA;饱和电流(Isat):-;类型:绕线电感;\r\nApplication Grade\r\n消费级\r\nType\r\n绕线电感\r\nDC Resistance(DCR)\r\n2.1Ω\r\nCurrent - Saturation(Isat)\r\n-\r\nCurrent Rating\r\n135mA\r\nTolerance\r\n±2%\r\nValue\r\n75nH\r\n3D Model Title\r\nIND-SMD_L1.0-W0.6\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN75NG00D/318956.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nLQW15AN75NG00D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC341787\r\nLCSC Part Name\r\n75nH ±2%\r\nUnique ID\r\ngge527\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nD3\r\nFOOTPRINT\r\nDFN-2_L0.6-W0.3-P0.35-BI\r\nPARTTYPE\r\nRCLAMP2271ZC.F\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nRCLAMP2271ZC.F\r\nPCB Layer\r\nDefault\r\nName\r\nRCLAMP2271ZC.F\r\nDesignator\r\nD3\r\nSymbol\r\nRCLAMP2271ZC.F\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n\r\n3D Model Title\r\nDFN-2_L0.6-W0.3-P0.35-BI\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/RCLAMP2271ZC.F/49805231.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nDFN-2\r\nManufacturer Part\r\nRCLAMP2271ZC.F\r\nManufacturer\r\nSEMTECH\r\nSupplier Part\r\nC47575046\r\nLCSC Part Name\r\nRCLAMP2271ZC.F\r\nUnique ID\r\ngge530\r\nValue\r\nRCLAMP2271ZC\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC17\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R71A104KA01D\r\nDESCRIPTION\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R71A104KA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R71A104KA01D\r\nDesignator\r\nC17\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nName\r\n100nF\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n10V\r\nTolerance\r\n±10%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R71A104KA01D/72795.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R71A104KA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71687\r\nLCSC Part Name\r\n100nF ±10% 10V\r\nUnique ID\r\ngge539\r\nValue\r\n100nF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL7\r\nFOOTPRINT\r\nL0603\r\nPARTTYPE\r\nMLZ2012E4R7MT000\r\nDESCRIPTION\r\n电感值:4.7uH;精度:±20%;额定电流:80mA;饱和电流(Isat):-;直流电阻(DCR):300mΩ;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nMLZ2012E4R7MT000\r\nPCB Layer\r\nDefault\r\nSymbol\r\nMLZ2012E4R7MT000\r\nDesignator\r\nL7\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电感值:4.7uH;精度:±20%;额定电流:80mA;饱和电流(Isat):-;直流电阻(DCR):300mΩ;\r\nRatings\r\n-\r\nFrequency - Self Resonant\r\n70MHz\r\nQ @ Freq\r\n-\r\nDC Resistance (DCR)\r\n300mΩ\r\nSaturation Current (Isat)\r\n-\r\nRated Current\r\n80mA\r\nTolerance\r\n±20%\r\n3D Model Title\r\nR0805_L2.0-W1.3-H0.6\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20200701/C383401_C092B78D0E833A86CDA3384D5DB17586.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0805\r\nManufacturer Part\r\nMLZ2012E4R7MT000\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC383401\r\nLCSC Part Name\r\n4.7uH ±20%\r\nUnique ID\r\ngge544\r\nName\r\n4.7uH\r\nValue\r\n4.7uH\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR4\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1002TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1002TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1002TCE\r\nDesignator\r\nR4\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n10K\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n10K\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1002TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25744\r\nLCSC Part Name\r\n厚膜电阻 10kΩ ±1%\r\nUnique ID\r\ngge545\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC21\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R71A104KA01D\r\nDESCRIPTION\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R71A104KA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R71A104KA01D\r\nDesignator\r\nC21\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nName\r\n100nF\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n10V\r\nTolerance\r\n±10%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R71A104KA01D/72795.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R71A104KA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71687\r\nLCSC Part Name\r\n100nF ±10% 10V\r\nUnique ID\r\ngge546\r\nValue\r\n100nF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR1\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1002TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1002TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1002TCE\r\nDesignator\r\nR1\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1002TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25744\r\nLCSC Part Name\r\n厚膜电阻 10kΩ ±1%\r\nUnique ID\r\ngge558\r\nValue\r\n10K\r\nName\r\n10K\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC13\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R71A104KA01D\r\nDESCRIPTION\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R71A104KA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R71A104KA01D\r\nDesignator\r\nC13\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nName\r\n100nF\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n10V\r\nTolerance\r\n±10%\r\nValue\r\n100nF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R71A104KA01D/72795.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R71A104KA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71687\r\nLCSC Part Name\r\n100nF ±10% 10V\r\nUnique ID\r\ngge560\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nY2\r\nFOOTPRINT\r\nCRYSTAL-SMD_4P-L3.2-W2.5-BL\r\nPARTTYPE\r\n32MHz-3225\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n32MHz-3225\r\nPCB Layer\r\nDefault\r\nSymbol\r\n32MHZ-3225\r\nDesignator\r\nY2\r\nValue\r\n32MHz\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n\r\nName\r\n32MHz-3225\r\n3D Model Title\r\nCRYSTAL-SMD_4P-L3.2-W2.5-BL\r\nSupplier\r\nLCSC\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nSMD-4_3225\r\nManufacturer Part\r\n32MHz-3225\r\nManufacturer\r\n\r\nSupplier Part\r\nC9900015664\r\nLCSC Part Name\r\n32MHz-3225\r\nUnique ID\r\ngge561\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC15\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R71A104KA01D\r\nDESCRIPTION\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R71A104KA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R71A104KA01D\r\nDesignator\r\nC15\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100nF;精度:±10%;额定电压:10V;温度系数:X7R;\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n10V\r\nTolerance\r\n±10%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R71A104KA01D/72795.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R71A104KA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71687\r\nLCSC Part Name\r\n100nF ±10% 10V\r\nUnique ID\r\ngge565\r\nValue\r\n100nF\r\nName\r\n100nF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC18\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R71C102KA01D\r\nDESCRIPTION\r\n容值:1nF;精度:±10%;额定电压:16V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R71C102KA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R71C102KA01D\r\nDesignator\r\nC18\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:1nF;精度:±10%;额定电压:16V;温度系数:X7R;\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n16V\r\nTolerance\r\n±10%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R71C102KA01D/173562.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R71C102KA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC162181\r\nLCSC Part Name\r\nNRND物料(将要停产) 原厂不接订单 1nF ±10% 16V\r\nUnique ID\r\ngge566\r\nValue\r\n1nF\r\nName\r\n1nF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nJ_ANT\r\nFOOTPRINT\r\nANT-SMD_U.FL-R-SMT10\r\nPARTTYPE\r\nU.FL-R-SMT(10)\r\nDESCRIPTION\r\n连接器类型:板端;接口类型:内针;端口数量:1;接口直径:2mm;接口长度/高度:1.25mm;频率:6GHz;射频系列:IPEX;阻抗:50Ω;样式:-;工作温度:-40℃~+90℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nU.FL-R-SMT(10)\r\nPCB Layer\r\nDefault\r\nSymbol\r\nU.FL-R-SMT(10)\r\nDesignator\r\nJ_ANT\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n连接器类型:板端;接口类型:内针;端口数量:1;接口直径:2mm;接口长度/高度:1.25mm;频率:6GHz;射频系列:IPEX;阻抗:50Ω;样式:-;工作温度:-40℃~+90℃;\r\nOperating Temperature Range\r\n-40℃~+90℃\r\nStyle\r\n-\r\nImpedance\r\n50Ω\r\nRF Series\r\nIPEX\r\nInterface Length/Height\r\n1.25mm\r\nInterface Diameter\r\n2mm\r\nNumber of Ports\r\n1\r\nInterface\r\n内针\r\nConnector Type\r\n板端\r\n3D Model Title\r\nANT-SMD_U.FL-R-SMT10\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/U.FL-R-SMT(10)/432319.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nSMD\r\nManufacturer Part\r\nU.FL-R-SMT(10)\r\nManufacturer\r\nHRS(广濑)\r\nSupplier Part\r\nC434808\r\nLCSC Part Name\r\nIPEX 内针\r\nUnique ID\r\ngge567\r\nName\r\nIPEX座\r\nValue\r\nIPEX座\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nJ1\r\nFOOTPRINT\r\nCONN-SMD_8P-P2.00_C9900008949\r\nPARTTYPE\r\nHeader1X8\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHeader1X8\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHEADER1X8\r\nDesignator\r\nJ1\r\nValue\r\n半孔-左8\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n\r\nName\r\nHeader1X8\r\n3D Model Title\r\nCONN-SMD_8P-P2.00_C9900008949\r\nSupplier\r\nLCSC\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nHeader1X8\r\nManufacturer Part\r\nHeader1X8\r\nManufacturer\r\n\r\nSupplier Part\r\nC9900008949\r\nLCSC Part Name\r\nHeader1X8\r\nUnique ID\r\ngge568\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nJ2\r\nFOOTPRINT\r\nCONN-SMD_8P-P2.00_C9900008949\r\nPARTTYPE\r\nHeader1X8\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHeader1X8\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHEADER1X8\r\nDesignator\r\nJ2\r\nValue\r\n半孔-右8\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n\r\nName\r\nHeader1X8\r\n3D Model Title\r\nCONN-SMD_8P-P2.00_C9900008949\r\nSupplier\r\nLCSC\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nHeader1X8\r\nManufacturer Part\r\nHeader1X8\r\nManufacturer\r\n\r\nSupplier Part\r\nC9900008949\r\nLCSC Part Name\r\nHeader1X8\r\nUnique ID\r\ngge569\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nJ4\r\nFOOTPRINT\r\nCONN-SMD_2P-P1.25-2\r\nPARTTYPE\r\nHeader1X2\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHeader1X2\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHEADER1X2\r\nDesignator\r\nJ4\r\nValue\r\nGND半孔\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n\r\nName\r\nHeader1X2\r\n3D Model Title\r\nCONN-SMD_2P-P1.25-2\r\nSupplier\r\nLCSC\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nHeader1X2\r\nManufacturer Part\r\nHeader1X2\r\nManufacturer\r\n\r\nSupplier Part\r\nC9900008954\r\nLCSC Part Name\r\nHeader1X2\r\nUnique ID\r\ngge571\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC19\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nC0402C120K5RAC7867\r\nDESCRIPTION\r\n容值:12pF;精度:±10%;额定电压:50V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nC0402C120K5RAC7867\r\nPCB Layer\r\nDefault\r\nSymbol\r\nC0402C120K5RAC7867\r\nDesignator\r\nC19\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:12pF;精度:±10%;额定电压:50V;温度系数:X7R;\r\nName\r\n12pF\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±10%\r\nValue\r\n12pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/C0402C120K5RAC7867/4449888.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nC0402C120K5RAC7867\r\nManufacturer\r\nKEMET(基美)\r\nSupplier Part\r\nC3881360\r\nLCSC Part Name\r\n12pF ±10% 50V\r\nUnique ID\r\ngge572\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC20\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nC0402C120K5RAC7867\r\nDESCRIPTION\r\n容值:12pF;精度:±10%;额定电压:50V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nC0402C120K5RAC7867\r\nPCB Layer\r\nDefault\r\nSymbol\r\nC0402C120K5RAC7867\r\nDesignator\r\nC20\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:12pF;精度:±10%;额定电压:50V;温度系数:X7R;\r\nName\r\n12pF\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±10%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/C0402C120K5RAC7867/4449888.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nC0402C120K5RAC7867\r\nManufacturer\r\nKEMET(基美)\r\nSupplier Part\r\nC3881360\r\nLCSC Part Name\r\n12pF ±10% 50V\r\nUnique ID\r\ngge573\r\nValue\r\n12pF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nJ3\r\nFOOTPRINT\r\nCONN-SMD_2P-P1.25-2\r\nPARTTYPE\r\nHeader1X2\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHeader1X2\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHEADER1X2\r\nDesignator\r\nJ3\r\nValue\r\nANT半孔\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge574\r\nDescription\r\n\r\nName\r\nHeader1X2\r\n3D Model Title\r\nCONN-SMD_2P-P1.25-2\r\nSupplier\r\nLCSC\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nHeader1X2\r\nManufacturer Part\r\nHeader1X2\r\nManufacturer\r\n\r\nSupplier Part\r\nC9900008954\r\nLCSC Part Name\r\nHeader1X2\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC10\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H100JA01D\r\nDESCRIPTION\r\n容值:10pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H100JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H100JA01D\r\nDesignator\r\nC10\r\nValue\r\n10pF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge575\r\nDescription\r\n容值:10pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n10pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1555C1H100JA01D/78073.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM1555C1H100JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC76946\r\nLCSC Part Name\r\n10pF ±5% 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC14\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCL05A106MQ5NUNC\r\nDESCRIPTION\r\n容值:10uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCL05A106MQ5NUNC\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCL05A106MQ5NUNC\r\nDesignator\r\nC14\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge576\r\nDescription\r\n容值:10uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n6.3V\r\nTolerance\r\n±20%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CL05A106MQ5NUNC/16204.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCL05A106MQ5NUNC\r\nManufacturer\r\nSAMSUNG(三星)\r\nSupplier Part\r\nC15525\r\nLCSC Part Name\r\n10uF ±20% 6.3V\r\nValue\r\n10uF\r\nName\r\n10uF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC16\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCL05A106MQ5NUNC\r\nDESCRIPTION\r\n容值:10uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCL05A106MQ5NUNC\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCL05A106MQ5NUNC\r\nDesignator\r\nC16\r\nValue\r\n10uF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge577\r\nDescription\r\n容值:10uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nName\r\n10uF\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n6.3V\r\nTolerance\r\n±20%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CL05A106MQ5NUNC/16204.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCL05A106MQ5NUNC\r\nManufacturer\r\nSAMSUNG(三星)\r\nSupplier Part\r\nC15525\r\nLCSC Part Name\r\n10uF ±20% 6.3V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR2\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF2002TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:20kΩ;精度:±1%;功率:62.5mW;最大工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF2002TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF2002TCE\r\nDesignator\r\nR2\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge578\r\nDescription\r\n电阻类型:厚膜电阻;阻值:20kΩ;精度:±1%;功率:62.5mW;最大工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature Range\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nOverload Voltage (Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF2002TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25765\r\nLCSC Part Name\r\n20kΩ ±1% 62.5mW 厚膜电阻\r\nName\r\n20K\r\nValue\r\n20K\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR3\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1003TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1003TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1003TCE\r\nDesignator\r\nR3\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge579\r\nDescription\r\n电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1003TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25741\r\nLCSC Part Name\r\n厚膜电阻 100kΩ ±1%\r\nName\r\n100K\r\nValue\r\n100K\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC11\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H471J050BD\r\nDESCRIPTION\r\n容值:470pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H471J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H471J050BD\r\nDesignator\r\nC11\r\nSymbol\r\nCGA2B2C0G1H471J050BD\r\nValue\r\n470pF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge514\r\nDescription\r\n容值:470pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H471J050BD/4452870.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCGA2B2C0G1H471J050BD\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC3884342\r\nLCSC Part Name\r\n470pF ±5% 50V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL14\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.5-1\r\nPARTTYPE\r\nLQW15AN27NJ00D\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN27NJ00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN27NJ00D\r\nDesignator\r\nL14\r\nValue\r\n27nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nUnique ID\r\ngge529\r\nDescription\r\n\r\nName\r\nLQW15AN27NJ00D\r\nApplication Grade\r\n消费级\r\n3D Model Title\r\nIND-SMD_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN27NJ00D/114347.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nLQW15AN27NJ00D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC113112\r\nLCSC Part Name\r\n27nH ±5%\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nFB1\r\nFOOTPRINT\r\nL0603\r\nPARTTYPE\r\nBLM18PG121SN1D\r\nDESCRIPTION\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nBLM18PG121SN1D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nBLM18PG121SN1D_C14709\r\nDesignator\r\nFB1\r\nValue\r\n120R@100MHz\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;\r\nName\r\nBLM18PG121SN1D\r\nOperating Temperature\r\n-55℃~+125℃\r\nNumber of Circuits\r\n1\r\nCurrent Rating\r\n2A\r\nDC Resistance(DCR)\r\n50mΩ\r\nTolerance\r\n±25%\r\nImpedance @ Frequency\r\n120Ω@100MHz\r\n3D Model Title\r\nL0603_L1.6-W0.8-H0.5_BEAD\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/BLM18PG121SN1D/15379.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nBLM18PG121SN1D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC14709\r\nLCSC Part Name\r\n单路 0603磁珠 阻抗120Ω@100MHz\r\nUnique ID\r\ngge614\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nFB2\r\nFOOTPRINT\r\nL0603\r\nPARTTYPE\r\nBLM18PG121SN1D\r\nDESCRIPTION\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nBLM18PG121SN1D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nBLM18PG121SN1D_C14709\r\nDesignator\r\nFB2\r\nValue\r\n120R@100MHz\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;\r\nName\r\nBLM18PG121SN1D\r\nOperating Temperature\r\n-55℃~+125℃\r\nNumber of Circuits\r\n1\r\nCurrent Rating\r\n2A\r\nDC Resistance(DCR)\r\n50mΩ\r\nTolerance\r\n±25%\r\nImpedance @ Frequency\r\n120Ω@100MHz\r\n3D Model Title\r\nL0603_L1.6-W0.8-H0.5_BEAD\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/BLM18PG121SN1D/15379.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nBLM18PG121SN1D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC14709\r\nLCSC Part Name\r\n单路 0603磁珠 阻抗120Ω@100MHz\r\nUnique ID\r\ngge615\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC52\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H471J050BD\r\nDESCRIPTION\r\n容值:470pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H471J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H471J050BD\r\nDesignator\r\nC52\r\nSymbol\r\nCGA2B2C0G1H471J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:470pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n470pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H471J050BD/4452870.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCGA2B2C0G1H471J050BD\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC3884342\r\nLCSC Part Name\r\n470pF ±5% 50V\r\nUnique ID\r\ngge616\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC53\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R61A475KEAAD\r\nDESCRIPTION\r\n容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R61A475KEAAD\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R61A475KEAAD\r\nDesignator\r\nC53\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;\r\nName\r\n4.7uF\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n10V\r\nTolerance\r\n±10%\r\nValue\r\n4.7uF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R61A475KEAAD/78131.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R61A475KEAAD\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77004\r\nLCSC Part Name\r\n4.7uF ±10% 10V\r\nUnique ID\r\ngge617\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC54\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCL05A225MQ5NSNC\r\nDESCRIPTION\r\n容值:2.2uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCL05A225MQ5NSNC\r\nPCB Layer\r\nDefault\r\nName\r\nCL05A225MQ5NSNC\r\nDesignator\r\nC54\r\nSymbol\r\nCL05A225MQ5NSNC\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:2.2uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n6.3V\r\nTolerance\r\n±20%\r\nValue\r\n2.2uF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CL05A225MQ5NSNC/13164.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCL05A225MQ5NSNC\r\nManufacturer\r\nSAMSUNG(三星)\r\nSupplier Part\r\nC12530\r\nLCSC Part Name\r\n2.2uF ±20% 6.3V\r\nUnique ID\r\ngge618\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC55\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCL05A225MQ5NSNC\r\nDESCRIPTION\r\n容值:2.2uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCL05A225MQ5NSNC\r\nPCB Layer\r\nDefault\r\nName\r\nCL05A225MQ5NSNC\r\nDesignator\r\nC55\r\nSymbol\r\nCL05A225MQ5NSNC\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:2.2uF;精度:±20%;额定电压:6.3V;温度系数:X5R;\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n6.3V\r\nTolerance\r\n±20%\r\nValue\r\n2.2uF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CL05A225MQ5NSNC/13164.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCL05A225MQ5NSNC\r\nManufacturer\r\nSAMSUNG(三星)\r\nSupplier Part\r\nC12530\r\nLCSC Part Name\r\n2.2uF ±20% 6.3V\r\nUnique ID\r\ngge619\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nFB3\r\nFOOTPRINT\r\nL0603\r\nPARTTYPE\r\nBLM18PG121SN1D\r\nDESCRIPTION\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nBLM18PG121SN1D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nBLM18PG121SN1D_C14709\r\nDesignator\r\nFB3\r\nValue\r\n120R@100MHz\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;\r\nName\r\nBLM18PG121SN1D\r\nOperating Temperature\r\n-55℃~+125℃\r\nNumber of Circuits\r\n1\r\nCurrent Rating\r\n2A\r\nDC Resistance(DCR)\r\n50mΩ\r\nTolerance\r\n±25%\r\nImpedance @ Frequency\r\n120Ω@100MHz\r\n3D Model Title\r\nL0603_L1.6-W0.8-H0.5_BEAD\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/BLM18PG121SN1D/15379.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nBLM18PG121SN1D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC14709\r\nLCSC Part Name\r\n单路 0603磁珠 阻抗120Ω@100MHz\r\nUnique ID\r\ngge620\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC41\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H150J050BD\r\nDESCRIPTION\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H150J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H150J050BD\r\nDesignator\r\nC41\r\nSymbol\r\nCGA2B2C0G1H150J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n15pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge583\r\nDescription\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H150J050BD/4442144.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n15pF ±5% 50V\r\nSupplier Part\r\nC3873650\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nCGA2B2C0G1H150J050BD\r\nManufacturer\r\nTDK\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR22\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF510JTCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:51Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF510JTCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF510JTCE\r\nDesignator\r\nR22\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n51R\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nUnique ID\r\ngge585\r\nDescription\r\n电阻类型:厚膜电阻;阻值:51Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF510JTCE/25868.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n厚膜电阻 51Ω ±1%\r\nSupplier Part\r\nC25125\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\n0402WGF510JTCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nName\r\n51R\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR23\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF2201TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:2.2kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF2201TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF2201TCE\r\nDesignator\r\nR23\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n2.2K\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nUnique ID\r\ngge586\r\nDescription\r\n电阻类型:厚膜电阻;阻值:2.2kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n厚膜电阻 2.2kΩ ±1%\r\nSupplier Part\r\nC25879\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\n0402WGF2201TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nName\r\n2.2K\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR24\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF4301TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:4.3kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF4301TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF4301TCE\r\nDesignator\r\nR24\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n4.3K\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nUnique ID\r\ngge587\r\nDescription\r\n电阻类型:厚膜电阻;阻值:4.3kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF4301TCE/26642.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n厚膜电阻 4.3kΩ ±1%\r\nSupplier Part\r\nC25899\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\n0402WGF4301TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nName\r\n4.3K\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR20\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1002TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1002TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1002TCE\r\nDesignator\r\nR20\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n10K\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nUnique ID\r\ngge588\r\nDescription\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nType\r\n厚膜电阻\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n厚膜电阻 10kΩ ±1%\r\nSupplier Part\r\nC25744\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\n0402WGF1002TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nName\r\n10K\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nT1\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR\r\nPARTTYPE\r\nS8050\r\nDESCRIPTION\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nS8050\r\nPCB Layer\r\nDefault\r\nSymbol\r\nS8050_C2931719\r\nDesignator\r\nT1\r\nValue\r\n8050\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nConfiguration\r\n独立式\r\nNumber\r\n1个NPN\r\nEmitter-Base Voltage(Vebo)\r\n5V\r\nOperating Temperature\r\n-\r\nVce Saturation(VCE(sat))\r\n600mV\r\nCurrent - Collector Cutoff\r\n100nA\r\nTransition frequency(fT)\r\n150MHz\r\nDC Current Gain\r\n400\r\nPd - Power Dissipation\r\n300mW\r\nCollector - Emitter Voltage VCEO\r\n25V\r\nCurrent - Collector(Ic)\r\n500mA\r\ntype\r\nNPN\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/S8050/3273402.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nSOT-23\r\nManufacturer Part\r\nS8050\r\nManufacturer\r\nDoeshare(德芯)\r\nSupplier Part\r\nC2931719\r\nLCSC Part Name\r\nNPN 电流:500mA 电压:25V\r\nUnique ID\r\ngge590\r\nName\r\nS8050\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ3\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR\r\nPARTTYPE\r\n2301P\r\nDESCRIPTION\r\n数量:1个P沟道;漏源电压(Vdss):20V;连续漏极电流(Id):2.8A;导通电阻(RDS(on)):190mΩ@2.5V;耗散功率(Pd):840mW;阈值电压(Vgs(th)):1V;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n2301P\r\nPCB Layer\r\nDefault\r\nSymbol\r\n2301P\r\nDesignator\r\nQ3\r\nValue\r\n2301P\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n数量:1个P沟道;漏源电压(Vdss):20V;连续漏极电流(Id):2.8A;导通电阻(RDS(on)):190mΩ@2.5V;耗散功率(Pd):840mW;阈值电压(Vgs(th)):1V;\r\nVgs\r\n±12V\r\nOutput Capacitance(Coss)\r\n68pF\r\nType\r\nP沟道\r\nConfiguration\r\n-\r\nOperating Temperature\r\n-55℃~+150℃\r\nReverse Transfer Capacitance (Crss@Vds)\r\n42pF\r\nInput Capacitance(Ciss)\r\n332pF\r\nGate Charge(Qg)\r\n3.5nC\r\nGate Threshold Voltage (Vgs(th))\r\n1V\r\nPd - Power Dissipation\r\n840mW\r\nRDS(on)\r\n190mΩ@2.5V\r\nCurrent - Continuous Drain(Id)\r\n2.8A\r\nDrain to Source Voltage\r\n20V\r\nNumber\r\n1个P沟道\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/2301P/2996358.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nSOT-23-3\r\nManufacturer Part\r\n2301P\r\nManufacturer\r\nFM(富满)\r\nSupplier Part\r\nC2834502\r\nLCSC Part Name\r\n1个P沟道 耐压:20V 电流:2.8A\r\nUnique ID\r\ngge592\r\nName\r\n2301P\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL22\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.5-2\r\nPARTTYPE\r\nLQW15AN3N3D10D\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN3N3D10D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN3N3D10D\r\nDesignator\r\nL22\r\nValue\r\n3.3nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\n3D Model Title\r\nIND-SMD_L1.0-W0.5-2\r\nUnique ID\r\ngge594\r\nDescription\r\n\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN3N3D10D/99270.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n3.3nH\r\nSupplier Part\r\nC98061\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nLQW15AN3N3D10D\r\nManufacturer\r\nmuRata(村田)\r\nName\r\nLQW15AN3N3D10D\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC48\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nC0402C201J5GACTU\r\nDESCRIPTION\r\n容值:200pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nC0402C201J5GACTU\r\nPCB Layer\r\nDefault\r\nSymbol\r\nC0402C201J5GACTU\r\nDesignator\r\nC48\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n200pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge595\r\nDescription\r\n容值:200pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/C0402C201J5GACTU/30096078.html\r\nJLCPCB Part Class\r\n\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n200pF ±5% 50V\r\nSupplier Part\r\nC28355712\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nC0402C201J5GACTU\r\nManufacturer\r\nKEMET(基美)\r\nName\r\n200pF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL23\r\nFOOTPRINT\r\nIND-SMD_L1.0-W0.5-2\r\nPARTTYPE\r\nLQW15AN10NH00D\r\nDESCRIPTION\r\n电感值:10nH;精度:±3%;额定电流:500mA;饱和电流(Isat):-;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW15AN10NH00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW15AN10NH00D\r\nDesignator\r\nL23\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n10nH\r\n3D Model Title\r\nIND-SMD_L1.0-W0.5-2\r\nUnique ID\r\ngge597\r\nDescription\r\n电感值:10nH;精度:±3%;额定电流:500mA;饱和电流(Isat):-;\r\nRatings\r\n-\r\nDC Resistance(DCR)\r\n170mΩ\r\nCurrent - Saturation(Isat)\r\n-\r\nCurrent Rating\r\n500mA\r\nTolerance\r\n±3%\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW15AN10NH00D/318808.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n10nH ±3%\r\nSupplier Part\r\nC341683\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nLQW15AN10NH00D\r\nManufacturer\r\nmuRata(村田)\r\nName\r\n10nH\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC45\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCL10A106KB8NNNC\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCL10A106KB8NNNC\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCL10A106KB8NNNC\r\nDesignator\r\nC45\r\nValue\r\n10uF\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nUnique ID\r\ngge599\r\nDescription\r\n\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nLCSC Part Name\r\nCL10A106KB8NNNC\r\nSupplier Part\r\nC9900126666\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nCL10A106KB8NNNC\r\nManufacturer\r\n\r\nName\r\nCL10A106KB8NNNC\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC47\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H102J050BD\r\nDESCRIPTION\r\n容值:1nF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H102J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H102J050BD\r\nDesignator\r\nC47\r\nSymbol\r\nCGA2B2C0G1H102J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n1nF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge600\r\nDescription\r\n容值:1nF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H102J050BD/4444523.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n1nF ±5% 50V\r\nSupplier Part\r\nC3875996\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nCGA2B2C0G1H102J050BD\r\nManufacturer\r\nTDK\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC46\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H150J050BD\r\nDESCRIPTION\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H150J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H150J050BD\r\nDesignator\r\nC46\r\nSymbol\r\nCGA2B2C0G1H150J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\nNC\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge601\r\nDescription\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H150J050BD/4442144.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n15pF ±5% 50V\r\nSupplier Part\r\nC3873650\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nCGA2B2C0G1H150J050BD\r\nManufacturer\r\nTDK\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ1\r\nFOOTPRINT\r\nSOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR\r\nPARTTYPE\r\nHTL7G06S009P\r\nDESCRIPTION\r\nundefined\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHTL7G06S009P\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHTL7G06S009P\r\nDesignator\r\nQ1\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nName\r\n\r\nUnique ID\r\ngge604\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC43\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM1555C1H240JA01D\r\nDESCRIPTION\r\n容值:24pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1555C1H240JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1555C1H240JA01D\r\nDesignator\r\nC43\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n24pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge605\r\nDescription\r\n容值:24pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1555C1H240JA01D/172924.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n24pF ±5% 50V\r\nSupplier Part\r\nC161543\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nGRM1555C1H240JA01D\r\nManufacturer\r\nmuRata(村田)\r\nName\r\n24pF\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC44\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H101J050BD\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H101J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H101J050BD\r\nDesignator\r\nC44\r\nSymbol\r\nCGA2B2C0G1H101J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nValue\r\n100pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nUnique ID\r\ngge606\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±5%\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/231023/mlcc_automotive_epoxy_en-25241f6963bbf79c1be36ff9ad8d665f.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nSupplier Part\r\nC3882000\r\nSupplier\r\nLCSC\r\nManufacturer Part\r\nCGA2B2C0G1H101J050BD\r\nManufacturer\r\nTDK\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR5\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1002TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1002TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1002TCE\r\nDesignator\r\nR5\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n10kΩ\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n10kΩ\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1002TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25744\r\nLCSC Part Name\r\n厚膜电阻 10kΩ ±1%\r\nUnique ID\r\ngge607\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR6\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1003TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1003TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1003TCE\r\nDesignator\r\nR6\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n100K\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n100K\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1003TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25741\r\nLCSC Part Name\r\n厚膜电阻 100kΩ ±1%\r\nUnique ID\r\ngge593\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR21\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1003TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1003TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1003TCE\r\nDesignator\r\nR21\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n100K\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n100K\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1003TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25741\r\nLCSC Part Name\r\n厚膜电阻 100kΩ ±1%\r\nUnique ID\r\ngge589\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC40\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H101J050BD\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H101J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H101J050BD\r\nDesignator\r\nC40\r\nSymbol\r\nCGA2B2C0G1H101J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n100pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/231023/mlcc_automotive_epoxy_en-25241f6963bbf79c1be36ff9ad8d665f.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCGA2B2C0G1H101J050BD\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC3882000\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge608\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC42\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H120J050BD\r\nDESCRIPTION\r\n容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H120J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H120J050BD\r\nDesignator\r\nC42\r\nSymbol\r\nCGA2B2C0G1H120J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n12pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H120J050BD/4432236.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCGA2B2C0G1H120J050BD\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC3863743\r\nLCSC Part Name\r\n12pF ±5% 50V\r\nUnique ID\r\ngge609\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL20\r\nFOOTPRINT\r\nL0603\r\nPARTTYPE\r\n2.7nH\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n2.7nH\r\nPCB Layer\r\nDefault\r\nSymbol\r\n2.7NH_C9900018902\r\nDesignator\r\nL20\r\nValue\r\n2.7nH\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n\r\nName\r\n2.7nH\r\n3D Model Title\r\nL0603_L1.6-W0.8-H0.5_BEAD\r\nSupplier\r\nLCSC\r\nDatasheet\r\n\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\n2.7nH\r\nManufacturer\r\n\r\nSupplier Part\r\nC9900018902\r\nLCSC Part Name\r\n2.7nH\r\nUnique ID\r\ngge610\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC49\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nGRM155R61A475KEAAD\r\nDESCRIPTION\r\n容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM155R61A475KEAAD\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM155R61A475KEAAD\r\nDesignator\r\nC49\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;\r\nName\r\n4.7uF\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n10V\r\nTolerance\r\n±10%\r\nValue\r\n4.7uF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM155R61A475KEAAD/78131.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nGRM155R61A475KEAAD\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77004\r\nLCSC Part Name\r\n4.7uF ±10% 10V\r\nUnique ID\r\ngge611\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC50\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H102J050BD\r\nDESCRIPTION\r\n容值:1nF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H102J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H102J050BD\r\nDesignator\r\nC50\r\nSymbol\r\nCGA2B2C0G1H102J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:1nF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n1nF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CGA2B2C0G1H102J050BD/4444523.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCGA2B2C0G1H102J050BD\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC3875996\r\nLCSC Part Name\r\n1nF ±5% 50V\r\nUnique ID\r\ngge612\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC51\r\nFOOTPRINT\r\nC0402\r\nPARTTYPE\r\nCGA2B2C0G1H101J050BD\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCGA2B2C0G1H101J050BD\r\nPCB Layer\r\nDefault\r\nName\r\nCGA2B2C0G1H101J050BD\r\nDesignator\r\nC51\r\nSymbol\r\nCGA2B2C0G1H101J050BD\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n100pF\r\n3D Model Title\r\nC0402_L1.0-W0.5-H0.5\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/231023/mlcc_automotive_epoxy_en-25241f6963bbf79c1be36ff9ad8d665f.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\nCGA2B2C0G1H101J050BD\r\nManufacturer\r\nTDK\r\nSupplier Part\r\nC3882000\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge613\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ_PA2\r\nFOOTPRINT\r\nSOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR\r\nPARTTYPE\r\nHTL7G06S009P\r\nDESCRIPTION\r\nundefined\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHTL7G06S009P\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHTL7G06S009P\r\nDesignator\r\nQ_PA2\r\nValue\r\nHTL7G06S009P\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nName\r\n\r\nUnique ID\r\ngge621\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nFB4\r\nFOOTPRINT\r\nL1206\r\nPARTTYPE\r\nBLM31KN121SH1L\r\nDESCRIPTION\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):20mΩ;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nBLM31KN121SH1L\r\nPCB Layer\r\nDefault\r\nSymbol\r\nBLM31KN121SH1L\r\nDesignator\r\nFB4\r\nValue\r\n120R@100MHz/6A\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):20mΩ;\r\nName\r\nBLM31KN121SH1L\r\nOperating Temperature\r\n-55℃~+125℃\r\nNumber of Circuits\r\n1\r\nCurrent Rating\r\n6A\r\nDC Resistance(DCR)\r\n20mΩ\r\nTolerance\r\n±25%\r\nImpedance @ Frequency\r\n120Ω@100MHz\r\n3D Model Title\r\nL1206_L3.2-W1.6-H1.1\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/BLM31KN121SH1L/748787.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n1206\r\nManufacturer Part\r\nBLM31KN121SH1L\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC710515\r\nLCSC Part Name\r\n单路 1206磁珠 阻抗120Ω@100MHz\r\nUnique ID\r\ngge622\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC56\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H101JA01D\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H101JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H101JA01D\r\nDesignator\r\nC56\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n100pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n100pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H101JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71664\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge623\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC57\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H150JA01D\r\nDESCRIPTION\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H150JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H150JA01D\r\nDesignator\r\nC57\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n15pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n15pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H150JA01D/72759.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H150JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71651\r\nLCSC Part Name\r\n15pF ±5% 50V\r\nUnique ID\r\ngge624\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC58\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H150JA01D\r\nDESCRIPTION\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H150JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H150JA01D\r\nDesignator\r\nC58\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n15pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n15pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H150JA01D/72759.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H150JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71651\r\nLCSC Part Name\r\n15pF ±5% 50V\r\nUnique ID\r\ngge625\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC59\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H220JA01D\r\nDESCRIPTION\r\n容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H220JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H220JA01D\r\nDesignator\r\nC59\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n22pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n22pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H220JA01D/78158.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H220JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77031\r\nLCSC Part Name\r\n22pF ±5% 50V\r\nUnique ID\r\ngge626\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC60\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H220JA01D\r\nDESCRIPTION\r\n容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H220JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H220JA01D\r\nDesignator\r\nC60\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n22pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n22pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H220JA01D/78158.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H220JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77031\r\nLCSC Part Name\r\n22pF ±5% 50V\r\nUnique ID\r\ngge627\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC61\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H8R0DA01D\r\nDESCRIPTION\r\n容值:8pF;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H8R0DA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H8R0DA01D\r\nDesignator\r\nC61\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:8pF;额定电压:50V;温度系数:C0G;\r\nName\r\n8pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nValue\r\n8pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H8R0DA01D/475696.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H8R0DA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC469531\r\nLCSC Part Name\r\n±0.5pF 8pF 50V\r\nUnique ID\r\ngge628\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC62\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H101JA01D\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H101JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H101JA01D\r\nDesignator\r\nC62\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n100pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n100pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H101JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71664\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge629\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC63\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nGRM31CR61H106KA12L\r\nDESCRIPTION\r\n容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM31CR61H106KA12L\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM31CR61H106KA12L\r\nDesignator\r\nC63\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R;\r\nName\r\n10uF/50V\r\nTemperature Coefficient\r\nX5R\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±10%\r\nValue\r\n10uF/50V\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM31CR61H106KA12L/78219.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n1206\r\nManufacturer Part\r\nGRM31CR61H106KA12L\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77092\r\nLCSC Part Name\r\n10uF ±10% 50V\r\nUnique ID\r\ngge630\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC64\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H102JA01D\r\nDESCRIPTION\r\n容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H102JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H102JA01D\r\nDesignator\r\nC64\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nName\r\n1nF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n1nF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H102JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77026\r\nLCSC Part Name\r\n1nF ±5% 50V\r\nUnique ID\r\ngge631\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC65\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H101JA01D\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H101JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H101JA01D\r\nDesignator\r\nC65\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n100pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n100pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H101JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71664\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge632\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC69\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H101JA01D\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H101JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H101JA01D\r\nDesignator\r\nC69\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\nNC(DNP)\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\nNC(DNP)\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H101JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71664\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge636\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC70\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H101JA01D\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H101JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H101JA01D\r\nDesignator\r\nC70\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\nNC(DNP)\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\nNC(DNP)\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H101JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71664\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge637\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR30\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF510JTCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:51Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF510JTCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF510JTCE\r\nDesignator\r\nR30\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:51Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n51R\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n51R\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF510JTCE/25868.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF510JTCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC25125\r\nLCSC Part Name\r\n厚膜电阻 51Ω ±1%\r\nUnique ID\r\ngge644\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR31\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF1001TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF1001TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF1001TCE\r\nDesignator\r\nR31\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n1.00k\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n1.00k\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html\r\nJLCPCB Part Class\r\nBasic Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF1001TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC11702\r\nLCSC Part Name\r\n厚膜电阻 1kΩ ±1%\r\nUnique ID\r\ngge645\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR32\r\nFOOTPRINT\r\nR0402\r\nPARTTYPE\r\n0402WGF2871TCE\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:2.87kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0402WGF2871TCE\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0402WGF2871TCE\r\nDesignator\r\nR32\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电阻类型:厚膜电阻;阻值:2.87kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;\r\nName\r\n2.87k\r\nOperating Temperature\r\n-55℃~+155℃\r\nTemperature Coefficient\r\n±100ppm/℃\r\nVoltage-Supply(Max)\r\n50V\r\nPower(Watts)\r\n62.5mW\r\nTolerance\r\n±1%\r\nValue\r\n2.87k\r\nType\r\n厚膜电阻\r\n3D Model Title\r\nR0402_L1.0-W0.5-H0.4\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0402WGF2871TCE/114714.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0402\r\nManufacturer Part\r\n0402WGF2871TCE\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nSupplier Part\r\nC113479\r\nLCSC Part Name\r\n2.87kΩ ±1% 62.5mW 厚膜电阻\r\nUnique ID\r\ngge646\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC66\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCL31B475KAHNNNE\r\nDESCRIPTION\r\n容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X7R;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCL31B475KAHNNNE\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCL31B475KAHNNNE\r\nDesignator\r\nC66\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X7R;\r\nName\r\n4.7uF/25V\r\nTemperature Coefficient\r\nX7R\r\nVoltage Rating\r\n25V\r\nTolerance\r\n±10%\r\nValue\r\n4.7uF/25V\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CL31B475KAHNNNE/2224.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n1206\r\nManufacturer Part\r\nCL31B475KAHNNNE\r\nManufacturer\r\nSAMSUNG(三星)\r\nSupplier Part\r\nC1872\r\nLCSC Part Name\r\n4.7uF ±10% 25V\r\nUnique ID\r\ngge647\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC67\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H102JA01D\r\nDESCRIPTION\r\n容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H102JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H102JA01D\r\nDesignator\r\nC67\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:1nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;\r\nName\r\n1nF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rated\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n1nF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H102JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC77026\r\nLCSC Part Name\r\n1nF ±5% 50V\r\nUnique ID\r\ngge648\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC68\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nGRM1885C1H101JA01D\r\nDESCRIPTION\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nGRM1885C1H101JA01D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nGRM1885C1H101JA01D\r\nDesignator\r\nC68\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;\r\nName\r\n100pF\r\nTemperature Coefficient\r\nC0G\r\nVoltage Rating\r\n50V\r\nTolerance\r\n±5%\r\nValue\r\n100pF\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/GRM1885C1H101JA01D/72772.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nGRM1885C1H101JA01D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC71664\r\nLCSC Part Name\r\n100pF ±5% 50V\r\nUnique ID\r\ngge649\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL31\r\nFOOTPRINT\r\nIND-SMD_L1.6-W0.8-1\r\nPARTTYPE\r\nLQW18AN18NG80D\r\nDESCRIPTION\r\n电感值:18nH;精度:±2%;额定电流:1.4A;饱和电流(Isat):-;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW18AN18NG80D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW18AN18NG80D\r\nDesignator\r\nL31\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电感值:18nH;精度:±2%;额定电流:1.4A;饱和电流(Isat):-;\r\nName\r\n18nH\r\nRatings\r\n-\r\nDC Resistance (DCR)\r\n75mΩ\r\nSaturation Current (Isat)\r\n-\r\nRated Current\r\n1.4A\r\nTolerance\r\n±2%\r\nValue\r\n18nH\r\n3D Model Title\r\nIND-SMD_L1.6-W0.8-1\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20201110/C913489_F19767A7C977881CDF062F650CF8D297.pdf\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\n0603\r\nManufacturer Part\r\nLQW18AN18NG80D\r\nManufacturer\r\nmuRata(村田)\r\nSupplier Part\r\nC1330613\r\nLCSC Part Name\r\n18nH ±2%\r\nUnique ID\r\ngge650\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL32\r\nFOOTPRINT\r\nIND-SMD_L3.3-W2.7\r\nPARTTYPE\r\nXR1111SQ-47NJLC\r\nDESCRIPTION\r\n电感值:47nH;精度:±5%;额定电流:4.4A;直流电阻(DCR):9.8mΩ;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nXR1111SQ-47NJLC\r\nPCB Layer\r\nDefault\r\nName\r\nXR1111SQ-47NJLC\r\nDesignator\r\nL32\r\nSymbol\r\nXR1111SQ-47NJLC\r\nChannel ID\r\n\r\nGroup ID\r\n\r\nReuse Block\r\n\r\nDescription\r\n电感值:47nH;精度:±5%;额定电流:4.4A;直流电阻(DCR):9.8mΩ;\r\nFrequency - Self Resonant\r\n2.2GHz\r\nQ @ Frequency\r\n200@400MHz\r\nDC Resistance(DCR)\r\n9.8mΩ\r\nCurrent Rating\r\n4.4A\r\nTolerance\r\n±5%\r\nValue\r\n47nH\r\n3D Model Title\r\nIND-SMD_L3.3-W2.7\r\nSupplier\r\nLCSC\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/XR1111SQ-47NJLC/44424755.html\r\nJLCPCB Part Class\r\nExtended Part\r\nSupplier Footprint\r\nSMD,3.3x2.7mm\r\nManufacturer Part\r\nXR1111SQ-47NJLC\r\nManufacturer\r\nXR(祥如)\r\nSupplier Part\r\nC42418211\r\nLCSC Part Name\r\n1111SQ  47N  4.4A  7TR\r\nUnique ID\r\ngge651\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL30\r\nFOOTPRINT\r\nIND-SMD_L1.7-W1.0\r\nPARTTYPE\r\nLQW18AN5N6D00D\r\nDESCRIPTION\r\n电感值:5.6nH;额定电流:750mA;饱和电流(Isat):-;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nLQW18AN5N6D00D\r\nPCB Layer\r\nDefault\r\nSymbol\r\nLQW18AN5N6D00D\r\nDesignator\r\nL30\r\nUnique ID\r\ngge652\r\nLCSC Part Name\r\n5.6nH\r\nSupplier Part\r\nC341695\r\nManufacturer\r\nmuRata(村田)\r\nManufacturer Part\r\nLQW18AN5N6D00D\r\nSupplier Footprint\r\n0603\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/LQW18AN5N6D00D/318820.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nIND-SMD_L1.7-W1.0\r\nValue\r\n5.6nH\r\nCurrent Rating\r\n750mA\r\nCurrent - Saturation(Isat)\r\n-\r\nDC Resistance(DCR)\r\n82mΩ\r\nRatings\r\n-\r\nName\r\n5.6nH\r\nDescription\r\n电感值:5.6nH;额定电流:750mA;饱和电流(Isat):-;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n(\r\nVDCC \r\nU3-26 LR2012IMLTRT-VDCC2 Passive \r\nC17-2 GRM155R71A104KA01D-2 Passive \r\nC16-2 CL05A106MQ5NUNC-2 Input   \r\nFB1-2 BLM18PG121SN1D-2 Passive \r\n)\r\n(\r\nBUSY \r\nU3-25 LR2012IMLTRT-BUSY Passive \r\nJ1-3 Header1X8-3 Passive \r\n)\r\n(\r\n$21N227 \r\nU3-28 LR2012IMLTRT-RFO_LF1 Passive \r\nU3-27 LR2012IMLTRT-RFO_LF2 Passive \r\nL6-1 LQW15AN22NH00D-1 Passive \r\nL2-1 LQW15AN10NH00D-1 Passive \r\n)\r\n(\r\n$21N132 \r\nU3-29 LR2012IMLTRT-RFI_LF Passive \r\nL4-1 LQW15AN75NG00D-1 Passive \r\n)\r\n(\r\nDIO8 \r\nU3-10 LR2012IMLTRT-DIO8 Passive \r\nJ2-7 Header1X8-7 Passive \r\n)\r\n(\r\nDIO7 \r\nU3-11 LR2012IMLTRT-DIO7 Passive \r\nR1-2 0402WGF1002TCE-2 Input   \r\nJ2-6 Header1X8-6 Passive \r\nR20-1 0402WGF1002TCE-1 Input   \r\n)\r\n(\r\nVDCC1 \r\nU3-12 LR2012IMLTRT-VDCC1 Passive \r\nFB1-1 BLM18PG121SN1D-1 Passive \r\n)\r\n(\r\nVPAX1 \r\nU3-13 LR2012IMLTRT-VPAX1 Passive \r\nC54-1 CL05A225MQ5NSNC-1 Passive \r\nFB3-1 BLM18PG121SN1D-1 Passive \r\n)\r\n(\r\nGND \r\nU3-15 LR2012IMLTRT-GND_DCC Passive \r\nU3-30 LR2012IMLTRT-GND Passive \r\nU3-0 LR2012IMLTRT-GND(EP) Passive \r\nU4-1 SKY13330-397LF-GND Passive \r\nU4-3 SKY13330-397LF-GND Passive \r\nU4-4 SKY13330-397LF-GND Passive \r\nU4-6 SKY13330-397LF-GND Passive \r\nU4-10 SKY13330-397LF-GND Passive \r\nU4-12 SKY13330-397LF-GND Passive \r\nU4-13 SKY13330-397LF-EP Passive \r\nC22-1 GRM1555C1H220JA01D-1 Passive \r\nC9-1 GRM1555C1H180JA01D-1 Passive \r\nC7-1 GRM1555C1H1R6BA01D-1 Passive \r\nD3-1 RCLAMP2271ZC.F-1 Passive \r\nC17-1 GRM155R71A104KA01D-1 Passive \r\nC21-1 GRM155R71A104KA01D-1 Passive \r\nC13-1 GRM155R71A104KA01D-1 Passive \r\nY2-4 32MHz-3225-GND Passive \r\nY2-2 32MHz-3225-GND Passive \r\nC15-1 GRM155R71A104KA01D-1 Passive \r\nC18-1 GRM155R71C102KA01D-1 Passive \r\nJ_ANT-1 U.FL-R-SMT(10)-GND Passive \r\nJ_ANT-3 U.FL-R-SMT(10)-GND Passive \r\nJ1-1 Header1X8-1 Passive \r\nJ2-1 Header1X8-1 Passive \r\nJ2-8 Header1X8-8 Passive \r\nJ4-1 Header1X2-1 Passive \r\nJ4-2 Header1X2-2 Passive \r\nC19-1 C0402C120K5RAC7867-1 Passive \r\nC20-1 C0402C120K5RAC7867-1 Passive \r\nJ3-2 Header1X2-2 Passive \r\nC10-1 GRM1555C1H100JA01D-1 Input   \r\nC14-1 CL05A106MQ5NUNC-1 Input   \r\nC16-1 CL05A106MQ5NUNC-1 Input   \r\nR2-1 0402WGF2002TCE-1 Input   \r\nC11-1 CGA2B2C0G1H471J050BD-1 Passive \r\nL14-1 LQW15AN27NJ00D-1 Passive \r\nC52-2 CGA2B2C0G1H471J050BD-2 Passive \r\nC53-2 GRM155R61A475KEAAD-2 Input   \r\nC54-2 CL05A225MQ5NSNC-2 Passive \r\nC55-2 CL05A225MQ5NSNC-2 Passive \r\nC41-2 CGA2B2C0G1H150J050BD-2 Passive \r\nR24-2 0402WGF4301TCE-2 Input   \r\nT1-2 S8050-E Input   \r\nC45-1 CL10A106KB8NNNC-1 Passive \r\nC47-1 CGA2B2C0G1H102J050BD-1 Passive \r\nC46-2 CGA2B2C0G1H150J050BD-2 Passive \r\nQ1-2 HTL7G06S009P-S Passive \r\nC43-2 GRM1555C1H240JA01D-2 Passive \r\nC44-1 CGA2B2C0G1H101J050BD-1 Passive \r\nR21-2 0402WGF1003TCE-2 Input   \r\nC42-2 CGA2B2C0G1H120J050BD-2 Passive \r\nC49-2 GRM155R61A475KEAAD-2 Input   \r\nC50-2 CGA2B2C0G1H102J050BD-2 Passive \r\nC51-2 CGA2B2C0G1H101J050BD-2 Passive \r\nQ_PA2-2 HTL7G06S009P-S Passive \r\nC57-1 GRM1885C1H150JA01D-1 Passive \r\nC58-1 GRM1885C1H150JA01D-1 Passive \r\nC59-1 GRM1885C1H220JA01D-1 Passive \r\nC60-1 GRM1885C1H220JA01D-1 Passive \r\nC61-1 GRM1885C1H8R0DA01D-1 Passive \r\nC63-1 GRM31CR61H106KA12L-1 Passive \r\nC64-1 GRM1885C1H102JA01D-1 Passive \r\nC65-1 GRM1885C1H101JA01D-1 Input   \r\nC69-1 GRM1885C1H101JA01D-1 Input   \r\nC70-1 GRM1885C1H101JA01D-1 Input   \r\nR32-1 0402WGF2871TCE-1 Passive \r\nC66-1 CL31B475KAHNNNE-1 Input   \r\nC67-1 GRM1885C1H102JA01D-1 Passive \r\nC68-1 GRM1885C1H101JA01D-1 Input   \r\n)\r\n(\r\n$21N196 \r\nU3-14 LR2012IMLTRT-LXB Passive \r\nL7-1 MLZ2012E4R7MT000-1 Passive \r\n)\r\n(\r\n$21N179 \r\nU3-16 LR2012IMLTRT-LXA Passive \r\nL7-2 MLZ2012E4R7MT000-2 Passive \r\n)\r\n(\r\nVR_PA \r\nU3-1 LR2012IMLTRT-VR_PA Passive \r\nL6-2 LQW15AN22NH00D-2 Passive \r\nC18-2 GRM155R71C102KA01D-2 Passive \r\nC11-2 CGA2B2C0G1H471J050BD-2 Passive \r\n)\r\n(\r\nVPAX \r\nU3-2 LR2012IMLTRT-VPAX2 Passive \r\nC55-1 CL05A225MQ5NSNC-1 Passive \r\nFB3-2 BLM18PG121SN1D-2 Passive \r\n)\r\n(\r\n$21N115 \r\nU3-4 LR2012IMLTRT-XTA Passive \r\nY2-1 32MHz-3225-OSC1 Passive \r\nC19-2 C0402C120K5RAC7867-2 Passive \r\n)\r\n(\r\n$21N122 \r\nU3-5 LR2012IMLTRT-XTB Passive \r\nY2-3 32MHz-3225-OSC2 Passive \r\nC20-2 C0402C120K5RAC7867-2 Passive \r\n)\r\n(\r\nVBAT \r\nU3-17 LR2012IMLTRT-VBAT Passive \r\nFB2-2 BLM18PG121SN1D-2 Passive \r\nC52-1 CGA2B2C0G1H471J050BD-1 Passive \r\nC53-1 GRM155R61A475KEAAD-1 Input   \r\n)\r\n(\r\nDIO6 \r\nU3-18 LR2012IMLTRT-DIO6 Passive \r\nJ2-5 Header1X8-5 Passive \r\n)\r\n(\r\nDIO5 \r\nU3-19 LR2012IMLTRT-DIO5 Passive \r\nJ2-4 Header1X8-4 Passive \r\n)\r\n(\r\nNRESET \r\nU3-20 LR2012IMLTRT-NRESET Passive \r\nR4-1 0402WGF1002TCE-1 Input   \r\nC21-2 GRM155R71A104KA01D-2 Passive \r\nJ1-8 Header1X8-8 Passive \r\n)\r\n(\r\nMISO \r\nU3-21 LR2012IMLTRT-MISO Passive \r\nJ1-7 Header1X8-7 Passive \r\n)\r\n(\r\nMOSI \r\nU3-22 LR2012IMLTRT-MOSI Passive \r\nJ1-6 Header1X8-6 Passive \r\n)\r\n(\r\nSCK \r\nU3-23 LR2012IMLTRT-SCK Passive \r\nJ1-5 Header1X8-5 Passive \r\n)\r\n(\r\nNSS \r\nU3-24 LR2012IMLTRT-NSS Passive \r\nJ1-4 Header1X8-4 Passive \r\n)\r\n(\r\n$21N109 \r\nU4-2 SKY13330-397LF-RF1 Passive \r\nD3-2 RCLAMP2271ZC.F-2 Passive \r\nJ_ANT-2 U.FL-R-SMT(10)-SIG Passive \r\nJ3-1 Header1X2-1 Passive \r\n)\r\n(\r\n$21N101 \r\nU4-5 SKY13330-397LF-RF3 Passive \r\nC8-2 GRM1555C1H470JA01D-2 Input   \r\n)\r\n(\r\n$21N223 \r\nU4-7 SKY13330-397LF-CTRL Passive \r\nR3-1 0402WGF1003TCE-1 Input   \r\n)\r\n(\r\nP3V3 \r\nU4-8 SKY13330-397LF-ENABLE Passive \r\nU4-9 SKY13330-397LF-VBATT Passive \r\nR4-2 0402WGF1002TCE-2 Input   \r\nC13-2 GRM155R71A104KA01D-2 Passive \r\nC15-2 GRM155R71A104KA01D-2 Passive \r\nJ1-2 Header1X8-2 Passive \r\nC14-2 CL05A106MQ5NUNC-2 Input   \r\nFB2-1 BLM18PG121SN1D-1 Passive \r\nQ3-2 2301P-S Passive \r\nR5-1 0402WGF1002TCE-1 Input   \r\n)\r\n(\r\nPA2_OUT \r\nU4-11 SKY13330-397LF-RF2 Passive \r\nC62-2 GRM1885C1H101JA01D-2 Input   \r\n)\r\n(\r\n$21N174 \r\nL2-2 LQW15AN10NH00D-2 Passive \r\nC2-1 GRM1555C1H110GA01D-1 Passive \r\n)\r\n(\r\n$21N96 \r\nC2-2 GRM1555C1H110GA01D-2 Passive \r\nC22-2 GRM1555C1H220JA01D-2 Passive \r\nL3-1 LQW15AN5N1C00D-1 Passive \r\nC4-1 GRM1555C1H5R6CA01D-1 Passive \r\n)\r\n(\r\n$21N92 \r\nL3-2 LQW15AN5N1C00D-2 Passive \r\nC4-2 GRM1555C1H5R6CA01D-2 Passive \r\nC9-2 GRM1555C1H180JA01D-2 Passive \r\nL5-1 LQW15AN7N5H00D-1 Passive \r\n)\r\n(\r\nPA_IN \r\nL5-2 LQW15AN7N5H00D-2 Passive \r\nC10-2 GRM1555C1H100JA01D-2 Input   \r\nL14-2 LQW15AN27NJ00D-2 Passive \r\nC40-2 CGA2B2C0G1H101J050BD-2 Passive \r\n)\r\n(\r\n$21N102 \r\nC8-1 GRM1555C1H470JA01D-1 Input   \r\nC7-2 GRM1555C1H1R6BA01D-2 Passive \r\nL4-2 LQW15AN75NG00D-2 Passive \r\n)\r\n(\r\n$21N222 \r\nR1-1 0402WGF1002TCE-1 Input   \r\nR2-2 0402WGF2002TCE-2 Input   \r\nR3-2 0402WGF1003TCE-2 Input   \r\n)\r\n(\r\n3V6 \r\nJ2-2 Header1X8-2 Passive \r\nL23-1 LQW15AN10NH00D-1 Passive \r\nC45-2 CL10A106KB8NNNC-2 Passive \r\nC47-2 CGA2B2C0G1H102J050BD-2 Passive \r\nC44-2 CGA2B2C0G1H101J050BD-2 Passive \r\n)\r\n(\r\n7V2 \r\nJ2-3 Header1X8-3 Passive \r\nFB4-1 BLM31KN121SH1L-1 Passive \r\n)\r\n(\r\n$22N78 \r\nC41-1 CGA2B2C0G1H150J050BD-1 Passive \r\nC40-1 CGA2B2C0G1H101J050BD-1 Passive \r\nC42-1 CGA2B2C0G1H120J050BD-1 Passive \r\nL20-1 2.7nH-1 Passive \r\n)\r\n(\r\n$22N81 \r\nR22-2 0402WGF510JTCE-2 Input   \r\nQ1-1 HTL7G06S009P-G Passive \r\nL20-2 2.7nH-2 Passive \r\n)\r\n(\r\n$22N82 \r\nR22-1 0402WGF510JTCE-1 Input   \r\nR23-2 0402WGF2201TCE-2 Input   \r\nR24-1 0402WGF4301TCE-1 Input   \r\n)\r\n(\r\nPA_EN \r\nR23-1 0402WGF2201TCE-1 Input   \r\nQ3-3 2301P-D Passive \r\nC49-1 GRM155R61A475KEAAD-1 Input   \r\nC50-1 CGA2B2C0G1H102J050BD-1 Passive \r\nC51-1 CGA2B2C0G1H101J050BD-1 Passive \r\nR31-1 0402WGF1001TCE-1 Input   \r\n)\r\n(\r\n$22N27 \r\nR20-2 0402WGF1002TCE-2 Input   \r\nT1-1 S8050-B Input   \r\nR21-1 0402WGF1003TCE-1 Input   \r\n)\r\n(\r\n$22N66 \r\nT1-3 S8050-C Input   \r\nR5-2 0402WGF1002TCE-2 Input   \r\nR6-2 0402WGF1003TCE-2 Input   \r\n)\r\n(\r\n$22N65 \r\nQ3-1 2301P-G Passive \r\nR6-1 0402WGF1003TCE-1 Input   \r\n)\r\n(\r\n$22N76 \r\nL22-2 LQW15AN3N3D10D-2 Passive \r\nC48-1 C0402C201J5GACTU-1 Passive \r\n)\r\n(\r\n$22N49 \r\nL22-1 LQW15AN3N3D10D-1 Passive \r\nL23-2 LQW15AN10NH00D-2 Passive \r\nC46-1 CGA2B2C0G1H150J050BD-1 Passive \r\nQ1-3 HTL7G06S009P-D Passive \r\n)\r\n(\r\nPA_OUT \r\nC48-2 C0402C201J5GACTU-2 Passive \r\nC43-1 GRM1555C1H240JA01D-1 Passive \r\nC56-1 GRM1885C1H101JA01D-1 Input   \r\n)\r\n(\r\n$23N76 \r\nQ_PA2-1 HTL7G06S009P-G Passive \r\nC69-2 GRM1885C1H101JA01D-2 Input   \r\nR30-2 0402WGF510JTCE-2 Input   \r\nL30-2 LQW18AN5N6D00D-2 Passive \r\n)\r\n(\r\n$23N62 \r\nQ_PA2-3 HTL7G06S009P-D Passive \r\nC59-2 GRM1885C1H220JA01D-2 Passive \r\nC60-2 GRM1885C1H220JA01D-2 Passive \r\nC70-2 GRM1885C1H101JA01D-2 Input   \r\nL31-1 LQW18AN18NG80D-1 Passive \r\nL32-2 XR1111SQ-47NJLC-2 Passive \r\n)\r\n(\r\n7V2_PA \r\nFB4-2 BLM31KN121SH1L-2 Passive \r\nC63-2 GRM31CR61H106KA12L-2 Passive \r\nC64-2 GRM1885C1H102JA01D-2 Passive \r\nC65-2 GRM1885C1H101JA01D-2 Input   \r\nL32-1 XR1111SQ-47NJLC-1 Passive \r\n)\r\n(\r\n$23N75 \r\nC56-2 GRM1885C1H101JA01D-2 Input   \r\nC57-2 GRM1885C1H150JA01D-2 Passive \r\nC58-2 GRM1885C1H150JA01D-2 Passive \r\nL30-1 LQW18AN5N6D00D-1 Passive \r\n)\r\n(\r\n$23N63 \r\nC61-2 GRM1885C1H8R0DA01D-2 Passive \r\nC62-1 GRM1885C1H101JA01D-1 Input   \r\nL31-2 LQW18AN18NG80D-2 Passive \r\n)\r\n(\r\nPA2_VGG \r\nR30-1 0402WGF510JTCE-1 Input   \r\nR31-2 0402WGF1001TCE-2 Input   \r\nR32-2 0402WGF2871TCE-2 Passive \r\nC66-2 CL31B475KAHNNNE-2 Input   \r\nC67-2 GRM1885C1H102JA01D-2 Passive \r\nC68-2 GRM1885C1H101JA01D-2 Input   \r\n)\r\n",
+  "saved": true,
+  "persist": {
+    "ok": true,
+    "value": {
+      "notApplicable": true,
+      "waitedMs": 0
+    }
+  }
+}

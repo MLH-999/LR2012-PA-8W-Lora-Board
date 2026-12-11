@@ -1,0 +1,86 @@
+{
+  "modified": true,
+  "search": [
+    {
+      "uuid": "17e42b80b998f976",
+      "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+      "classification": [],
+      "ordinal": 0,
+      "name": "LR2012IMLTRT",
+      "symbolName": "LR2012IMLTRT",
+      "symbolUuid": "ae905844c11b7a50",
+      "footprintName": "QFN32_L5.0-W5.0-P0.5-EP3.6",
+      "footprintUuid": "27e3a224243496fd",
+      "imageUuid": "",
+      "otherProperty": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "U?",
+        "Footprint": "27e3a224243496fd",
+        "Name": "",
+        "Symbol": "ae905844c11b7a50",
+        "SymbolName": {
+          "name": "LR2012IMLTRT",
+          "uuid": "ae905844c11b7a50",
+          "source": ""
+        },
+        "FootprintName": {
+          "name": "QFN32_L5.0-W5.0-P0.5-EP3.6",
+          "uuid": "27e3a224243496fd",
+          "source": ""
+        }
+      },
+      "symbol": {
+        "name": "LR2012IMLTRT",
+        "uuid": "ae905844c11b7a50",
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+      },
+      "footprint": {
+        "name": "QFN32_L5.0-W5.0-P0.5-EP3.6",
+        "uuid": "27e3a224243496fd",
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+      }
+    }
+  ],
+  "device": {
+    "uuid": "17e42b80b998f976",
+    "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+    "classification": [],
+    "ordinal": 0,
+    "name": "LR2012IMLTRT",
+    "symbolName": "LR2012IMLTRT",
+    "symbolUuid": "ae905844c11b7a50",
+    "footprintName": "QFN32_L5.0-W5.0-P0.5-EP3.6",
+    "footprintUuid": "27e3a224243496fd",
+    "imageUuid": "",
+    "otherProperty": {
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Designator": "U?",
+      "Footprint": "27e3a224243496fd",
+      "Name": "",
+      "Symbol": "ae905844c11b7a50",
+      "SymbolName": {
+        "name": "LR2012IMLTRT",
+        "uuid": "ae905844c11b7a50",
+        "source": ""
+      },
+      "FootprintName": {
+        "name": "QFN32_L5.0-W5.0-P0.5-EP3.6",
+        "uuid": "27e3a224243496fd",
+        "source": ""
+      }
+    },
+    "symbol": {
+      "name": "LR2012IMLTRT",
+      "uuid": "ae905844c11b7a50",
+      "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+    },
+    "footprint": {
+      "name": "QFN32_L5.0-W5.0-P0.5-EP3.6",
+      "uuid": "27e3a224243496fd",
+      "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+    }
+  },
+  "pass": true
+}

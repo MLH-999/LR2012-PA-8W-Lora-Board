@@ -1,0 +1,46 @@
+{
+  "before": "case3_r19_online_reopen.net",
+  "after": "case3_r20_l30_series_reopen.net",
+  "checks": {
+    "component_count_92": true,
+    "input_match_nodes_together": true,
+    "gate_nodes_together": true,
+    "L30_is_series": true,
+    "L30_not_grounded": true,
+    "PA_OUT_unchanged": true,
+    "PA2_OUT_unchanged": true,
+    "PA2_VGG_unchanged": true,
+    "GND_removed_only_L30": true
+  },
+  "topologyPass": true,
+  "componentDifferences": [
+    "L30",
+    "U3"
+  ],
+  "namedNetDifferences": [
+    "GND"
+  ],
+  "inputNet": [
+    "$23N75"
+  ],
+  "gateNet": [
+    "$23N76"
+  ],
+  "u3FootprintAdded": true,
+  "ercErrors": [
+    {
+      "type": "error",
+      "rule": "PIN2PAD",
+      "primitives": []
+    }
+  ],
+  "ercPass": false,
+  "onlineSaveReopen": {
+    "P21": true,
+    "P22": true,
+    "P23": true,
+    "unique": true
+  },
+  "pass": false,
+  "blocker": "ERC PIN2PAD persists after save/close/reopen; U3 footprint was added in parallel. Do not start PCB before ERC error=0."
+}

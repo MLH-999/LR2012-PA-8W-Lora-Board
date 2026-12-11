@@ -1,13 +1,15 @@
 # 案例 3：P23 二级 PA 增量改版进度（执行模型：K3.1 Pro）
 
-## 当前状态：L31/L32 已改为可采购标准贴片电感并在线保存（2026-12-11）
+## 当前状态：R21 已修正 L30 串联匹配及 LR2012 EP33 映射，ERC 与在线重开验收通过（2026-12-11）
+
+> 当前原理图已闭环：L30 为 5.6nH 串联输入匹配；LR2012 目标符号 EP 已由 0 改为 33，目标器件已关联原符号和 `QFN32_L5.0-W5.0-P0.5-EP3.6` 封装，U3 已同步且坐标不变。最终 ERC `error=0`、`fatalError=0`，三页在线保存、关闭重开及逐网回归通过。PCB 仍处于评审前阶段，未动 PCB。
 
 - 工程：`major_pcb/LR2012一级原理图`；P21=LR2012 主体，P22=一级 PA，P23=二级 PA。
 - 目标：一级 `PA_OUT≈27dBm` 直接驱动二级 HTL7G06S009P；二级 7.2V、IDQ≈200mA、目标输出约 39dBm（8W）。
 - 未增加级间衰减器；保留 SKY13330；输出串联隔直电容 C62=100pF；TPS62933F 不属于本射频模块，7.2V 由后续主板提供。
 - P22 完全未改。P21 仅将 U4-11 的网络旗标由 `PA_OUT` 改为 `PA2_OUT`，其它器件、导线和网络未改。
-- 最终 ERC：`type=error` 为 0；唯一 `fatalError` 是用户自行处理的 U3 `MISSFOOTPRINT`，无新增 `MISSDEVICE`/`MISSFOOTPRINT`。
-- P21/P22/P23 已分别在线保存、关闭并重开。重开后 P21=44、P22=25、P23=23 个器件，全工程位号无重复；92 个器件记录及 51 个网络与保存前语义完全一致。
+- R21 最终 ERC：`type=error` 为 0，`fatalError` 为 0；原 U3 `PIN2PAD` 已消除，仅剩既有警告。
+- P21/P22/P23 已分别在线保存、关闭并重开。重开后 P21=44、P22=25、P23=23 个器件，全工程位号无重复；92 个器件记录及 52 个网络通过最终核对。
 - R14～R17 根据用户截图整理 P23：C57/C58/L30/C69 接地符号上移，R32/C66/C67/C68 下移并拉开水平间距，位号和容值移到器件右侧；C68 额外上移以避开图框。只改布局，电气连接未变。
 - 布局整理后再次在线保存并关闭重开 P23；R32/C66/C67/C68 坐标和 6 条备注保持，92 个器件及 51 个网络与整理后保存前完全一致。证据：`eda-work/case3_r17_layout_reopen.json`、`eda-work/case3_r17_reopen_compare.json`。
 - R18/R19 将 L31 改为 18nH（LQW18AN18NG80D，立创 C1330613），L32 改为 47nH/4.4A（XR1111SQ-47NJLC，立创 C42418211）；删除漆包线、内径、匝数备注，保留“打样重新调匹配并测温”。
@@ -18,9 +20,10 @@
 
 ```text
 一级 PA_OUT（P22 输出匹配）
-  → C56 100pF
-  → C57/C58 15pF 对地、L30 5.6nH 对地、C69 NC 对地
-  → Q_PA2 栅极（R30 51Ω 将 PA2_VGG 共路径接入栅极）
+  → C56 100pF 串联
+  → C57/C58 15pF 分别对地
+  → L30 5.6nH 串联输入匹配
+  → C69 NC 对地、Q_PA2 栅极（R30 51Ω 将 PA2_VGG 接入栅极偏置节点）
 Q_PA2 漏极
   → C70 NC 对地、C59/C60 22pF 对地
   → L31 18nH 标准贴片串联匹配电感
@@ -42,7 +45,7 @@ Q_PA2 漏极
 |---|---|---|
 | Q_PA2 | HTL7G06S009P | 二级 PA，SOT-89，工程库器件及封装绑定正常 |
 | FB4 | BLM31KN121SH1L | 120Ω@100MHz、6A、1206，7V2 馈电磁珠 |
-| L30 | LQW18AN5N6D00D | 5.6nH，栅极匹配对地 |
+| L30 | LQW18AN5N6D00D | 5.6nH，输入串联匹配；R20 已纠正原对地错误 |
 | L31 | LQW18AN18NG80D，18nH、±2%、1.4A，立创 C1330613 | 0603（IND-SMD_L1.6-W0.8-1），输出串联匹配；SRF 4.6GHz |
 | L32 | XR1111SQ-47NJLC，47nH、±5%、4.4A，立创 C42418211 | SMD 3.3×2.7mm，漏极馈电；SRF 2.2GHz，Q≈200@400MHz；打样重新调匹配并测温 |
 | R30 | 51Ω，0402WGF510JTCE | 栅偏共路径串阻 |
@@ -80,7 +83,7 @@ Q_PA2 漏极
 
 ## 最终逐网验收
 
-最终依据：`eda-work/case3_r19_online_reopen.net`、`eda-work/case3_r19_netcheck_final.json`（10 项关键网络检查全部通过）。
+最终依据：`eda-work/case3_r21_online_reopen.net`、`eda-work/case3_r21_netcheck_final.json`（12 项关键检查全部通过，ERC error/fatalError 均为 0）。
 
 | 网络 | 最终节点 | 结果 |
 |---|---|---|
@@ -90,10 +93,11 @@ Q_PA2 漏极
 | 7V2 | J2-3 + FB4-1 | [x] 模块电源输入 |
 | 7V2_PA | FB4-2 + C63-2 + C64-2 + C65-2 + L32-1 | [x] 磁珠、三级去耦及馈电线圈齐全 |
 | PA2_VGG | R31-2 + R32-2 + C66-2 + C67-2 + C68-2 + R30-1 | [x] 分压、滤波及栅偏共路径齐全 |
-| 栅极输入匹配 | C56-2 + C57-2 + C58-2 + L30-2 + C69-2 + R30-2 + Q_PA2-1 | [x] 全部同一网络 |
+| R20 输入匹配节点 | C56-2 + C57-2 + C58-2 + L30-1 | [x] 与栅极网络分离，L30 不再接地 |
+| R20 栅极节点 | L30-2 + C69-2 + R30-2 + Q_PA2-1 | [x] 全部同一网络 |
 | 漏极输出匹配 | Q_PA2-3 + C70-2 + C59-2 + C60-2 + L31-1 + L32-2 | [x] 全部同一网络 |
 | L31 后 | L31-2 + C61-2 + C62-1 | [x] 全部同一网络 |
-| GND | Q_PA2-2、R32-1、L30-1，以及 C57/C58/C59/C60/C61/C63/C64/C65/C66/C67/C68/C69/C70 的接地端 | [x] 所有要求的 P23 接地引脚齐全 |
+| GND | Q_PA2-2、R32-1，以及 C57/C58/C59/C60/C61/C63/C64/C65/C66/C67/C68/C69/C70 的接地端；U3-33 在 P21 接 GND | [x] 所有要求的接地引脚齐全，L30 两端均不接地 |
 
 ## P21/P22 回归
 
@@ -126,6 +130,8 @@ Q_PA2 漏极
 | R17 | 布局版 P23 在线保存、关闭重开；23 个器件、6 条备注及布局坐标保持，网络逐引脚一致 |
 | R18 | L31/L32 替换为标准贴片电感；发现符号原点偏移后 remove+系统库重放到原坐标，清理绕线备注；ERC error=0，10 项网络检查通过 |
 | R19 | 标准电感版在线保存、关闭重开；型号、立创料号、封装、坐标、引脚及全部网络保持，保存前后语义一致 |
+| R20 | L30 由对地改为 5.6nH 串联输入匹配；网表 8 项检查通过，P21/P22 连接未改，三页在线保存重开及位号查重通过；当时 ERC `PIN2PAD` 阻塞验收 |
+| R21 | 将 LR2012 目标符号 EP 从 0 改为 33，保持原几何；按正确参数顺序补齐目标器件封装关联，U3 自动同步且无需重放。最终 ERC error/fatalError=0，三页在线保存重开、12 项网表核对和位号查重全部通过 |
 
 布局证据：`eda-work/case3_r14_netcheck.json`、`eda-work/case3_r15_netcheck.json`、`eda-work/case3_r16_netcheck.json`、`eda-work/case3_r17_netcheck.json`；电感采购化证据：`eda-work/case3_r18b_netcheck_final.json`、`eda-work/case3_r19_netcheck_final.json`。
 
@@ -138,7 +144,27 @@ Q_PA2 漏极
 - P21 的 PA2_OUT 旗标：`docs/p21_r12_pa2out_k31pro.png`
 - P23 在线保存并重开后的电气终版：`docs/p23_final_online_verified_k31pro.png`
 - P23 符号重叠整理后的布局版：`docs/p23_layout_final_k31pro.png`
-- P23 标准电感采购化、在线保存重开后的当前终版：`docs/p23_standard_inductors_online_verified_k31pro.png`
+- P23 标准电感采购化、在线保存重开后的 R19 版本：`docs/p23_standard_inductors_online_verified_k31pro.png`
+- P23 的 L30 串联修复截图：`docs/p23_l30_series_r20_k31pro.png`
+- R21 最终 P21（U3 EP33）：`docs/p21_u3_ep33_r21_k31pro.png`
+- R21 最终 P23（L30 串联）：`docs/p23_l30_ep33_r21_k31pro.png`
+
+## R20 证据与已解决阻塞
+
+- 修复执行及首次 ERC：`eda-work/case3_r20_fix_l30.json`；网表：`eda-work/case3_r20_l30_series.net`。
+- 在线保存、关闭重开及第二次 ERC：`eda-work/case3_r20_reopen_verify.json`、`eda-work/case3_r20_l30_series_reopen.net`。
+- 拓扑与回归核对：`eda-work/case3_r20_netcheck.json`。92 个器件、52 个网络；输入节点为 `$23N75`，栅极节点为 `$23N76`，L30 两端均不在 GND。
+- 与 R19 相比，器件记录仅 L30 和 U3 改变；命名网络仅 GND 按预期删除 L30-1。U3 新增 `QFN32_L5.0-W5.0-P0.5-EP3.6` 封装，其它命名网络未变。
+- R20 当时阻塞：ERC `PIN2PAD` 的 `primitives=[]`。R21 已确认根因是符号 EP=0 与封装 EP=33 不一致，并完成修复。
+
+## R21：LR2012 EP33 映射修复
+
+- 封装本身已有 1～32 及 33 共 33 个焊盘，未新建或重画封装；问题是目标符号的 EP 编号为 0。
+- 将原符号 `ae905844c11b7a50` 的 `GND(EP)` 改为 33；源码逐字段比较确认原引脚位置、方向、名称及编号文字位置均保持。接口曾引入 Y 镜像和非连接标记副作用，最终已恢复；仅额外保留显式 `NO_CONNECT=no`，不显示非连接标记，也不改变电气连接。
+- 目标器件 `17e42b80b998f976` 已关联符号 `ae905844c11b7a50` 和封装 `27e3a224243496fd`。`lib_Device.modify` 必须按位置参数传 association；最终读回 `symbolUuid`、`footprintUuid` 均正确。
+- U3 保持 primitiveId=`a4ac519b9dddd20f`、坐标 `(330,330)`、rotation=0；EP33 坐标 `(380,225)`，无 pin 0，共 33 个引脚。符号保存后 U3 自动同步，未重放器件。
+- 最终网表与 R20 相比只有 GND 的 `U3-0 → U3-33`，92 个器件记录和所有其它网络逐引脚不变；L30 输入/栅极网络、PA_OUT、PA2_OUT、PA2_VGG 均通过。
+- 证据：`eda-work/case3_r21_finalize_symbol.json`、`eda-work/case3_r21_symbol_source_diff.json`、`eda-work/case3_r21_bind_positional.json`、`eda-work/case3_r21_reopen_verify.json`、`eda-work/case3_r21_online_reopen.net`、`eda-work/case3_r21_netcheck_final.json`。
 
 ## 提交范围
 
