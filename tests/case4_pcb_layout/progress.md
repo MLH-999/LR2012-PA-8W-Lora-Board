@@ -129,3 +129,13 @@ y=0   J1 底端半孔组 8 个      J2 底端半孔组 8 个
 - 固定参数：42×32mm、四层 1.6mm；20 个半孔（J1/J2 各 8，J3/J4 各 2），间距 2.00mm；RF 微带 0.38mm；散热铜皮、热过孔及 7V2 大电流方案按已批准 V1。
 - 当前先做“板框＋20 个半孔＋完整布局”，读回坐标、截图并自检射频规则后才允许开始布线。P21/P22/P23 冻结，禁止自动布线；同一问题尝试 2 次仍失败即停报。
 - 批准原文副本：`review_inputs/case4_approval.txt`。
+
+## R1/R2 板框与半孔实施（2026-12-12）
+
+- 只读确认当前工程唯一 PCB 为 `PCB1 / d20fcd23e9f4b231`，初始器件、板框线、独立焊盘、过孔均为 0；没有旧板或错误半孔需要清除。证据：`eda-work/case4_r1_inspect.json`、`eda-work/case4_r1_inspect_pcb.json`。
+- 已在 BOARD_OUTLINE(11) 创建一条闭合 Polyline，数据原点为左下角，读回尺寸 **42.0×32.0mm**，线宽 10mil；`pcb_Document.save()` 返回 true。证据：`eda-work/case4_r1_outline.json`。
+- 已手动放置 **20 个**多层金属化半孔焊盘：J1/J2 各 8，J3/J4 各 2；孔径 0.65mm、圆形焊盘外径 1.0mm。底部 x=6…36mm、y=0，顶端 J4=(6,32)/(8,32)、J3=(34,32)/(36,32)，与批准方案一致；读回相邻中心距在 1.99898～2.00152mm，属于 EDA 0.1mil 坐标量化误差。
+- 半孔网络按冻结网表绑定：J1=GND/P3V3/BUSY/NSS/SCK/MOSI/MISO/NRESET；J2=GND/3V6/7V2/DIO5/DIO6/DIO7/DIO8/GND；J3=$21N109(ANT)/GND；J4=GND/GND。已添加 20 个顶层丝印网络名并保存。证据：`eda-work/case4_r2_halfhole_pads.json`、`eda-work/case4_r2_halfhole_labels.json`。
+- DRC 当前**未通过**，只保留实施阶段可解释项：PCB 尚未导入原理图器件导致 Netlist Error 1 项；半孔按工艺刻意压板框导致 Board Outline↔TH Pad 间距提示 40 项（20 孔×顶层/底层）；6 个 GND 半孔尚未接到地网导致 No Connection 6 项。后续通过导入器件、手动布线/铺地及“仅半孔压框”的明确规则例外闭环，不能宣称 error=0。
+- 图像证据限制：PCB PDF 导出两次均为空白，已按“同一操作连续失败两次”停止继续尝试；本轮不把空白 PDF 或桌面截图冒充 PCB 截图。几何与网络以 API 保存后读回为准，待可见编辑器/有效导出链路可用后补图。
+- 本轮未改 P21/P22/P23，未调用自动布局或自动布线。
