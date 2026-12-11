@@ -2,11 +2,12 @@ from pathlib import Path
 from collections import Counter
 import json
 import re
+import sys
 
 root = Path(__file__).resolve().parent
-before_path = root / "case3_r12_final_link.net"
-after_path = root / "case3_r13_online_reopen.net"
-out_path = root / "case3_r13_reopen_semantic_compare.json"
+before_path = root / (sys.argv[1] if len(sys.argv) > 1 else "case3_r12_final_link.net")
+after_path = root / (sys.argv[2] if len(sys.argv) > 2 else "case3_r13_online_reopen.net")
+out_path = root / (sys.argv[3] if len(sys.argv) > 3 else "case3_r13_reopen_semantic_compare.json")
 
 def parse(path):
     lines = path.read_text(encoding="utf-8", errors="replace").splitlines()

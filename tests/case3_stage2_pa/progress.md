@@ -1,6 +1,6 @@
 # 案例 3：P23 二级 PA 增量改版进度（执行模型：K3.1 Pro）
 
-## 当前状态：已完成并在线保存（2026-12-11）
+## 当前状态：电气设计与符号布局整理均已完成并在线保存（2026-12-11）
 
 - 工程：`major_pcb/LR2012一级原理图`；P21=LR2012 主体，P22=一级 PA，P23=二级 PA。
 - 目标：一级 `PA_OUT≈27dBm` 直接驱动二级 HTL7G06S009P；二级 7.2V、IDQ≈200mA、目标输出约 39dBm（8W）。
@@ -8,6 +8,8 @@
 - P22 完全未改。P21 仅将 U4-11 的网络旗标由 `PA_OUT` 改为 `PA2_OUT`，其它器件、导线和网络未改。
 - 最终 ERC：`type=error` 为 0；唯一 `fatalError` 是用户自行处理的 U3 `MISSFOOTPRINT`，无新增 `MISSDEVICE`/`MISSFOOTPRINT`。
 - P21/P22/P23 已分别在线保存、关闭并重开。重开后 P21=44、P22=25、P23=23 个器件，全工程位号无重复；92 个器件记录及 51 个网络与保存前语义完全一致。
+- R14～R17 根据用户截图整理 P23：C57/C58/L30/C69 接地符号上移，R32/C66/C67/C68 下移并拉开水平间距，位号和容值移到器件右侧；C68 额外上移以避开图框。只改布局，电气连接未变。
+- 布局整理后再次在线保存并关闭重开 P23；R32/C66/C67/C68 坐标和 6 条备注保持，92 个器件及 51 个网络与整理后保存前完全一致。证据：`eda-work/case3_r17_layout_reopen.json`、`eda-work/case3_r17_reopen_compare.json`。
 
 ## 最终链路
 
@@ -105,6 +107,12 @@ Q_PA2 漏极
 | R11 | 添加微带、电流、散热和 SKY13330 风险备注，网表无变化 |
 | R12 | 仅改 P21 的 U4-11 旗标为 PA2_OUT，最终网络检查及一级回归通过 |
 | R13 | 三页在线保存、关闭重开、全图位号查重、ERC、网表和截图复核通过 |
+| R14 | C57/C58/L30/C69 接地符号由 y=330 上移至 y=345，消除与 PA2_VGG 的视觉重叠；最终网表通过 |
+| R15 | R32/C66/C67/C68 下移至独立分支并拉开间距，重新布置位号、容值及开关风险备注；最终网表通过 |
+| R16 | C68 由 y=235 上移至 y=255，接地符号避开图框；ERC error=0，最终网表通过 |
+| R17 | 布局版 P23 在线保存、关闭重开；23 个器件、6 条备注及布局坐标保持，网络逐引脚一致 |
+
+布局证据：`eda-work/case3_r14_netcheck.json`、`eda-work/case3_r15_netcheck.json`、`eda-work/case3_r16_netcheck.json`、`eda-work/case3_r17_netcheck.json`。
 
 关键排障证据：`eda-work/case3_r9_netcheck.json`（失败）、`eda-work/case3_r10_netcheck.json`（修复后通过）。
 
@@ -113,7 +121,8 @@ Q_PA2 漏极
 - P23 连线修复：`docs/p23_r10_merged_nets_k31pro.png`
 - P23 备注完成：`docs/p23_r11_notes_k31pro.png`
 - P21 的 PA2_OUT 旗标：`docs/p21_r12_pa2out_k31pro.png`
-- P23 在线保存并重开后的终版：`docs/p23_final_online_verified_k31pro.png`
+- P23 在线保存并重开后的电气终版：`docs/p23_final_online_verified_k31pro.png`
+- P23 符号重叠整理后的当前终版：`docs/p23_layout_final_k31pro.png`
 
 ## 提交范围
 
