@@ -1,0 +1,186 @@
+PAGE 204
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+204 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+18.1.2 FEC Coding Rate
+The FLRC modem offers the option to utilize forward error correction (FEC). When FEC is applied, convolutional coding is used to add
+redundant information to the packet, enabling the modem to perform error correction. This redundancy ensures that the packet payload
+information remains robust, even when exposed to bursts of interference from other radio services sharing the same band or channel.
+However, it's important to note that FEC introduces some overhead, affecting the raw bit rate and effective bit rate.
+The next table shows the effective FLRC bit rates based on FEC usage.
+Table 18-2: Effective FLRC Bit Rates (Sheet 1 of 2)
+Symbol Raw Programmed Bit Rate
+Rb [Mbps]
+Programmed Coding Rate
+CR
+Effective Bit Rate
+Rbeff [Mbps]
+FLRC_BR_2_600_BW_2_6
+2.6 1(1) 2.6
+2.6 3/4 1.95
+2.6 2/3 1.73
+2.6 1/2 1.3
+FLRC_BR_2_080_BW_2_2
+2.08 1 2.08
+2.08 3/4 1.56
+2.08 2/3 1.38
+2.08 1/2 1.04
+FLRC_BR_1_300_BW_1_3
+1.3 1 1.3
+1.3 3/4 0.975
+1.3 2/3 0.86
+1.3 1/2 0.65
+FLRC_BR_1_040_BW_1_3
+1.04 1 1.04
+1.04 3/4 0.78
+1.04 2/3 0.69
+1.04 1/2 0.52
+FLRC_BR_0_650_BW_0_7
+0.65 1 0.65
+0.65 3/4 0.488
+0.65 2/3 0.433
+0.65 1/2 0.325
+FLRC_BR_0_520_BW_0_6
+0.52 1 0.52
+0.52 3/4 0.39
+0.52 2/3 0.34
+0.52 1/2 0.26
+
+PAGE 228
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+228 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+23. Application Information
+The LR2021/LR2022/LR2012's multi-band, multi-protocol capabilities require careful consideration of thermal management, power
+optimization, and RF design to achieve optimal performance. This section provides design guidelines and application-specific
+recommendations for implementing the LR2021/LR2022/LR2012 transceiver in various wireless communication systems. 
+23.1 Power Management 
+The LR2021/LR2022/LR2012 offers flexible power supply configurations to optimize efficiency for different applications, providing the user
+with the possibility to use either the integrated SIMO DC-DC converter or the LDO. 
+The DC-DC configuration is strongly recommended for battery-operated applications as it reduces power consumption by up to 50%
+compared to LDO mode, as its efficiency exceeds 85%. This also maintains a constant heat dissipation across the 1.8V to 3.7V supply voltage
+range, limiting thermal drift. Note that PA_LF operation at +22dBm requires a supply voltage greater than 2.2V when running on the SIMO.
+In contrast, the LDO configuration provides a simpler implementation with fewer external components, at the expense of a higher current
+consumption. 
+23.2 RF Shield Impact
+FCC Part 15.247/249 compliance at +22dBm requires a RF metallic shield. How ever, when using the SIMO with a shield, up to 1.5dB of
+sensitivity degradation can be observed: 
+Layout recommendations to limit the impact of a metallic shielding in SIMO mode are provided in App Note AN1200.66 PCB Design
+Guidelines: https://www.semtech.com/products/wireless-rf/lora-plus/lr2021.
+It is recommended that you follow closely the Semtech reference design on LoRa Plus™ product page (available for download at 
+https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) , and submit your design to Semtech for review.
+Table 23-1: Sensitivity for SIMO with Metallic Shielding
+Band Modulation/Protocol Expected degradation using SIMO AND with 
+metallic RF shield
+2.4GHz All None
+All Sub-GHz FLRC > 1040kbps Up to 1.5dB
+FLRC <= 1040kbps Up to 0.5dB
+LoRa BW >= 800kHz Up to 1.5dB
+LoRa <= 500kHz Up to 1dB
+(G)FSK <= 100kbps Up to 0.5dB
+(G)FSK > 100kbps Up to 1dB
+O-QPSK 802 15.4 None
+Wi-SUN FSK None
+
+PAGE 229
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+229 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+23.3 Oscillator Recommendations
+A standard 32MHz crystal oscillator is suitable for most non-narrowband LPWAN applications and offers a lower-cost solution. It however
+requires proper thermal management in PCB design. 
+The crystal oscillation frequency is influenced by the total load capacitance present on its pins, and therefore might be affected by parasitics
+on the PCB in case of poor PCB design. Built-in crystal loading capacitors allow compensation for the crystal frequency shift. Refer to
+AN1200.106 LR20xx Series Crystal Temperature Mitigation for additional information.
+A TCXO eliminates frequency drift during transmission and becomes essential for extreme temperature operation (<-20°C or >+70°C) or
+applications that require continuous transmission or very long packet durations. This comes however at the expense of 1-2mA additional
+current consumption.
+The selection between crystal and TCXO should be based on the application's targeted power consumption budget, thermal environment,
+packet duration requirements, and whether frequency stability must be guaranteed under all operating conditions. Semtech provides a list
+of recommended references in AN1200.59 Reference Clock Selection.
+
+PAGE 230
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+230 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+23.4 Reference Design
+Semtech provides the following reference designs on a standard 4-layer FR4 PCB. It is recommended to follow the reference design as
+precisely as possible to match the performance stated in the datasheet. Follow the recommendations in AN1200.66 PCB Design Guidelines
+for an optimal PCB design. The LR2012 is the same as LR2021/LR2022 except pins 31 and 32 (the HF path) are not connected.
+Figure 23-1: LR2021/LR2022 Reference Design Schematic
+
+
+PAGE 232
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+232 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+Figure 23-3: LR2021/LR2022 Reference Design PCB Layout 
+Figure 23-4: LR2012 Reference Design PCB Layout
+
+
+PAGE 237
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+237 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+24.3 Land Pattern
+Figure 24-3: Land Pattern
+24.4 Reflow Profiles
+Reflow process instructions are available from the Semtech website, at the following address:
+http://www.semtech.com/quality/ir_reflow_profiles.html 
+The device uses a QFN32 5x5mm package, also named MLP package.
+
+
+PAGE 238
+LR2021/LR2022/LR2012
+Final Datasheet Rev. 2.1
+DS.LR20xx 13/04/26
+238 of 243
+Semtech
+Proprietary & Confidential
+LR2021/LR2022/LR2012
+www.semtech.com
+ 
+24.5 Thermal Information
+24.6 Tape & Reel Information
+Figure 24-4: Tape & Reel Information
+Table 24-1: Package Thermal Information
+Name Value1
+1. Measured on a 4-layer test board with 9 thermal vias, per Jedec standard JESD51-5.
+Unit
+Theta j-a, Junction to Ambient 26.7 °C/W

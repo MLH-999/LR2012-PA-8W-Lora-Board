@@ -1,0 +1,41 @@
+{
+  "model": "Single-ended outer-layer microstrip, Hammerstad/Jensen family, thickness corrected",
+  "tool": "NodeLoop Microstrip Impedance Calculator",
+  "toolUrl": "https://nodeloop.org/tools/controlled-impedance-designer/?w=0.379&h=0.210&t=35&er=4.30&z=50.0&tol=0.025",
+  "inputs": {
+    "dielectricHeightMm": 0.21,
+    "relativePermittivity": 4.3,
+    "finishedCopperThicknessUm": 35,
+    "targetOhms": 50,
+    "finishedWidthToleranceMm": 0.025
+  },
+  "toolResult": {
+    "solvedWidthMm": 0.3786,
+    "selectedLayoutWidthMm": 0.38,
+    "primaryEstimateOhms": 50.0,
+    "classicalCrossCheckOhms": 49.6,
+    "narrowEdge": "0.354 mm -> 51.9 ohm",
+    "wideEdge": "0.404 mm -> 48.2 ohm",
+    "estimatedWindowOhms": [48.2, 51.9]
+  },
+  "limitations": "First-pass microstrip estimate without solder-mask/coplanar correction. Before fabrication, recalculate with JLC impedance tool using the selected production stackup and apply factory etch compensation.",
+  "jlcImpedanceGuide": "https://www.jlc.com/portal/server_guide_37381.html",
+  "thermal": {
+    "stage2PoutW": 8,
+    "stage2EfficiencyBudget": 0.60,
+    "stage2IddA": 1.852,
+    "stage2PdcW": 13.33,
+    "stage2PdissW": 5.33,
+    "HTL7G06S009PRthJunctionCaseCW": 6.5,
+    "stage2JunctionCaseRiseC": 34.645,
+    "note": "Rise is junction-to-case only, not junction-to-ambient. Board temperature rise requires prototype thermal measurement."
+  },
+  "current": {
+    "stage1TargetA": 0.5,
+    "stage1TraceMm": 0.8,
+    "stage1MinimumVias03mm": 2,
+    "stage2TraceMmOrPour": 3.0,
+    "stage2DesignTargetA": 4.0,
+    "stage2Vias03mm": 8
+  }
+}
