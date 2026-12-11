@@ -1,33 +1,96 @@
-# 进度：一级 PA（HTL7G06S009P）修复与闭环（执行模型：K3.1 Pro）
+# 进度：LR2012 一级原理图与一级 PA（执行模型：K3.1 Pro）
 
-> 首次基线由 Kimi Work 建立（2026-12-11），依据 `review_kimi.md`。后续每轮结束更新本文件。
+## 当前状态：电源整改 R1～R3 已完成（2026-12-11）
 
-## 已完成（附验证证据）
+- 工程：`major_pcb/LR2012一级原理图`；P21 为 LR2012 主体，P22 为一级 PA。
+- 三轮均执行“写入→`waitForAllDocsConsistent`→读回→ERC→Protel2 网表→截图→在线保存”。未重画整页，未改动 SPI/BUSY/NRESET 等控制口的直连方式。
+- 最终在线保存后，P21、P22 均关闭并重开；P21=43 个器件、P22=25 个器件。重开前后均为 44 个网络、68 个器件，网络和器件内容语义一致；C52～C55 容值显示也保持。
+- 最终 ERC：`type=error` 为 0，无新增 `MISSDEVICE`；唯一 `fatalError` 仍是用户自行处理的 U3 `MISSFOOTPRINT`。其余为既有警告。
+- 最终证据：`eda-work/k9_finalize.net`、`eda-work/k9_finalize_result.json`、`eda-work/k9_finalize_checks.json`、`eda-work/k9_online_reopen.net`、`eda-work/k9_online_reopen_result.json`、`eda-work/k9_online_reopen_compare.json`、`docs/p21_power_final_k31pro.png`。
 
-- [x] P22 页 23 器件按量产模块图放置+接线（K2.8P 完成）——证据：`docs/p22_state_kimi28preview.png`、网表 `eda-work/p22_netlist.net`
-- [x] 中点不导通修复 23 段重画——证据：同上网表（但注意：当时位号交错，导出可能失真，见坑#7）
-- [x] ERC error=0——证据：`eda-work/` 历次 ERC 输出（K2.8P 最后一轮）
+### R1：VDCC 磁珠互连（已完成）
 
-## 待办队列（按优先级）
+- 用户裁决：U3-12（VDCC1）经磁珠到 U3-26（VDCC2），不外接 3V6；31/32 保持 NC。
+- 新增 FB1=`BLM18PG121SN1D`，120Ω@100MHz、0603、额定 2A，立创 C14709。
+- 原 12 脚侧 `VDCC` 旗标改为 `VDCC1`；26 脚及 C16=10µF、C17=100nF 保持在 `VDCC`。
+- 网表：`VDCC1 = U3-12 + FB1-1`；`VDCC = FB1-2 + U3-26 + C16-2 + C17-2`。
+- ERC error=0，无新增 MISSDEVICE；已在线保存。
+- 证据：`eda-work/k9_r1_vdcc_result.json`、`eda-work/k9_r1_vdcc.net`、`eda-work/k9_r1_vdcc_checks.json`、`docs/p21_power_r1_k31pro_v2.png`。
 
-1. **Q1 灰盒修复**：工程库重建器件 `HTL7G06S009P`（关联符号 0583f3357f4ce7ad + 封装 SOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR / d80b682813674017a4d6257c804bebb0）→ replace Q1(primitiveId 772c268f21612e4e) → ERC 消 MISSFOOTPRINT
-   - 阻塞提示：库服务昨晚间歇故障，动手前先放已知料号 0402WGF1002TCE 探测 add 链路
-   - 旧器件记录 9bc795a202ba750e 与 3afff2f532dc50dc 均已删除，器件名当前无冲突
-2. **P21 位号恢复**：对照 `eda-work/LR2012_网表_TX_RX_ANT_v4.md` 把 P21 被自动重排的位号全部改回；P22 器件统一挪到 C40+/L20+/R20+ 段
-3. **网表终验**：位号修完后重导网表，核对 PA_IN / PA_OUT / PA_EN / DIO7 / 3V6 五网节点；P21 部分与 v4 网表逐行一致
-4. 截图存证 + commit（注明 K3.1 Pro）
+### R2：VBAT 官方脚位馈电（已完成）
 
-## 当前阻塞
+- VBAT 仅使用 U3-17；U3-31/32 保持 NC，未放置所谓 VBAT_IN 支路。
+- 新增 FB2=`BLM18PG121SN1D`（0603、120Ω@100MHz、2A、C14709），从 P3V3 馈电。
+- 新增 C52=470pF（CGA2B2C0G1H471J050BD，C3884342）和 C53=4.7µF（GRM155R61A475KEAAD，C77004），均为 VBAT 对地。
+- 原 U3-17 的 P3V3 导线/旗标已改为 VBAT；P3V3 上其余负载未改。
+- 网表：P3V3 含 FB2-1；`VBAT = U3-17 + FB2-2 + C52-1 + C53-1`；C52-2/C53-2 接 GND。
+- ERC error=0，无新增 MISSDEVICE；已在线保存。
+- 证据：`eda-work/k9_r2_vbat_result.json`、`eda-work/k9_r2_vbat.net`、`eda-work/k9_r2_vbat_checks.json`、`docs/p21_power_r2_k31pro.png`。
 
-- 无明确阻塞；仅提示网络/库服务昨晚不稳定，遇批量 DEVICE_NOT_FOUND 先探测链路别硬刚
+### R3：VPAX 去耦（已完成）
 
-## 下一轮动作
+- 新增 C54=100pF（CGA2B2C0G1H101J050BD，C3882000）和 C55=1nF（CGA2B2C0G1H102J050BD，C3875996）。
+- 网表：`VPAX = U3-2 + U3-13 + C54-1 + C55-1`；C54-2/C55-2 接 GND。
+- C52～C55 的 Value 均已设为可见并读回确认；最终截图可见 470pF、4.7µF、100pF、1nF。
+- ERC error=0，无新增 MISSDEVICE；已在线保存并关闭重开验证。
+- 证据：`eda-work/k9_r3_vpax_result.json`、`eda-work/k9_r3_vpax.net`、`eda-work/k9_r3_vpax_checks.json`、`docs/p21_power_r3_k31pro.png`、`docs/p21_power_final_k31pro.png`。
 
-探测库链路 → 重建 HTL7G06S009P 器件（符号+封装一次关联）→ replace Q1 → ERC + 网表验证 → 更新本文件
+## LR2012 逐脚核对表
 
-## 交接摘要
+依据：`docs/LR20xx_Datasheet.pdf` 第 31～36 页、第 127 页、第 233 页，以及 `docs/LR2012_eval_module_sch_layout.pdf` 的 ANT_LF SubGHz 页。实时连接证据为 `eda-work/k9_online_reopen.net`，自动逐项结果见 `eda-work/k9_pin_audit.json`。
 
-- **画布现状**：工程 `major_pcb/LR2012一级原理图`（projectId d68c5dab861e46ecb125114904b982b4）；P21=一级定稿（位号被 K2.8P 撞车重排过，待恢复）；P22=PA 页 23 器件在位，Q1 灰盒
-- **下一步**：上面待办队列第 1 条
-- **已知坑**：全部 12 条见 `docs/AI_硬件设计工作规范.md` 第二节；API 细节见 `G:\KimiData\daimon-share\daimon\skills\lceda-rf-design\references\eda-cli-pitfalls.md`
-- **EDA 会话**：用户窗口 origin:user，会话 id 用 `lceda-pro session list` 现查（别复用旧 id）；脚本 `eda-work/eda_local.py` 或技能包 `scripts/eda_invoke.py`
+| 引脚 | 名称 | 当前实时连接 | 核对结论 |
+|---|---|---|---|
+| 0 | EP/GND | GND | [x] 接地完整 |
+| 1 | VR_PA | L6-2、C18=1nF、C11=470pF；两电容另一端接 GND | [x] 去耦齐全，470pF 在 VR_PA 而非射频链路 |
+| 2 | VPAX2 | 与 U3-13、C54=100pF、C55=1nF 同网；电容另一端接 GND | [x] 按 R3 完成 |
+| 3 | NTC | 悬空 | [x] 未使用 NTC；规格书第 233 页明确可悬空 |
+| 4 | XTA | Y2-1、C19-2 | [x] 32MHz 晶体连接完整 |
+| 5 | XTB | Y2-3、C20-2 | [x] 32MHz 晶体连接完整 |
+| 6 | VTCXO/VNTC | 悬空 | [x] 本设计使用普通晶体且未启用 TCXO/NTC 可选功能；未擅自增加外部电路 |
+| 7 | DIO11 | 悬空 | [x] 未使用 DIO，按第 233 页悬空 |
+| 8 | DIO10 | 悬空 | [x] 未使用 DIO，按第 233 页悬空 |
+| 9 | DIO9 | 悬空 | [x] 未使用 DIO，按第 233 页悬空 |
+| 10 | DIO8 | J2-7 | [x] 直连半孔 |
+| 11 | DIO7 | R1-2、J2-6、R20-1（跨页） | [x] 跨页网络已合并 |
+| 12 | VDCC1 | FB1-1 | [x] 仅经 FB1 输出至 VDCC2，未接 3V6 |
+| 13 | VPAX1 | 与 U3-2、C54、C55 同网 | [x] 外部互连及去耦完整 |
+| 14 | LXB | L7-1 | [x] 与 LXA 分别接 L7 两端 |
+| 15 | GND_DCC | GND | [x] 接地完整 |
+| 16 | LXA | L7-2 | [x] L7=4.7µH，连接完整 |
+| 17 | VBAT | FB2-2、C52=470pF、C53=4.7µF | [x] P3V3 经 FB2 馈电，去耦完整 |
+| 18 | DIO6 | J2-5 | [x] 直连半孔 |
+| 19 | DIO5 | J2-4 | [x] 直连半孔 |
+| 20 | NRESET | R4-1、C21-2、J1-8 | [x] 保持既有复位电路，未加串联电阻 |
+| 21 | MISO | J1-7 | [x] SPI 直连半孔 |
+| 22 | MOSI | J1-6 | [x] SPI 直连半孔 |
+| 23 | SCK | J1-5 | [x] SPI 直连半孔 |
+| 24 | NSS | J1-4 | [x] SPI 直连半孔 |
+| 25 | BUSY | J1-3 | [x] BUSY 直连半孔 |
+| 26 | VDCC2 | FB1-2、C16=10µF、C17=100nF | [x] 磁珠后电容组保留，电容另一端接 GND |
+| 27 | RFO_LF2 | 与 U3-28、L6-1、L2-1 同网 | [x] LF 发射输出连接完整 |
+| 28 | RFO_LF1 | 与 U3-27、L6-1、L2-1 同网 | [x] LF 发射输出连接完整 |
+| 29 | RFI_LF | L4-1 | [x] LF 接收输入连接完整 |
+| 30 | GND | GND | [x] 接地完整 |
+| 31 | NC（LR2012） | 悬空 | [x] 规格书第 35、233 页要求不连接 |
+| 32 | NC（LR2012） | 悬空 | [x] 规格书第 35、233 页要求不连接 |
+
+补充：Y2-2/Y2-4 接 GND，C19/C20=12pF 且另一端接 GND。**原理图连接核对通过，但 Y2 当前只标 `32MHz-3225`，采购晶体的实际负载电容 CL 尚未核实，因此 12pF 是否完全匹配仍待按采购型号确认。**
+
+## PA 回归检查
+
+- 最终重开网表再次通过既有 PA 检查：PA_IN 跨 P21/P22 合并；PA_OUT=U4-11+C48-2+C43-1；PA_EN 含 Q3-3、R23-1 及 C49/C50/C51；DIO7 跨页合并；3V6 网络未回退。
+- C11=470pF 仍在 VR_PA 对地，未回到射频链路；R3 两端未短接。
+- 证据：`eda-work/k9_online_reopen_checks.json`、`eda-work/k9_online_reopen.net`。
+
+## 上一轮 PA 修改已完成
+
+- PA 输入匹配按 HTL7G06S009P 规格书重画；PA_EN 增加 4.7µF/1nF/100pF；C11=470pF 接 VR_PA 对地；电容容值显示完整；2301P 栅极 100K 支路未改。
+- 两页已在线保存并关闭重开验证；ERC error=0，网表检查通过。
+- 证据：`docs/p21_state_k31pro.png`、`docs/p22_state_k31pro.png`、`eda-work/p21p22_k8_online_reopened.net`、`eda-work/k8_online_reopen_verify_result.json`。
+- GitHub commit：`94fe442c557157453680d34e7805f7805b19a952`。
+
+## 本轮提交
+
+- 提交范围仅包含本轮电源整改证据、最终截图和本进度记录；不暂存 `eda-work/eda_local.py`，不纳入无关历史临时文件。
+- 提交信息：`K3.1-Pro电源整改R1-R3：VDCC磁珠互连、VBAT馈电及VPAX去耦`。

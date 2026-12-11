@@ -1,0 +1,461 @@
+{
+  "writes": [
+    {
+      "leftFlag": [
+        345,
+        150
+      ],
+      "rightFlag": [
+        435,
+        150
+      ]
+    }
+  ],
+  "errors": [],
+  "addFB1": {
+    "ok": true,
+    "value": {
+      "primitiveId": "4ec9104630d8315a",
+      "designator": "FB1"
+    }
+  },
+  "fb1": {
+    "primitiveId": "4ec9104630d8315a",
+    "x": 390,
+    "y": 150,
+    "pins": [
+      {
+        "pinId": "4ec9104630d8315a-e7",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 370,
+        "y": 150
+      },
+      {
+        "pinId": "4ec9104630d8315a-e3",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 410,
+        "y": 150
+      }
+    ]
+  },
+  "readback": {
+    "parts": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "396494f32ae22d91",
+        "componentType": "netflag",
+        "x": 310,
+        "y": 450,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VDCC",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f07288020198d82c",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "a29e321caa15f901",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "designator": "",
+        "name": "VDCC",
+        "uniqueId": "",
+        "otherProperty": {
+          "Global Net Name": "VDCC",
+          "Relevance": "[]",
+          "Description": "Power-5V"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f0ed42ff42419df4",
+        "componentType": "netflag",
+        "x": 250,
+        "y": 515,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VDCC",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f07288020198d82c",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "a29e321caa15f901",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "designator": "",
+        "name": "VDCC",
+        "uniqueId": "",
+        "otherProperty": {
+          "Global Net Name": "VDCC",
+          "Relevance": "[]",
+          "Description": "Power-5V"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "9272a5091ec094c3",
+        "componentType": "netflag",
+        "x": 285,
+        "y": 515,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VDCC",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f07288020198d82c",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "a29e321caa15f901",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "designator": "",
+        "name": "VDCC",
+        "uniqueId": "",
+        "otherProperty": {
+          "Global Net Name": "VDCC",
+          "Relevance": "[]",
+          "Description": "Power-5V"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "4ec9104630d8315a",
+        "componentType": "part",
+        "x": 390,
+        "y": 150,
+        "subPartName": "BLM18PG121SN1D_C14709.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "3bd16eaf649150fe",
+          "name": "BLM18PG121SN1D"
+        },
+        "symbol": {
+          "uuid": "d7c1242f510a3ae9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "BLM18PG121SN1D_C14709"
+        },
+        "footprint": {
+          "uuid": "dd9ba1647c20d8d1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "L0603"
+        },
+        "designator": "FB1",
+        "name": "={Manufacturer Part}",
+        "uniqueId": "gge614",
+        "manufacturer": "muRata(村田)",
+        "manufacturerId": "BLM18PG121SN1D",
+        "supplier": "LCSC",
+        "supplierId": "C14709",
+        "otherProperty": {
+          "PCB Layer": "Default",
+          "LCSC Part Name": "单路 0603磁珠 阻抗120Ω@100MHz",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/BLM18PG121SN1D/15379.html",
+          "Impedance @ Frequency": "120Ω@100MHz",
+          "Tolerance": "±25%",
+          "DC Resistance(DCR)": "50mΩ",
+          "Current Rating": "2A",
+          "Number of Circuits": "1",
+          "Operating Temperature": "-55℃~+125℃",
+          "Description": "阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;",
+          "Value": "120R@100MHz"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "15ee891b2296e31d",
+        "componentType": "netflag",
+        "x": 300,
+        "y": 165,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VDCC1",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f07288020198d82c",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "a29e321caa15f901",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "designator": "",
+        "name": "VDCC1",
+        "uniqueId": "",
+        "otherProperty": {
+          "Global Net Name": "VDCC1",
+          "Description": "Power-5V",
+          "Relevance": "[]"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e563fe54522d24eb",
+        "componentType": "netflag",
+        "x": 345,
+        "y": 150,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VDCC1",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f07288020198d82c",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "a29e321caa15f901",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "designator": "",
+        "name": "VDCC1",
+        "uniqueId": "",
+        "otherProperty": {
+          "Global Net Name": "VDCC1",
+          "Description": "Power-5V",
+          "Relevance": "[]"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "8cd2abac3ae3d6a6",
+        "componentType": "netflag",
+        "x": 435,
+        "y": 150,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VDCC",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f07288020198d82c",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "a29e321caa15f901",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "designator": "",
+        "name": "VDCC",
+        "uniqueId": "",
+        "otherProperty": {
+          "Global Net Name": "VDCC",
+          "Description": "Power-5V",
+          "Relevance": "[]"
+        }
+      }
+    ],
+    "wires": []
+  },
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "171e6d3a3209ab1c",
+          "sheet": "87d3349289e30d13",
+          "name": "$21N158"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11($21I131)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22($22I7)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        }
+      ]
+    }
+  ]
+}

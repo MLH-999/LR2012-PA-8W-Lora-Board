@@ -1,0 +1,474 @@
+{
+  "source": "k9_finalize.net",
+  "u3Pins": [
+    {
+      "pin": "0",
+      "name": "GND(EP)",
+      "net": "GND",
+      "connections": [
+        "U3-15",
+        "U3-30",
+        "U3-0",
+        "U4-1",
+        "U4-3",
+        "U4-4",
+        "U4-6",
+        "U4-10",
+        "U4-12",
+        "U4-13",
+        "C22-1",
+        "C9-1",
+        "C7-1",
+        "D3-1",
+        "C17-1",
+        "C21-1",
+        "C13-1",
+        "Y2-4",
+        "Y2-2",
+        "C15-1",
+        "C18-1",
+        "J1-1",
+        "J2-1",
+        "J2-8",
+        "J4-1",
+        "J4-2",
+        "C19-1",
+        "C20-1",
+        "J3-2",
+        "C10-1",
+        "C14-1",
+        "C16-1",
+        "R2-1",
+        "C11-1",
+        "L14-1",
+        "C52-2",
+        "C53-2",
+        "C54-2",
+        "C55-2",
+        "C41-2",
+        "R24-2",
+        "T1-2",
+        "C45-1",
+        "C47-1",
+        "C46-2",
+        "Q1-2",
+        "C43-2",
+        "C44-1",
+        "R21-2",
+        "C42-2",
+        "C49-2",
+        "C50-2",
+        "C51-2"
+      ]
+    },
+    {
+      "pin": "1",
+      "name": "VR_PA",
+      "net": "VR_PA",
+      "connections": [
+        "U3-1",
+        "L6-2",
+        "C18-2",
+        "C11-2"
+      ]
+    },
+    {
+      "pin": "2",
+      "name": "VPAX2",
+      "net": "VPAX",
+      "connections": [
+        "U3-13",
+        "U3-2",
+        "C54-1",
+        "C55-1"
+      ]
+    },
+    {
+      "pin": "3",
+      "name": "NTC",
+      "net": null,
+      "connections": []
+    },
+    {
+      "pin": "4",
+      "name": "XTA",
+      "net": "$21N115",
+      "connections": [
+        "U3-4",
+        "Y2-1",
+        "C19-2"
+      ]
+    },
+    {
+      "pin": "5",
+      "name": "XTB",
+      "net": "$21N122",
+      "connections": [
+        "U3-5",
+        "Y2-3",
+        "C20-2"
+      ]
+    },
+    {
+      "pin": "6",
+      "name": "VTCXO/VNTC",
+      "net": null,
+      "connections": []
+    },
+    {
+      "pin": "7",
+      "name": "DIO11",
+      "net": null,
+      "connections": []
+    },
+    {
+      "pin": "8",
+      "name": "DIO10",
+      "net": null,
+      "connections": []
+    },
+    {
+      "pin": "9",
+      "name": "DIO9",
+      "net": null,
+      "connections": []
+    },
+    {
+      "pin": "10",
+      "name": "DIO8",
+      "net": "DIO8",
+      "connections": [
+        "U3-10",
+        "J2-7"
+      ]
+    },
+    {
+      "pin": "11",
+      "name": "DIO7",
+      "net": "DIO7",
+      "connections": [
+        "U3-11",
+        "R1-2",
+        "J2-6",
+        "R20-1"
+      ]
+    },
+    {
+      "pin": "12",
+      "name": "VDCC1",
+      "net": "VDCC1",
+      "connections": [
+        "U3-12",
+        "FB1-1"
+      ]
+    },
+    {
+      "pin": "13",
+      "name": "VPAX1",
+      "net": "VPAX",
+      "connections": [
+        "U3-13",
+        "U3-2",
+        "C54-1",
+        "C55-1"
+      ]
+    },
+    {
+      "pin": "14",
+      "name": "LXB",
+      "net": "$21N196",
+      "connections": [
+        "U3-14",
+        "L7-1"
+      ]
+    },
+    {
+      "pin": "15",
+      "name": "GND_DCC",
+      "net": "GND",
+      "connections": [
+        "U3-15",
+        "U3-30",
+        "U3-0",
+        "U4-1",
+        "U4-3",
+        "U4-4",
+        "U4-6",
+        "U4-10",
+        "U4-12",
+        "U4-13",
+        "C22-1",
+        "C9-1",
+        "C7-1",
+        "D3-1",
+        "C17-1",
+        "C21-1",
+        "C13-1",
+        "Y2-4",
+        "Y2-2",
+        "C15-1",
+        "C18-1",
+        "J1-1",
+        "J2-1",
+        "J2-8",
+        "J4-1",
+        "J4-2",
+        "C19-1",
+        "C20-1",
+        "J3-2",
+        "C10-1",
+        "C14-1",
+        "C16-1",
+        "R2-1",
+        "C11-1",
+        "L14-1",
+        "C52-2",
+        "C53-2",
+        "C54-2",
+        "C55-2",
+        "C41-2",
+        "R24-2",
+        "T1-2",
+        "C45-1",
+        "C47-1",
+        "C46-2",
+        "Q1-2",
+        "C43-2",
+        "C44-1",
+        "R21-2",
+        "C42-2",
+        "C49-2",
+        "C50-2",
+        "C51-2"
+      ]
+    },
+    {
+      "pin": "16",
+      "name": "LXA",
+      "net": "$21N179",
+      "connections": [
+        "U3-16",
+        "L7-2"
+      ]
+    },
+    {
+      "pin": "17",
+      "name": "VBAT",
+      "net": "VBAT",
+      "connections": [
+        "U3-17",
+        "FB2-2",
+        "C52-1",
+        "C53-1"
+      ]
+    },
+    {
+      "pin": "18",
+      "name": "DIO6",
+      "net": "DIO6",
+      "connections": [
+        "U3-18",
+        "J2-5"
+      ]
+    },
+    {
+      "pin": "19",
+      "name": "DIO5",
+      "net": "DIO5",
+      "connections": [
+        "U3-19",
+        "J2-4"
+      ]
+    },
+    {
+      "pin": "20",
+      "name": "NRESET",
+      "net": "NRESET",
+      "connections": [
+        "U3-20",
+        "R4-1",
+        "C21-2",
+        "J1-8"
+      ]
+    },
+    {
+      "pin": "21",
+      "name": "MISO",
+      "net": "MISO",
+      "connections": [
+        "U3-21",
+        "J1-7"
+      ]
+    },
+    {
+      "pin": "22",
+      "name": "MOSI",
+      "net": "MOSI",
+      "connections": [
+        "U3-22",
+        "J1-6"
+      ]
+    },
+    {
+      "pin": "23",
+      "name": "SCK",
+      "net": "SCK",
+      "connections": [
+        "U3-23",
+        "J1-5"
+      ]
+    },
+    {
+      "pin": "24",
+      "name": "NSS",
+      "net": "NSS",
+      "connections": [
+        "U3-24",
+        "J1-4"
+      ]
+    },
+    {
+      "pin": "25",
+      "name": "BUSY",
+      "net": "BUSY",
+      "connections": [
+        "U3-25",
+        "J1-3"
+      ]
+    },
+    {
+      "pin": "26",
+      "name": "VDCC2",
+      "net": "VDCC",
+      "connections": [
+        "U3-26",
+        "C17-2",
+        "C16-2",
+        "FB1-2"
+      ]
+    },
+    {
+      "pin": "27",
+      "name": "RFO_LF2",
+      "net": "$21N227",
+      "connections": [
+        "U3-28",
+        "U3-27",
+        "L6-1",
+        "L2-1"
+      ]
+    },
+    {
+      "pin": "28",
+      "name": "RFO_LF1",
+      "net": "$21N227",
+      "connections": [
+        "U3-28",
+        "U3-27",
+        "L6-1",
+        "L2-1"
+      ]
+    },
+    {
+      "pin": "29",
+      "name": "RFI_LF",
+      "net": "$21N132",
+      "connections": [
+        "U3-29",
+        "L4-1"
+      ]
+    },
+    {
+      "pin": "30",
+      "name": "GND",
+      "net": "GND",
+      "connections": [
+        "U3-15",
+        "U3-30",
+        "U3-0",
+        "U4-1",
+        "U4-3",
+        "U4-4",
+        "U4-6",
+        "U4-10",
+        "U4-12",
+        "U4-13",
+        "C22-1",
+        "C9-1",
+        "C7-1",
+        "D3-1",
+        "C17-1",
+        "C21-1",
+        "C13-1",
+        "Y2-4",
+        "Y2-2",
+        "C15-1",
+        "C18-1",
+        "J1-1",
+        "J2-1",
+        "J2-8",
+        "J4-1",
+        "J4-2",
+        "C19-1",
+        "C20-1",
+        "J3-2",
+        "C10-1",
+        "C14-1",
+        "C16-1",
+        "R2-1",
+        "C11-1",
+        "L14-1",
+        "C52-2",
+        "C53-2",
+        "C54-2",
+        "C55-2",
+        "C41-2",
+        "R24-2",
+        "T1-2",
+        "C45-1",
+        "C47-1",
+        "C46-2",
+        "Q1-2",
+        "C43-2",
+        "C44-1",
+        "R21-2",
+        "C42-2",
+        "C49-2",
+        "C50-2",
+        "C51-2"
+      ]
+    },
+    {
+      "pin": "31",
+      "name": "NC",
+      "net": null,
+      "connections": []
+    },
+    {
+      "pin": "32",
+      "name": "NC",
+      "net": null,
+      "connections": []
+    }
+  ],
+  "checks": {
+    "ground_0_15_30": true,
+    "VR_PA_decoupling": true,
+    "VPAX_connected_and_decoupled": true,
+    "NTC_unused_open": true,
+    "crystal_XTA_XTB": true,
+    "crystal_caps_and_case_grounded": true,
+    "VTCXO_VNTC_unused_open": true,
+    "unused_DIO11_DIO10_DIO9_open": true,
+    "used_DIO8_DIO7_nets": true,
+    "VDCC1_to_VDCC2_via_FB1": true,
+    "VDCC_caps_grounded": true,
+    "SIMO_inductor_L7": true,
+    "VBAT_pin17_via_FB2": true,
+    "VBAT_caps_grounded": true,
+    "control_pins_direct_named_nets": true,
+    "RF_pins_connected": true,
+    "NC_31_32_open": true
+  },
+  "allConnectivityChecksPassed": true
+}
