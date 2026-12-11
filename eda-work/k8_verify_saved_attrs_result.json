@@ -1,0 +1,180 @@
+{
+  "P21": [
+    {
+      "designator": "C2",
+      "value": "11pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C22",
+      "value": "22pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C4",
+      "value": "5.6pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C9",
+      "value": "18pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C8",
+      "value": "47pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C7",
+      "value": "1.6pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C17",
+      "value": "100nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C21",
+      "value": "100nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C13",
+      "value": "100nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C15",
+      "value": "100nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C18",
+      "value": "1nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C19",
+      "value": "12pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C20",
+      "value": "12pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C10",
+      "value": "10pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C14",
+      "value": "10uF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C16",
+      "value": "10uF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C11",
+      "value": "470pF",
+      "valueVisible": true,
+      "nameVisible": false
+    }
+  ],
+  "P22": [
+    {
+      "designator": "C41",
+      "value": "15pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C46",
+      "value": "NC",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C48",
+      "value": "200pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C45",
+      "value": "10uF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C47",
+      "value": "1nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C50",
+      "value": "1nF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C43",
+      "value": "24pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C44",
+      "value": "100pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C40",
+      "value": "100pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C51",
+      "value": "100pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C42",
+      "value": "12pF",
+      "valueVisible": true,
+      "nameVisible": false
+    },
+    {
+      "designator": "C49",
+      "value": "4.7uF",
+      "valueVisible": true,
+      "nameVisible": false
+    }
+  ]
+}
