@@ -1,6 +1,6 @@
 # 案例 4：PCB 布局布线进度（执行模型：K3.1 Pro）
 
-## 当前状态：原理图已闭环，准备 PCB 评审方案；尚未开始 PCB
+## 当前状态：板框、20 半孔及 88 器件手动布局已完成并在线保存；尚未布线，物理叠层/半孔例外/有效截图待闭环
 
 - 已阅读 `tests/case4_pcb_layout/prompt_case4_pcb.md` 及 `docs/AI_硬件设计工作规范.md`。
 - 尚未调用 PCB CLI，未创建或修改板框、封装、器件位置、布线及敷铜。
@@ -139,3 +139,24 @@ y=0   J1 底端半孔组 8 个      J2 底端半孔组 8 个
 - DRC 当前**未通过**，只保留实施阶段可解释项：PCB 尚未导入原理图器件导致 Netlist Error 1 项；半孔按工艺刻意压板框导致 Board Outline↔TH Pad 间距提示 40 项（20 孔×顶层/底层）；6 个 GND 半孔尚未接到地网导致 No Connection 6 项。后续通过导入器件、手动布线/铺地及“仅半孔压框”的明确规则例外闭环，不能宣称 error=0。
 - 图像证据限制：PCB PDF 导出两次均为空白，已按“同一操作连续失败两次”停止继续尝试；本轮不把空白 PDF 或桌面截图冒充 PCB 截图。几何与网络以 API 保存后读回为准，待可见编辑器/有效导出链路可用后补图。
 - 本轮未改 P21/P22/P23，未调用自动布局或自动布线。
+
+## R3～R18 完整手动布局、间距与在线重开验证（2026-12-12）
+
+- `importChanges` 导入 92 个原理图器件后，按批准的手动半孔方案删除 J1/J2/J3/J4 普通连接器封装；当前为 **88 个实体封装＋20 个独立半孔**。封装绑定无缺失，位号无重复。证据：`eda-work/case4_r3_import_changes.json`、`eda-work/case4_r3_layout_geometry.json`。
+- R4～R10 已逐轮手动放置全部 88 个封装，未使用自动布局。每轮 `pcb_Document.save()` 均返回 true，所有请求坐标读回无偏差。证据：`case4_r4_key_layout.json`～`case4_r10_micro_spacing.json`。
+- R11 焊盘级审计发现包围盒检查遗漏的净间距问题；R12～R16 只移动必要器件并保持网络不变。最终主要修正坐标为：C2=(14.45,21.24)、L3=(16.60,21.24)、L5=(18.75,21.24)、C40=(20.80,21.24)、U3=(8.70,22.00,270°)、L20=(23.30,21.24)、Q1=(27.25,22.60,270°)、L22=(30.35,21.24)、C48=(32.25,21.24)，单位均为 mm。证据：`case4_r12_0402_clearance.json`～`case4_r16_group_clearance.json`。
+- 最终几何/网络审计 **通过**：88 个器件均有封装且在 42×32mm 板框内；88 份位置记录全部匹配；封装 BBox 重叠为 0；52 个 0402 类器件对所有相邻器件的真实焊盘净距均 ≥0.5mm，最小为 C2–L2=**0.53086mm**，其次 L2–U3=0.54483mm、C48–L22=0.57912mm。证据：`eda-work/case4_r11_layout_audit.json`、`eda-work/case4_layout_overlaps.json`。
+- 移动前后所有器件引脚网络与导入网表一致；PA_OUT、级间匹配、PA2_OUT、ANT 等关键网逐脚子集核对通过。当前走线=0、过孔=0，尚未开始布线。证据：`eda-work/case4_r11_layout_snapshot.json`、`eda-work/case4_r11_layout_audit.json`。
+- 在线保存→关闭 PCB→重开工程→重开 PCB 返回全部成功；重开后再次完整读回并审计通过，88 器件、20 半孔 ID/尺寸/网络、板框和位置均未丢失。证据：`eda-work/case4_r17_online_reopen.json`、`eda-work/case4_r11_reopen_snapshot.json`。
+- `case4_layout_current.png` 是根据 API 坐标生成的**验证绘制图，不是 EDA 截图**，已人工读回检查。有效 EDA 截图仍缺失；空白 PDF 导出已按两次失败规则停止，不继续重试、不冒充截图。
+
+## R18～R22 DRC 与四层叠层真实现状（2026-12-12）
+
+- 完整布局后的详细 DRC **未通过**，分组为 Clearance Error 40、Connection Error 238、Netlist Error 1：
+  - 40 项为 20 个刻意压板框半孔的 Board Outline→TH Pad/Hole 提示，各 20 项；只允许后续增加半孔专用例外，禁止全局放宽板边间距。
+  - 238 项为未布线状态下的 SMD Pad 218＋TH Pad 20 未连接，待手动布线、铺铜后闭环。
+  - 1 项 Import Changes 来自 J1～J4 普通连接器封装被独立手动半孔替代的既定实现；需要明确网表例外或用户批准的新连接器实现，P21/P22/P23 不得擅自修改。
+- 四层设置后重新检查，DRC 分组数量不变；分类证据：`eda-work/case4_r22_drc_summary.json`，原始结果：`eda-work/case4_r22_drc_four_layers.json`。
+- R20 已将活动铜层设为 Top/Inner1/Inner2/Bottom，保存并重开后确认铜层 ID 为 **1/15/16/2**。证据：`case4_r20_set_four_layers.json`、`case4_r21_four_layer_reopen.json`、`case4_r21_rules_stackup_reopen.json`。
+- **物理层叠尚未达标**：重开读回总厚 66.680465mil≈1.69368mm，不是批准的 1.6mm；Dielectric1=59.449mil≈1.51000mm，新增 Dielectric2/3 各约 0.465283mil，L1–L2 介质也不是阻抗计算所用的 0.21mm。CLI 3.1.6 当前仅提供 `getStackup` 读取，`modifyLayer` 不支持厚度写入，因此没有猜测或篡改层叠参数。布线前必须通过可见编辑器或后续可用接口设置并读回批准的 JLC04161H-3313/1.6mm 叠构，再复核 0.38mm 线宽。
+- 半孔区域规则当前为空；接口未给出可直接套用的半孔例外结构，本轮未全局放宽规则、未伪造 error=0。有效 EDA 截图、半孔专用 DRC/网表例外、合格物理叠层均是开始布线前的阻塞项。
