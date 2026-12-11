@@ -1,6 +1,6 @@
 # 案例 3：P23 二级 PA 增量改版进度（执行模型：K3.1 Pro）
 
-## 当前状态：电气设计与符号布局整理均已完成并在线保存（2026-12-11）
+## 当前状态：L31/L32 已改为可采购标准贴片电感并在线保存（2026-12-11）
 
 - 工程：`major_pcb/LR2012一级原理图`；P21=LR2012 主体，P22=一级 PA，P23=二级 PA。
 - 目标：一级 `PA_OUT≈27dBm` 直接驱动二级 HTL7G06S009P；二级 7.2V、IDQ≈200mA、目标输出约 39dBm（8W）。
@@ -10,6 +10,9 @@
 - P21/P22/P23 已分别在线保存、关闭并重开。重开后 P21=44、P22=25、P23=23 个器件，全工程位号无重复；92 个器件记录及 51 个网络与保存前语义完全一致。
 - R14～R17 根据用户截图整理 P23：C57/C58/L30/C69 接地符号上移，R32/C66/C67/C68 下移并拉开水平间距，位号和容值移到器件右侧；C68 额外上移以避开图框。只改布局，电气连接未变。
 - 布局整理后再次在线保存并关闭重开 P23；R32/C66/C67/C68 坐标和 6 条备注保持，92 个器件及 51 个网络与整理后保存前完全一致。证据：`eda-work/case3_r17_layout_reopen.json`、`eda-work/case3_r17_reopen_compare.json`。
+- R18/R19 将 L31 改为 18nH（LQW18AN18NG80D，立创 C1330613），L32 改为 47nH/4.4A（XR1111SQ-47NJLC，立创 C42418211）；删除漆包线、内径、匝数备注，保留“打样重新调匹配并测温”。
+- 替换时曾出现新符号原点导致约 0.204 的 y 偏移，未带病验收；已 remove 后从系统库重放到原坐标。最终 L31 引脚为 (830,300)/(870,300)，L32 为 (580,650)/(620,650)，均与原导线端点重合。
+- 最终在线保存、关闭重开后，92 个器件和 51 个网络与保存前语义完全一致；相对 R17 仅 L31/L32 器件记录变化，所有网络及其它 90 个器件记录不变。证据：`eda-work/case3_r19_online_reopen.json`、`eda-work/case3_r19_reopen_compare.json`、`eda-work/case3_r18b_regression.json`。
 
 ## 最终链路
 
@@ -20,7 +23,7 @@
   → Q_PA2 栅极（R30 51Ω 将 PA2_VGG 共路径接入栅极）
 Q_PA2 漏极
   → C70 NC 对地、C59/C60 22pF 对地
-  → L31 手绕串联线圈
+  → L31 18nH 标准贴片串联匹配电感
   → C61 8pF 对地
   → C62 100pF 串联隔直
   → PA2_OUT
@@ -31,7 +34,7 @@ Q_PA2 漏极
 - 分压计算：`VGG=3.3×2.87/(1.00+2.87)=2.447V`（空载），对应规格书曲线估算 IDQ≈200mA；打样以实测为准。
 - 二级 PA_EN 与一级及射频开关控制保持同源，发射时两级同时开启。
 - 馈电：`7V2 → FB4 → 7V2_PA`；C63=10µF/50V、C64=1nF、C65=100pF 对地；经 L32 向漏极馈电。
-- L31/L32 是实体手绕线圈；规格书中的其它 nH 微带等效方块没有建成实体器件，仅在图上保留长度备注。
+- L31/L32 均为可采购标准贴片电感；规格书中的其它 nH 微带等效方块没有建成实体器件，仅在图上保留长度备注。
 
 ## P23 器件清单
 
@@ -40,8 +43,8 @@ Q_PA2 漏极
 | Q_PA2 | HTL7G06S009P | 二级 PA，SOT-89，工程库器件及封装绑定正常 |
 | FB4 | BLM31KN121SH1L | 120Ω@100MHz、6A、1206，7V2 馈电磁珠 |
 | L30 | LQW18AN5N6D00D | 5.6nH，栅极匹配对地 |
-| L31 | AIR_COIL_4T_ID1.2_D0.4 | 0.4mm 漆包线、内径 1.2mm、4 匝，输出串联匹配 |
-| L32 | AIR_COIL_8T_ID1.5_D0.8 | 0.8mm 漆包线、内径 1.5mm、8 匝，漏极馈电；打样重新调匹配并测温 |
+| L31 | LQW18AN18NG80D，18nH、±2%、1.4A，立创 C1330613 | 0603（IND-SMD_L1.6-W0.8-1），输出串联匹配；SRF 4.6GHz |
+| L32 | XR1111SQ-47NJLC，47nH、±5%、4.4A，立创 C42418211 | SMD 3.3×2.7mm，漏极馈电；SRF 2.2GHz，Q≈200@400MHz；打样重新调匹配并测温 |
 | R30 | 51Ω，0402WGF510JTCE | 栅偏共路径串阻 |
 | R31 | 1.00kΩ | PA_EN 至 PA2_VGG 上分压 |
 | R32 | 2.87kΩ | PA2_VGG 至 GND 下分压 |
@@ -67,9 +70,17 @@ Q_PA2 漏极
 - 微带备注：输入 3/5/2/4mm、栅偏 2mm、漏极 3+3/5/4mm；7V2_PA→L32 为 20mm，L32→漏极为 4mm。
 - 计算证据：`eda-work/case3_design_calculations.json`、`eda-work/case3_calculations.py`。
 
+## L31/L32 标准电感换算与采购依据
+
+- HTL7G06S009P 规格书 7.2V 参考 BOM 只给 L2/L3 的绕线几何，没有直接给 nH；本版的 18nH/47nH 是几何估算后取最近标准值，不宣称是规格书原值。
+- 采用单层密绕 Wheeler 公式 `L(µH)=0.03937×d²×N²/(18d+40×l)`（d=平均直径、l=线圈长度，单位 mm）：L31 按 N=4、d=1.6、l=1.6 得约 17.37nH，取 18nH；L32 按用户批准的加粗几何 N=8、d=2.3、l=6.4 得约 44.83nH，取 47nH。打样必须重新调匹配。
+- L31 的 Murata 官方/分销商参数：18nH、±2%、1.4A、SRF 4.6GHz；立创库供应商料号 C1330613。
+- L32 的立创库完整属性及祥如授权代理资料：47nH、±5%、Irms 4.4A、DCR 典型 9.8mΩ、Q 典型 200@400MHz、SRF 最小 2.2GHz；立创库供应商料号 C42418211。同几何 Coilcraft 1111SQ-47N 官方系列参数亦为 47nH、4.4A、SRF 2.2GHz，可用于交叉核对高频适用性。
+- 两只器件的 SRF 均高于 470MHz；L32 的 4.4A 大于 `2×1.852A=3.704A` 的馈电设计目标。参数证据：`eda-work/case3_r18_inductor_detail.json`；最终网表中已不存在 AIR_COIL、AIR-COIL、漆包线、匝数或内径物料描述。
+
 ## 最终逐网验收
 
-最终依据：`eda-work/case3_r13_online_reopen.net`、`eda-work/case3_r13_netcheck_final.json`。
+最终依据：`eda-work/case3_r19_online_reopen.net`、`eda-work/case3_r19_netcheck_final.json`（10 项关键网络检查全部通过）。
 
 | 网络 | 最终节点 | 结果 |
 |---|---|---|
@@ -90,6 +101,8 @@ Q_PA2 漏极
 - 证据：`eda-work/case3_regression_compare.py`、`eda-work/case3_r12_regression.json`。
 - 保存后重开对比：92 个器件、51 个网络，器件内容和逐引脚连接均无差异。字节不一致仅来自属性排列顺序。
 - 证据：`eda-work/case3_compare_reopen.py`、`eda-work/case3_r13_reopen_semantic_compare.json`、`eda-work/case3_r13_online_reopen.json`。
+- 电感采购化回归：`case3_r17_layout_reopen.net` 对比 `case3_r18b_standard_inductors.net`，仅 L31/L32 器件记录变化，51 个网络逐引脚完全一致；证据 `eda-work/case3_r18b_regression.json`。
+- 电感版在线重开：`case3_r18b_standard_inductors.net` 对比 `case3_r19_online_reopen.net`，92 个器件及 51 个网络语义完全一致；证据 `eda-work/case3_r19_reopen_compare.json`。
 
 ## 轮次记录
 
@@ -111,8 +124,10 @@ Q_PA2 漏极
 | R15 | R32/C66/C67/C68 下移至独立分支并拉开间距，重新布置位号、容值及开关风险备注；最终网表通过 |
 | R16 | C68 由 y=235 上移至 y=255，接地符号避开图框；ERC error=0，最终网表通过 |
 | R17 | 布局版 P23 在线保存、关闭重开；23 个器件、6 条备注及布局坐标保持，网络逐引脚一致 |
+| R18 | L31/L32 替换为标准贴片电感；发现符号原点偏移后 remove+系统库重放到原坐标，清理绕线备注；ERC error=0，10 项网络检查通过 |
+| R19 | 标准电感版在线保存、关闭重开；型号、立创料号、封装、坐标、引脚及全部网络保持，保存前后语义一致 |
 
-布局证据：`eda-work/case3_r14_netcheck.json`、`eda-work/case3_r15_netcheck.json`、`eda-work/case3_r16_netcheck.json`、`eda-work/case3_r17_netcheck.json`。
+布局证据：`eda-work/case3_r14_netcheck.json`、`eda-work/case3_r15_netcheck.json`、`eda-work/case3_r16_netcheck.json`、`eda-work/case3_r17_netcheck.json`；电感采购化证据：`eda-work/case3_r18b_netcheck_final.json`、`eda-work/case3_r19_netcheck_final.json`。
 
 关键排障证据：`eda-work/case3_r9_netcheck.json`（失败）、`eda-work/case3_r10_netcheck.json`（修复后通过）。
 
@@ -122,7 +137,8 @@ Q_PA2 漏极
 - P23 备注完成：`docs/p23_r11_notes_k31pro.png`
 - P21 的 PA2_OUT 旗标：`docs/p21_r12_pa2out_k31pro.png`
 - P23 在线保存并重开后的电气终版：`docs/p23_final_online_verified_k31pro.png`
-- P23 符号重叠整理后的当前终版：`docs/p23_layout_final_k31pro.png`
+- P23 符号重叠整理后的布局版：`docs/p23_layout_final_k31pro.png`
+- P23 标准电感采购化、在线保存重开后的当前终版：`docs/p23_standard_inductors_online_verified_k31pro.png`
 
 ## 提交范围
 

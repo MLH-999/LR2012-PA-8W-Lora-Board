@@ -1,0 +1,637 @@
+{
+  "designatorAudit": {
+    "P21": [],
+    "P22": [],
+    "P23": [
+      "L31",
+      "L32"
+    ]
+  },
+  "removed": {
+    "L31": {
+      "ok": true,
+      "value": {
+        "primitiveId": "c223f435b7d46cd8",
+        "removedWires": 0
+      }
+    },
+    "L32": {
+      "ok": true,
+      "value": {
+        "primitiveId": "66fa44fb0a26a502",
+        "removedWires": 0
+      }
+    }
+  },
+  "added": {
+    "L31": {
+      "ok": true,
+      "value": {
+        "primitiveId": "e2efbab58078c552",
+        "designator": "L31"
+      }
+    },
+    "L32": {
+      "ok": true,
+      "value": {
+        "primitiveId": "a9eca4c8c111a4d8",
+        "designator": "L32"
+      }
+    }
+  },
+  "readback": {
+    "L31": {
+      "primitiveId": "e2efbab58078c552",
+      "designator": "L31",
+      "x": 850,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "LQW18AN18NG80D.1",
+      "properties": {
+        "LCSC Part Name": "18nH ±2%",
+        "Supplier Part": "C1330613",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "LQW18AN18NG80D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20201110/C913489_F19767A7C977881CDF062F650CF8D297.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "24d5a9597cdf8aec",
+        "Designator": "L31",
+        "Footprint": "68a5fb1c8c6722e1",
+        "3D Model": "c53e04ff6aeb4f98a8dd32c7ddaa416f",
+        "3D Model Title": "IND-SMD_L1.6-W0.8-1",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,-0.005,0",
+        "Value": "18nH",
+        "Tolerance": "±2%",
+        "Rated Current": "1.4A",
+        "Saturation Current (Isat)": "-",
+        "DC Resistance (DCR)": "75mΩ",
+        "Ratings": "-",
+        "Name": "={Value}",
+        "Description": "电感值:18nH;精度:±2%;额定电流:1.4A;饱和电流(Isat):-;",
+        "Device": "8dbc7bb328aa788c",
+        "Unique ID": "gge650",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "e2efbab58078c552-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 870,
+          "y": 300
+        },
+        {
+          "pinId": "e2efbab58078c552-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 830,
+          "y": 300
+        }
+      ]
+    },
+    "L32": {
+      "primitiveId": "a9eca4c8c111a4d8",
+      "designator": "L32",
+      "x": 600,
+      "y": 650,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "",
+      "properties": {
+        "LCSC Part Name": "1111SQ  47N  4.4A  7TR",
+        "Supplier Part": "C42418211",
+        "Manufacturer": "XR(祥如)",
+        "Manufacturer Part": "XR1111SQ-47NJLC",
+        "Supplier Footprint": "SMD,3.3x2.7mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/XR1111SQ-47NJLC/44424755.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "7493f6cec917307f",
+        "Designator": "L32",
+        "Footprint": "c7efa3623714cee5",
+        "3D Model": "2f69490f45af49c2b74b9915e28a27e0",
+        "3D Model Title": "IND-SMD_L3.3-W2.7",
+        "3D Model Transform": "129.90175,111.06903,0,0,0,0,0,0,0",
+        "Value": "47nH",
+        "Tolerance": "±5%",
+        "Current Rating": "4.4A",
+        "DC Resistance(DCR)": "9.8mΩ",
+        "Q @ Frequency": "200@400MHz",
+        "Frequency - Self Resonant": "2.2GHz",
+        "Name": "XR1111SQ-47NJLC",
+        "Description": "电感值:47nH;精度:±5%;额定电流:4.4A;直流电阻(DCR):9.8mΩ;",
+        "Device": "ec4c09680c13c7f4",
+        "Unique ID": "gge651",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "a9eca4c8c111a4d8-e0",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 620,
+          "y": 650
+        },
+        {
+          "pinId": "a9eca4c8c111a4d8-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 580,
+          "y": 650
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "L31": {
+      "value": "18nH",
+      "model": "LQW18AN18NG80D",
+      "footprint": "IND-SMD_L1.6-W0.8-1",
+      "supplierPart": "C1330613",
+      "nameHidden": true
+    },
+    "L32": {
+      "value": "47nH",
+      "model": "XR1111SQ-47NJLC",
+      "footprint": "IND-SMD_L3.3-W2.7",
+      "supplierPart": "C42418211",
+      "nameHidden": true
+    }
+  },
+  "removedText": {
+    "windingNote": {
+      "ok": true,
+      "value": {
+        "primitiveId": "769e0e84b7d8a280"
+      }
+    }
+  },
+  "addedText": {
+    "standardInductorNote": {
+      "ok": true,
+      "value": {
+        "primitiveId": "185323948b29b7d3"
+      }
+    }
+  },
+  "errors": [],
+  "canvasAfter": [
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "e2efbab58078c552",
+      "componentType": "part",
+      "x": 850,
+      "y": 300,
+      "subPartName": "LQW18AN18NG80D.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "8dbc7bb328aa788c",
+        "name": "LQW18AN18NG80D"
+      },
+      "symbol": {
+        "uuid": "24d5a9597cdf8aec",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LQW18AN18NG80D"
+      },
+      "footprint": {
+        "uuid": "68a5fb1c8c6722e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "IND-SMD_L1.6-W0.8-1"
+      },
+      "designator": "L31",
+      "name": "={Value}",
+      "uniqueId": "gge650",
+      "manufacturer": "muRata(村田)",
+      "manufacturerId": "LQW18AN18NG80D",
+      "supplier": "LCSC",
+      "supplierId": "C1330613",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "18nH ±2%",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20201110/C913489_F19767A7C977881CDF062F650CF8D297.pdf",
+        "Value": "18nH",
+        "Tolerance": "±2%",
+        "Rated Current": "1.4A",
+        "Saturation Current (Isat)": "-",
+        "DC Resistance (DCR)": "75mΩ",
+        "Ratings": "-",
+        "Description": "电感值:18nH;精度:±2%;额定电流:1.4A;饱和电流(Isat):-;"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "a9eca4c8c111a4d8",
+      "componentType": "part",
+      "x": 600,
+      "y": 650,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "ec4c09680c13c7f4",
+        "name": "XR1111SQ-47NJLC"
+      },
+      "symbol": {
+        "uuid": "7493f6cec917307f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "XR1111SQ-47NJLC"
+      },
+      "footprint": {
+        "uuid": "c7efa3623714cee5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "IND-SMD_L3.3-W2.7"
+      },
+      "designator": "L32",
+      "name": "XR1111SQ-47NJLC",
+      "uniqueId": "gge651",
+      "manufacturer": "XR(祥如)",
+      "manufacturerId": "XR1111SQ-47NJLC",
+      "supplier": "LCSC",
+      "supplierId": "C42418211",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "1111SQ  47N  4.4A  7TR",
+        "Supplier Footprint": "SMD,3.3x2.7mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/XR1111SQ-47NJLC/44424755.html",
+        "Value": "47nH",
+        "Tolerance": "±5%",
+        "Current Rating": "4.4A",
+        "DC Resistance(DCR)": "9.8mΩ",
+        "Q @ Frequency": "200@400MHz",
+        "Frequency - Self Resonant": "2.2GHz",
+        "Description": "电感值:47nH;精度:±5%;额定电流:4.4A;直流电阻(DCR):9.8mΩ;"
+      }
+    }
+  ],
+  "wires": [
+    {
+      "primitiveId": "eb8f3827eec7402c",
+      "line": [
+        520,
+        650,
+        580,
+        650,
+        520,
+        635,
+        520,
+        650,
+        460,
+        650,
+        520,
+        650,
+        460,
+        640,
+        460,
+        650,
+        400,
+        650,
+        460,
+        650,
+        400,
+        640,
+        400,
+        650,
+        340,
+        650,
+        400,
+        650,
+        320,
+        650,
+        340,
+        650
+      ],
+      "net": ""
+    },
+    {
+      "primitiveId": "8abf3e6f9153bcce",
+      "line": [
+        780,
+        300,
+        830,
+        300,
+        780,
+        290,
+        780,
+        300,
+        780,
+        300,
+        780,
+        290,
+        710,
+        300,
+        780,
+        300,
+        710,
+        290,
+        710,
+        300,
+        710,
+        300,
+        710,
+        290,
+        640,
+        300,
+        710,
+        300,
+        640,
+        265,
+        640,
+        300,
+        640,
+        300,
+        640,
+        265,
+        600,
+        300,
+        640,
+        300,
+        600,
+        345,
+        600,
+        300,
+        600,
+        300,
+        600,
+        345,
+        640,
+        300,
+        600,
+        300,
+        640,
+        650,
+        640,
+        300,
+        620,
+        650,
+        640,
+        650
+      ],
+      "net": ""
+    },
+    {
+      "primitiveId": "cd8648cfaf68ca84",
+      "line": [
+        910,
+        300,
+        965,
+        300,
+        910,
+        290,
+        910,
+        300,
+        910,
+        300,
+        910,
+        290,
+        870,
+        300,
+        910,
+        300
+      ],
+      "net": ""
+    }
+  ],
+  "notes": [
+    "二级PA：HTL7G06S009P，7.2V，IDQ≈200mA\n一级PA_OUT≈27dBm，目标PA2_OUT≈39dBm",
+    "微带等效（只备注长度，不建实体电感）：输入3/5/2/4mm，栅偏2mm\n漏极3+3/5/4mm；7V2_PA→L32为20mm，L32→漏极为4mm",
+    "电源：IDD(max)≈1.852A，馈电按≥4A设计\n走线≥2.5mm或等效铺铜；主板提供7.2V",
+    "热设计：预计耗散≈5.3W\nSOT-89散热盘接GND，布热过孔及大面积铺铜",
+    "SKY13330风险：39dBm对40dBm绝对最大输入仅1dB裕量\nLoRa突发工作；打样限制连续满功率并测温",
+    "L31：18nH / 1.4A；L32：47nH / 4.4A\n标准贴片电感；打样重新调匹配并测温"
+  ],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22,R30($22I7)"
+        },
+        {
+          "primitiveId": "edec09f231ad4137",
+          "sheet": "8dffb45725eac925",
+          "name": "R22,R30($23I26)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        },
+        {
+          "primitiveId": "34246c2be658a803",
+          "sheet": "8dffb45725eac925",
+          "name": "R31($23I27)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e9bef63f6711aefb",
+          "sheet": "8dffb45725eac925",
+          "name": "R32($23I56)"
+        },
+        {
+          "primitiveId": "6e8eaaa6a9be8488",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I57)"
+        },
+        {
+          "primitiveId": "a9eca4c8c111a4d8",
+          "sheet": "8dffb45725eac925",
+          "name": "L32($23I69)"
+        }
+      ]
+    }
+  ],
+  "saved": true,
+  "persist": {
+    "ok": true,
+    "value": {
+      "notApplicable": true,
+      "waitedMs": 0
+    }
+  }
+}
