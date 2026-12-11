@@ -1,0 +1,6041 @@
+{
+  "removed": [
+    {
+      "id": "a8c42b30c2133bc9",
+      "designator": "J1",
+      "footprint": "CONN-SMD_8P-P2.00_C9900008949"
+    },
+    {
+      "id": "02340679f6b05bfe",
+      "designator": "J2",
+      "footprint": "CONN-SMD_8P-P2.00_C9900008949"
+    },
+    {
+      "id": "55c087cea4ff7132",
+      "designator": "J3",
+      "footprint": "CONN-SMD_2P-P1.25-2"
+    },
+    {
+      "id": "8539085be9e63243",
+      "designator": "J4",
+      "footprint": "CONN-SMD_2P-P1.25-2"
+    }
+  ],
+  "deleted": true,
+  "saved": true,
+  "componentCount": 88,
+  "manualHalfHoleCount": 245,
+  "components": [
+    {
+      "id": "8e75723353d54440",
+      "designator": "C2",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 7931.619801845122,
+      "yMil": -362.89343937007993,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7894.217801845123,
+        "minY": -385.5644393700799,
+        "maxX": 7969.021801845123,
+        "maxY": -340.22243937007994
+      },
+      "pins": [
+        {
+          "id": "8e75723353d54440e7",
+          "number": "2",
+          "net": "$21N96",
+          "xMil": 7948.2,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "8e75723353d54440e8",
+          "number": "1",
+          "net": "$21N174",
+          "xMil": 7915.1,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "27792fe276907551",
+      "designator": "C4",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8416.118801845123,
+      "yMil": -550.0144393700801,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8378.716801845123,
+        "minY": -572.6854393700801,
+        "maxX": 8453.520801845123,
+        "maxY": -527.3434393700801
+      },
+      "pins": [
+        {
+          "id": "27792fe276907551e7",
+          "number": "2",
+          "net": "$21N92",
+          "xMil": 8432.7,
+          "yMil": -550,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "27792fe276907551e8",
+          "number": "1",
+          "net": "$21N96",
+          "xMil": 8399.6,
+          "yMil": -550,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "7bd624238e877382",
+      "designator": "C7",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 9282.573801845127,
+      "yMil": -1410.047939370078,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9245.171801845127,
+        "minY": -1432.718939370078,
+        "maxX": 9319.975801845127,
+        "maxY": -1387.3769393700782
+      },
+      "pins": [
+        {
+          "id": "7bd624238e877382e7",
+          "number": "2",
+          "net": "$21N102",
+          "xMil": 9299.1,
+          "yMil": -1410,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "7bd624238e877382e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9266,
+          "yMil": -1410,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "b7a52c53cbc1fabc",
+      "designator": "C8",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 9471.551801845128,
+      "yMil": -1280.0759393700796,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9434.149801845128,
+        "minY": -1302.7469393700794,
+        "maxX": 9508.953801845128,
+        "maxY": -1257.4049393700795
+      },
+      "pins": [
+        {
+          "id": "b7a52c53cbc1fabce7",
+          "number": "2",
+          "net": "$21N101",
+          "xMil": 9488.1,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "b7a52c53cbc1fabce8",
+          "number": "1",
+          "net": "$21N102",
+          "xMil": 9455,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "8f15306d7d19a08b",
+      "designator": "C9",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8733.051801845124,
+      "yMil": -488.7214393700813,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8695.649801845124,
+        "minY": -511.3924393700813,
+        "maxX": 8770.453801845126,
+        "maxY": -466.05043937008134
+      },
+      "pins": [
+        {
+          "id": "8f15306d7d19a08be7",
+          "number": "2",
+          "net": "$21N92",
+          "xMil": 8749.6,
+          "yMil": -488.7,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "8f15306d7d19a08be8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 8716.5,
+          "yMil": -488.7,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "89b51bc82f9e3ad9",
+      "designator": "C10",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 9022.911801845126,
+      "yMil": -423.69443937007844,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8985.509801845126,
+        "minY": -446.36543937007843,
+        "maxX": 9060.313801845126,
+        "maxY": -401.02343937007845
+      },
+      "pins": [
+        {
+          "id": "89b51bc82f9e3ad9e7",
+          "number": "2",
+          "net": "PA_IN",
+          "xMil": 9039.5,
+          "yMil": -423.7,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "89b51bc82f9e3ad9e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9006.4,
+          "yMil": -423.7,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "bbc5160c0893863b",
+      "designator": "C11",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 7557.577801845123,
+      "yMil": -239.20643937007895,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7520.175801845124,
+        "minY": -261.87743937007895,
+        "maxX": 7594.979801845124,
+        "maxY": -216.53543937007896
+      },
+      "pins": [
+        {
+          "id": "bbc5160c0893863be7",
+          "number": "2",
+          "net": "VR_PA",
+          "xMil": 7574.1,
+          "yMil": -239.2,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "bbc5160c0893863be8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 7541,
+          "yMil": -239.2,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "fa0b8700afc4d435",
+      "designator": "C13",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 9677.619301845127,
+      "yMil": -1280.0759393700796,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9640.217301845129,
+        "minY": -1302.7469393700794,
+        "maxX": 9715.021301845129,
+        "maxY": -1257.4049393700795
+      },
+      "pins": [
+        {
+          "id": "fa0b8700afc4d435e7",
+          "number": "2",
+          "net": "P3V3",
+          "xMil": 9694.2,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "fa0b8700afc4d435e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9661.1,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "5bff6643d2182ddd",
+      "designator": "C14",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8313.929801845123,
+      "yMil": -1540.101939370077,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8276.527801845123,
+        "minY": -1562.772939370077,
+        "maxX": 8351.331801845123,
+        "maxY": -1517.4309393700769
+      },
+      "pins": [
+        {
+          "id": "5bff6643d2182ddde7",
+          "number": "2",
+          "net": "P3V3",
+          "xMil": 8330.5,
+          "yMil": -1540.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "5bff6643d2182ddde8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 8297.4,
+          "yMil": -1540.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "c710120834c8472d",
+      "designator": "C15",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8638.562801845124,
+      "yMil": -1605.1289393700765,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8601.160801845124,
+        "minY": -1627.7999393700766,
+        "maxX": 8675.964801845126,
+        "maxY": -1582.4579393700765
+      },
+      "pins": [
+        {
+          "id": "c710120834c8472de7",
+          "number": "2",
+          "net": "P3V3",
+          "xMil": 8655.1,
+          "yMil": -1605.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "c710120834c8472de8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 8622,
+          "yMil": -1605.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "1d2c8c974f6a1858",
+      "designator": "C16",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 7175.403801845123,
+      "yMil": -1212.9639393700793,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7138.001801845123,
+        "minY": -1235.6349393700793,
+        "maxX": 7212.805801845124,
+        "maxY": -1190.2929393700792
+      },
+      "pins": [
+        {
+          "id": "1d2c8c974f6a1858e7",
+          "number": "2",
+          "net": "VDCC",
+          "xMil": 7191.9,
+          "yMil": -1213,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "1d2c8c974f6a1858e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 7158.9,
+          "yMil": -1213,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "bd5c577675c1a0d0",
+      "designator": "C17",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 7269.892801845124,
+      "yMil": -1280.0759393700796,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7232.490801845124,
+        "minY": -1302.7469393700794,
+        "maxX": 7307.294801845124,
+        "maxY": -1257.4049393700795
+      },
+      "pins": [
+        {
+          "id": "bd5c577675c1a0d0e7",
+          "number": "2",
+          "net": "VDCC",
+          "xMil": 7286.4,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "bd5c577675c1a0d0e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 7253.4,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "371292328a9f9e0b",
+      "designator": "C18",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8878.422801845125,
+      "yMil": -1605.1289393700768,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8841.020801845127,
+        "minY": -1627.799939370077,
+        "maxX": 8915.824801845127,
+        "maxY": -1582.4579393700765
+      },
+      "pins": [
+        {
+          "id": "371292328a9f9e0be7",
+          "number": "2",
+          "net": "VR_PA",
+          "xMil": 8895,
+          "yMil": -1605.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "371292328a9f9e0be8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 8861.9,
+          "yMil": -1605.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "d3ad1b3a34692143",
+      "designator": "C19",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 5503.182801845123,
+      "yMil": -2047.2899393700773,
+      "rotation": 0,
+      "bbox": {
+        "minX": 5465.780801845123,
+        "minY": -2069.9609393700775,
+        "maxX": 5540.584801845124,
+        "maxY": -2024.618939370077
+      },
+      "pins": [
+        {
+          "id": "d3ad1b3a34692143e7",
+          "number": "2",
+          "net": "$21N115",
+          "xMil": 5519.7,
+          "yMil": -2047.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "d3ad1b3a34692143e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 5486.6,
+          "yMil": -2047.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "27f91d52db5e8d9e",
+      "designator": "C20",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 6140.3978018451235,
+      "yMil": -1982.2629393700765,
+      "rotation": 0,
+      "bbox": {
+        "minX": 6102.995801845123,
+        "minY": -2004.9339393700768,
+        "maxX": 6177.7998018451235,
+        "maxY": -1959.5919393700763
+      },
+      "pins": [
+        {
+          "id": "27f91d52db5e8d9ee7",
+          "number": "2",
+          "net": "$21N122",
+          "xMil": 6156.9,
+          "yMil": -1982.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "27f91d52db5e8d9ee8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 6123.9,
+          "yMil": -1982.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "31cb4f57686da9a9",
+      "designator": "C21",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 5600.444801845124,
+      "yMil": -1475.0749393700794,
+      "rotation": 0,
+      "bbox": {
+        "minX": 5563.042801845124,
+        "minY": -1497.7459393700797,
+        "maxX": 5637.846801845125,
+        "maxY": -1452.4039393700791
+      },
+      "pins": [
+        {
+          "id": "31cb4f57686da9a9e7",
+          "number": "2",
+          "net": "NRESET",
+          "xMil": 5617,
+          "yMil": -1475.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "31cb4f57686da9a9e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 5583.9,
+          "yMil": -1475.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "316432025b8bbbf5",
+      "designator": "C22",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8197.775801845122,
+      "yMil": -488.72143937007877,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8160.373801845122,
+        "minY": -511.39243937007905,
+        "maxX": 8235.177801845122,
+        "maxY": -466.0504393700785
+      },
+      "pins": [
+        {
+          "id": "316432025b8bbbf5e7",
+          "number": "2",
+          "net": "$21N96",
+          "xMil": 8214.3,
+          "yMil": -488.7,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "316432025b8bbbf5e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 8181.2,
+          "yMil": -488.7,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "808fd23f0efc45d8",
+      "designator": "C40",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 3358.0334016401134,
+      "yMil": -441.09443937007825,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3320.631401640113,
+        "minY": -463.7654393700785,
+        "maxX": 3395.435401640113,
+        "maxY": -418.423439370078
+      },
+      "pins": [
+        {
+          "id": "808fd23f0efc45d8e7",
+          "number": "2",
+          "net": "PA_IN",
+          "xMil": 3374.6,
+          "yMil": -441.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "808fd23f0efc45d8e8",
+          "number": "1",
+          "net": "$22N78",
+          "xMil": 3341.5,
+          "yMil": -441.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "2f37b207a9c1a24b",
+      "designator": "C41",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 3596.619401640113,
+      "yMil": -239.20643937007867,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3559.2174016401127,
+        "minY": -261.87743937007895,
+        "maxX": 3634.0214016401123,
+        "maxY": -216.5354393700784
+      },
+      "pins": [
+        {
+          "id": "2f37b207a9c1a24be7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 3613.2,
+          "yMil": -239.2,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "2f37b207a9c1a24be8",
+          "number": "1",
+          "net": "$22N78",
+          "xMil": 3580.1,
+          "yMil": -239.2,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "63a65b994deb40a0",
+      "designator": "C42",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 3785.5974016401124,
+      "yMil": -239.2064393700781,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3748.1954016401123,
+        "minY": -261.8774393700784,
+        "maxX": 3822.9994016401124,
+        "maxY": -216.53543937007782
+      },
+      "pins": [
+        {
+          "id": "63a65b994deb40a0e7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 3802.1,
+          "yMil": -239.2,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "63a65b994deb40a0e8",
+          "number": "1",
+          "net": "$22N78",
+          "xMil": 3769.1,
+          "yMil": -239.2,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "bd07a7ae7aa7f28f",
+      "designator": "C43",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 5202.6554018451225,
+      "yMil": -506.0804393700778,
+      "rotation": 0,
+      "bbox": {
+        "minX": 5165.253401845122,
+        "minY": -528.7514393700781,
+        "maxX": 5240.057401845123,
+        "maxY": -483.4094393700775
+      },
+      "pins": [
+        {
+          "id": "bd07a7ae7aa7f28fe7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 5219.2,
+          "yMil": -506.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "bd07a7ae7aa7f28fe8",
+          "number": "1",
+          "net": "PA_OUT",
+          "xMil": 5186.1,
+          "yMil": -506.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "6f4d00bb53cd0dae",
+      "designator": "C44",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 4112.396401640113,
+      "yMil": -1169.5174393700809,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4074.994401640113,
+        "minY": -1192.1884393700811,
+        "maxX": 4149.798401640113,
+        "maxY": -1146.8464393700806
+      },
+      "pins": [
+        {
+          "id": "6f4d00bb53cd0daee7",
+          "number": "2",
+          "net": "3V6",
+          "xMil": 4128.9,
+          "yMil": -1169.5,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "6f4d00bb53cd0daee8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 4095.9,
+          "yMil": -1169.5,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2f97289a903052d",
+      "designator": "C45",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 4229.204401804114,
+      "yMil": -1169.5174393700806,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4169.483401640113,
+        "minY": -1202.4714393700806,
+        "maxX": 4288.929401845127,
+        "maxY": -1136.5604393700805
+      },
+      "pins": [
+        {
+          "id": "b2f97289a903052de14",
+          "number": "2",
+          "net": "3V6",
+          "xMil": 4256.8,
+          "yMil": -1169.5,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "b2f97289a903052de15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 4201.6,
+          "yMil": -1169.5,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "69f89eb681c04d2b",
+      "designator": "C46",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 4942.811401845123,
+      "yMil": -571.1074393700767,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4905.409401845123,
+        "minY": -593.778439370077,
+        "maxX": 4980.213401845123,
+        "maxY": -548.4364393700764
+      },
+      "pins": [
+        {
+          "id": "69f89eb681c04d2be7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 4959.4,
+          "yMil": -571.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "69f89eb681c04d2be8",
+          "number": "1",
+          "net": "$22N49",
+          "xMil": 4926.3,
+          "yMil": -571.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "67406803b78d59f1",
+      "designator": "C47",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 4616.952401845123,
+      "yMil": -1169.5174393700795,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4579.550401845123,
+        "minY": -1192.1884393700798,
+        "maxX": 4654.354401845123,
+        "maxY": -1146.8464393700792
+      },
+      "pins": [
+        {
+          "id": "67406803b78d59f1e7",
+          "number": "2",
+          "net": "3V6",
+          "xMil": 4633.5,
+          "yMil": -1169.5,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "67406803b78d59f1e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 4600.4,
+          "yMil": -1169.5,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "4af4fa249a710fe3",
+      "designator": "C48",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 5108.166401845123,
+      "yMil": -701.079439370078,
+      "rotation": 0,
+      "bbox": {
+        "minX": 5070.764401845123,
+        "minY": -723.7504393700783,
+        "maxX": 5145.568401845123,
+        "maxY": -678.4084393700778
+      },
+      "pins": [
+        {
+          "id": "4af4fa249a710fe3e7",
+          "number": "2",
+          "net": "PA_OUT",
+          "xMil": 5124.7,
+          "yMil": -701.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "4af4fa249a710fe3e8",
+          "number": "1",
+          "net": "$22N76",
+          "xMil": 5091.6,
+          "yMil": -701.1,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "35f648ca36349ee6",
+      "designator": "C49",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 3691.1084016401123,
+      "yMil": -826.8254393700806,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3653.706401640112,
+        "minY": -849.4964393700809,
+        "maxX": 3728.510401640112,
+        "maxY": -804.1544393700804
+      },
+      "pins": [
+        {
+          "id": "35f648ca36349ee6e7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 3707.6,
+          "yMil": -826.8,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "35f648ca36349ee6e8",
+          "number": "1",
+          "net": "PA_EN",
+          "xMil": 3674.6,
+          "yMil": -826.8,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "e4443afb9b960fda",
+      "designator": "C50",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 3880.086401640113,
+      "yMil": -826.8254393700806,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3842.684401640113,
+        "minY": -849.4964393700809,
+        "maxX": 3917.4884016401124,
+        "maxY": -804.1544393700804
+      },
+      "pins": [
+        {
+          "id": "e4443afb9b960fdae7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 3896.6,
+          "yMil": -826.8,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "e4443afb9b960fdae8",
+          "number": "1",
+          "net": "PA_EN",
+          "xMil": 3863.5,
+          "yMil": -826.8,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "4d76b3beff830461",
+      "designator": "C51",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 4112.396401640113,
+      "yMil": -826.8254393700806,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4074.9944016401128,
+        "minY": -849.4964393700809,
+        "maxX": 4149.798401640112,
+        "maxY": -804.1544393700804
+      },
+      "pins": [
+        {
+          "id": "4d76b3beff830461e7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 4128.9,
+          "yMil": -826.8,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "4d76b3beff830461e8",
+          "number": "1",
+          "net": "PA_EN",
+          "xMil": 4095.9,
+          "yMil": -826.8,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "d6ec89687f7ecb3c",
+      "designator": "C52",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8197.775801845122,
+      "yMil": -2112.3169393700764,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8160.373801845122,
+        "minY": -2134.9879393700767,
+        "maxX": 8235.177801845122,
+        "maxY": -2089.645939370076
+      },
+      "pins": [
+        {
+          "id": "d6ec89687f7ecb3ce7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 8214.3,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "d6ec89687f7ecb3ce8",
+          "number": "1",
+          "net": "VBAT",
+          "xMil": 8181.2,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "29938f4f2be5ee53",
+      "designator": "C53",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8544.073801845125,
+      "yMil": -2112.316939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8506.671801845125,
+        "minY": -2134.9879393700794,
+        "maxX": 8581.475801845125,
+        "maxY": -2089.645939370079
+      },
+      "pins": [
+        {
+          "id": "29938f4f2be5ee53e7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 8560.6,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "29938f4f2be5ee53e8",
+          "number": "1",
+          "net": "VBAT",
+          "xMil": 8527.5,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "1ec09531b9327d02",
+      "designator": "C54",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 8972.911801845126,
+      "yMil": -2112.316939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8935.509801845126,
+        "minY": -2134.9879393700794,
+        "maxX": 9010.313801845126,
+        "maxY": -2089.645939370079
+      },
+      "pins": [
+        {
+          "id": "1ec09531b9327d02e7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 8989.5,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "1ec09531b9327d02e8",
+          "number": "1",
+          "net": "VPAX1",
+          "xMil": 8956.4,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "9f54c77652a829b6",
+      "designator": "C55",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a356935cc9b17356",
+        "name": "C0402"
+      },
+      "xMil": 9377.062801845128,
+      "yMil": -2112.316939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9339.660801845128,
+        "minY": -2134.9879393700794,
+        "maxX": 9414.464801845128,
+        "maxY": -2089.645939370079
+      },
+      "pins": [
+        {
+          "id": "9f54c77652a829b6e7",
+          "number": "2",
+          "net": "GND",
+          "xMil": 9393.6,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "9f54c77652a829b6e8",
+          "number": "1",
+          "net": "VPAX",
+          "xMil": 9360.5,
+          "yMil": -2112.3,
+          "pad": [
+            "RECT",
+            19.7,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "bf42f4ab8a415312",
+      "designator": "C56",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 54.72100016400098,
+      "yMil": -535.5179393700786,
+      "rotation": 0,
+      "bbox": {
+        "minX": -5.000000000000071,
+        "minY": -568.4719393700786,
+        "maxX": 114.44600020501454,
+        "maxY": -502.5609393700786
+      },
+      "pins": [
+        {
+          "id": "bf42f4ab8a415312e14",
+          "number": "2",
+          "net": "$23N75",
+          "xMil": 82.3,
+          "yMil": -535.5,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "bf42f4ab8a415312e15",
+          "number": "1",
+          "net": "PA_OUT",
+          "xMil": 27.2,
+          "yMil": -535.5,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "85f96e0faa00a62e",
+      "designator": "C57",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 338.0950002050141,
+      "yMil": -610.8369393700771,
+      "rotation": 0,
+      "bbox": {
+        "minX": 278.37400004101306,
+        "minY": -643.7909393700771,
+        "maxX": 397.8200002460277,
+        "maxY": -577.8799393700772
+      },
+      "pins": [
+        {
+          "id": "85f96e0faa00a62ee14",
+          "number": "2",
+          "net": "$23N75",
+          "xMil": 365.7,
+          "yMil": -610.8,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "85f96e0faa00a62ee15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 310.5,
+          "yMil": -610.8,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "696192d39ac556b3",
+      "designator": "C58",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 601.8840002050136,
+      "yMil": -610.8369393700773,
+      "rotation": 0,
+      "bbox": {
+        "minX": 542.1630000410127,
+        "minY": -643.7909393700772,
+        "maxX": 661.6090002460272,
+        "maxY": -577.8799393700773
+      },
+      "pins": [
+        {
+          "id": "696192d39ac556b3e14",
+          "number": "2",
+          "net": "$23N75",
+          "xMil": 629.4,
+          "yMil": -610.8,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "696192d39ac556b3e15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 574.3,
+          "yMil": -610.8,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "f7f1adf156376140",
+      "designator": "C59",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 1990.3540009840574,
+      "yMil": -907.6139393700793,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1930.6330008200564,
+        "minY": -940.5679393700792,
+        "maxX": 2050.079001025071,
+        "maxY": -874.6569393700793
+      },
+      "pins": [
+        {
+          "id": "f7f1adf156376140e14",
+          "number": "2",
+          "net": "$23N62",
+          "xMil": 2017.9,
+          "yMil": -907.6,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "f7f1adf156376140e15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 1962.8,
+          "yMil": -907.6,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "bb906385bcbf6c7b",
+      "designator": "C60",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 2129.4850011890717,
+      "yMil": -907.6139393700794,
+      "rotation": 0,
+      "bbox": {
+        "minX": 2069.7640010250707,
+        "minY": -940.5679393700793,
+        "maxX": 2189.2100012300853,
+        "maxY": -874.6569393700793
+      },
+      "pins": [
+        {
+          "id": "bb906385bcbf6c7be14",
+          "number": "2",
+          "net": "$23N62",
+          "xMil": 2157,
+          "yMil": -907.6,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "bb906385bcbf6c7be15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 2101.9,
+          "yMil": -907.6,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "092d7851114ccb2d",
+      "designator": "C61",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 2405.905001394086,
+      "yMil": -907.6139393700796,
+      "rotation": 0,
+      "bbox": {
+        "minX": 2346.184001230085,
+        "minY": -940.5679393700797,
+        "maxX": 2465.6300014350995,
+        "maxY": -874.6569393700795
+      },
+      "pins": [
+        {
+          "id": "092d7851114ccb2de14",
+          "number": "2",
+          "net": "$23N63",
+          "xMil": 2433.5,
+          "yMil": -907.6,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "092d7851114ccb2de15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 2378.3,
+          "yMil": -907.6,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "ceb8f3184a29b713",
+      "designator": "C62",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 2545.0360015991,
+      "yMil": -826.3229393700777,
+      "rotation": 0,
+      "bbox": {
+        "minX": 2485.315001435099,
+        "minY": -859.2769393700778,
+        "maxX": 2604.7610016401136,
+        "maxY": -793.3659393700776
+      },
+      "pins": [
+        {
+          "id": "ceb8f3184a29b713e14",
+          "number": "2",
+          "net": "PA2_OUT",
+          "xMil": 2572.6,
+          "yMil": -826.3,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "ceb8f3184a29b713e15",
+          "number": "1",
+          "net": "$23N63",
+          "xMil": 2517.5,
+          "yMil": -826.3,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "2ffa7abe0062eff6",
+      "designator": "C63",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0dbe090c61bfe970",
+        "name": "C1206"
+      },
+      "xMil": 785.2230002460282,
+      "yMil": -388.29193937007733,
+      "rotation": 0,
+      "bbox": {
+        "minX": 681.2940002460282,
+        "minY": -434.3079393700773,
+        "maxX": 889.1520002460281,
+        "maxY": -342.2759393700773
+      },
+      "pins": [
+        {
+          "id": "2ffa7abe0062eff6e7",
+          "number": "2",
+          "net": "7V2_PA",
+          "xMil": 847.9,
+          "yMil": -388.3,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "2ffa7abe0062eff6e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 722.5,
+          "yMil": -388.3,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "8763b80b84f09d5d",
+      "designator": "C64",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 1068.5580004100282,
+      "yMil": -388.29193937007716,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1008.8370002460272,
+        "minY": -421.24593937007717,
+        "maxX": 1128.2830004510417,
+        "maxY": -355.33493937007705
+      },
+      "pins": [
+        {
+          "id": "8763b80b84f09d5de14",
+          "number": "2",
+          "net": "7V2_PA",
+          "xMil": 1096.1,
+          "yMil": -388.3,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "8763b80b84f09d5de15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 1041,
+          "yMil": -388.3,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "0e2d1a184d0f172f",
+      "designator": "C65",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 1289.89150057403,
+      "yMil": -388.29193937007744,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1230.170500410029,
+        "minY": -421.24593937007745,
+        "maxX": 1349.6165006150436,
+        "maxY": -355.33493937007734
+      },
+      "pins": [
+        {
+          "id": "0e2d1a184d0f172fe14",
+          "number": "2",
+          "net": "7V2_PA",
+          "xMil": 1317.5,
+          "yMil": -388.3,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "0e2d1a184d0f172fe15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 1262.3,
+          "yMil": -388.3,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "b77e8b6bba10df1b",
+      "designator": "C66",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0dbe090c61bfe970",
+        "name": "C1206"
+      },
+      "xMil": 501.8840002050142,
+      "yMil": -1141.864939370078,
+      "rotation": 0,
+      "bbox": {
+        "minX": 397.95500020501424,
+        "minY": -1187.880939370078,
+        "maxX": 605.8130002050142,
+        "maxY": -1095.8489393700781
+      },
+      "pins": [
+        {
+          "id": "b77e8b6bba10df1be7",
+          "number": "2",
+          "net": "PA2_VGG",
+          "xMil": 564.6,
+          "yMil": -1141.9,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "b77e8b6bba10df1be8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 439.2,
+          "yMil": -1141.9,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "13cc1f6b064192ec",
+      "designator": "C67",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 968.5580004100282,
+      "yMil": -1141.864939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 908.8370002460272,
+        "minY": -1174.818939370079,
+        "maxX": 1028.2830004510417,
+        "maxY": -1108.9079393700788
+      },
+      "pins": [
+        {
+          "id": "13cc1f6b064192ece14",
+          "number": "2",
+          "net": "PA2_VGG",
+          "xMil": 996.1,
+          "yMil": -1141.9,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "13cc1f6b064192ece15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 941,
+          "yMil": -1141.9,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "6404673fb0795bff",
+      "designator": "C68",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 1389.89150057403,
+      "yMil": -993.2099393700781,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1330.170500410029,
+        "minY": -1026.163939370078,
+        "maxX": 1449.6165006150436,
+        "maxY": -960.252939370078
+      },
+      "pins": [
+        {
+          "id": "6404673fb0795bffe14",
+          "number": "2",
+          "net": "PA2_VGG",
+          "xMil": 1417.5,
+          "yMil": -993.2,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "6404673fb0795bffe15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 1362.3,
+          "yMil": -993.2,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "5068a6f9591a63ab",
+      "designator": "C69",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 1189.8915005740296,
+      "yMil": -610.836939370077,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1130.1705004100286,
+        "minY": -643.7909393700767,
+        "maxX": 1249.616500615043,
+        "maxY": -577.8799393700768
+      },
+      "pins": [
+        {
+          "id": "5068a6f9591a63abe14",
+          "number": "2",
+          "net": "$23N76",
+          "xMil": 1217.5,
+          "yMil": -610.8,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "5068a6f9591a63abe15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 1162.3,
+          "yMil": -610.8,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "4959234531051772",
+      "designator": "C70",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "8dcf5f1fa51f6cc5",
+        "name": "C0603"
+      },
+      "xMil": 1851.2230007790433,
+      "yMil": -1043.2099393700782,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1791.502000615042,
+        "minY": -1076.163939370078,
+        "maxX": 1910.948000820057,
+        "maxY": -1010.252939370078
+      },
+      "pins": [
+        {
+          "id": "4959234531051772e14",
+          "number": "2",
+          "net": "$23N62",
+          "xMil": 1878.8,
+          "yMil": -1043.2,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "4959234531051772e15",
+          "number": "1",
+          "net": "GND",
+          "xMil": 1823.7,
+          "yMil": -1043.2,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "2daba1fd8e706d35",
+      "designator": "D3",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "d375cb0555197294",
+        "name": "DFN-2_L0.6-W0.3-P0.35-BI"
+      },
+      "xMil": 9145.663801845127,
+      "yMil": -838.3164393700802,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9130.880801845125,
+        "minY": -847.1944393700801,
+        "maxX": 9160.447801845126,
+        "maxY": -829.4384393700801
+      },
+      "pins": [
+        {
+          "id": "2daba1fd8e706d35e5",
+          "number": "2",
+          "net": "$21N109",
+          "xMil": 9153.5,
+          "yMil": -838.3,
+          "pad": [
+            "RECT",
+            9.4,
+            7.1,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "2daba1fd8e706d35e6",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9137.8,
+          "yMil": -838.3,
+          "pad": [
+            "RECT",
+            9.4,
+            7.1,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "140463db6f783330",
+      "designator": "FB1",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "dd9ba1647c20d8d1",
+        "name": "L0603"
+      },
+      "xMil": 7557.577801845123,
+      "yMil": -2487.885939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7498.510801845123,
+        "minY": -2516.5299393700793,
+        "maxX": 7616.646801845122,
+        "maxY": -2459.295939370079
+      },
+      "pins": [
+        {
+          "id": "140463db6f783330e7",
+          "number": "1",
+          "net": "VDCC1",
+          "xMil": 7530,
+          "yMil": -2487.9,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        },
+        {
+          "id": "140463db6f783330e8",
+          "number": "2",
+          "net": "VDCC",
+          "xMil": 7585.1,
+          "yMil": -2487.9,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "a890b3e67ac3c023",
+      "designator": "FB2",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "dd9ba1647c20d8d1",
+        "name": "L0603"
+      },
+      "xMil": 8313.929801845123,
+      "yMil": -2233.262939370078,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8254.862801845124,
+        "minY": -2261.906939370078,
+        "maxX": 8372.998801845124,
+        "maxY": -2204.672939370078
+      },
+      "pins": [
+        {
+          "id": "a890b3e67ac3c023e7",
+          "number": "1",
+          "net": "P3V3",
+          "xMil": 8286.4,
+          "yMil": -2233.3,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        },
+        {
+          "id": "a890b3e67ac3c023e8",
+          "number": "2",
+          "net": "VBAT",
+          "xMil": 8341.5,
+          "yMil": -2233.3,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "a0dd14403c926570",
+      "designator": "FB3",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "dd9ba1647c20d8d1",
+        "name": "L0603"
+      },
+      "xMil": 8081.619801845123,
+      "yMil": -2564.8049393700794,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8022.552801845123,
+        "minY": -2593.44893937008,
+        "maxX": 8140.6888018451245,
+        "maxY": -2536.2149393700797
+      },
+      "pins": [
+        {
+          "id": "a0dd14403c926570e7",
+          "number": "1",
+          "net": "VPAX1",
+          "xMil": 8054.1,
+          "yMil": -2564.8,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        },
+        {
+          "id": "a0dd14403c926570e8",
+          "number": "2",
+          "net": "VPAX",
+          "xMil": 8109.2,
+          "yMil": -2564.8,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "23c3369cbbeac936",
+      "designator": "FB4",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "5864f81cd179515d",
+        "name": "L1206"
+      },
+      "xMil": 338.0950002050142,
+      "yMil": -276.5749393700786,
+      "rotation": 0,
+      "bbox": {
+        "minX": 234.1660002050142,
+        "minY": -322.59093937007856,
+        "maxX": 442.02400020501415,
+        "maxY": -230.55893937007858
+      },
+      "pins": [
+        {
+          "id": "23c3369cbbeac936e11",
+          "number": "2",
+          "net": "7V2_PA",
+          "xMil": 400.8,
+          "yMil": -276.6,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "23c3369cbbeac936e12",
+          "number": "1",
+          "net": "7V2",
+          "xMil": 275.4,
+          "yMil": -276.6,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "f7c360afbe0c3588",
+      "designator": "J_ANT",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "247bb8d196d5109f",
+        "name": "ANT-SMD_U.FL-R-SMT10"
+      },
+      "xMil": 8544.073801845125,
+      "yMil": -1047.9779393700787,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8473.205801845124,
+        "minY": -1129.7549393700788,
+        "maxX": 8614.941801845123,
+        "maxY": -1001.713439370079
+      },
+      "pins": [
+        {
+          "id": "f7c360afbe0c3588e6",
+          "number": "3",
+          "net": "GND",
+          "xMil": 8599.2,
+          "yMil": -1073.6,
+          "pad": [
+            "RECT",
+            86.6,
+            31.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "f7c360afbe0c3588e7",
+          "number": "2",
+          "net": "$21N109",
+          "xMil": 8544.1,
+          "yMil": -1022.4,
+          "pad": [
+            "RECT",
+            41.3,
+            39.4,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "f7c360afbe0c3588e8",
+          "number": "1",
+          "net": "GND",
+          "xMil": 8489,
+          "yMil": -1073.6,
+          "pad": [
+            "RECT",
+            86.6,
+            31.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "6aa65b5696caea9a",
+      "designator": "L2",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "d2ec61f0e9d63e74",
+        "name": "IND-SMD_L1.0-W0.5-2"
+      },
+      "xMil": 7848.9428018451235,
+      "yMil": -362.8934393700796,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7823.351801845123,
+        "minY": -381.3384393700795,
+        "maxX": 7874.532801845124,
+        "maxY": -344.4484393700796
+      },
+      "pins": [
+        {
+          "id": "6aa65b5696caea9ae7",
+          "number": "2",
+          "net": "$21N174",
+          "xMil": 7866.7,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "6aa65b5696caea9ae8",
+          "number": "1",
+          "net": "$21N227",
+          "xMil": 7831.2,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "7abbee168c639a04",
+      "designator": "L3",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "3fb04b6aad261527",
+        "name": "L0402"
+      },
+      "xMil": 8416.118801845125,
+      "yMil": -362.89343937007925,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8371.016801845124,
+        "minY": -385.89343937007925,
+        "maxX": 8461.223801845124,
+        "maxY": -340.59343937007924
+      },
+      "pins": [
+        {
+          "id": "7abbee168c639a04e5",
+          "number": "2",
+          "net": "$21N92",
+          "xMil": 8432.7,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            21.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "7abbee168c639a04e6",
+          "number": "1",
+          "net": "$21N96",
+          "xMil": 8399.6,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            21.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "3f3cf85200e1b5a1",
+      "designator": "L4",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "c685008fdb8e9b37",
+        "name": "IND-SMD_L1.0-W0.6"
+      },
+      "xMil": 9072.911801845126,
+      "yMil": -1280.075939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9034.627801845127,
+        "minY": -1304.831939370079,
+        "maxX": 9111.195801845126,
+        "maxY": -1255.319939370079
+      },
+      "pins": [
+        {
+          "id": "3f3cf85200e1b5a1e3",
+          "number": "1",
+          "net": "$21N132",
+          "xMil": 9055.8,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            25.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "3f3cf85200e1b5a1e4",
+          "number": "2",
+          "net": "$21N102",
+          "xMil": 9090,
+          "yMil": -1280.1,
+          "pad": [
+            "RECT",
+            19.7,
+            25.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "180679ce4c5df4e2",
+      "designator": "L5",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "c685008fdb8e9b37",
+        "name": "IND-SMD_L1.0-W0.6"
+      },
+      "xMil": 8828.422801845125,
+      "yMil": -362.89343937007806,
+      "rotation": 0,
+      "bbox": {
+        "minX": 8790.138801845125,
+        "minY": -387.6494393700781,
+        "maxX": 8866.706801845125,
+        "maxY": -338.1374393700781
+      },
+      "pins": [
+        {
+          "id": "180679ce4c5df4e2e3",
+          "number": "1",
+          "net": "$21N92",
+          "xMil": 8811.3,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            19.7,
+            25.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "180679ce4c5df4e2e4",
+          "number": "2",
+          "net": "PA_IN",
+          "xMil": 8845.5,
+          "yMil": -362.9,
+          "pad": [
+            "RECT",
+            19.7,
+            25.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "95d4bfe76ba2072f",
+      "designator": "L6",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "d2ec61f0e9d63e74",
+        "name": "IND-SMD_L1.0-W0.5-2"
+      },
+      "xMil": 7640.255801845123,
+      "yMil": -300.0074393700779,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7614.6648018451215,
+        "minY": -318.45243937007797,
+        "maxX": 7665.845801845124,
+        "maxY": -281.56243937007787
+      },
+      "pins": [
+        {
+          "id": "95d4bfe76ba2072fe7",
+          "number": "2",
+          "net": "VR_PA",
+          "xMil": 7658,
+          "yMil": -300,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "95d4bfe76ba2072fe8",
+          "number": "1",
+          "net": "$21N227",
+          "xMil": 7622.5,
+          "yMil": -300,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "7490ce8f770f0e46",
+      "designator": "L7",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "dd9ba1647c20d8d1",
+        "name": "L0603"
+      },
+      "xMil": 7744.597801845122,
+      "yMil": -2183.262939370077,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7685.530801845123,
+        "minY": -2211.9069393700775,
+        "maxX": 7803.666801845122,
+        "maxY": -2154.6729393700775
+      },
+      "pins": [
+        {
+          "id": "7490ce8f770f0e46e7",
+          "number": "1",
+          "net": "$21N196",
+          "xMil": 7717,
+          "yMil": -2183.3,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        },
+        {
+          "id": "7490ce8f770f0e46e8",
+          "number": "2",
+          "net": "$21N179",
+          "xMil": 7772.2,
+          "yMil": -2183.3,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "c8b8caa34bcbcb0d",
+      "designator": "L14",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "bada31491435820e",
+        "name": "IND-SMD_L1.0-W0.5-1"
+      },
+      "xMil": 9202.814801845127,
+      "yMil": -488.72143937008076,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9180.132801845128,
+        "minY": -507.65843937008077,
+        "maxX": 9225.486801845127,
+        "maxY": -469.7844393700808
+      },
+      "pins": [
+        {
+          "id": "c8b8caa34bcbcb0de5",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9187.8,
+          "yMil": -488.7,
+          "pad": [
+            "RECT",
+            19.7,
+            9.8,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "c8b8caa34bcbcb0de6",
+          "number": "2",
+          "net": "PA_IN",
+          "xMil": 9217.8,
+          "yMil": -488.7,
+          "pad": [
+            "RECT",
+            19.7,
+            9.8,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "83c7ad8fbeeb553c",
+      "designator": "L20",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "dd9ba1647c20d8d1",
+        "name": "L0603"
+      },
+      "xMil": 3996.2404016401124,
+      "yMil": -441.09443937007853,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3937.1734016401124,
+        "minY": -469.7384393700786,
+        "maxX": 4055.309401640113,
+        "maxY": -412.50443937007856
+      },
+      "pins": [
+        {
+          "id": "83c7ad8fbeeb553ce7",
+          "number": "1",
+          "net": "$22N78",
+          "xMil": 3968.7,
+          "yMil": -441.1,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        },
+        {
+          "id": "83c7ad8fbeeb553ce8",
+          "number": "2",
+          "net": "$22N81",
+          "xMil": 4023.8,
+          "yMil": -441.1,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "55604f96f7305096",
+      "designator": "L22",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "d2ec61f0e9d63e74",
+        "name": "IND-SMD_L1.0-W0.5-2"
+      },
+      "xMil": 5025.489401845124,
+      "yMil": -701.0794393700797,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4999.898401845124,
+        "minY": -719.5244393700797,
+        "maxX": 5051.079401845124,
+        "maxY": -682.6344393700798
+      },
+      "pins": [
+        {
+          "id": "55604f96f7305096e7",
+          "number": "2",
+          "net": "$22N76",
+          "xMil": 5043.2,
+          "yMil": -701.1,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "55604f96f7305096e8",
+          "number": "1",
+          "net": "$22N49",
+          "xMil": 5007.8,
+          "yMil": -701.1,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "fb6d3db023041362",
+      "designator": "L23",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "d2ec61f0e9d63e74",
+        "name": "IND-SMD_L1.0-W0.5-2"
+      },
+      "xMil": 4534.275401845124,
+      "yMil": -993.0284393700808,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4508.684401845124,
+        "minY": -1011.4734393700808,
+        "maxX": 4559.865401845124,
+        "maxY": -974.5834393700808
+      },
+      "pins": [
+        {
+          "id": "fb6d3db023041362e7",
+          "number": "2",
+          "net": "$22N49",
+          "xMil": 4552,
+          "yMil": -993,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        },
+        {
+          "id": "fb6d3db023041362e8",
+          "number": "1",
+          "net": "3V6",
+          "xMil": 4516.6,
+          "yMil": -993,
+          "pad": [
+            "RECT",
+            21.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 90,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "79f614a92b7ea7b0",
+      "designator": "L30",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "a21773452a6de179",
+        "name": "IND-SMD_L1.7-W1.0"
+      },
+      "xMil": 1068.5580004100284,
+      "yMil": -535.5179393700782,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1026.6305004100286,
+        "minY": -558.1949393700781,
+        "maxX": 1110.4855004100284,
+        "maxY": -512.8409393700782
+      },
+      "pins": [
+        {
+          "id": "79f614a92b7ea7b0e5",
+          "number": "1",
+          "net": "$23N75",
+          "xMil": 1036.5,
+          "yMil": -535.5,
+          "pad": [
+            "RECT",
+            19.7,
+            43.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "79f614a92b7ea7b0e6",
+          "number": "2",
+          "net": "$23N76",
+          "xMil": 1100.6,
+          "yMil": -535.5,
+          "pad": [
+            "RECT",
+            19.7,
+            43.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "32ce9b6d139f30f6",
+      "designator": "L31",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "68a5fb1c8c6722e1",
+        "name": "IND-SMD_L1.6-W0.8-1"
+      },
+      "xMil": 2267.962001230085,
+      "yMil": -826.3229393700777,
+      "rotation": 0,
+      "bbox": {
+        "minX": 2208.895001230085,
+        "minY": -854.9719393700777,
+        "maxX": 2326.499001230085,
+        "maxY": -796.9559393700777
+      },
+      "pins": [
+        {
+          "id": "32ce9b6d139f30f6e15",
+          "number": "1",
+          "net": "$23N62",
+          "xMil": 2295.5,
+          "yMil": -826.3,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        },
+        {
+          "id": "32ce9b6d139f30f6e16",
+          "number": "2",
+          "net": "$23N63",
+          "xMil": 2240.4,
+          "yMil": -826.3,
+          "pad": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "hole": null,
+          "rotation": 180,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "2a29604f8b9b8950",
+      "designator": "L32",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "c7efa3623714cee5",
+        "name": "IND-SMD_L3.3-W2.7"
+      },
+      "xMil": 1696.6185006150422,
+      "yMil": -276.5749393700788,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1621.420000615042,
+        "minY": -336.6144393700789,
+        "maxX": 1771.8170006150424,
+        "maxY": -216.53543937007882
+      },
+      "pins": [
+        {
+          "id": "2a29604f8b9b8950e5",
+          "number": "2",
+          "net": "$23N62",
+          "xMil": 1751.7,
+          "yMil": -276.6,
+          "pad": [
+            "RECT",
+            40.2,
+            120.1,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "2a29604f8b9b8950e6",
+          "number": "1",
+          "net": "7V2_PA",
+          "xMil": 1641.5,
+          "yMil": -276.6,
+          "pad": [
+            "RECT",
+            40.2,
+            120.1,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "3f619d1da5356d50",
+      "designator": "Q1",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "b7f8b7722b790970",
+        "name": "SOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR"
+      },
+      "xMil": 4801.3214018451245,
+      "yMil": -441.0944393700777,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4674.039401845124,
+        "minY": -535.6714393700777,
+        "maxX": 4885.724401845124,
+        "maxY": -346.5074393700777
+      },
+      "pins": [
+        {
+          "id": "3f619d1da5356d50e7",
+          "number": "1",
+          "net": "$22N81",
+          "xMil": 4854.7,
+          "yMil": -500.1,
+          "pad": [
+            "RECT",
+            62,
+            26.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "3f619d1da5356d50e8",
+          "number": "3",
+          "net": "$22N49",
+          "xMil": 4854.7,
+          "yMil": -382,
+          "pad": [
+            "RECT",
+            62,
+            26.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "3f619d1da5356d50e9",
+          "number": "2",
+          "net": "GND",
+          "xMil": 4747.9,
+          "yMil": -441.1,
+          "pad": [
+            "POLYGON",
+            [
+              4711.4304,
+              -403.6904,
+              "L",
+              4784.4304,
+              -403.6904,
+              4786.1834,
+              -403.7324,
+              4787.9324,
+              -403.8554,
+              4789.6744,
+              -404.0604,
+              4791.4044,
+              -404.3464,
+              4793.1194,
+              -404.7144,
+              4794.8144,
+              -405.1614,
+              4796.4874,
+              -405.6874,
+              4798.1334,
+              -406.2914,
+              4799.7494,
+              -406.9724,
+              4801.3324,
+              -407.7274,
+              4802.8774,
+              -408.5564,
+              4804.3824,
+              -409.4574,
+              4805.8434,
+              -410.4274,
+              4807.2574,
+              -411.4644,
+              4808.6204,
+              -412.5664,
+              4809.9314,
+              -413.7324,
+              4811.1854,
+              -414.9574,
+              4812.3814,
+              -416.2404,
+              4813.5154,
+              -417.5774,
+              4814.5854,
+              -418.9664,
+              4815.5894,
+              -420.4044,
+              4816.5244,
+              -421.8874,
+              4817.3894,
+              -423.4134,
+              4818.1824,
+              -424.9774,
+              4818.9004,
+              -428.0994,
+              4885.7244,
+              -428.0994,
+              4885.7244,
+              -454.0834,
+              4818.9004,
+              -454.0834,
+              4818.1824,
+              -457.2074,
+              4817.3894,
+              -458.7714,
+              4816.5244,
+              -460.2974,
+              4815.5894,
+              -461.7804,
+              4814.5854,
+              -463.2184,
+              4813.5154,
+              -464.6074,
+              4812.3814,
+              -465.9444,
+              4811.1854,
+              -467.2274,
+              4809.9314,
+              -468.4524,
+              4808.6204,
+              -469.6184,
+              4807.2574,
+              -470.7204,
+              4805.8434,
+              -471.7574,
+              4804.3824,
+              -472.7274,
+              4802.8774,
+              -473.6284,
+              4801.3324,
+              -474.4574,
+              4799.7494,
+              -475.2124,
+              4798.1334,
+              -475.8934,
+              4796.4874,
+              -476.4974,
+              4794.8144,
+              -477.0234,
+              4793.1194,
+              -477.4704,
+              4791.4044,
+              -477.8384,
+              4789.6744,
+              -478.1244,
+              4787.9324,
+              -478.3294,
+              4786.1834,
+              -478.4524,
+              4784.4304,
+              -478.4944,
+              4711.4304,
+              -478.4944,
+              4709.6774,
+              -478.4524,
+              4707.9284,
+              -478.3294,
+              4706.1864,
+              -478.1244,
+              4704.4564,
+              -477.8384,
+              4702.7414,
+              -477.4704,
+              4701.0464,
+              -477.0234,
+              4699.3734,
+              -476.4974,
+              4697.7274,
+              -475.8934,
+              4696.1114,
+              -475.2124,
+              4694.5284,
+              -474.4574,
+              4692.9834,
+              -473.6284,
+              4691.4784,
+              -472.7274,
+              4690.0174,
+              -471.7574,
+              4688.6034,
+              -470.7204,
+              4687.2404,
+              -469.6184,
+              4685.9294,
+              -468.4524,
+              4684.6754,
+              -467.2274,
+              4683.4794,
+              -465.9444,
+              4682.3454,
+              -464.6074,
+              4681.2754,
+              -463.2184,
+              4680.2714,
+              -461.7804,
+              4679.3364,
+              -460.2974,
+              4678.4714,
+              -458.7714,
+              4677.6784,
+              -457.2074,
+              4676.9604,
+              -455.6074,
+              4676.3174,
+              -453.9764,
+              4675.7524,
+              -452.3164,
+              4675.2654,
+              -450.6314,
+              4674.8584,
+              -448.9254,
+              4674.5314,
+              -447.2034,
+              4674.2854,
+              -445.4664,
+              4674.1214,
+              -443.7204,
+              4674.0394,
+              -441.9694,
+              4674.0394,
+              -440.2154,
+              4674.1214,
+              -438.4644,
+              4674.2854,
+              -436.7184,
+              4674.5314,
+              -434.9814,
+              4674.8584,
+              -433.2594,
+              4675.2654,
+              -431.5534,
+              4675.7524,
+              -429.8684,
+              4676.3174,
+              -428.2084,
+              4676.9604,
+              -426.5774,
+              4677.6784,
+              -424.9774,
+              4678.4714,
+              -423.4134,
+              4679.3364,
+              -421.8874,
+              4680.2714,
+              -420.4044,
+              4681.2754,
+              -418.9664,
+              4682.3454,
+              -417.5774,
+              4683.4794,
+              -416.2404,
+              4684.6754,
+              -414.9574,
+              4685.9294,
+              -413.7324,
+              4687.2404,
+              -412.5664,
+              4688.6034,
+              -411.4644,
+              4690.0174,
+              -410.4274,
+              4691.4784,
+              -409.4574,
+              4692.9834,
+              -408.5564,
+              4694.5284,
+              -407.7274,
+              4696.1114,
+              -406.9724,
+              4697.7274,
+              -406.2914,
+              4699.3734,
+              -405.6874,
+              4701.0464,
+              -405.1614,
+              4702.7414,
+              -404.7144,
+              4704.4564,
+              -404.3464,
+              4706.1864,
+              -404.0604,
+              4707.9284,
+              -403.8554,
+              4709.6774,
+              -403.7324,
+              4711.4304,
+              -403.6904
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            44.88240000000002
+          ],
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "74334ad3db05263a",
+      "designator": "Q3",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "10dec137205cc46d",
+        "name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+      },
+      "xMil": 3474.1754016401133,
+      "yMil": -932.2684393700806,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3415.120401640113,
+        "minY": -995.3554393700806,
+        "maxX": 3539.532401640113,
+        "maxY": -869.1814393700805
+      },
+      "pins": [
+        {
+          "id": "74334ad3db05263ae9",
+          "number": "1",
+          "net": "$22N65",
+          "xMil": 3513.5,
+          "yMil": -969.7,
+          "pad": [
+            "RECT",
+            39.4,
+            25.6,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "74334ad3db05263ae10",
+          "number": "2",
+          "net": "P3V3",
+          "xMil": 3513.5,
+          "yMil": -894.9,
+          "pad": [
+            "RECT",
+            39.4,
+            25.6,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "74334ad3db05263ae11",
+          "number": "3",
+          "net": "PA_EN",
+          "xMil": 3434.8,
+          "yMil": -932.3,
+          "pad": [
+            "RECT",
+            39.4,
+            25.6,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "87b041746b129038",
+      "designator": "Q_PA2",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "b7f8b7722b790970",
+        "name": "SOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR"
+      },
+      "xMil": 1696.6185006150426,
+      "yMil": -535.5179393700774,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1569.3365006150425,
+        "minY": -630.0949393700774,
+        "maxX": 1781.0215006150424,
+        "maxY": -440.9309393700775
+      },
+      "pins": [
+        {
+          "id": "87b041746b129038e7",
+          "number": "1",
+          "net": "$23N76",
+          "xMil": 1750,
+          "yMil": -594.6,
+          "pad": [
+            "RECT",
+            62,
+            26.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "87b041746b129038e8",
+          "number": "3",
+          "net": "$23N62",
+          "xMil": 1750,
+          "yMil": -476.5,
+          "pad": [
+            "RECT",
+            62,
+            26.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "87b041746b129038e9",
+          "number": "2",
+          "net": "GND",
+          "xMil": 1643.2,
+          "yMil": -535.5,
+          "pad": [
+            "POLYGON",
+            [
+              1606.7275,
+              -498.1139,
+              "L",
+              1679.7275,
+              -498.1139,
+              1681.4805,
+              -498.1559,
+              1683.2295,
+              -498.2789,
+              1684.9715,
+              -498.4839,
+              1686.7015,
+              -498.7699,
+              1688.4165,
+              -499.1379,
+              1690.1115,
+              -499.5849,
+              1691.7845,
+              -500.1109,
+              1693.4305,
+              -500.7149,
+              1695.0465,
+              -501.3959,
+              1696.6295,
+              -502.1509,
+              1698.1745,
+              -502.9799,
+              1699.6795,
+              -503.8809,
+              1701.1405,
+              -504.8509,
+              1702.5545,
+              -505.8879,
+              1703.9175,
+              -506.9899,
+              1705.2285,
+              -508.1559,
+              1706.4825,
+              -509.3809,
+              1707.6785,
+              -510.6639,
+              1708.8125,
+              -512.0009,
+              1709.8825,
+              -513.3899,
+              1710.8865,
+              -514.8279,
+              1711.8215,
+              -516.3109,
+              1712.6865,
+              -517.8369,
+              1713.4795,
+              -519.4009,
+              1714.1975,
+              -522.5229,
+              1781.0215,
+              -522.5229,
+              1781.0215,
+              -548.5069,
+              1714.1975,
+              -548.5069,
+              1713.4795,
+              -551.6309,
+              1712.6865,
+              -553.1949,
+              1711.8215,
+              -554.7209,
+              1710.8865,
+              -556.2039,
+              1709.8825,
+              -557.6419,
+              1708.8125,
+              -559.0309,
+              1707.6785,
+              -560.3679,
+              1706.4825,
+              -561.6509,
+              1705.2285,
+              -562.8759,
+              1703.9175,
+              -564.0419,
+              1702.5545,
+              -565.1439,
+              1701.1405,
+              -566.1809,
+              1699.6795,
+              -567.1509,
+              1698.1745,
+              -568.0519,
+              1696.6295,
+              -568.8809,
+              1695.0465,
+              -569.6359,
+              1693.4305,
+              -570.3169,
+              1691.7845,
+              -570.9209,
+              1690.1115,
+              -571.4469,
+              1688.4165,
+              -571.8939,
+              1686.7015,
+              -572.2619,
+              1684.9715,
+              -572.5479,
+              1683.2295,
+              -572.7529,
+              1681.4805,
+              -572.8759,
+              1679.7275,
+              -572.9179,
+              1606.7275,
+              -572.9179,
+              1604.9745,
+              -572.8759,
+              1603.2255,
+              -572.7529,
+              1601.4835,
+              -572.5479,
+              1599.7535,
+              -572.2619,
+              1598.0385,
+              -571.8939,
+              1596.3435,
+              -571.4469,
+              1594.6705,
+              -570.9209,
+              1593.0245,
+              -570.3169,
+              1591.4085,
+              -569.6359,
+              1589.8255,
+              -568.8809,
+              1588.2805,
+              -568.0519,
+              1586.7755,
+              -567.1509,
+              1585.3145,
+              -566.1809,
+              1583.9005,
+              -565.1439,
+              1582.5375,
+              -564.0419,
+              1581.2265,
+              -562.8759,
+              1579.9725,
+              -561.6509,
+              1578.7765,
+              -560.3679,
+              1577.6425,
+              -559.0309,
+              1576.5725,
+              -557.6419,
+              1575.5685,
+              -556.2039,
+              1574.6335,
+              -554.7209,
+              1573.7685,
+              -553.1949,
+              1572.9755,
+              -551.6309,
+              1572.2575,
+              -550.0309,
+              1571.6145,
+              -548.3999,
+              1571.0495,
+              -546.7399,
+              1570.5625,
+              -545.0549,
+              1570.1555,
+              -543.3489,
+              1569.8285,
+              -541.6269,
+              1569.5825,
+              -539.8899,
+              1569.4185,
+              -538.1439,
+              1569.3365,
+              -536.3929,
+              1569.3365,
+              -534.6389,
+              1569.4185,
+              -532.8879,
+              1569.5825,
+              -531.1419,
+              1569.8285,
+              -529.4049,
+              1570.1555,
+              -527.6829,
+              1570.5625,
+              -525.9769,
+              1571.0495,
+              -524.2919,
+              1571.6145,
+              -522.6319,
+              1572.2575,
+              -521.0009,
+              1572.9755,
+              -519.4009,
+              1573.7685,
+              -517.8369,
+              1574.6335,
+              -516.3109,
+              1575.5685,
+              -514.8279,
+              1576.5725,
+              -513.3899,
+              1577.6425,
+              -512.0009,
+              1578.7765,
+              -510.6639,
+              1579.9725,
+              -509.3809,
+              1581.2265,
+              -508.1559,
+              1582.5375,
+              -506.9899,
+              1583.9005,
+              -505.8879,
+              1585.3145,
+              -504.8509,
+              1586.7755,
+              -503.8809,
+              1588.2805,
+              -502.9799,
+              1589.8255,
+              -502.1509,
+              1591.4085,
+              -501.3959,
+              1593.0245,
+              -500.7149,
+              1594.6705,
+              -500.1109,
+              1596.3435,
+              -499.5849,
+              1598.0385,
+              -499.1379,
+              1599.7535,
+              -498.7699,
+              1601.4835,
+              -498.4839,
+              1603.2255,
+              -498.2789,
+              1604.9745,
+              -498.1559,
+              1606.7275,
+              -498.1139
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            44.88240000000002
+          ],
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "8550ccd05d33c92e",
+      "designator": "R1",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 9974.951301845125,
+      "yMil": -959.3984393700794,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9934.776301845126,
+        "minY": -982.0284393700795,
+        "maxX": 10015.126301845125,
+        "maxY": -936.7684393700795
+      },
+      "pins": [
+        {
+          "id": "8550ccd05d33c92ee12",
+          "number": "2",
+          "net": "DIO7",
+          "xMil": 9992,
+          "yMil": -959.4,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "8550ccd05d33c92ee13",
+          "number": "1",
+          "net": "$21N222",
+          "xMil": 9957.9,
+          "yMil": -959.4,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1f6b4b758ea5676",
+      "designator": "R2",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 9874.916301845127,
+      "yMil": -1147.9779393700805,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9834.741301845126,
+        "minY": -1170.6079393700807,
+        "maxX": 9915.091301845128,
+        "maxY": -1125.3479393700807
+      },
+      "pins": [
+        {
+          "id": "b1f6b4b758ea5676e12",
+          "number": "2",
+          "net": "$21N222",
+          "xMil": 9892,
+          "yMil": -1148,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "b1f6b4b758ea5676e13",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9857.9,
+          "yMil": -1148,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "98586332a3d47b2f",
+      "designator": "R3",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 9774.881301845127,
+      "yMil": -959.3984393700792,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9734.706301845128,
+        "minY": -982.0284393700792,
+        "maxX": 9815.056301845128,
+        "maxY": -936.7684393700791
+      },
+      "pins": [
+        {
+          "id": "98586332a3d47b2fe12",
+          "number": "2",
+          "net": "$21N222",
+          "xMil": 9791.9,
+          "yMil": -959.4,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "98586332a3d47b2fe13",
+          "number": "1",
+          "net": "$21N223",
+          "xMil": 9757.8,
+          "yMil": -959.4,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "1fd141c9294e409f",
+      "designator": "R4",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 5600.444801845124,
+      "yMil": -1345.061939370079,
+      "rotation": 0,
+      "bbox": {
+        "minX": 5560.269801845125,
+        "minY": -1367.6919393700791,
+        "maxX": 5640.619801845123,
+        "maxY": -1322.431939370079
+      },
+      "pins": [
+        {
+          "id": "1fd141c9294e409fe12",
+          "number": "2",
+          "net": "P3V3",
+          "xMil": 5617.5,
+          "yMil": -1345.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "1fd141c9294e409fe13",
+          "number": "1",
+          "net": "NRESET",
+          "xMil": 5583.4,
+          "yMil": -1345.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "ffc2b297565f3ed8",
+      "designator": "R5",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 3160.736401640113,
+      "yMil": -761.8394393700801,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3120.561401640113,
+        "minY": -784.4694393700802,
+        "maxX": 3200.9114016401127,
+        "maxY": -739.2094393700801
+      },
+      "pins": [
+        {
+          "id": "ffc2b297565f3ed8e12",
+          "number": "2",
+          "net": "$22N66",
+          "xMil": 3177.8,
+          "yMil": -761.8,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "ffc2b297565f3ed8e13",
+          "number": "1",
+          "net": "P3V3",
+          "xMil": 3143.7,
+          "yMil": -761.8,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "1322b0215a84d723",
+      "designator": "R6",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 3260.771401640113,
+      "yMil": -932.2684393700808,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3220.596401640113,
+        "minY": -954.898439370081,
+        "maxX": 3300.9464016401125,
+        "maxY": -909.6384393700807
+      },
+      "pins": [
+        {
+          "id": "1322b0215a84d723e12",
+          "number": "2",
+          "net": "$22N66",
+          "xMil": 3277.8,
+          "yMil": -932.3,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "1322b0215a84d723e13",
+          "number": "1",
+          "net": "$22N65",
+          "xMil": 3243.7,
+          "yMil": -932.3,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "4376cfac33f8cadb",
+      "designator": "R20",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 2841.786401640113,
+      "yMil": -1094.245439370081,
+      "rotation": 0,
+      "bbox": {
+        "minX": 2801.6114016401134,
+        "minY": -1116.8754393700808,
+        "maxX": 2881.961401640113,
+        "maxY": -1071.6154393700808
+      },
+      "pins": [
+        {
+          "id": "4376cfac33f8cadbe12",
+          "number": "2",
+          "net": "$22N27",
+          "xMil": 2858.8,
+          "yMil": -1094.2,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "4376cfac33f8cadbe13",
+          "number": "1",
+          "net": "DIO7",
+          "xMil": 2824.7,
+          "yMil": -1094.2,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "b5ae0ec9baf74c77",
+      "designator": "R21",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 2941.821401640113,
+      "yMil": -1234.5034393700803,
+      "rotation": 0,
+      "bbox": {
+        "minX": 2901.6464016401133,
+        "minY": -1257.1334393700804,
+        "maxX": 2981.9964016401127,
+        "maxY": -1211.8734393700802
+      },
+      "pins": [
+        {
+          "id": "b5ae0ec9baf74c77e12",
+          "number": "2",
+          "net": "GND",
+          "xMil": 2958.9,
+          "yMil": -1234.5,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "b5ae0ec9baf74c77e13",
+          "number": "1",
+          "net": "$22N27",
+          "xMil": 2924.8,
+          "yMil": -1234.5,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "7af2ed5210d1932f",
+      "designator": "R22",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 4448.824401845125,
+      "yMil": -441.0944393700794,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4408.649401845125,
+        "minY": -463.72443937007944,
+        "maxX": 4488.999401845125,
+        "maxY": -418.46443937007933
+      },
+      "pins": [
+        {
+          "id": "7af2ed5210d1932fe12",
+          "number": "2",
+          "net": "$22N81",
+          "xMil": 4465.9,
+          "yMil": -441.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "7af2ed5210d1932fe13",
+          "number": "1",
+          "net": "$22N82",
+          "xMil": 4431.8,
+          "yMil": -441.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "75fd413341f03cb0",
+      "designator": "R23",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 4348.789401845126,
+      "yMil": -636.0934393700779,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4308.614401845127,
+        "minY": -658.723439370078,
+        "maxX": 4388.964401845126,
+        "maxY": -613.4634393700778
+      },
+      "pins": [
+        {
+          "id": "75fd413341f03cb0e12",
+          "number": "2",
+          "net": "$22N82",
+          "xMil": 4365.8,
+          "yMil": -636.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "75fd413341f03cb0e13",
+          "number": "1",
+          "net": "PA_EN",
+          "xMil": 4331.7,
+          "yMil": -636.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "c7004cf341a0a891",
+      "designator": "R24",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 4348.789401845126,
+      "yMil": -304.1924393700782,
+      "rotation": 0,
+      "bbox": {
+        "minX": 4308.614401845127,
+        "minY": -326.82243937007826,
+        "maxX": 4388.964401845126,
+        "maxY": -281.56243937007815
+      },
+      "pins": [
+        {
+          "id": "c7004cf341a0a891e12",
+          "number": "2",
+          "net": "GND",
+          "xMil": 4365.8,
+          "yMil": -304.2,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "c7004cf341a0a891e13",
+          "number": "1",
+          "net": "$22N82",
+          "xMil": 4331.7,
+          "yMil": -304.2,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "140b7bd389e611f1",
+      "designator": "R30",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 1509.476500615043,
+      "yMil": -686.1059393700771,
+      "rotation": 0,
+      "bbox": {
+        "minX": 1469.301500615043,
+        "minY": -708.7359393700772,
+        "maxX": 1549.651500615043,
+        "maxY": -663.475939370077
+      },
+      "pins": [
+        {
+          "id": "140b7bd389e611f1e12",
+          "number": "2",
+          "net": "$23N76",
+          "xMil": 1526.5,
+          "yMil": -686.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "140b7bd389e611f1e13",
+          "number": "1",
+          "net": "PA2_VGG",
+          "xMil": 1492.4,
+          "yMil": -686.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "13262eeb7139e40c",
+      "designator": "R31",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 174.30600020501402,
+      "yMil": -751.0509393700778,
+      "rotation": 0,
+      "bbox": {
+        "minX": 134.13100020501417,
+        "minY": -773.6809393700776,
+        "maxX": 214.48100020501386,
+        "maxY": -728.420939370078
+      },
+      "pins": [
+        {
+          "id": "13262eeb7139e40ce12",
+          "number": "2",
+          "net": "PA2_VGG",
+          "xMil": 191.3,
+          "yMil": -751.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "13262eeb7139e40ce13",
+          "number": "1",
+          "net": "PA_EN",
+          "xMil": 157.3,
+          "yMil": -751.1,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "6d6cf3a60e89f2a5",
+      "designator": "R32",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "0da343e16ca9efb6",
+        "name": "R0402"
+      },
+      "xMil": 338.09500020501446,
+      "yMil": -1141.8649393700787,
+      "rotation": 0,
+      "bbox": {
+        "minX": 297.9200002050146,
+        "minY": -1164.4949393700786,
+        "maxX": 378.2700002050143,
+        "maxY": -1119.2349393700788
+      },
+      "pins": [
+        {
+          "id": "6d6cf3a60e89f2a5e12",
+          "number": "2",
+          "net": "PA2_VGG",
+          "xMil": 355.1,
+          "yMil": -1141.9,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "6d6cf3a60e89f2a5e13",
+          "number": "1",
+          "net": "GND",
+          "xMil": 321.1,
+          "yMil": -1141.9,
+          "pad": [
+            "RECT",
+            22.3,
+            21.3,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "d5501d70081b44eb",
+      "designator": "T1",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "10dec137205cc46d",
+        "name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+      },
+      "xMil": 3060.736401640113,
+      "yMil": -1094.2454393700802,
+      "rotation": 0,
+      "bbox": {
+        "minX": 3001.6814016401127,
+        "minY": -1157.3324393700802,
+        "maxX": 3126.0934016401134,
+        "maxY": -1031.1584393700803
+      },
+      "pins": [
+        {
+          "id": "d5501d70081b44ebe9",
+          "number": "1",
+          "net": "$22N27",
+          "xMil": 3100.1,
+          "yMil": -1131.6,
+          "pad": [
+            "RECT",
+            39.4,
+            25.6,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "d5501d70081b44ebe10",
+          "number": "2",
+          "net": "GND",
+          "xMil": 3100.1,
+          "yMil": -1056.8,
+          "pad": [
+            "RECT",
+            39.4,
+            25.6,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "d5501d70081b44ebe11",
+          "number": "3",
+          "net": "$22N66",
+          "xMil": 3021.4,
+          "yMil": -1094.2,
+          "pad": [
+            "RECT",
+            39.4,
+            25.6,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "57cf28d01eaa101b",
+      "designator": "U3",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "27e3a224243496fd",
+        "name": "QFN32_L5.0-W5.0-P0.5-EP3.6"
+      },
+      "xMil": 7457.577801845123,
+      "yMil": -1761.824939370076,
+      "rotation": 0,
+      "bbox": {
+        "minX": 7326.979801845123,
+        "minY": -1876.164939370076,
+        "maxX": 7571.917801845122,
+        "maxY": -1647.484939370076
+      },
+      "pins": [
+        {
+          "id": "57cf28d01eaa101be37",
+          "number": "1",
+          "net": "VR_PA",
+          "xMil": 7363.1,
+          "yMil": -1691.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be38",
+          "number": "2",
+          "net": "VPAX",
+          "xMil": 7363.1,
+          "yMil": -1711.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be39",
+          "number": "3",
+          "net": "",
+          "xMil": 7363.1,
+          "yMil": -1731.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be40",
+          "number": "4",
+          "net": "$21N115",
+          "xMil": 7363.1,
+          "yMil": -1751.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be41",
+          "number": "5",
+          "net": "$21N122",
+          "xMil": 7363.1,
+          "yMil": -1771.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be42",
+          "number": "6",
+          "net": "",
+          "xMil": 7363.1,
+          "yMil": -1791.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be43",
+          "number": "7",
+          "net": "",
+          "xMil": 7363.1,
+          "yMil": -1811.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be44",
+          "number": "8",
+          "net": "",
+          "xMil": 7363.1,
+          "yMil": -1831.9,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be45",
+          "number": "13",
+          "net": "VPAX1",
+          "xMil": 7467.6,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be46",
+          "number": "14",
+          "net": "$21N196",
+          "xMil": 7487.5,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be47",
+          "number": "15",
+          "net": "GND",
+          "xMil": 7507.5,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be48",
+          "number": "16",
+          "net": "$21N179",
+          "xMil": 7527.5,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be49",
+          "number": "33",
+          "net": "GND",
+          "xMil": 7457.6,
+          "yMil": -1761.8,
+          "pad": [
+            "RECT",
+            141.7,
+            141.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be50",
+          "number": "9",
+          "net": "",
+          "xMil": 7387.6,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be51",
+          "number": "10",
+          "net": "DIO8",
+          "xMil": 7407.6,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be52",
+          "number": "11",
+          "net": "DIO7",
+          "xMil": 7427.6,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be53",
+          "number": "12",
+          "net": "VDCC1",
+          "xMil": 7447.5,
+          "yMil": -1856.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be54",
+          "number": "17",
+          "net": "VBAT",
+          "xMil": 7552.1,
+          "yMil": -1831.7,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be55",
+          "number": "18",
+          "net": "DIO6",
+          "xMil": 7552.1,
+          "yMil": -1811.7,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be56",
+          "number": "19",
+          "net": "DIO5",
+          "xMil": 7552.1,
+          "yMil": -1791.8,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be57",
+          "number": "20",
+          "net": "NRESET",
+          "xMil": 7552.1,
+          "yMil": -1771.8,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be58",
+          "number": "21",
+          "net": "MISO",
+          "xMil": 7552.1,
+          "yMil": -1751.7,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be59",
+          "number": "22",
+          "net": "MOSI",
+          "xMil": 7552.1,
+          "yMil": -1731.7,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be60",
+          "number": "23",
+          "net": "SCK",
+          "xMil": 7552.1,
+          "yMil": -1711.7,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be61",
+          "number": "24",
+          "net": "NSS",
+          "xMil": 7552.1,
+          "yMil": -1691.7,
+          "pad": [
+            "RECT",
+            24,
+            10,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be62",
+          "number": "25",
+          "net": "BUSY",
+          "xMil": 7527.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be63",
+          "number": "26",
+          "net": "VDCC",
+          "xMil": 7507.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be64",
+          "number": "27",
+          "net": "$21N227",
+          "xMil": 7487.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be65",
+          "number": "28",
+          "net": "$21N227",
+          "xMil": 7467.7,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be66",
+          "number": "29",
+          "net": "$21N132",
+          "xMil": 7447.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be67",
+          "number": "30",
+          "net": "GND",
+          "xMil": 7427.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be68",
+          "number": "31",
+          "net": "",
+          "xMil": 7407.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "57cf28d01eaa101be69",
+          "number": "32",
+          "net": "",
+          "xMil": 7387.6,
+          "yMil": -1667.3,
+          "pad": [
+            "RECT",
+            10,
+            24,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "a55d52a9a56645cc",
+      "designator": "U4",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "e6241fa5eb6a3555",
+        "name": "QFN-12_L2.0-W2.0-P0.50-BL-EP0.8"
+      },
+      "xMil": 9574.591801845128,
+      "yMil": -638.3164393700788,
+      "rotation": 0,
+      "bbox": {
+        "minX": 9528.638801845129,
+        "minY": -702.2494393700788,
+        "maxX": 9620.532301845127,
+        "maxY": -592.3704393700789
+      },
+      "pins": [
+        {
+          "id": "a55d52a9a56645cce25",
+          "number": "2",
+          "net": "$21N109",
+          "xMil": 9574.6,
+          "yMil": -674.9,
+          "pad": [
+            "RECT",
+            9.8,
+            18.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce26",
+          "number": "5",
+          "net": "$21N101",
+          "xMil": 9611.2,
+          "yMil": -638.3,
+          "pad": [
+            "RECT",
+            18.7,
+            9.8,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce27",
+          "number": "8",
+          "net": "P3V3",
+          "xMil": 9574.6,
+          "yMil": -601.7,
+          "pad": [
+            "RECT",
+            9.8,
+            18.7,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce28",
+          "number": "11",
+          "net": "PA2_OUT",
+          "xMil": 9538,
+          "yMil": -638.3,
+          "pad": [
+            "RECT",
+            18.7,
+            9.8,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce29",
+          "number": "13",
+          "net": "GND",
+          "xMil": 9574.6,
+          "yMil": -638.3,
+          "pad": [
+            "RECT",
+            33.5,
+            33.5,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce30",
+          "number": "10",
+          "net": "GND",
+          "xMil": 9538,
+          "yMil": -618.6,
+          "pad": [
+            "POLYGON",
+            [
+              9528.6648,
+              -613.7094,
+              "L",
+              9539.9358,
+              -613.6964,
+              9547.3378,
+              -617.4204,
+              9547.3488,
+              -623.4724,
+              9547.3488,
+              -623.5254,
+              9528.6388,
+              -623.5254,
+              9528.6388,
+              -613.7094,
+              9528.6648,
+              -613.7094
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.8955999999999875
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce31",
+          "number": "9",
+          "net": "P3V3",
+          "xMil": 9554.9,
+          "yMil": -601.7,
+          "pad": [
+            "POLYGON",
+            [
+              9550.0128,
+              -592.3964,
+              "L",
+              9550.0128,
+              -592.3704,
+              9559.8288,
+              -592.3704,
+              9559.8288,
+              -611.0804,
+              9559.7758,
+              -611.0804,
+              9553.7238,
+              -611.0694,
+              9549.9998,
+              -603.6674,
+              9550.0128,
+              -592.3964
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.896200000000007
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce32",
+          "number": "7",
+          "net": "$21N223",
+          "xMil": 9594.3,
+          "yMil": -601.7,
+          "pad": [
+            "POLYGON",
+            [
+              9599.1588,
+              -592.4244,
+              "L",
+              9599.1718,
+              -603.6954,
+              9595.4478,
+              -611.0974,
+              9589.3958,
+              -611.1084,
+              9589.3428,
+              -611.1084,
+              9589.3428,
+              -592.3984,
+              9599.1588,
+              -592.3984,
+              9599.1588,
+              -592.4244
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.896200000000007
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce33",
+          "number": "6",
+          "net": "GND",
+          "xMil": 9611.2,
+          "yMil": -618.6,
+          "pad": [
+            "POLYGON",
+            [
+              9620.4848,
+              -613.7434,
+              "L",
+              9620.5108,
+              -613.7434,
+              9620.5108,
+              -623.5594,
+              9601.8008,
+              -623.5594,
+              9601.8008,
+              -623.5064,
+              9601.8118,
+              -617.4544,
+              9609.2138,
+              -613.7304,
+              9620.4848,
+              -613.7434
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.8955999999999875
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce34",
+          "number": "4",
+          "net": "GND",
+          "xMil": 9611.2,
+          "yMil": -658,
+          "pad": [
+            "POLYGON",
+            [
+              9620.4778,
+              -662.8934,
+              "L",
+              9609.2068,
+              -662.9064,
+              9601.8048,
+              -659.1824,
+              9601.7938,
+              -653.1304,
+              9601.7938,
+              -653.0774,
+              9620.5038,
+              -653.0774,
+              9620.5038,
+              -662.8934,
+              9620.4778,
+              -662.8934
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.89620000000005
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce35",
+          "number": "3",
+          "net": "GND",
+          "xMil": 9594.3,
+          "yMil": -674.9,
+          "pad": [
+            "POLYGON",
+            [
+              9599.1778,
+              -684.2154,
+              "L",
+              9599.1778,
+              -684.2414,
+              9589.3618,
+              -684.2414,
+              9589.3618,
+              -665.5314,
+              9589.4148,
+              -665.5314,
+              9595.4668,
+              -665.5424,
+              9599.1908,
+              -672.9444,
+              9599.1778,
+              -684.2154
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.896199999999965
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce36",
+          "number": "1",
+          "net": "GND",
+          "xMil": 9554.9,
+          "yMil": -674.9,
+          "pad": [
+            "POLYGON",
+            [
+              9549.9858,
+              -684.2324,
+              "L",
+              9549.9728,
+              -672.9614,
+              9553.6968,
+              -665.5594,
+              9559.7488,
+              -665.5484,
+              9559.8018,
+              -665.5484,
+              9559.8018,
+              -684.2584,
+              9549.9858,
+              -684.2584,
+              9549.9858,
+              -684.2324
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.896199999999965
+          ],
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "a55d52a9a56645cce37",
+          "number": "12",
+          "net": "GND",
+          "xMil": 9538,
+          "yMil": -658,
+          "pad": [
+            "POLYGON",
+            [
+              9528.6938,
+              -662.8984,
+              "L",
+              9528.6678,
+              -662.8984,
+              9528.6678,
+              -653.0824,
+              9547.3778,
+              -653.0824,
+              9547.3778,
+              -653.1354,
+              9547.3668,
+              -659.1874,
+              9539.9648,
+              -662.9114,
+              9528.6938,
+              -662.8984
+            ]
+          ],
+          "hole": [
+            "ROUND",
+            5.896199999999965
+          ],
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    },
+    {
+      "id": "7476eca2a60cc6dc",
+      "designator": "Y2",
+      "footprint": {
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+        "uuid": "106bdc4354788e52",
+        "name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+      },
+      "xMil": 6000.444801845124,
+      "yMil": -1861.824939370078,
+      "rotation": 0,
+      "bbox": {
+        "minX": 5908.578801845124,
+        "minY": -1939.906939370078,
+        "maxX": 6083.310801845124,
+        "maxY": -1792.732939370078
+      },
+      "pins": [
+        {
+          "id": "7476eca2a60cc6dce13",
+          "number": "1",
+          "net": "$21N115",
+          "xMil": 5957.1,
+          "yMil": -1895.3,
+          "pad": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "7476eca2a60cc6dce14",
+          "number": "2",
+          "net": "GND",
+          "xMil": 6043.8,
+          "yMil": -1895.3,
+          "pad": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "7476eca2a60cc6dce15",
+          "number": "3",
+          "net": "$21N122",
+          "xMil": 6043.8,
+          "yMil": -1828.4,
+          "pad": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        },
+        {
+          "id": "7476eca2a60cc6dce16",
+          "number": "4",
+          "net": "GND",
+          "xMil": 5957.1,
+          "yMil": -1828.4,
+          "pad": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "hole": null,
+          "rotation": 0,
+          "layer": 1
+        }
+      ]
+    }
+  ],
+  "drcPassed": false
+}

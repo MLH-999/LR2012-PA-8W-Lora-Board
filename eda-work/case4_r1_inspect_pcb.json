@@ -1,0 +1,20 @@
+{
+  "pcbUuid": "d20fcd23e9f4b231",
+  "tabId": "d20fcd23e9f4b231@d68c5dab861e46ecb125114904b982b4",
+  "ready": true,
+  "current": {
+    "itemType": "PCB",
+    "uuid": "d20fcd23e9f4b231",
+    "name": "PCB1",
+    "parentProjectUuid": "d68c5dab861e46ecb125114904b982b4",
+    "parentBoardName": "Board1"
+  },
+  "origin": {
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "components": [],
+  "lines": [],
+  "pads": [],
+  "vias": []
+}
