@@ -1,0 +1,467 @@
+{
+  "added": {
+    "C54": {
+      "ok": true,
+      "value": {
+        "primitiveId": "a9304e60a405ad0f",
+        "designator": "C54"
+      }
+    },
+    "C55": {
+      "ok": true,
+      "value": {
+        "primitiveId": "c95960933d298cd5",
+        "designator": "C55"
+      }
+    }
+  },
+  "source": {
+    "C54": {
+      "primitiveId": "a9304e60a405ad0f",
+      "x": 680,
+      "y": 230,
+      "pins": [
+        {
+          "pinId": "a9304e60a405ad0f-e1",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 700,
+          "y": 230
+        },
+        {
+          "pinId": "a9304e60a405ad0f-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 660,
+          "y": 230
+        }
+      ]
+    },
+    "C55": {
+      "primitiveId": "c95960933d298cd5",
+      "x": 750,
+      "y": 230,
+      "pins": [
+        {
+          "pinId": "c95960933d298cd5-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 750,
+          "y": 250
+        },
+        {
+          "pinId": "c95960933d298cd5-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 750,
+          "y": 210
+        }
+      ]
+    }
+  },
+  "readback": [
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "d777eb1dd6cf542d",
+      "componentType": "netflag",
+      "x": 165,
+      "y": 380,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "VPAX",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "f07288020198d82c",
+        "name": "Power-5V"
+      },
+      "symbol": {
+        "uuid": "a29e321caa15f901",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "Power-5V"
+      },
+      "footprint": {
+        "uuid": ""
+      },
+      "designator": "",
+      "name": "VPAX",
+      "uniqueId": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "67b6732f4bffa8e9",
+      "componentType": "netflag",
+      "x": 320,
+      "y": 195,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 180,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "VPAX",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "f07288020198d82c",
+        "name": "Power-5V"
+      },
+      "symbol": {
+        "uuid": "a29e321caa15f901",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "Power-5V"
+      },
+      "footprint": {
+        "uuid": ""
+      },
+      "designator": "",
+      "name": "VPAX",
+      "uniqueId": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Relevance": "[]",
+        "Description": "Power-5V"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "a9304e60a405ad0f",
+      "componentType": "part",
+      "x": 680,
+      "y": 230,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 90,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "7c9e1877807ba152",
+        "name": "CGA2B2C0G1H101J050BD"
+      },
+      "symbol": {
+        "uuid": "ebe6a90adc80e41f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CGA2B2C0G1H101J050BD"
+      },
+      "footprint": {
+        "uuid": "a356935cc9b17356",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402"
+      },
+      "designator": "C54",
+      "name": "CGA2B2C0G1H101J050BD",
+      "uniqueId": "gge618",
+      "manufacturer": "TDK",
+      "manufacturerId": "CGA2B2C0G1H101J050BD",
+      "supplier": "LCSC",
+      "supplierId": "C3882000",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "100pF ±5% 50V",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/231023/mlcc_automotive_epoxy_en-25241f6963bbf79c1be36ff9ad8d665f.pdf",
+        "Value": "100pF",
+        "Tolerance": "±5%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:100pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "c95960933d298cd5",
+      "componentType": "part",
+      "x": 750,
+      "y": 230,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 90,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "550f132961475568",
+        "name": "CGA2B2C0G1H102J050BD"
+      },
+      "symbol": {
+        "uuid": "9cbb056b4bed465b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CGA2B2C0G1H102J050BD"
+      },
+      "footprint": {
+        "uuid": "a356935cc9b17356",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0402"
+      },
+      "designator": "C55",
+      "name": "CGA2B2C0G1H102J050BD",
+      "uniqueId": "gge619",
+      "manufacturer": "TDK",
+      "manufacturerId": "CGA2B2C0G1H102J050BD",
+      "supplier": "LCSC",
+      "supplierId": "C3875996",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "1nF ±5% 50V",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CGA2B2C0G1H102J050BD/4444523.html",
+        "Value": "1nF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:1nF;精度:±5%;额定电压:50V;温度系数:C0G;"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "c09df027861313fe",
+      "componentType": "netflag",
+      "x": 700,
+      "y": 210,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 180,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "VPAX",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "f07288020198d82c",
+        "name": "Power-5V"
+      },
+      "symbol": {
+        "uuid": "a29e321caa15f901",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "Power-5V"
+      },
+      "footprint": {
+        "uuid": ""
+      },
+      "designator": "",
+      "name": "VPAX",
+      "uniqueId": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "f08158ae39887cd9",
+      "componentType": "netflag",
+      "x": 750,
+      "y": 190,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 180,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "VPAX",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "f07288020198d82c",
+        "name": "Power-5V"
+      },
+      "symbol": {
+        "uuid": "a29e321caa15f901",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "Power-5V"
+      },
+      "footprint": {
+        "uuid": ""
+      },
+      "designator": "",
+      "name": "VPAX",
+      "uniqueId": "",
+      "otherProperty": {
+        "Global Net Name": "VPAX",
+        "Description": "Power-5V",
+        "Relevance": "[]"
+      }
+    }
+  ],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "171e6d3a3209ab1c",
+          "sheet": "87d3349289e30d13",
+          "name": "$21N158"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "a9304e60a405ad0f",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C44,C40,C51($21I151)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C54,C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C54,C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C54,C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "c95960933d298cd5",
+          "sheet": "87d3349289e30d13",
+          "name": "C55,C47,C50($21I152)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C55,C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C55,C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22($22I7)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        }
+      ]
+    }
+  ]
+}
