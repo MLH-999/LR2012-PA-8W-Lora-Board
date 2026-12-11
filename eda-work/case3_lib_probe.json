@@ -1,0 +1,627 @@
+{
+  "project": {
+    "itemType": "Project",
+    "uuid": "d68c5dab861e46ecb125114904b982b4",
+    "friendlyName": "LR2012一级原理图",
+    "name": "major_pcb/LR2012一级原理图",
+    "teamUuid": "736c615c3e45418695332950a95d5aa2",
+    "description": "",
+    "data": [
+      {
+        "itemType": "Board",
+        "name": "Board1",
+        "schematic": {
+          "itemType": "Schematic",
+          "uuid": "2102d0b36fd87724",
+          "name": "Schematic1",
+          "page": [
+            {
+              "itemType": "Schematic Page",
+              "uuid": "87d3349289e30d13",
+              "name": "P21",
+              "parentSchematicUuid": "2102d0b36fd87724",
+              "showTitleBlock": true,
+              "titleBlockData": {
+                "Symbol": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "Drawing-Symbol_A4"
+                },
+                "Company": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "嘉立创EDA"
+                },
+                "Drawed": {
+                  "showTitle": false,
+                  "showValue": true,
+                  "value": ""
+                },
+                "Reviewed": {
+                  "showTitle": false,
+                  "showValue": true,
+                  "value": ""
+                },
+                "Part Number": {
+                  "showTitle": false,
+                  "showValue": true,
+                  "value": ""
+                },
+                "Version": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "V1.0"
+                },
+                "Page Size": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "A4"
+                },
+                "@Project Name": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "LR2012一级原理图"
+                },
+                "@Update Date": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "2026-12-11"
+                },
+                "@Create Date": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "2026-12-08"
+                },
+                "Device": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Drawing-Symbol_A4"
+                },
+                "@Board Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Board1"
+                },
+                "@Page Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "P21"
+                },
+                "@Create Time": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "12:53:05"
+                },
+                "@Page Count": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 2
+                },
+                "@Page No": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 1
+                },
+                "@Schematic Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Schematic1"
+                },
+                "@Update Time": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "17:01:52"
+                },
+                "@Assembly Variant": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Basic"
+                },
+                "Border": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "1"
+                },
+                "Title Block Position": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "3"
+                },
+                "Size": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "A4"
+                },
+                "Width": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 1655
+                },
+                "Height": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 1170
+                },
+                "Region Start": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "1"
+                },
+                "X Region Count": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 6
+                },
+                "Y Region Count": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 4
+                },
+                "Blade Width": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 10
+                },
+                "Color": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": ""
+                },
+                "Title Block": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "1"
+                },
+                "Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": ""
+                },
+                "Description": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": ""
+                },
+                "ID": {}
+              }
+            },
+            {
+              "itemType": "Schematic Page",
+              "uuid": "8176075c0e165cd6",
+              "name": "P22",
+              "parentSchematicUuid": "2102d0b36fd87724",
+              "showTitleBlock": true,
+              "titleBlockData": {
+                "Symbol": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "Drawing-Symbol_A4"
+                },
+                "Company": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "嘉立创EDA"
+                },
+                "Drawed": {
+                  "showTitle": false,
+                  "showValue": true,
+                  "value": ""
+                },
+                "Reviewed": {
+                  "showTitle": false,
+                  "showValue": true,
+                  "value": ""
+                },
+                "Part Number": {
+                  "showTitle": false,
+                  "showValue": true,
+                  "value": ""
+                },
+                "Version": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "V1.0"
+                },
+                "Page Size": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "A4"
+                },
+                "@Project Name": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "LR2012一级原理图"
+                },
+                "@Update Date": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "2026-12-11"
+                },
+                "@Create Date": {
+                  "showTitle": false,
+                  "showValue": false,
+                  "value": "2026-12-10"
+                },
+                "Device": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Drawing-Symbol_A4"
+                },
+                "@Board Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Board1"
+                },
+                "@Page Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "P22"
+                },
+                "@Create Time": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "17:53:09"
+                },
+                "@Page Count": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 2
+                },
+                "@Page No": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 2
+                },
+                "@Schematic Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Schematic1"
+                },
+                "@Update Time": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "15:30:21"
+                },
+                "@Assembly Variant": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "Basic"
+                },
+                "Border": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "1"
+                },
+                "Title Block Position": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "3"
+                },
+                "Size": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "A4"
+                },
+                "Width": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 1170
+                },
+                "Height": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 825
+                },
+                "Region Start": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "1"
+                },
+                "X Region Count": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 6
+                },
+                "Y Region Count": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 4
+                },
+                "Blade Width": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": 10
+                },
+                "Color": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": ""
+                },
+                "Title Block": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": "1"
+                },
+                "Name": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": ""
+                },
+                "Description": {
+                  "showTitle": null,
+                  "showValue": null,
+                  "value": ""
+                },
+                "ID": {}
+              }
+            }
+          ],
+          "parentProjectUuid": "d68c5dab861e46ecb125114904b982b4",
+          "parentBoardName": "Board1"
+        },
+        "pcb": {
+          "itemType": "PCB",
+          "name": "PCB1",
+          "uuid": "d20fcd23e9f4b231",
+          "parentBoardName": "Board1",
+          "parentProjectUuid": "d68c5dab861e46ecb125114904b982b4"
+        },
+        "parentProjectUuid": "d68c5dab861e46ecb125114904b982b4"
+      },
+      {
+        "itemType": "Panel",
+        "uuid": "753ec399fd0dc462",
+        "name": "Panel1",
+        "parentProjectUuid": "d68c5dab861e46ecb125114904b982b4"
+      }
+    ]
+  },
+  "search": {
+    "GRM1885C1H101JA01": [
+      {
+        "name": "GRM1885C1H101JA01D",
+        "uuid": "1e38b9848bec42b5b707876a1b832303",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H101JA01D",
+          "uuid": "2cad48730a254f54b1b0efef9aeca682",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "GRM1885C1H101JA01J",
+        "uuid": "78adedae07164d1d92a4d1bf583699e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H101JA01J",
+          "uuid": "4711bf0552364445958660552c93a821",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "GRM1885C1H150JA01": [
+      {
+        "name": "GRM1885C1H150JA01D",
+        "uuid": "57e741820af14cb7bd807707e53f995e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H150JA01D",
+          "uuid": "e86df40ce13b4005812fec32031ff5d4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "GRM1885C1H220JA01": [
+      {
+        "name": "GRM1885C1H220JA01J",
+        "uuid": "aae420f6a68a4de3918eaaf20a2e63b2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H220JA01J",
+          "uuid": "e2bc6a78fb8b408b835a708b2e8b62c2",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "GRM1885C1H220JA01D",
+        "uuid": "3d240fa64e4f48b1bdeb9f0c19efceb7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H220JA01D",
+          "uuid": "44cf0f1dfed543fda2b062e82dbf8cdc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "GRM1885C1H8R0JA01": [],
+    "GRM31CR61H106KA12L": [
+      {
+        "name": "GRM31CR61H106KA12L",
+        "uuid": "d64eb2c378bb42f2a0025f070f57c1f8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM31CR61H106KA12L",
+          "uuid": "5cba4689d9bb40f98c6be19e01f73fe4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C1206",
+        "footprint": {
+          "name": "C1206",
+          "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "GRM1885C1H102JA01": [
+      {
+        "name": "GRM1885C1H102JA01J",
+        "uuid": "cf70c8b302104f739f4a492df36f8b86",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H102JA01J",
+          "uuid": "114abc51f6f04e7e85cb37525b868ffb",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "GRM1885C1H102JA01D",
+        "uuid": "230833b8d5c34ef6ad479034195157e9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GRM1885C1H102JA01D",
+          "uuid": "39460fd3f00b407b9ddd694a99e530d4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "C0603",
+        "footprint": {
+          "name": "C0603",
+          "uuid": "76d6c29a47804db487f8a92b2621751b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "GRM32ER61H474KA12L": [],
+    "LQW18AN5N6D00D": [
+      {
+        "name": "LQW18AN5N6D00D",
+        "uuid": "5f6116086b37492d9632216448f238d1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "LQW18AN5N6D00D",
+          "uuid": "43c7ab199c904bfda458b96efec0dd91",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "IND-SMD_L1.7-W1.0",
+        "footprint": {
+          "name": "IND-SMD_L1.7-W1.0",
+          "uuid": "b82e1766e35f4d4795cd8dc21e33e533",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "BLM31KN121SH1L": [
+      {
+        "name": "BLM31KN121SH1L",
+        "uuid": "2d12d4f5ada1475587dfd9ee2bc339aa",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "BLM31KN121SH1L",
+          "uuid": "dba4cad08d134e81a7208c7e5cd8f628",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "L1206",
+        "footprint": {
+          "name": "L1206",
+          "uuid": "784a255cccaa4c4c96875a64538eb5f0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "0402WGF510JTCE": [
+      {
+        "name": "0402WGF510JTCE",
+        "uuid": "7c5b8b5bd1174c3b9ad213db9835e938",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "0402WGF510JTCE",
+          "uuid": "bce185685c0444f6b5ce892e85f75163",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "R0402",
+        "footprint": {
+          "name": "R0402",
+          "uuid": "df9dfd54cabd403f88cae9927dcd418d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "0402WGF1001TCE": [
+      {
+        "name": "0402WGF1001TCE",
+        "uuid": "65abbad5fa864933b552e0f016ece0db",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "0402WGF1001TCE",
+          "uuid": "18e085fc20b941a69c01086555a38f6c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "R0402",
+        "footprint": {
+          "name": "R0402",
+          "uuid": "df9dfd54cabd403f88cae9927dcd418d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "0402WGF2871TCE": [
+      {
+        "name": "0402WGF2871TCE",
+        "uuid": "5b366b3769944a158cd29748a6599707",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "0402WGF2871TCE",
+          "uuid": "798edd5154d545d28b974f24b06ea138",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "R0402",
+        "footprint": {
+          "name": "R0402",
+          "uuid": "df9dfd54cabd403f88cae9927dcd418d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ]
+  },
+  "projectHtl": [
+    {
+      "name": "HTL7G06S009P",
+      "uuid": "1cdd4a25a7951ee4",
+      "symbol": {
+        "name": "HTL7G06S009P",
+        "uuid": "0583f3357f4ce7ad",
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+      },
+      "footprint": {
+        "name": "SOT-89-3_L4.5-W2.4-P1.50-LS3.9-BR",
+        "uuid": "b7f8b7722b790970",
+        "libraryUuid": "d68c5dab861e46ecb125114904b982b4"
+      }
+    }
+  ]
+}

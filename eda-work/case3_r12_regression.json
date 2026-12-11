@@ -1,0 +1,10 @@
+{
+  "before": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r10_merge_nets.net",
+  "after": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r12_final_link.net",
+  "expectedChange": "Only U4-11 moves from PA_OUT to PA2_OUT; all component records and all other nets must remain identical.",
+  "componentCountBefore": 92,
+  "componentCountAfter": 92,
+  "componentChanges": [],
+  "unexpectedNetChanges": [],
+  "pass": true
+}

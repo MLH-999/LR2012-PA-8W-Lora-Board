@@ -1,0 +1,13 @@
+{
+  "before": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r12_final_link.net",
+  "after": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\case3_r13_online_reopen.net",
+  "byteIdentical": false,
+  "componentCountBefore": 92,
+  "componentCountAfter": 92,
+  "networkCountBefore": 51,
+  "networkCountAfter": 51,
+  "componentDifferences": [],
+  "networkDifferences": [],
+  "pass": true,
+  "note": "Byte-level ordering may change after reopen; component contents and pin-level connectivity must be identical."
+}

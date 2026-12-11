@@ -1,0 +1,1124 @@
+{
+  "existing": {
+    "P21": {
+      "L2": {
+        "primitiveId": "c9a6f94d037d9aa1",
+        "x": 450,
+        "y": 720,
+        "rotation": 0,
+        "properties": {
+          "LCSC Part Name": "10nH ±3%",
+          "Supplier Part": "C341683",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN10NH00D",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN10NH00D/318808.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "de4b49180c8f50f3",
+          "Designator": "L2",
+          "Footprint": "d2ec61f0e9d63e74",
+          "3D Model": "f6c22d4cf139430b91b441426683a788",
+          "3D Model Title": "IND-SMD_L1.0-W0.5-2",
+          "3D Model Transform": "39.37,23.622,0,0,0,0,-0.513,0,0",
+          "Value": "10nH",
+          "Tolerance": "±3%",
+          "Current Rating": "500mA",
+          "Current - Saturation(Isat)": "-",
+          "DC Resistance(DCR)": "170mΩ",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:10nH;精度:±3%;额定电流:500mA;饱和电流(Isat):-;",
+          "Device": "7935ac6bac046440",
+          "Unique ID": "gge515",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": ""
+        },
+        "pins": [
+          {
+            "pinId": "c9a6f94d037d9aa1-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 470,
+            "y": 720
+          },
+          {
+            "pinId": "c9a6f94d037d9aa1-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 430,
+            "y": 720
+          }
+        ]
+      },
+      "L3": {
+        "primitiveId": "ed64e1ac91a4c9cd",
+        "x": 575,
+        "y": 720,
+        "rotation": 0,
+        "properties": {
+          "LCSC Part Name": "5.1nH",
+          "Supplier Part": "C113117",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN5N1C00D",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN5N1C00D/114352.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "e982fd0516465146",
+          "Designator": "L3",
+          "Footprint": "3fb04b6aad261527",
+          "3D Model": "d8d36575a3234d4790bfa765c88664a7",
+          "3D Model Title": "L0402_L1.0-W0.5-H0.5_BEAD",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0.0005,0",
+          "Application Grade": "消费级",
+          "Name": "={Manufacturer Part}",
+          "Description": "",
+          "Device": "b9bc68a603e03694",
+          "Unique ID": "gge518",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Value": "5.1nH"
+        },
+        "pins": [
+          {
+            "pinId": "ed64e1ac91a4c9cd-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 595,
+            "y": 720
+          },
+          {
+            "pinId": "ed64e1ac91a4c9cd-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 555,
+            "y": 720
+          }
+        ]
+      },
+      "L4": {
+        "primitiveId": "0be857705e678eec",
+        "x": 690,
+        "y": 490,
+        "rotation": 0,
+        "properties": {
+          "LCSC Part Name": "75nH ±2%",
+          "Supplier Part": "C341787",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN75NG00D",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN75NG00D/318956.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "dd33d8db9e9b82de",
+          "Designator": "L4",
+          "Footprint": "c685008fdb8e9b37",
+          "3D Model": "d39378c88e8e49528fca825bd6071cf0",
+          "3D Model Title": "IND-SMD_L1.0-W0.6",
+          "3D Model Transform": "39.37,23.622,0,0,0,0,0,0,0",
+          "Value": "75nH",
+          "Tolerance": "±2%",
+          "Current Rating": "135mA",
+          "Current - Saturation(Isat)": "-",
+          "DC Resistance(DCR)": "2.1Ω",
+          "Type": "绕线电感",
+          "Application Grade": "消费级",
+          "Name": "LQW15AN75NG00D",
+          "Description": "电感值:75nH;精度:±2%;额定电流:135mA;饱和电流(Isat):-;类型:绕线电感;",
+          "Device": "894a83569b73edd7",
+          "Unique ID": "gge527",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": ""
+        },
+        "pins": [
+          {
+            "pinId": "0be857705e678eec-e0",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 710,
+            "y": 490
+          },
+          {
+            "pinId": "0be857705e678eec-e4",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 670,
+            "y": 490
+          }
+        ]
+      },
+      "L5": {
+        "primitiveId": "3e4b78564a81c952",
+        "x": 655,
+        "y": 720,
+        "rotation": 0,
+        "properties": {
+          "LCSC Part Name": "7.5nH ±3%",
+          "Supplier Part": "C397303",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN7N5H00D",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN7N5H00D/378863.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "c7a0d076a102e371",
+          "Designator": "L5",
+          "Footprint": "c685008fdb8e9b37",
+          "3D Model": "d39378c88e8e49528fca825bd6071cf0",
+          "3D Model Title": "IND-SMD_L1.0-W0.6",
+          "3D Model Transform": "39.37,23.622,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": "",
+          "Device": "2e1b33527d627fdc",
+          "Unique ID": "gge521",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Value": "7.5nH"
+        },
+        "pins": [
+          {
+            "pinId": "3e4b78564a81c952-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 675,
+            "y": 720
+          },
+          {
+            "pinId": "3e4b78564a81c952-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 635,
+            "y": 720
+          }
+        ]
+      },
+      "L6": {
+        "primitiveId": "8d5c5ae29223b1a7",
+        "x": 370,
+        "y": 750,
+        "rotation": 90,
+        "properties": {
+          "LCSC Part Name": "22nH ±3%",
+          "Supplier Part": "C703122",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN22NH00D",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN22NH00D/738551.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "3d62619aa05ac1da",
+          "Designator": "L6",
+          "Footprint": "d2ec61f0e9d63e74",
+          "3D Model": "f6c22d4cf139430b91b441426683a788",
+          "3D Model Title": "IND-SMD_L1.0-W0.5-2",
+          "3D Model Transform": "39.37,23.622,0,0,0,0,-0.513,0,0",
+          "Value": "22nH",
+          "Tolerance": "±3%",
+          "Current Rating": "310mA",
+          "Current - Saturation(Isat)": "-",
+          "DC Resistance(DCR)": "300mΩ",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:22nH;精度:±3%;额定电流:310mA;饱和电流(Isat):-;",
+          "Device": "61213de2b384b5b0",
+          "Unique ID": "gge513",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": ""
+        },
+        "pins": [
+          {
+            "pinId": "8d5c5ae29223b1a7-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 370,
+            "y": 770
+          },
+          {
+            "pinId": "8d5c5ae29223b1a7-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 370,
+            "y": 730
+          }
+        ]
+      },
+      "L7": {
+        "primitiveId": "dff88e608c0aa8e9",
+        "x": 410,
+        "y": 155,
+        "rotation": 0,
+        "properties": {
+          "LCSC Part Name": "4.7uH ±20%",
+          "Supplier Part": "C383401",
+          "Manufacturer": "TDK",
+          "Manufacturer Part": "MLZ2012E4R7MT000",
+          "Supplier Footprint": "0805",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200701/C383401_C092B78D0E833A86CDA3384D5DB17586.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b8d5dff6aea5c71b",
+          "Designator": "L7",
+          "Footprint": "dd9ba1647c20d8d1",
+          "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+          "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+          "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.001,0",
+          "Value": "4.7uH",
+          "Tolerance": "±20%",
+          "Rated Current": "80mA",
+          "Saturation Current (Isat)": "-",
+          "DC Resistance (DCR)": "300mΩ",
+          "Q @ Freq": "-",
+          "Frequency - Self Resonant": "70MHz",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:4.7uH;精度:±20%;额定电流:80mA;饱和电流(Isat):-;直流电阻(DCR):300mΩ;",
+          "Device": "ecf91dd91505da0a",
+          "Unique ID": "gge544",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": ""
+        },
+        "pins": [
+          {
+            "pinId": "dff88e608c0aa8e9-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 390,
+            "y": 155
+          },
+          {
+            "pinId": "dff88e608c0aa8e9-e11",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 430,
+            "y": 155
+          }
+        ]
+      }
+    },
+    "P22": {
+      "L20": {
+        "primitiveId": "6b85257c04827d43",
+        "x": 480,
+        "y": 655,
+        "rotation": 0,
+        "properties": {
+          "Symbol": "d31d378cb3ea7abd",
+          "Device": "",
+          "Unique ID": "gge610",
+          "Footprint": "",
+          "Designator": "L20",
+          "LCSC Part Name": "2.7nH",
+          "Supplier Part": "C9900018902",
+          "Manufacturer": "",
+          "Manufacturer Part": "2.7nH",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "3D Model": "",
+          "3D Model Title": "",
+          "3D Model Transform": "",
+          "Name": "={Manufacturer Part}",
+          "Description": "",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Value": "2.7nH",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "PCB Layer": "Default"
+        },
+        "pins": [
+          {
+            "pinId": "6b85257c04827d43-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 460,
+            "y": 655
+          },
+          {
+            "pinId": "6b85257c04827d43-e11",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 500,
+            "y": 655
+          }
+        ]
+      },
+      "L22": {
+        "primitiveId": "5fe78bffde0c3773",
+        "x": 780,
+        "y": 555,
+        "rotation": 0,
+        "properties": {
+          "Symbol": "206fdded4514655d",
+          "Device": "",
+          "Designator": "L22",
+          "Name": "={Manufacturer Part}",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN3N3D10D",
+          "Supplier": "LCSC",
+          "Supplier Part": "C98061",
+          "PCB Layer": "Default",
+          "LCSC Part Name": "3.3nH",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN3N3D10D/99270.html",
+          "Description": "",
+          "Unique ID": "gge594",
+          "Footprint": "",
+          "3D Model": "",
+          "3D Model Title": "",
+          "3D Model Transform": "",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Value": "3.3nH"
+        },
+        "pins": [
+          {
+            "pinId": "5fe78bffde0c3773-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 800,
+            "y": 555
+          },
+          {
+            "pinId": "5fe78bffde0c3773-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 760,
+            "y": 555
+          }
+        ]
+      },
+      "L23": {
+        "primitiveId": "c2866c68ff1d24e0",
+        "x": 620,
+        "y": 515,
+        "rotation": 90,
+        "properties": {
+          "Symbol": "de4b49180c8f50f3",
+          "Device": "",
+          "Designator": "L23",
+          "Name": "={Value}",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Manufacturer": "muRata(村田)",
+          "Manufacturer Part": "LQW15AN10NH00D",
+          "Supplier": "LCSC",
+          "Supplier Part": "C341683",
+          "PCB Layer": "Default",
+          "LCSC Part Name": "10nH ±3%",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/LQW15AN10NH00D/318808.html",
+          "Tolerance": "±3%",
+          "Current Rating": "500mA",
+          "Current - Saturation(Isat)": "-",
+          "DC Resistance(DCR)": "170mΩ",
+          "Ratings": "-",
+          "Description": "电感值:10nH;精度:±3%;额定电流:500mA;饱和电流(Isat):-;",
+          "Unique ID": "gge597",
+          "Footprint": "",
+          "3D Model": "",
+          "3D Model Title": "",
+          "3D Model Transform": "",
+          "Value": "10nH",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": ""
+        },
+        "pins": [
+          {
+            "pinId": "c2866c68ff1d24e0-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 620,
+            "y": 535
+          },
+          {
+            "pinId": "c2866c68ff1d24e0-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 620,
+            "y": 495
+          }
+        ]
+      }
+    }
+  },
+  "searches": {
+    "空心线圈:project": [],
+    "空心线圈:system": [],
+    "AIR_COIL:project": [],
+    "AIR_COIL:system": [],
+    "COIL-TH:project": [],
+    "COIL-TH:system": [
+      {
+        "name": "DRV201AYMBR",
+        "uuid": "4caa1247e86e46bdb42d074e1f89cf54",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "DRV201AYMBR",
+          "uuid": "ae0da343e2294c079fac7f75330ee319",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "PICOSTAR-6_L1.5-W0.8-R3-C2-P0.40-BL",
+        "footprint": {
+          "name": "PICOSTAR-6_L1.5-W0.8-R3-C2-P0.40-BL",
+          "uuid": "95e7cd2e69ba4d62a69ac7bc4dee551c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "MAX4823ETP+T",
+        "uuid": "11dce58793854dbd903b5f85c540926d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MAX4823ETP+T",
+          "uuid": "b9439fec45404658b1d7dd16cbd9fc5b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "TQFN-20_L4.0-W4.0-P0.50-BL-EP2.1",
+        "footprint": {
+          "name": "TQFN-20_L4.0-W4.0-P0.50-BL-EP2.1",
+          "uuid": "36218f61ffa148f88d0a01d258ff3dd2",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "NUD3112DMT1G",
+        "uuid": "0466c285883a4df489669922a8bf8ee9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "NUD3112DMT1G",
+          "uuid": "8672929eca25477089a553e39307c543",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SC-74-6_L2.9-W1.6-P0.95-LS2.5-BR",
+        "footprint": {
+          "name": "SC-74-6_L2.9-W1.6-P0.95-LS2.5-BR",
+          "uuid": "1658206177ab4104bff5b781971c157b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "DRV201YMBR",
+        "uuid": "7cded4d73ff240b0a76f76c21da662ff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "DRV201YMBR",
+          "uuid": "f6b4c3b987c14cba9c6075dc9eba3de4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "PICOSTAR-6_L1.5-W0.8-R3-C2-P0.40-BL",
+        "footprint": {
+          "name": "PICOSTAR-6_L1.5-W0.8-R3-C2-P0.40-BL",
+          "uuid": "95e7cd2e69ba4d62a69ac7bc4dee551c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "TDE1747FPT",
+        "uuid": "3c359b332deb40f0865ce64b6401021d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "TDE1747FPT",
+          "uuid": "3df5f6b5621d48568d0ad19cc119cf1f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SO-14_L8.9-W3.9-P1.27-LS6.0-BL",
+        "footprint": {
+          "name": "SO-14_L8.9-W3.9-P1.27-LS6.0-BL",
+          "uuid": "37ae52f163794ad78b3891e0352d463f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "SGM42512A-2.8XTN6G/TR",
+        "uuid": "f63319237ec74b10abfcdffdaa1d7e50",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "SGM42512A-2.8XTN6G/TR",
+          "uuid": "f38b932ef0a14811b878615e76fff2ba",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+        "footprint": {
+          "name": "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+          "uuid": "5579e636f863400792d24e68c08750e6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "SGM42512A-1.75XTN6G/TR",
+        "uuid": "7078ac04910d4ab0a746cc0edcbcbfb1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "SGM42512A-1.75XTN6G/TR",
+          "uuid": "c679c3add16044ffb090ad21b10f80e8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+        "footprint": {
+          "name": "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+          "uuid": "5579e636f863400792d24e68c08750e6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "SGM42507B-1.75XC6G/TR",
+        "uuid": "4815d9bc889f4b7f8de7dca0469c2516",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "SGM42507B-1.75XC6G/TR",
+          "uuid": "0544fd11e692434a92cef68c49624595",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SC-70-6_L2.1-W1.3-P0.65-LS2.3-BR",
+        "footprint": {
+          "name": "SC-70-6_L2.1-W1.3-P0.65-LS2.3-BR",
+          "uuid": "deb5243fca7043fea30d936a2acbea67",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "LC898301AXA-MH",
+        "uuid": "f0dbd68790234a3cb6518e0916a7ae42",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "LC898301AXA-MH",
+          "uuid": "683e2468b9ba461cb5e79f9675830341",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "WLCSP-8_L1.6-W0.8-R2-C4-P0.40-TL",
+        "footprint": {
+          "name": "WLCSP-8_L1.6-W0.8-R2-C4-P0.40-TL",
+          "uuid": "d5e00c88b3f044b1939f87bf8e640f9a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "SGM42513A-2.8XTN6G/TR",
+        "uuid": "dab737751c4343438fda39ea7cc12f01",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "SGM42513A-2.8XTN6G/TR",
+          "uuid": "95e95f1b55dc45fca3a73573ba853c10",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+        "footprint": {
+          "name": "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+          "uuid": "5579e636f863400792d24e68c08750e6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "BD6369GUL-E2",
+        "uuid": "e66b39ee4ab4421db7f449c2d501e4e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "BD6369GUL-E2",
+          "uuid": "d34ae47d0852432f9388fa76ae9308a6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "VCSP50L2-15_L2.1-W2.1-P0.50-BL_BD6369GUL",
+        "footprint": {
+          "name": "VCSP50L2-15_L2.1-W2.1-P0.50-BL_BD6369GUL",
+          "uuid": "f43636e8572c49e4a1dd5e97d613e431",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "GM8023A",
+        "uuid": "4cdbbb1caffa45ec806b51320402acc0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GM8023A",
+          "uuid": "571b7d00d4ba4bb89ca758161ff4a9b1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "footprint": {
+          "name": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+          "uuid": "9a7a99f8efd1447bb8a97e5685d724e2",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "TPL7407LPWR",
+        "uuid": "edba75ac611a4f5abb62f9984fbe769c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "TPL7407LPWR",
+          "uuid": "ba8fbade94b6482784ef6fe2366f1fcc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL",
+        "footprint": {
+          "name": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL",
+          "uuid": "38556d29f2a8404da2362afdf44ca719",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "MC34SB0410AER2",
+        "uuid": "18028aa9c8a84343a40abc3621e66efe",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MC34SB0410AER2",
+          "uuid": "04fd4d01a76c4625bc37a9fb8ed221c7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL-EP3.6",
+        "footprint": {
+          "name": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL-EP3.6",
+          "uuid": "f3d58460e5a74458a61810d2a0de2506",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "BL8023DCB6TR",
+        "uuid": "1d31fd0d032d4ccaa1072a4298b455b9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "BL8023DCB6TR",
+          "uuid": "3025d57ea96c43dbbbfec21a1160c4f5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+        "footprint": {
+          "name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+          "uuid": "3c60dc918974420eb4105dc403eb98d3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "BU64291GWZ-TR",
+        "uuid": "0d707015d74541718d2e6f540baca05c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "BU64291GWZ-TR",
+          "uuid": "ccba584a5d59450092f4f37ffea40313",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "UCSP30L1_6P-L1.4-W0.8-R2-C3-P0.40-TL",
+        "footprint": {
+          "name": "UCSP30L1_6P-L1.4-W0.8-R2-C3-P0.40-TL",
+          "uuid": "f8cf04502ca94e24a70b6c1a1e5f8f8c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "PAM8904EGPR",
+        "uuid": "104b9970a61e4e7cb452a73672af3dd2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "PAM8904EGPR",
+          "uuid": "a78d9cadf537489eb08b696f96084a66",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "W-QFN2020-12_L2.0-W2.0-P0.40-TL-EP0.9",
+        "footprint": {
+          "name": "W-QFN2020-12_L2.0-W2.0-P0.40-TL-EP0.9",
+          "uuid": "01da612fae4445388ea3c80315d64cbd",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "MD7620A_C920529",
+        "uuid": "39dc5b1e294843388bf4871b5827cb42",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MD7620A",
+          "uuid": "a1313b0fba574a5f925d18a1f339ff52",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+        "footprint": {
+          "name": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+          "uuid": "9dc8c3c77596437188be634a9fd884fc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "TPL7407LAQPWRQ1",
+        "uuid": "40cefe5ace4c4a67922d4b7975d94590",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "TPL7407LAQPWRQ1",
+          "uuid": "786f2b4192594373bb28a1294b60473a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL",
+        "footprint": {
+          "name": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL",
+          "uuid": "38556d29f2a8404da2362afdf44ca719",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "AP1511B_C22358680",
+        "uuid": "677c112c0b164d16bee176628b369d9b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "AP1511B_C22358680",
+          "uuid": "de4ba8372af84be6bebf2e13ea30a0d8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "SOT-23-6_L2.9-W1.6-P0.95-LS2.9-BL",
+        "footprint": {
+          "name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.9-BL",
+          "uuid": "fc8964dc86804fa1b87ca7f7c102fc66",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "手绕:project": [],
+    "手绕:system": [
+      {
+        "name": "MEC8-120-02-L-DV-A-K-TR",
+        "uuid": "e74c95a18d6b4176a432ff64ea552cc8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MEC8-120-02-L-DV-A-K-TR",
+          "uuid": "f0e1ee1bcf314f7183708678ee948051",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_MEC8-120-02-L-DV-A-K-TR",
+        "footprint": {
+          "name": "CONN-SMD_MEC8-120-02-L-DV-A-K-TR",
+          "uuid": "d80e1066e16c41f7bf1f7bbe6edf05f6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "MEC8-170-02-L-DV-A-K-TR",
+        "uuid": "6b6ca65dda7448d9867deca6dcc6541e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MEC8-170-02-L-DV-A-K-TR",
+          "uuid": "14a7df3cf35f4636859160e7972f3621",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_MEC8-170-02-L-DV-A-K-TR_1",
+        "footprint": {
+          "name": "CONN-SMD_MEC8-170-02-L-DV-A-K-TR_1",
+          "uuid": "080c53ddede242ba9bb9db6827a5cea7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "EBM28DRXH",
+        "uuid": "b6cacf059bd149e9bb6ebae52431bc64",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "EBM28DRXH",
+          "uuid": "cf64e883ded24d58843fe65528635586",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_EBM28DRXH",
+        "footprint": {
+          "name": "CONN-TH_EBM28DRXH",
+          "uuid": "566a193c3a614e62800dc30dc9aa3f6b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "CEE023000140311",
+        "uuid": "39246df9ac01403dbdef9763609d6d85",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "CEE023000140311",
+          "uuid": "475b95837fa845678df57dea7e6b8a69",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_AMPHENOL_CEE023000140311",
+        "footprint": {
+          "name": "CONN-SMD_AMPHENOL_CEE023000140311",
+          "uuid": "57d3335fcdef4a58961024103e309c4f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "CR22A-30D-2.54DS(70)",
+        "uuid": "3a7d04b4a27641f381acab65e53742e6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "CR22A-30D-2.54DS(70)",
+          "uuid": "8b224a7e191f4236b6e0994246e55f04",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_30P-P2.54-S5.08_CR22A-30D-2.54DS70",
+        "footprint": {
+          "name": "CONN-TH_30P-P2.54-S5.08_CR22A-30D-2.54DS70",
+          "uuid": "ddd722801a804727b9f0d4c8863ff15f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "2198318-2",
+        "uuid": "53d24e1601f443f2b80e05e50c99f1b5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "2198318-2",
+          "uuid": "0df5c5ede3ef4d91b97fbdf14f1987e7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_2198318-1",
+        "footprint": {
+          "name": "CONN-TH_2198318-1",
+          "uuid": "c2551d5fc3ec480381ee3c735f407e7f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "HED22LP03BK",
+        "uuid": "837879ba224f424c8be91d16cae64365",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "HED22LP03BK",
+          "uuid": "e50d17dcecc04037acde9fc4f4b4dc24",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_HED22LP03BK",
+        "footprint": {
+          "name": "CONN-TH_HED22LP03BK",
+          "uuid": "4aaf6a15f8e240829cfc51797e6dfa9b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "MB1-140-01-L-S-02-SL",
+        "uuid": "2db90548872e4aababbcce6bc667d6da",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MB1-140-01-L-S-02-SL",
+          "uuid": "7cadcdb6b7fb4bd59b474ecb62b29197",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_40P-P1.00_MB1-140-01-L-S-02-SL",
+        "footprint": {
+          "name": "CONN-TH_40P-P1.00_MB1-140-01-L-S-02-SL",
+          "uuid": "c056a9cd0ec54a409fa9b33cc24efa39",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "10141972-0030N13LF",
+        "uuid": "adfb06ce56fb4e8fbe57e1f50d109a56",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "10141972-0030N13LF",
+          "uuid": "57b9bad3658e45a0b3e578b3729b827e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-10141972-0030",
+        "footprint": {
+          "name": "CONN-10141972-0030",
+          "uuid": "7c16c7639e3041c2ac37ac6f1250da21",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "CNU113-314-2201-VE",
+        "uuid": "bafffbb96e534a3e8335a43be90f259c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "CNU113-314-2201-VE",
+          "uuid": "d84b7f6d63a04071b9c502f5f1172f42",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_CNU113-314-2201-VE",
+        "footprint": {
+          "name": "CONN-SMD_CNU113-314-2201-VE",
+          "uuid": "599a134c9b0040c78b12c1923da3de9f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "HEV84LP03BK",
+        "uuid": "de4e5d538b5d46ce8c1c87515c87c06b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "HEV84LP03BK",
+          "uuid": "2028e89d0dd5441c9b283de4009980ae",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_HEV84LP03BK",
+        "footprint": {
+          "name": "CONN-SMD_HEV84LP03BK",
+          "uuid": "61cb54544fe245f89f390e243b5787ac",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "HSEC8-125-01-S-RA-TR",
+        "uuid": "cb039222d9f541ffb8b5eecc0838ec39",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "HSEC8-125-01-S-RA-TR",
+          "uuid": "8320b75cff9a40288b196ea3ad0b349b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_HSEC8-125-01-S-RA-TR",
+        "footprint": {
+          "name": "CONN-SMD_HSEC8-125-01-S-RA-TR",
+          "uuid": "11ef7bc08be74d56bad39bc9fcbd51ed",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "HEE16LP03BK",
+        "uuid": "2df567b96ef54dc49e68ffef779d62d1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "HEE16LP03BK",
+          "uuid": "d902cfa1c18846f4b84f7cef4d3294c4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_HEE16LP03BK",
+        "footprint": {
+          "name": "CONN-SMD_HEE16LP03BK",
+          "uuid": "f6e0545fff2a40d7aa816d287aaed92b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "MEC6-170-02-L-DV-A",
+        "uuid": "2258eb76d10b43cbb07d13e8f099da59",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "MEC6-170-02-L-DV-A",
+          "uuid": "b808769a5233480eb9a87fe868ad4a42",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_MEC6-170-02-L-DV-A",
+        "footprint": {
+          "name": "CONN-SMD_MEC6-170-02-L-DV-A",
+          "uuid": "fd0702163b174ba69d580846f7bb5c2a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "GBB40DHHD",
+        "uuid": "3ccf7874eb414abbb83ac737b03401d2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "GBB40DHHD",
+          "uuid": "abb91fccedcb4d59bb1dd73d823d6fdb",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_40P-P1.27_GBB40DHHD",
+        "footprint": {
+          "name": "CONN-TH_40P-P1.27_GBB40DHHD",
+          "uuid": "ac8940faef26414cb526e912447b880a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "SA98BL01D",
+        "uuid": "8f5fbe368687419897ffc1f55b320e29",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "SA98BL01D",
+          "uuid": "9b01c2779dc54e9f8b144c29cffc2434",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_98P-P5.08_UMAXCONN_SA98BL01D",
+        "footprint": {
+          "name": "CONN-TH_98P-P5.08_UMAXCONN_SA98BL01D",
+          "uuid": "76213b1b9bb64d3ca59e5eeaf50013f8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "2-2340324-1",
+        "uuid": "879393a08e4e4afea088f403c1f50c3e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "2-2340324-1",
+          "uuid": "67b8512a4066418d9974a3e17bc7d3d0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-SMD_140P-P0.60_2-2340324-1",
+        "footprint": {
+          "name": "CONN-SMD_140P-P0.60_2-2340324-1",
+          "uuid": "554df33e83c84f839b58743e232d6a81",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "ED56BGFBK",
+        "uuid": "1c7cb7aa9e4b4b67a7fdab043d1161aa",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "ED56BGFBK",
+          "uuid": "c9e7dde59ef443f9843f6bbad86426af",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_ED56BGFBK",
+        "footprint": {
+          "name": "CONN-TH_ED56BGFBK",
+          "uuid": "aab21f1e9c974ae280b37875cf557ec3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "ER62BGFBK",
+        "uuid": "86651322fd9649e591c5f9959837e92b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "ER62BGFBK",
+          "uuid": "118bae4cb6b84621854551fb588f185c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_62P-P2.54_WINGTAT_ER62BGFBK",
+        "footprint": {
+          "name": "CONN-TH_62P-P2.54_WINGTAT_ER62BGFBK",
+          "uuid": "353997462a564cc88bd6df8a0bab9d7f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "name": "ER24BGFBK",
+        "uuid": "08b655b01e964ac0af4c397276e43388",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol": {
+          "name": "ER24BGFBK",
+          "uuid": "1b3b80233d4e4d308e22a6ce0f6f9293",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprintName": "CONN-TH_24P-P2.54_WINGTAT_ER24BGFBK",
+        "footprint": {
+          "name": "CONN-TH_24P-P2.54_WINGTAT_ER24BGFBK",
+          "uuid": "8465910076be45918a2e34e0a6e47c19",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ]
+  }
+}

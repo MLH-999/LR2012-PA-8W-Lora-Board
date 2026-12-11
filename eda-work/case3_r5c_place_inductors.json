@@ -1,0 +1,712 @@
+{
+  "added": {
+    "L30": {
+      "ok": true,
+      "value": {
+        "primitiveId": "926c9c0258605840",
+        "designator": "L30"
+      }
+    },
+    "L31": {
+      "ok": true,
+      "value": {
+        "primitiveId": "c223f435b7d46cd8",
+        "designator": "L31"
+      }
+    },
+    "L32": {
+      "ok": true,
+      "value": {
+        "primitiveId": "66fa44fb0a26a502",
+        "designator": "L32"
+      }
+    }
+  },
+  "errors": [],
+  "attributes": {
+    "L30": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "L31": {
+      "valueVisible": true,
+      "nameHidden": true
+    },
+    "L32": {
+      "valueVisible": true,
+      "nameHidden": true
+    }
+  },
+  "designatorAudit": {
+    "P21": [
+      "C10",
+      "C11",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C4",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C7",
+      "C8",
+      "C9",
+      "D3",
+      "FB1",
+      "FB2",
+      "FB3",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J_ANT",
+      "L14",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "U3",
+      "U4",
+      "Y2"
+    ],
+    "P22": [
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "L20",
+      "L22",
+      "L23",
+      "Q1",
+      "Q3",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R5",
+      "R6",
+      "T1"
+    ],
+    "P23": [
+      "C56",
+      "C57",
+      "C58",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "C68",
+      "C69",
+      "C70",
+      "FB4",
+      "Q_PA2"
+    ]
+  },
+  "readback": {
+    "L30": {
+      "primitiveId": "926c9c0258605840",
+      "designator": "L30",
+      "x": 460,
+      "y": 370,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "LQW18AN5N6D00D.1",
+      "properties": {
+        "LCSC Part Name": "5.6nH",
+        "Supplier Part": "C341695",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "LQW18AN5N6D00D",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/LQW18AN5N6D00D/318820.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "279125c33e2b27e8",
+        "Designator": "L30",
+        "Footprint": "a21773452a6de179",
+        "3D Model": "2cc1877b71fe47aabc07836e2f50a14a",
+        "3D Model Title": "IND-SMD_L1.7-W1.0",
+        "3D Model Transform": "65.748,39.764,0,0,0,0,0,0,0",
+        "Value": "5.6nH",
+        "Current Rating": "750mA",
+        "Current - Saturation(Isat)": "-",
+        "DC Resistance(DCR)": "82mΩ",
+        "Ratings": "-",
+        "Name": "={Value}",
+        "Description": "电感值:5.6nH;额定电流:750mA;饱和电流(Isat):-;",
+        "Device": "be26f687f6edf704",
+        "Unique ID": "gge641",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "926c9c0258605840-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 460,
+          "y": 390
+        },
+        {
+          "pinId": "926c9c0258605840-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 460,
+          "y": 350
+        }
+      ]
+    },
+    "L31": {
+      "primitiveId": "c223f435b7d46cd8",
+      "designator": "L31",
+      "x": 850,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "LQW18AN5N6D00D.1",
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "L31",
+        "Footprint": "2d846d77090efcf9",
+        "Name": "",
+        "Symbol": "279125c33e2b27e8",
+        "Device": "374e92754d786ef9",
+        "Unique ID": "gge642",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Value": "4T/ID1.2/D0.4"
+      },
+      "pins": [
+        {
+          "pinId": "c223f435b7d46cd8-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 870,
+          "y": 300
+        },
+        {
+          "pinId": "c223f435b7d46cd8-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 830,
+          "y": 300
+        }
+      ]
+    },
+    "L32": {
+      "primitiveId": "66fa44fb0a26a502",
+      "designator": "L32",
+      "x": 600,
+      "y": 650,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "LQW18AN5N6D00D.1",
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "L32",
+        "Footprint": "43deebf5f88b20c3",
+        "Name": "",
+        "Symbol": "279125c33e2b27e8",
+        "Device": "a41ee8d90be8e79d",
+        "Unique ID": "gge643",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Value": "8T/ID1.5/D0.8"
+      },
+      "pins": [
+        {
+          "pinId": "66fa44fb0a26a502-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 620,
+          "y": 650
+        },
+        {
+          "pinId": "66fa44fb0a26a502-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 580,
+          "y": 650
+        }
+      ]
+    }
+  },
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "171e6d3a3209ab1c",
+          "sheet": "87d3349289e30d13",
+          "name": "$21N158"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ONENETNAME",
+      "net": "PA_EN、PA_EN",
+      "primitives": [
+        {
+          "primitiveId": "4c1041a766ef0c1c",
+          "sheet": "8176075c0e165cd6",
+          "name": "$22N42"
+        }
+      ]
+    },
+    {
+      "type": "fatalError",
+      "rule": "MISSFOOTPRINT",
+      "primitives": [
+        {
+          "primitiveId": "a4ac519b9dddd20f",
+          "sheet": "87d3349289e30d13",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "0be857705e678eec",
+          "sheet": "87d3349289e30d13",
+          "name": "L4($21I18)"
+        },
+        {
+          "primitiveId": "dff88e608c0aa8e9",
+          "sheet": "87d3349289e30d13",
+          "name": "L7($21I35)"
+        },
+        {
+          "primitiveId": "37c3f4764b274b84",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I36)"
+        },
+        {
+          "primitiveId": "c66ffd7f25ffa341",
+          "sheet": "87d3349289e30d13",
+          "name": "R4,R1,R20($21I49)"
+        },
+        {
+          "primitiveId": "e9dd8e365e8648e1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R4,R1,R20($22I10)"
+        },
+        {
+          "primitiveId": "c82ddbe28c3fdfbc",
+          "sheet": "87d3349289e30d13",
+          "name": "J_ANT($21I58)"
+        },
+        {
+          "primitiveId": "c29f67a8e3204c00",
+          "sheet": "87d3349289e30d13",
+          "name": "R2($21I129)"
+        },
+        {
+          "primitiveId": "661867d7e2847574",
+          "sheet": "87d3349289e30d13",
+          "name": "R3,R6,R21($21I130)"
+        },
+        {
+          "primitiveId": "d812a80f4f7ec1c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I55)"
+        },
+        {
+          "primitiveId": "11d447fcd3e2c262",
+          "sheet": "8176075c0e165cd6",
+          "name": "R3,R6,R21($22I58)"
+        },
+        {
+          "primitiveId": "2ddd39d3f63f76bb",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I131)"
+        },
+        {
+          "primitiveId": "78b36a4b45899fc6",
+          "sheet": "87d3349289e30d13",
+          "name": "C11,C52($21I142)"
+        },
+        {
+          "primitiveId": "13316da3519fba64",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I157)"
+        },
+        {
+          "primitiveId": "e3b9438d554d1563",
+          "sheet": "87d3349289e30d13",
+          "name": "C54,C55($21I158)"
+        },
+        {
+          "primitiveId": "fc8a0e12cb33a07a",
+          "sheet": "8176075c0e165cd6",
+          "name": "C41($22I5)"
+        },
+        {
+          "primitiveId": "0a8aa06740372d5b",
+          "sheet": "8176075c0e165cd6",
+          "name": "R22($22I7)"
+        },
+        {
+          "primitiveId": "fcc0990d9daa72c1",
+          "sheet": "8176075c0e165cd6",
+          "name": "R23($22I8)"
+        },
+        {
+          "primitiveId": "e277b82bddec36ef",
+          "sheet": "8176075c0e165cd6",
+          "name": "R24($22I9)"
+        },
+        {
+          "primitiveId": "670d833491406a68",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I22)"
+        },
+        {
+          "primitiveId": "c1b4eb47fdf612b5",
+          "sheet": "8176075c0e165cd6",
+          "name": "C47,C50($22I66)"
+        },
+        {
+          "primitiveId": "a3c70e2ac1736427",
+          "sheet": "8176075c0e165cd6",
+          "name": "C46($22I23)"
+        },
+        {
+          "primitiveId": "4f1f2521b2859154",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I28)"
+        },
+        {
+          "primitiveId": "f1a92f72b35a7c11",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I60)"
+        },
+        {
+          "primitiveId": "354d3cb1972c7c3b",
+          "sheet": "8176075c0e165cd6",
+          "name": "C44,C40,C51($22I67)"
+        },
+        {
+          "primitiveId": "e243566586c5a2f7",
+          "sheet": "8176075c0e165cd6",
+          "name": "C42($22I61)"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b",
+          "sheet": "8dffb45725eac925",
+          "name": "C63($23I12)"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I18)"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e",
+          "sheet": "8dffb45725eac925",
+          "name": "C69,C70($23I19)"
+        },
+        {
+          "primitiveId": "be112e000bd0d466",
+          "sheet": "8dffb45725eac925",
+          "name": "C66($23I20)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "e45e0ea565762e71-p1",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.1"
+        },
+        {
+          "primitiveId": "e45e0ea565762e71-p2",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.2"
+        },
+        {
+          "primitiveId": "e45e0ea565762e71-p3",
+          "sheet": "8dffb45725eac925",
+          "name": "Q_PA2.3"
+        },
+        {
+          "primitiveId": "0ade148e05189902-e7",
+          "sheet": "8dffb45725eac925",
+          "designator": "FB4",
+          "name": "1"
+        },
+        {
+          "primitiveId": "0ade148e05189902-e11",
+          "sheet": "8dffb45725eac925",
+          "designator": "FB4",
+          "name": "2"
+        },
+        {
+          "primitiveId": "0179b9d3fd817358-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C56",
+          "name": "1"
+        },
+        {
+          "primitiveId": "0179b9d3fd817358-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C56",
+          "name": "2"
+        },
+        {
+          "primitiveId": "abc5eed2b7518f10-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C57",
+          "name": "1"
+        },
+        {
+          "primitiveId": "abc5eed2b7518f10-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C57",
+          "name": "2"
+        },
+        {
+          "primitiveId": "19d9e8025f9dd5e7-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C58",
+          "name": "1"
+        },
+        {
+          "primitiveId": "19d9e8025f9dd5e7-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C58",
+          "name": "2"
+        },
+        {
+          "primitiveId": "445a1c1e2b013f89-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C59",
+          "name": "1"
+        },
+        {
+          "primitiveId": "445a1c1e2b013f89-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C59",
+          "name": "2"
+        },
+        {
+          "primitiveId": "737e1a3f84bea1ca-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C60",
+          "name": "1"
+        },
+        {
+          "primitiveId": "737e1a3f84bea1ca-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C60",
+          "name": "2"
+        },
+        {
+          "primitiveId": "0c3ce24dd5bd370d-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C62",
+          "name": "1"
+        },
+        {
+          "primitiveId": "0c3ce24dd5bd370d-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C62",
+          "name": "2"
+        },
+        {
+          "primitiveId": "9bb0109aee546d4b-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C61",
+          "name": "1"
+        },
+        {
+          "primitiveId": "9bb0109aee546d4b-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C61",
+          "name": "2"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C63",
+          "name": "1"
+        },
+        {
+          "primitiveId": "b58f3c697ac37f2b-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C63",
+          "name": "2"
+        },
+        {
+          "primitiveId": "f002378835ab4664-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C65",
+          "name": "1"
+        },
+        {
+          "primitiveId": "f002378835ab4664-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C65",
+          "name": "2"
+        },
+        {
+          "primitiveId": "7aa3fae11177a490-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C64",
+          "name": "1"
+        },
+        {
+          "primitiveId": "7aa3fae11177a490-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C64",
+          "name": "2"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C69",
+          "name": "1"
+        },
+        {
+          "primitiveId": "f8ca722ed3c36e0f-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C69",
+          "name": "2"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C70",
+          "name": "1"
+        },
+        {
+          "primitiveId": "7858578641bb6a2e-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C70",
+          "name": "2"
+        },
+        {
+          "primitiveId": "be112e000bd0d466-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C66",
+          "name": "1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "be112e000bd0d466-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C66",
+          "name": "2"
+        },
+        {
+          "primitiveId": "1e3bdceb2efbe2c1-e4",
+          "sheet": "8dffb45725eac925",
+          "designator": "C67",
+          "name": "1"
+        },
+        {
+          "primitiveId": "1e3bdceb2efbe2c1-e10",
+          "sheet": "8dffb45725eac925",
+          "designator": "C67",
+          "name": "2"
+        },
+        {
+          "primitiveId": "3193a317469b2c0d-e5",
+          "sheet": "8dffb45725eac925",
+          "designator": "C68",
+          "name": "1"
+        },
+        {
+          "primitiveId": "3193a317469b2c0d-e9",
+          "sheet": "8dffb45725eac925",
+          "designator": "C68",
+          "name": "2"
+        },
+        {
+          "primitiveId": "926c9c0258605840-e3",
+          "sheet": "8dffb45725eac925",
+          "designator": "L30",
+          "name": "2"
+        },
+        {
+          "primitiveId": "926c9c0258605840-e7",
+          "sheet": "8dffb45725eac925",
+          "designator": "L30",
+          "name": "1"
+        },
+        {
+          "primitiveId": "c223f435b7d46cd8-e3",
+          "sheet": "8dffb45725eac925",
+          "designator": "L31",
+          "name": "2"
+        },
+        {
+          "primitiveId": "c223f435b7d46cd8-e7",
+          "sheet": "8dffb45725eac925",
+          "designator": "L31",
+          "name": "1"
+        },
+        {
+          "primitiveId": "66fa44fb0a26a502-e3",
+          "sheet": "8dffb45725eac925",
+          "designator": "L32",
+          "name": "2"
+        },
+        {
+          "primitiveId": "66fa44fb0a26a502-e7",
+          "sheet": "8dffb45725eac925",
+          "designator": "L32",
+          "name": "1"
+        }
+      ]
+    }
+  ],
+  "saved": true
+}
