@@ -1,0 +1,28 @@
+{
+  "VPAX1": [
+    "U3-13",
+    "C54-1",
+    "FB3-1"
+  ],
+  "VPAX": [
+    "U3-2",
+    "C55-1",
+    "FB3-2"
+  ],
+  "checks": {
+    "VPAX1_pin13_C54_FB3": true,
+    "VPAX_pin2_C55_FB3": true,
+    "VPAX_split_by_FB3": true,
+    "both_caps_grounded": true,
+    "both_caps_2_2uF": true,
+    "both_caps_correct_device": true,
+    "values_visible": true,
+    "ERC_zero_error": true,
+    "no_missdevice": true,
+    "saved": true,
+    "VDCC_unchanged": true,
+    "VBAT_unchanged": true,
+    "NC31_32_unchanged": true
+  },
+  "allPassed": true
+}

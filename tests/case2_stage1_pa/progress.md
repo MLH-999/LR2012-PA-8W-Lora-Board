@@ -1,12 +1,13 @@
 # 进度：LR2012 一级原理图与一级 PA（执行模型：K3.1 Pro）
 
-## 当前状态：电源整改 R1～R3 已完成（2026-12-11）
+## 当前状态：电源整改 R1～R3 及 VPAX 修正 R4 已完成（2026-12-11）
 
 - 工程：`major_pcb/LR2012一级原理图`；P21 为 LR2012 主体，P22 为一级 PA。
 - 三轮均执行“写入→`waitForAllDocsConsistent`→读回→ERC→Protel2 网表→截图→在线保存”。未重画整页，未改动 SPI/BUSY/NRESET 等控制口的直连方式。
 - 最终在线保存后，P21、P22 均关闭并重开；P21=43 个器件、P22=25 个器件。重开前后均为 44 个网络、68 个器件，网络和器件内容语义一致；C52～C55 容值显示也保持。
 - 最终 ERC：`type=error` 为 0，无新增 `MISSDEVICE`；唯一 `fatalError` 仍是用户自行处理的 U3 `MISSFOOTPRINT`。其余为既有警告。
-- 最终证据：`eda-work/k9_finalize.net`、`eda-work/k9_finalize_result.json`、`eda-work/k9_finalize_checks.json`、`eda-work/k9_online_reopen.net`、`eda-work/k9_online_reopen_result.json`、`eda-work/k9_online_reopen_compare.json`、`docs/p21_power_final_k31pro.png`。
+- R1～R3 证据：`eda-work/k9_finalize.net`、`eda-work/k9_finalize_result.json`、`eda-work/k9_finalize_checks.json`、`eda-work/k9_online_reopen.net`、`eda-work/k9_online_reopen_result.json`、`eda-work/k9_online_reopen_compare.json`、`docs/p21_power_final_k31pro.png`。
+- **R4 最新证据**：`eda-work/k10_fix_vpax.net`、`eda-work/k10_fix_vpax_result.json`、`eda-work/k10_fix_vpax_checks.json`、`docs/p21_vpax_fixed_k31pro.png`。R4 已在线保存；快速 ERC、网表、PA 回归及截图检查全部通过。
 
 ### R1：VDCC 磁珠互连（已完成）
 
@@ -27,23 +28,28 @@
 - ERC error=0，无新增 MISSDEVICE；已在线保存。
 - 证据：`eda-work/k9_r2_vbat_result.json`、`eda-work/k9_r2_vbat.net`、`eda-work/k9_r2_vbat_checks.json`、`docs/p21_power_r2_k31pro.png`。
 
-### R3：VPAX 去耦（已完成）
+### R3：VPAX 初版（已由 R4 取代）
 
-- 新增 C54=100pF（CGA2B2C0G1H101J050BD，C3882000）和 C55=1nF（CGA2B2C0G1H102J050BD，C3875996）。
-- 网表：`VPAX = U3-2 + U3-13 + C54-1 + C55-1`；C54-2/C55-2 接 GND。
-- C52～C55 的 Value 均已设为可见并读回确认；最终截图可见 470pF、4.7µF、100pF、1nF。
-- ERC error=0，无新增 MISSDEVICE；已在线保存并关闭重开验证。
-- 证据：`eda-work/k9_r3_vpax_result.json`、`eda-work/k9_r3_vpax.net`、`eda-work/k9_r3_vpax_checks.json`、`docs/p21_power_r3_k31pro.png`、`docs/p21_power_final_k31pro.png`。
+- 初版曾放 C54=100pF、C55=1nF；用户复核后确认该容值与官方参考不符，不再是当前设计。
+- 历史证据：`eda-work/k9_r3_vpax_result.json`、`eda-work/k9_r3_vpax.net`、`eda-work/k9_r3_vpax_checks.json`、`docs/p21_power_r3_k31pro.png`、`docs/p21_power_final_k31pro.png`。
+
+### R4：VPAX 按 490MHz 官方评估板修正（当前版本）
+
+- 新增 FB3=`BLM18PG121SN1D`（0603、120Ω@100MHz、2A、C14709）。
+- C54、C55 均更换为 2.2µF，料号 `CL05A225MQ5NSNC`、0402、立创 C12530；容值显示可见。
+- 网表：`VPAX1 = U3-13 + C54-1 + FB3-1`；`VPAX = U3-2 + C55-1 + FB3-2`；C54-2/C55-2 接 GND。
+- 快速检查：ERC error=0、无新增 MISSDEVICE；VDCC、VBAT、31/32 NC 及 PA 网络均未回退；截图确认布局和标注。
+- 已在线保存。证据：`eda-work/k10_fix_vpax_result.json`、`eda-work/k10_fix_vpax.net`、`eda-work/k10_fix_vpax_checks.json`、`docs/p21_vpax_fixed_k31pro.png`。
 
 ## LR2012 逐脚核对表
 
-依据：`docs/LR20xx_Datasheet.pdf` 第 31～36 页、第 127 页、第 233 页，以及 `docs/LR2012_eval_module_sch_layout.pdf` 的 ANT_LF SubGHz 页。实时连接证据为 `eda-work/k9_online_reopen.net`，自动逐项结果见 `eda-work/k9_pin_audit.json`。
+依据：`docs/LR20xx_Datasheet.pdf` 第 31～36 页、第 127 页、第 233 页，以及 `docs/LR2012_eval_module_sch_layout.pdf` 的 ANT_LF SubGHz 页。R1～R3 逐脚结果见 `eda-work/k9_pin_audit.json`；R4 后实时连接以 `eda-work/k10_fix_vpax.net` 和 `eda-work/k10_fix_vpax_checks.json` 为准。
 
 | 引脚 | 名称 | 当前实时连接 | 核对结论 |
 |---|---|---|---|
 | 0 | EP/GND | GND | [x] 接地完整 |
 | 1 | VR_PA | L6-2、C18=1nF、C11=470pF；两电容另一端接 GND | [x] 去耦齐全，470pF 在 VR_PA 而非射频链路 |
-| 2 | VPAX2 | 与 U3-13、C54=100pF、C55=1nF 同网；电容另一端接 GND | [x] 按 R3 完成 |
+| 2 | VPAX2 | 与 C55=2.2µF、FB3-2 同网；C55 另一端接 GND | [x] 按 R4 完成，经 FB3 接 VPAX1 |
 | 3 | NTC | 悬空 | [x] 未使用 NTC；规格书第 233 页明确可悬空 |
 | 4 | XTA | Y2-1、C19-2 | [x] 32MHz 晶体连接完整 |
 | 5 | XTB | Y2-3、C20-2 | [x] 32MHz 晶体连接完整 |
@@ -54,7 +60,7 @@
 | 10 | DIO8 | J2-7 | [x] 直连半孔 |
 | 11 | DIO7 | R1-2、J2-6、R20-1（跨页） | [x] 跨页网络已合并 |
 | 12 | VDCC1 | FB1-1 | [x] 仅经 FB1 输出至 VDCC2，未接 3V6 |
-| 13 | VPAX1 | 与 U3-2、C54、C55 同网 | [x] 外部互连及去耦完整 |
+| 13 | VPAX1 | 与 C54=2.2µF、FB3-1 同网；C54 另一端接 GND | [x] 经 FB3 接 VPAX2，去耦完整 |
 | 14 | LXB | L7-1 | [x] 与 LXA 分别接 L7 两端 |
 | 15 | GND_DCC | GND | [x] 接地完整 |
 | 16 | LXA | L7-2 | [x] L7=4.7µH，连接完整 |
@@ -81,7 +87,7 @@
 
 - 最终重开网表再次通过既有 PA 检查：PA_IN 跨 P21/P22 合并；PA_OUT=U4-11+C48-2+C43-1；PA_EN 含 Q3-3、R23-1 及 C49/C50/C51；DIO7 跨页合并；3V6 网络未回退。
 - C11=470pF 仍在 VR_PA 对地，未回到射频链路；R3 两端未短接。
-- 证据：`eda-work/k9_online_reopen_checks.json`、`eda-work/k9_online_reopen.net`。
+- 证据：R4 最新网表 `eda-work/k10_fix_vpax.net`；电源检查 `eda-work/k10_fix_vpax_checks.json`。
 
 ## 上一轮 PA 修改已完成
 
@@ -92,5 +98,6 @@
 
 ## 本轮提交
 
-- 提交范围仅包含本轮电源整改证据、最终截图和本进度记录；不暂存 `eda-work/eda_local.py`，不纳入无关历史临时文件。
-- 提交信息：`K3.1-Pro电源整改R1-R3：VDCC磁珠互连、VBAT馈电及VPAX去耦`。
+- R1～R3 已提交并推送：`d7df1a31328ea8ef14d396176804f2d2f84f16d2`。
+- R4 仅提交 VPAX 修正、快速检查证据、最终截图和本进度记录；不暂存 `eda-work/eda_local.py`，不纳入无关历史临时文件。
+- R4 提交信息：`K3.1-Pro修正VPAX：补FB3磁珠并将两侧电容改为2.2uF`。
