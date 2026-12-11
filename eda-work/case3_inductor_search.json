@@ -1,0 +1,3231 @@
+{
+  "18nH": [
+    {
+      "name": "LQW18AN18NG00D_C5369162",
+      "uuid": "4a4cd180105a43b28d84835c07e3896b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "LQW18AN18NG00D_C5369162",
+        "uuid": "1178e260452745e6977d177b61b9293e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:550mA;饱和电流(Isat):-;"
+    },
+    {
+      "name": "SDWL1005C18NJSTF",
+      "uuid": "11505e9529b745719f3844cf5fa93452",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "SDWL1005C18NJSTF",
+        "uuid": "95d4edd534d1438e87485f8ddb436255",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:370mA;饱和电流(Isat):-;直流电阻(DCR):280mΩ;"
+    },
+    {
+      "name": "CS0402-18NG-S",
+      "uuid": "a999bcdc144643a3a802e10214c01129",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.2-W0.7",
+      "symbol": {
+        "name": "CS0402-18NG-S",
+        "uuid": "3cf7682603404003bd17368ae8fb3a21",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.2-W0.7",
+        "uuid": "6a405b62ec84476d898a91953f13b330",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:420mA;饱和电流(Isat):-;直流电阻(DCR):230mΩ;"
+    },
+    {
+      "name": "CS0603-18NG-S",
+      "uuid": "ec64caa979f44609b4cb058405fb3a85",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "CS0603-18NG-S",
+        "uuid": "0b8827e806754f79aa79e523556bd565",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:700mA;饱和电流(Isat):-;直流电阻(DCR):170mΩ;"
+    },
+    {
+      "name": "MLG0603P18NJTZ10",
+      "uuid": "f8aa4775d34a4e5cb33e9ad1489b07de",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P18NJTZ10",
+        "uuid": "91be1fa4b23a4cc090e415891824801a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:200mA;饱和电流(Isat):-;直流电阻(DCR):1.04Ω;"
+    },
+    {
+      "name": "CH1608H18NJ(f)",
+      "uuid": "fe24f74ef32e499c88f9d47274f2d354",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "CH1608H18NJ(F)",
+        "uuid": "52032e8b54c54f42991d4d840ccfe3cf",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):600mΩ;"
+    },
+    {
+      "name": "CMCC0603C18NJSP",
+      "uuid": "c2a8e6c6655c410c8e28aa6547ff54af",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "CMCC0603C18NJSP",
+        "uuid": "6ef1faad153646d8b9928df8c06adbb7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:140mA;饱和电流(Isat):-;直流电阻(DCR):1Ω;"
+    },
+    {
+      "name": "CLH0603T-18NJ-F",
+      "uuid": "86e1b9add8f74719aa81dff0e2cd43ca",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "CLH0603T-18NJ-F",
+        "uuid": "bc919d2a34444319a5e61e4b86149aad",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:170mA;饱和电流(Isat):-;直流电阻(DCR):610mΩ;"
+    },
+    {
+      "name": "SDWL1608C18NGSTF",
+      "uuid": "1dda3604102f43a0a3ee0681323c8f55",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.8-W1.1",
+      "symbol": {
+        "name": "SDWL1608C18NGSTF",
+        "uuid": "332e8bd0fe3d4a98ac77ecd53c5010d9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.8-W1.1",
+        "uuid": "1831ce25323d4538980bdafe1a2d3dc8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:550mA;饱和电流(Isat):-;直流电阻(DCR):150mΩ;"
+    },
+    {
+      "name": "0402DC-18NXGRW",
+      "uuid": "33adf9affd964f8b9811304fea123905",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "0402DC-18NXGRW",
+        "uuid": "1d18da9735314e2a85ebbbc0120856d1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:930mA;饱和电流(Isat):-;"
+    },
+    {
+      "name": "NLV25T-018J-EFD",
+      "uuid": "1fd04ff27136460bbca06a8901aa9ebf",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L1008",
+      "symbol": {
+        "name": "NLV25T-018J-EFD",
+        "uuid": "a9bf82df633a4df49ef18f1cfb3af285",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L1008",
+        "uuid": "a04e5c781a1542b8b97b5cd1ac85cd20",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:450mA;饱和电流(Isat):-;"
+    },
+    {
+      "name": "B82498F3180J000",
+      "uuid": "ee1d0670d5654d44901fb9b97c25ea99",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.3-W1.7-1",
+      "symbol": {
+        "name": "B82498F3180J000",
+        "uuid": "db0fc736d813441b83fc0d852ea9d4ca",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L2.3-W1.7-1",
+        "uuid": "4109a38094014a04a6db5618fb828a94",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:700mA;饱和电流(Isat):-;"
+    },
+    {
+      "name": "MLG0603Q18NJ",
+      "uuid": "e53cf8aaf712422484c9d798712367e9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+      "symbol": {
+        "name": "MLG0603Q18NJ",
+        "uuid": "97a75ec49a4c4b77bd96de033f263ac9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+        "uuid": "807861a97ce5485c86568264a616c3e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:150mA;直流电阻(DCR):1.2Ω;"
+    },
+    {
+      "name": "MLG0402Q18NHT000",
+      "uuid": "ea2a06f2276b4f0ab5ea8e2e1c7141b6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "MLG0402Q18NHT000",
+        "uuid": "333823995c854e0f871e86a0a96e0e95",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±3%;额定电流:140mA;直流电阻(DCR):2.8Ω;"
+    },
+    {
+      "name": "SDCL0603Q18NHT02B01",
+      "uuid": "9934876360f549c2b9d977d3374696c1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q18NHT02B01",
+        "uuid": "43a9a19ab3a84db5a473caeacd14f352",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±3%;额定电流:200mA;饱和电流(Isat):-;直流电阻(DCR):800mΩ;"
+    },
+    {
+      "name": "SDHL1005C18NJTDF",
+      "uuid": "cf48872dc3be47148d4fe23b786694a6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "SDHL1005C18NJTDF",
+        "uuid": "8aeb730e84984a24abd0e2f8abee02c4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):600mΩ;"
+    },
+    {
+      "name": "SDCL0603Q18NHT02",
+      "uuid": "ac18fe2a04804f0e9f739519a2f14451",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q18NHT02",
+        "uuid": "6be58ba965db48b6b2e81ca0fb85addf",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±3%;额定电流:200mA;饱和电流(Isat):-;直流电阻(DCR):800mΩ;"
+    },
+    {
+      "name": "VHF060303H18NKT",
+      "uuid": "e9300e99fdb74cb7ba006f652bc6838e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "VHF060303H18NKT",
+        "uuid": "2088639852014d38ad8add87410ff78d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±10%;额定电流:170mA;饱和电流(Isat):-;直流电阻(DCR):810mΩ;"
+    },
+    {
+      "name": "FHW0805UC018JGT",
+      "uuid": "c90b0a0aedb64c859dce1bd4a0d1cff0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.3-W1.7",
+      "symbol": {
+        "name": "FHW0805UC018JGT",
+        "uuid": "25e935d0cd13480fae7998d7c78dbcae",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L2.3-W1.7",
+        "uuid": "b6441f8a19e541b5a033c97e15686c01",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:600mA;饱和电流(Isat):-;直流电阻(DCR):200mΩ;"
+    },
+    {
+      "name": "FHW0603UC018JST",
+      "uuid": "d36ed33e88e0404a8edb458e32fc4b71",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.8-W1.1",
+      "symbol": {
+        "name": "FHW0603UC018JST",
+        "uuid": "dd9a1eb806944541a876a72c03761feb",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.8-W1.1",
+        "uuid": "1831ce25323d4538980bdafe1a2d3dc8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:700mA;饱和电流(Isat):-;直流电阻(DCR):170mΩ;"
+    },
+    {
+      "name": "MLG0603P18NHTZ10",
+      "uuid": "5f663100e2004417a7fd2817d88a94b8",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P18NHTZ10",
+        "uuid": "b028efccf1c2433992913cb1f0d0747f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±3%;额定电流:200mA;饱和电流(Isat):-;直流电阻(DCR):1.04Ω;"
+    },
+    {
+      "name": "LQP03TN18NJ02D",
+      "uuid": "60d8649d1fae47b79689d509ee3912bd",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-RD",
+      "symbol": {
+        "name": "LQP03TN18NJ02D",
+        "uuid": "dccdaecddc8549e1bc70412dae526056",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-RD",
+        "uuid": "d3e34cc8641b42ddb2a099009704ff48",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;精度:±5%;额定电流:200mA;饱和电流(Isat):-;直流电阻(DCR):800mΩ;"
+    },
+    {
+      "name": "LQW15AN18NG80D",
+      "uuid": "5ccd427cc7314e87aa5d4003ee1f2e2a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.0-W0.6",
+      "symbol": {
+        "name": "LQW15AN18NG80D",
+        "uuid": "4e83233d8c33420fb1e7cc96992efb30",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.0-W0.6",
+        "uuid": "570ebd7e11e74ac0b1de9bc20d7ed4c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:1.05A;饱和电流(Isat):-;类型:非屏蔽电感;"
+    },
+    {
+      "name": "0402HP-18NXJRW",
+      "uuid": "9ae8727c982a4c02a8185600481ea2e8",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.0-W0.6",
+      "symbol": {
+        "name": "0402HP-18NXJRW",
+        "uuid": "35b8ba6667df4f27aa950e23e55d3784",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.0-W0.6",
+        "uuid": "570ebd7e11e74ac0b1de9bc20d7ed4c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:900mA;直流电阻(DCR):120mΩ;"
+    },
+    {
+      "name": "TCGL1005B18NJAT",
+      "uuid": "b488c4ba0c1b4a209e8a1a98d6772514",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "TCGL1005B18NJAT",
+        "uuid": "3b24162f20af45f383b639430d89c892",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:300mA;直流电阻(DCR):600mΩ;"
+    },
+    {
+      "name": "LQG15HN18NJ02D",
+      "uuid": "37aaa6043b3e43d288bbbef8d80837e7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-RD",
+      "symbol": {
+        "name": "LQG15HN18NJ02D",
+        "uuid": "a85bb3133896401380407ae3c1d3b127",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-RD",
+        "uuid": "4fdadbfc4dfc4c0b80107e0c126a0294",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:350mA;饱和电流(Isat):-;直流电阻(DCR):510mΩ;"
+    },
+    {
+      "name": "VHF201209H18NJT",
+      "uuid": "a4a0360e446b40ee9fb3805538724831",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0805",
+      "symbol": {
+        "name": "VHF201209H18NJ",
+        "uuid": "63d86f6e24ea442a8ba135c0993b569e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0805",
+        "uuid": "4bbe74e830514a4eb6348a9315a713bd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):450mΩ;"
+    },
+    {
+      "name": "MLG1005S18NHT000",
+      "uuid": "4ab3f652734e4c2b81d9f4a7eef1205e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MLG1005S18NHT000",
+        "uuid": "46e1f6cf60cf473c917288a51acefef0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±3%;额定电流:350mA;饱和电流(Isat):-;直流电阻(DCR):400mΩ;"
+    },
+    {
+      "name": "MLG1005S18NJT000",
+      "uuid": "e7100ed2342e47e49557f723c36f19ff",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MLG1005S18NJT000",
+        "uuid": "69da7f2e578d475d8c68f5165a99b24b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:350mA;饱和电流(Isat):-;直流电阻(DCR):400mΩ;"
+    },
+    {
+      "name": "SDCL1005C18NJTDF",
+      "uuid": "28882c2bbdb54b0b95c4d62ee86b0853",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "SDCL1005C18NJTDF",
+        "uuid": "66fb0c949d1640ae954d2fd4b511a9f6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):600mΩ;"
+    }
+  ],
+  "47nH": [
+    {
+      "name": "MLG0603S47NHTD25",
+      "uuid": "69cd8fff0974400f9cbbb4d4e7ac9012",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603S47NHTD25",
+        "uuid": "5f7925b14ac94d00b292340913d2bbf4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG1005S47NJTD25",
+      "uuid": "725caea48ca4400d95309b674e8356b4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-RD",
+      "symbol": {
+        "name": "MLG1005S47NJTD25",
+        "uuid": "1d841a461c8a47ec8a8cdd2d6450f52e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-RD",
+        "uuid": "4fdadbfc4dfc4c0b80107e0c126a0294",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):750mΩ;"
+    },
+    {
+      "name": "VHF060303H47NJT",
+      "uuid": "d7d80a769db24d33a480b8bd616d40cb",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "VHF060303H47NJT",
+        "uuid": "955cff1ee87642c9af76dd3a778c5ee6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):1.9Ω;"
+    },
+    {
+      "name": "MLG1005S47NHTD25",
+      "uuid": "f4d79b04e543407197f3550257f55858",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MLG1005S47NHTD25",
+        "uuid": "b0282c92a76a40998450a6d36572ae8b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):750mΩ;"
+    },
+    {
+      "name": "HK100547NJ-T",
+      "uuid": "b3cde661ca2040b2b185d0490c711033",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "HK100547NJ-T",
+        "uuid": "1c98f907ecf0416798ffc609215345a7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:230mA;饱和电流(Isat):-;直流电阻(DCR):1Ω;"
+    },
+    {
+      "name": "0402DC-47NXGRW",
+      "uuid": "ae5277880d0b4fb5b07ffbb5a7c75461",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.1-W0.6",
+      "symbol": {
+        "name": "0402DC-47NXGRW",
+        "uuid": "5edbc23a5d074ded9bd8628dd4bfd7bf",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.1-W0.6",
+        "uuid": "3ddf925a64a447bc92c29a6323ffd14e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±2%;额定电流:500mA;饱和电流(Isat):-;"
+    },
+    {
+      "name": "CLH2012T-47NK-S",
+      "uuid": "bf86779f9a9b4a4383e9d449a009bc6a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0805",
+      "symbol": {
+        "name": "CLH2012T-47NK-S",
+        "uuid": "698b42e13e48474da8e7a16afc0de157",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0805",
+        "uuid": "4bbe74e830514a4eb6348a9315a713bd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±10%;额定电流:-;饱和电流(Isat):-;直流电阻(DCR):700mΩ;"
+    },
+    {
+      "name": "CI100505-47NJ",
+      "uuid": "89ae13deb2644b1d9f95392ca8916a17",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "CI100505-47NJ",
+        "uuid": "54e3e75e1368446a8bda48b297b12ae6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):1Ω;"
+    },
+    {
+      "name": "MHQ1005P47NJT000",
+      "uuid": "78a709ecf1454d1ba54635b789abd25e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-RD",
+      "symbol": {
+        "name": "MHQ1005P47NJT000",
+        "uuid": "4f0e9913d903483598628a33fa98b57b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-RD",
+        "uuid": "4fdadbfc4dfc4c0b80107e0c126a0294",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "SDWL1005C47NJSTFM01",
+      "uuid": "3b4cbea59fbd4f2ba6dda8d082d786ae",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.1-W0.6",
+      "symbol": {
+        "name": "SDWL1005C47NJSTFM01",
+        "uuid": "d418f17c11cd475e94e294e478825d22",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.1-W0.6",
+        "uuid": "3ddf925a64a447bc92c29a6323ffd14e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:210mA;饱和电流(Isat):-;直流电阻(DCR):1.08Ω;"
+    },
+    {
+      "name": "CE201210-47NJ",
+      "uuid": "87c49297ea7e402cb08e7d969b3c4c58",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0805",
+      "symbol": {
+        "name": "CE201210-47NJ",
+        "uuid": "723f27a845ff4f0899cff228c9ca1190",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0805",
+        "uuid": "4bbe74e830514a4eb6348a9315a713bd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):700mΩ;"
+    },
+    {
+      "name": "HSC1008-47NJ-T",
+      "uuid": "95942de262284c3ab77f92f10cfe0c0d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.9-W2.5",
+      "symbol": {
+        "name": "HSC1008-47NJ-T",
+        "uuid": "08d7c925a746464fb00a0f767349c020",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L2.9-W2.5",
+        "uuid": "c026accd0ad1489cac37c8ddaf4a4058",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:1A;类型:非屏蔽电感;"
+    },
+    {
+      "name": "LQW2BAN47NJ00L",
+      "uuid": "4df391adc7af494aacdffdd09422e2a8",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.1-W1.5",
+      "symbol": {
+        "name": "LQW2BAN47NJ00L",
+        "uuid": "669314b25f8447e5988a540672785421",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L2.1-W1.5",
+        "uuid": "ec99e28b6b5e4d6bb19eff9bc41b3dbd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:1.25A;饱和电流(Isat):-;"
+    },
+    {
+      "name": "B82422A3470J100",
+      "uuid": "4f4bbd511d56452bb69c718a921b5637",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L1210",
+      "symbol": {
+        "name": "B82422A3470J100",
+        "uuid": "1ad029e21def4399aea9d731e1df48a2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L1210",
+        "uuid": "dbbf9fd966b2490783ffb7cbe50959a5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:510mA;"
+    },
+    {
+      "name": "LQP03TN47NJ02D",
+      "uuid": "677a182331da4296b4aec2b1a9556f27",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "LQP03TN47NJ02D",
+        "uuid": "f053d3c5c05f4a8d83259194f5ab7027",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):3.6Ω;"
+    },
+    {
+      "name": "SDWL1608C47NJSTF",
+      "uuid": "5097d90bb66d4efbac808dfde3fd7408",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.8-W1.1",
+      "symbol": {
+        "name": "SDWL1608C47NJSTF",
+        "uuid": "7864bbc93efc44b8abae24dc27331b98",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.8-W1.1",
+        "uuid": "1831ce25323d4538980bdafe1a2d3dc8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;精度:±5%;额定电流:400mA;饱和电流(Isat):-;直流电阻(DCR):270mΩ;"
+    },
+    {
+      "name": "VHF201209H47NJT",
+      "uuid": "b52bdf1f5f15413c8db7d0d143c0a441",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0805",
+      "symbol": {
+        "name": "VHF201209H47NJT",
+        "uuid": "e3459f848af14bf7bd241be37158fd9c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0805",
+        "uuid": "4bbe74e830514a4eb6348a9315a713bd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):800mΩ;"
+    },
+    {
+      "name": "MGCI1005T47NJT-LF",
+      "uuid": "476590e7f5a24ae993f20b1000bf7977",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MGCI1005T47NJT-LF",
+        "uuid": "20720cb8573744e9a885d062dbc0f99c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:200mA;饱和电流(Isat):-;直流电阻(DCR):1.5Ω;"
+    },
+    {
+      "name": "MLG0603P47NHTZ10",
+      "uuid": "8ea0a77a71324aa9b84c6b1cc68e0c74",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTZ10",
+        "uuid": "083bf218a2c44658a8877377fbe9de7a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "CLH1005T-47NJ-H",
+      "uuid": "470cbd79be37494db0595c1d76a3b988",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "CLH1005T-47NJ-H",
+        "uuid": "5c406a1e3f8f41a1bb1eb8202e6bd416",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:150mA;饱和电流(Isat):-;直流电阻(DCR):1.2Ω;"
+    },
+    {
+      "name": "SDFL1608L47NKTF",
+      "uuid": "af58f7eb8644452e950ca1b1e96b7015",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "SDFL1608L47NKTF",
+        "uuid": "dc890a284f36483bbb6cb3c21bafbc5b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±10%;额定电流:50mA;饱和电流(Isat):-;直流电阻(DCR):300mΩ;"
+    },
+    {
+      "name": "FHW0805UC047JGT",
+      "uuid": "2de6eda3843d4a5c99b8844def05813b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.3-W1.7-1",
+      "symbol": {
+        "name": "FHW0805UC047JGT",
+        "uuid": "4074ae7ca9fb4f189f4f7d497ff35c43",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L2.3-W1.7-1",
+        "uuid": "4109a38094014a04a6db5618fb828a94",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:500mA;饱和电流(Isat):-;直流电阻(DCR):310mΩ;"
+    },
+    {
+      "name": "LQG15HH47NG02D",
+      "uuid": "adeb9f0abfa54c0795f6fb242cec890f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-RD",
+      "symbol": {
+        "name": "LQG15HH47NG02D",
+        "uuid": "41302dda6eee41c8aa141bd18fcdf9de",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-RD",
+        "uuid": "4fdadbfc4dfc4c0b80107e0c126a0294",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±2%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "LQW15AN47NJ8ZD",
+      "uuid": "0a7136ed01704c228a36c6c8724d855c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.0-W0.6",
+      "symbol": {
+        "name": "LQW15AN47NJ8ZD",
+        "uuid": "4d447155e92c4d9d84bcc864ec8b1527",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.0-W0.6",
+        "uuid": "570ebd7e11e74ac0b1de9bc20d7ed4c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:440mA;饱和电流(Isat):-;类型:-;"
+    },
+    {
+      "name": "MLG1005S47NJT000",
+      "uuid": "d013560cee0f4169ae60d6f45d46e0cb",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-R-RD",
+      "symbol": {
+        "name": "MLG1005S47NJT000",
+        "uuid": "41f50fe89ee740f8ada6e3d4e8b6bca3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-R-RD",
+        "uuid": "c8add79da01c4480b1b18755dbee2ad1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):750mΩ;"
+    },
+    {
+      "name": "1008HQ-47NXGLC",
+      "uuid": "dae6a1ff6d5b415fa35a81625bfae3b0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.9-W2.8_1008HQ-47NXGLC",
+      "symbol": {
+        "name": "1008HQ-47NXGLC",
+        "uuid": "ead9c518ef3c473fab4f111901a3e8a7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L2.9-W2.8_1008HQ-47NXGLC",
+        "uuid": "3cb94e067296458482c1d73c4d0b3d40",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±2%;额定电流:1.2A;直流电阻(DCR):120mΩ;"
+    },
+    {
+      "name": "XR1111SQ-47NJLC",
+      "uuid": "9b550ef28ae44b52bf699ac277db39a5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L3.3-W2.7",
+      "symbol": {
+        "name": "XR1111SQ-47NJLC",
+        "uuid": "0e17786212d442089bb9fd4fdbf8265b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L3.3-W2.7",
+        "uuid": "112865b11a234a23b71131a046b391ba",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:4.4A;直流电阻(DCR):9.8mΩ;"
+    },
+    {
+      "name": "FHW1210HC047JGT",
+      "uuid": "a0a5e9f3c02549c8b5681aa2a415d1ff",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L3.5-W2.9",
+      "symbol": {
+        "name": "FHW1210HC047JGT",
+        "uuid": "97863efa26ea4012af4d5cdec111b5d9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L3.5-W2.9",
+        "uuid": "b9d414233e1147a9a9a9b7a1fcf33023",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:1A;饱和电流(Isat):-;直流电阻(DCR):130mΩ;"
+    },
+    {
+      "name": "MLG0603P47NHTD25",
+      "uuid": "72326f84d3b745f782f0155bc9e4006d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTD25",
+        "uuid": "699c02dc71624503874290201f692921",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "CH1608H47NJ(f)",
+      "uuid": "76c00b9d8120425fa853b6e5638efa2c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "CH1608H47NJ(F)",
+        "uuid": "ffc7d946775b43faa20db4d2082d3d82",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):1Ω;"
+    }
+  ],
+  "LQW18AN18N": [
+    {
+      "name": "LQW18AN18NG00D_C5369162",
+      "uuid": "4a4cd180105a43b28d84835c07e3896b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "LQW18AN18NG00D_C5369162",
+        "uuid": "1178e260452745e6977d177b61b9293e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:550mA;饱和电流(Isat):-;"
+    },
+    {
+      "name": "LQW18AN18NG10D",
+      "uuid": "b4bbbb1d822a4b04a6e17b03fc7f47ad",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W0.8-1",
+      "symbol": {
+        "name": "LQW18AN18NG10D",
+        "uuid": "245149407f424d259414e82fa64536a7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W0.8-1",
+        "uuid": "8d74409e62a2424981ccbf2fc73ffc4c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:700mA;饱和电流(Isat):-;类型:非屏蔽电感;"
+    },
+    {
+      "name": "LQW18AN18NJ0ZD",
+      "uuid": "ea25eaf474644cbea2102473a41396ea",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W0.8-1",
+      "symbol": {
+        "name": "LQW18AN18NJ0ZD",
+        "uuid": "44ecb4a1b61641fa97115128683c29cd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W0.8-1",
+        "uuid": "8d74409e62a2424981ccbf2fc73ffc4c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:550mA;"
+    },
+    {
+      "name": "LQW18AN18NG8ZD",
+      "uuid": "9aeed4707a3e49e2b3aee09743de404e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "LQW18AN18NG8ZD",
+        "uuid": "2282bac6022c4913b67711f538ff14de",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:1.4A;饱和电流(Isat):-;类型:绕线电感;"
+    },
+    {
+      "name": "LQW18AN18NG80D",
+      "uuid": "5b296880671d444d9073cec6def04ba1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W0.8-1",
+      "symbol": {
+        "name": "LQW18AN18NG80D",
+        "uuid": "135d33c9482d458d8fac1565f57bc8ab",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W0.8-1",
+        "uuid": "8d74409e62a2424981ccbf2fc73ffc4c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:1.4A;饱和电流(Isat):-;"
+    },
+    {
+      "name": "LQW18AN18NG00D",
+      "uuid": "c83956d9dcb6422fb66b010edaa4dc45",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "LQW18AN18NG00D",
+        "uuid": "6525b28e99394bb0b4e26bc0424f891c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±2%;额定电流:550mA;饱和电流(Isat):-;类型:非屏蔽电感;"
+    },
+    {
+      "name": "LQW18AN18NJ10D",
+      "uuid": "45ee029d6ed741f7a664a63623871cb2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W0.8-1",
+      "symbol": {
+        "name": "LQW18AN18NJ10D",
+        "uuid": "82f298fe22f240f1825431c03783a1ca",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W0.8-1",
+        "uuid": "8d74409e62a2424981ccbf2fc73ffc4c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "特性：标准型。低直流电阻。低剖面型。大电流型。低直流电阻/大电流型。无铅电极。应用：扼流(小电流直流电源)。扼流(直流电源)"
+    },
+    {
+      "name": "LQW18AN18NJ00D",
+      "uuid": "0802352431834383b759c2d3d11b1305",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0603",
+      "symbol": {
+        "name": "LQW18AN18NJ00D",
+        "uuid": "a20117876561455da81cb1d5e3ac35ff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0603",
+        "uuid": "369762e5ba6942f8b95f861c27425f7c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:18nH;精度:±5%;额定电流:550mA;饱和电流(Isat):-;类型:非屏蔽电感;"
+    }
+  ],
+  "1812SMS-47N": [
+    {
+      "name": "1812SMS-47NJLC",
+      "uuid": "612f56953c264f3ea655b734efcf3bb8",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L5.0-W3.6_1812SMS-33NJLC",
+      "symbol": {
+        "name": "1812SMS-47NJLC",
+        "uuid": "0cc5468d8eb54603bc09017025e45f5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L5.0-W3.6_1812SMS-33NJLC",
+        "uuid": "a39b5d0833a44493aec094acae2b97e3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    }
+  ],
+  "47nH 4A": [
+    {
+      "name": "MLG0603P47NHTD25",
+      "uuid": "72326f84d3b745f782f0155bc9e4006d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTD25",
+        "uuid": "699c02dc71624503874290201f692921",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQG15HS47NH02D",
+      "uuid": "7f1a45d151b9468995b7cee57d4814b4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HS47NH02D",
+        "uuid": "279bc4068fc844d1bb51bde57e779bff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "MLG0603S47NHT000",
+      "uuid": "74c19fac009e4e2e80e0b48698d6130b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+      "symbol": {
+        "name": "MLG0603S47NHT000",
+        "uuid": "7f37eab29a444ddfac169520a179bfc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+        "uuid": "807861a97ce5485c86568264a616c3e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG0603P47NHT000",
+      "uuid": "6e8d724c5f714d74bcf82c5469046201",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHT000",
+        "uuid": "87d83c30f7ca4e0999c86caa1ca0fe22",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "SDCL0603Q47NHT02B03",
+      "uuid": "3e354dc9a07e410ead215dfec9af7ab4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q47NHT02B03",
+        "uuid": "0f245dab1f074299ad8da2909700346d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):2.6Ω;"
+    },
+    {
+      "name": "MHQ1005P47NHTD25",
+      "uuid": "6bfebfd837f8495a90b3f2f3a7a0fd2f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MHQ1005P47NHTD25",
+        "uuid": "e25080f827614591b105e79f505fb851",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "HKQ040247NH-T",
+      "uuid": "233002dd599c4f14957879ef6d93e282",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "HKQ040247NH-T",
+        "uuid": "0e332994e0544fe2a8864a4ead8ac251",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;直流电阻(DCR):5Ω;"
+    },
+    {
+      "name": "LQP02HQ47NH02E",
+      "uuid": "2a974fd431a44deb992f90991878ae32",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "LQP02HQ47NH02E",
+        "uuid": "99a30ab65cf743fcb182bf3dc8b4d767",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):-;"
+    },
+    {
+      "name": "LQP03TN47NH02D",
+      "uuid": "c0d12571c5f040198c86f791cc95e613",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-RD",
+      "symbol": {
+        "name": "LQP03TN47NH02D",
+        "uuid": "3039c25a3ca24a898851949f8c55edc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-RD",
+        "uuid": "d3e34cc8641b42ddb2a099009704ff48",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):3.6Ω;"
+    },
+    {
+      "name": "MLG1005S47NHT000",
+      "uuid": "d7e783cd029e41edb5dac66502831e96",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-SMD_L1.0-W0.5-MLK1005S7N5JTD25",
+      "symbol": {
+        "name": "MLG1005S47NHT000",
+        "uuid": "d4732f7a94a64ec9893fd08c7fd5bb62",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-SMD_L1.0-W0.5-MLK1005S7N5JTD25",
+        "uuid": "8800b4e359fa4ed5ae577cba660ee968",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;直流电阻(DCR):1.2Ω;"
+    },
+    {
+      "name": "SDCL0603Q47NHT02",
+      "uuid": "4ccf5b9f1fd94853810a13e7baf4a4f7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q47NHT02",
+        "uuid": "51343beda93d4e3e86c5b75603e58513",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):2.6Ω;"
+    },
+    {
+      "name": "LQP03HQ47NH02D",
+      "uuid": "be71dccc253446878d7acfdcbc43395c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L0.6-W0.3_LQP03HQ16NH02D",
+      "symbol": {
+        "name": "LQP03HQ47NH02D",
+        "uuid": "dc47d1953633468d9f0a13c07bd52af0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L0.6-W0.3_LQP03HQ16NH02D",
+        "uuid": "ed98f368ba1343078f0534145be73c7f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:130mA;饱和电流(Isat):-;直流电阻(DCR):2.5Ω;"
+    },
+    {
+      "name": "MHQ1005P47NHT000",
+      "uuid": "8271ef5838774dd0b8c32735921cf1d1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MHQ1005P47NHT000",
+        "uuid": "0eff37daee3b444ea756fadb08c4794d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "VHF100505HQ47NHT",
+      "uuid": "20482b2321cb4ab184cabd18f6c027e0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "VHF100505HQ47NHT",
+        "uuid": "1ceb2884174c46be84ab4b6f046101e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;"
+    },
+    {
+      "name": "HP0603-47NH-N",
+      "uuid": "99108b7d1aa840a3a1e08da370b8090d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W1.0",
+      "symbol": {
+        "name": "HP0603-47NH-N",
+        "uuid": "c85523c472e94a44b31b27195c66d7ba",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W1.0",
+        "uuid": "9e4dcf6835c7403191b76c3cfa9ac9ac",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:680mA;饱和电流(Isat):-;直流电阻(DCR):240mΩ;"
+    },
+    {
+      "name": "LQG15HH47NH02D",
+      "uuid": "6cb80f73c3cc454fbb64362742e1be55",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HH47NH02D",
+        "uuid": "393fff50e62648479a61e778c0539398",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "MLG0603S47NHTD25",
+      "uuid": "69cd8fff0974400f9cbbb4d4e7ac9012",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603S47NHTD25",
+        "uuid": "5f7925b14ac94d00b292340913d2bbf4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG1005S47NHTD25",
+      "uuid": "f4d79b04e543407197f3550257f55858",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MLG1005S47NHTD25",
+        "uuid": "b0282c92a76a40998450a6d36572ae8b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):750mΩ;"
+    },
+    {
+      "name": "MLG0603P47NHTZ10",
+      "uuid": "8ea0a77a71324aa9b84c6b1cc68e0c74",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTZ10",
+        "uuid": "083bf218a2c44658a8877377fbe9de7a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQW15AN47NH00D",
+      "uuid": "31052bbbd9234192937d2a538c6c2437",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.0-W0.6",
+      "symbol": {
+        "name": "LQW15AN47NH00D",
+        "uuid": "8120f4f5bc5e4549acc746dd7daf2859",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.0-W0.6",
+        "uuid": "570ebd7e11e74ac0b1de9bc20d7ed4c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "GW5A-LV60UG324A",
+      "uuid": "53ad5624f28942f79e5639a26647a36b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "UBGA-324_L15.0-W15.0-R18-C18-P0.80-TL",
+      "symbol": {
+        "name": "GW5A-LV60UG324A",
+        "uuid": "c0546596c5024679a178aa54c275ed35",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "UBGA-324_L15.0-W15.0-R18-C18-P0.80-TL",
+        "uuid": "4e86a88d3a224c589187d793b408e33b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "S-80943CLPF-G7DTFU",
+      "uuid": "a2a6a9f810734301844d7437a5c4afba",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+      "symbol": {
+        "name": "S-80943CLPF-G7DTFU",
+        "uuid": "57e39ab8f9be46b5bedea5c3c1e60e1d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+        "uuid": "9cb00b80d82448d7a94ad1a606c970d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "工作电压:-;复位有效电平:低电平有效;受监控电压数:1;复位超时:18ms;"
+    },
+    {
+      "name": "S-80852CNPF-B9DTFU",
+      "uuid": "be7d77bf4eab4f95900288ba4bef711e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+      "symbol": {
+        "name": "S-80852CNPF-B9DTFU",
+        "uuid": "ba13b14ee35c4bfaa46b9c0ef3aad26b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+        "uuid": "9cb00b80d82448d7a94ad1a606c970d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "工作电压:-;复位有效电平:低电平有效;受监控电压数:1;复位超时:-;"
+    },
+    {
+      "name": "S-80955CNPF-G9RTFU",
+      "uuid": "d2c42c95770d46a2aeff206917967a28",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+      "symbol": {
+        "name": "S-80955CNPF-G9RTFU",
+        "uuid": "30f2fd8cfbac48bda08c2c9888576c5d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+        "uuid": "9cb00b80d82448d7a94ad1a606c970d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "工作电压:-;复位有效电平:低电平有效;受监控电压数:1;复位超时:3.6ms;"
+    },
+    {
+      "name": "S-80135ALPF-JAUTFU",
+      "uuid": "03b456db5b474a6991170bddf7540dd1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+      "symbol": {
+        "name": "S-80135ALPF-JAUTFU",
+        "uuid": "e2a62de279ff41f7b4876c0b58001743",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+        "uuid": "9cb00b80d82448d7a94ad1a606c970d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "工作电压:-;复位有效电平:低电平有效;受监控电压数:1;复位超时:50ms;"
+    },
+    {
+      "name": "74AHC1G32GV-Q100125",
+      "uuid": "71aa4fbaaa6d4d88be58f6409afe2efa",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SC-74A-5_L2.9-W1.6-P0.95-LS2.8-BR",
+      "symbol": {
+        "name": "74AHC1G32GV-Q100125",
+        "uuid": "37c1d232067d49889df89c7e4a8cf0bb",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SC-74A-5_L2.9-W1.6-P0.95-LS2.8-BR",
+        "uuid": "9e0fce06247544cdaecc572cdbb27bb0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "逻辑类型:或门;门电路数量:1;工作电压:2V~5.5V;静态电流(Iq):40uA;"
+    },
+    {
+      "name": "TSD22U",
+      "uuid": "b39bbab4e78f4786ba1927d5beef7b69",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "DO-214AB_L6.9-W5.9-LS7.9-RD",
+      "symbol": {
+        "name": "TSD22U",
+        "uuid": "fff518a9a1f24bd2885862962e349eb9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "DO-214AB_L6.9-W5.9-LS7.9-RD",
+        "uuid": "e2539993d58245678790601675f67f1c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "极性:单向;反向截止电压(Vrwm):22V;钳位电压:35.5V;峰值脉冲电流(Ipp):50.7A;峰值脉冲功率(Ppp):1.8kW@10/1000us;击穿电压(VBR):26.9V;"
+    },
+    {
+      "name": "S-1009C29I-I4T1U",
+      "uuid": "6bec176ed502492ba2ae3f43b5a438df",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+      "symbol": {
+        "name": "S-1009C29I-I4T1U",
+        "uuid": "212e579885ce4c1e8f08f65504a76d3a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SNT-4A_L1.4-W1.2-P0.65-LS1.6-TL",
+        "uuid": "9cb00b80d82448d7a94ad1a606c970d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "工作电压:-;复位有效电平:低电平有效;受监控电压数:1;复位超时:-;"
+    },
+    {
+      "name": "P0080SB",
+      "uuid": "342aea28840745b986b6ebadc770c0d2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SMB_L4.6-W3.6-LS5.3-BI",
+      "symbol": {
+        "name": "P0080SB_C294924",
+        "uuid": "fa8a5b00e0a3472f85bf62232836310f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "SMB_L4.6-W3.6-LS5.3-BI",
+        "uuid": "3843d548418c451f96956a347b5c1903",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "断态峰值电压(Vdrm):6V;漏电流:5uA;开关电压(Vs):25V;保持电流(Ih):50mA;"
+    },
+    {
+      "name": "P0641SCLRP",
+      "uuid": "f4bb0de91c04424b87689e8c716c7947",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "DO-214AA_L4.4-W3.6-LS5.3-RD",
+      "symbol": {
+        "name": "P0641SCLRP",
+        "uuid": "dff45b665dbd42fd89da43bbfeebec2c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "DO-214AA_L4.4-W3.6-LS5.3-RD",
+        "uuid": "8c81f6a2b0ee4cf49540d394381f45f0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "断态峰值电压(Vdrm):58V;漏电流:5uA;开关电压(Vs):77V;保持电流(Ih):120mA;"
+    }
+  ],
+  "47nH 1206": [
+    {
+      "name": "MLG0603P47NHTD25",
+      "uuid": "72326f84d3b745f782f0155bc9e4006d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTD25",
+        "uuid": "699c02dc71624503874290201f692921",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQG15HS47NH02D",
+      "uuid": "7f1a45d151b9468995b7cee57d4814b4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HS47NH02D",
+        "uuid": "279bc4068fc844d1bb51bde57e779bff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "MLG0603S47NHT000",
+      "uuid": "74c19fac009e4e2e80e0b48698d6130b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+      "symbol": {
+        "name": "MLG0603S47NHT000",
+        "uuid": "7f37eab29a444ddfac169520a179bfc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+        "uuid": "807861a97ce5485c86568264a616c3e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG0603P47NHT000",
+      "uuid": "6e8d724c5f714d74bcf82c5469046201",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHT000",
+        "uuid": "87d83c30f7ca4e0999c86caa1ca0fe22",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "SDCL0603Q47NHT02B03",
+      "uuid": "3e354dc9a07e410ead215dfec9af7ab4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q47NHT02B03",
+        "uuid": "0f245dab1f074299ad8da2909700346d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):2.6Ω;"
+    },
+    {
+      "name": "MHQ1005P47NHTD25",
+      "uuid": "6bfebfd837f8495a90b3f2f3a7a0fd2f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MHQ1005P47NHTD25",
+        "uuid": "e25080f827614591b105e79f505fb851",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "HKQ040247NH-T",
+      "uuid": "233002dd599c4f14957879ef6d93e282",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "HKQ040247NH-T",
+        "uuid": "0e332994e0544fe2a8864a4ead8ac251",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;直流电阻(DCR):5Ω;"
+    },
+    {
+      "name": "LQP02HQ47NH02E",
+      "uuid": "2a974fd431a44deb992f90991878ae32",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "LQP02HQ47NH02E",
+        "uuid": "99a30ab65cf743fcb182bf3dc8b4d767",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):-;"
+    },
+    {
+      "name": "LQP03TN47NH02D",
+      "uuid": "c0d12571c5f040198c86f791cc95e613",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-RD",
+      "symbol": {
+        "name": "LQP03TN47NH02D",
+        "uuid": "3039c25a3ca24a898851949f8c55edc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-RD",
+        "uuid": "d3e34cc8641b42ddb2a099009704ff48",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):3.6Ω;"
+    },
+    {
+      "name": "MLG1005S47NHT000",
+      "uuid": "d7e783cd029e41edb5dac66502831e96",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-SMD_L1.0-W0.5-MLK1005S7N5JTD25",
+      "symbol": {
+        "name": "MLG1005S47NHT000",
+        "uuid": "d4732f7a94a64ec9893fd08c7fd5bb62",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-SMD_L1.0-W0.5-MLK1005S7N5JTD25",
+        "uuid": "8800b4e359fa4ed5ae577cba660ee968",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;直流电阻(DCR):1.2Ω;"
+    },
+    {
+      "name": "SDCL0603Q47NHT02",
+      "uuid": "4ccf5b9f1fd94853810a13e7baf4a4f7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q47NHT02",
+        "uuid": "51343beda93d4e3e86c5b75603e58513",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):2.6Ω;"
+    },
+    {
+      "name": "LQP03HQ47NH02D",
+      "uuid": "be71dccc253446878d7acfdcbc43395c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L0.6-W0.3_LQP03HQ16NH02D",
+      "symbol": {
+        "name": "LQP03HQ47NH02D",
+        "uuid": "dc47d1953633468d9f0a13c07bd52af0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L0.6-W0.3_LQP03HQ16NH02D",
+        "uuid": "ed98f368ba1343078f0534145be73c7f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:130mA;饱和电流(Isat):-;直流电阻(DCR):2.5Ω;"
+    },
+    {
+      "name": "MHQ1005P47NHT000",
+      "uuid": "8271ef5838774dd0b8c32735921cf1d1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MHQ1005P47NHT000",
+        "uuid": "0eff37daee3b444ea756fadb08c4794d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "VHF100505HQ47NHT",
+      "uuid": "20482b2321cb4ab184cabd18f6c027e0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "VHF100505HQ47NHT",
+        "uuid": "1ceb2884174c46be84ab4b6f046101e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;"
+    },
+    {
+      "name": "HP0603-47NH-N",
+      "uuid": "99108b7d1aa840a3a1e08da370b8090d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W1.0",
+      "symbol": {
+        "name": "HP0603-47NH-N",
+        "uuid": "c85523c472e94a44b31b27195c66d7ba",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W1.0",
+        "uuid": "9e4dcf6835c7403191b76c3cfa9ac9ac",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:680mA;饱和电流(Isat):-;直流电阻(DCR):240mΩ;"
+    },
+    {
+      "name": "LQG15HH47NH02D",
+      "uuid": "6cb80f73c3cc454fbb64362742e1be55",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HH47NH02D",
+        "uuid": "393fff50e62648479a61e778c0539398",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "MLG0603S47NHTD25",
+      "uuid": "69cd8fff0974400f9cbbb4d4e7ac9012",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603S47NHTD25",
+        "uuid": "5f7925b14ac94d00b292340913d2bbf4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG1005S47NHTD25",
+      "uuid": "f4d79b04e543407197f3550257f55858",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MLG1005S47NHTD25",
+        "uuid": "b0282c92a76a40998450a6d36572ae8b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):750mΩ;"
+    },
+    {
+      "name": "MLG0603P47NHTZ10",
+      "uuid": "8ea0a77a71324aa9b84c6b1cc68e0c74",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTZ10",
+        "uuid": "083bf218a2c44658a8877377fbe9de7a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQW15AN47NH00D",
+      "uuid": "31052bbbd9234192937d2a538c6c2437",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.0-W0.6",
+      "symbol": {
+        "name": "LQW15AN47NH00D",
+        "uuid": "8120f4f5bc5e4549acc746dd7daf2859",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.0-W0.6",
+        "uuid": "570ebd7e11e74ac0b1de9bc20d7ed4c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "MA1206CG111J500",
+      "uuid": "b23579cd050f408fa5602055739f8782",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1206",
+      "symbol": {
+        "name": "MA1206CG111J500",
+        "uuid": "91df03a6cf764f808f50b13b75e50a9e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1206",
+        "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:110pF;精度:±5%;额定电压:50V;温度系数:C0G;"
+    },
+    {
+      "name": "LTST-C230EKT",
+      "uuid": "df3cac7f2cf24918bcd56e565a5ee358",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LED1206-RD",
+      "symbol": {
+        "name": "LTST-C230EKT",
+        "uuid": "7de04f15a7e24343b34dad9615732e8a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "LED1206-RD",
+        "uuid": "0ae4f48ea85547c7bddcf27c477fd1b7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "灯头类型:-;发光颜色:红色;正向压降(Vf):2V;功率:-;正向电流:20mA;波长:621nm;二极管配置:-;透镜颜色:无色透明透镜;色温:-;发光强度:6mcd;发光角度:130°;载带方式:-;工作温度:-55℃~+85℃;"
+    },
+    {
+      "name": "TLCMI3216P2-601TF",
+      "uuid": "b9c9d27bc6184607a1d8217fa5ac1fd9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_4P-L3.2-W1.6_TLCMI3216P2-601TF",
+      "symbol": {
+        "name": "TLCMI3216P2-601TF",
+        "uuid": "30fa576996ec4739ada81dc75bed08b2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_4P-L3.2-W1.6_TLCMI3216P2-601TF",
+        "uuid": "b387b6eb4a4e469face8d13b758ffb69",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "LXD/GB5-A1DPH",
+      "uuid": "240c8d5a79174ed7bade72bf1886c147",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LED-SMD_L3.2-W1.5-R-RD",
+      "symbol": {
+        "name": "LXD/GB5-A1DPH",
+        "uuid": "d9636cf428934e129c8460c169070461",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "LED-SMD_L3.2-W1.5-R-RD",
+        "uuid": "1a4ec5ee296e426dbe94611653f6a666",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "CC1206KKX5R7BB105",
+      "uuid": "8cf1f9b6f9f94384b2781f3a6821684d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1206",
+      "symbol": {
+        "name": "CC1206KKX5R7BB105",
+        "uuid": "f36fc1b8b5ca4a3fb6a7fcd5006dbd11",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1206",
+        "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:1uF;精度:±10%;额定电压:16V;温度系数:X5R;"
+    },
+    {
+      "name": "HF50ACC321611-T",
+      "uuid": "5f2e35c0a00c43db91b13a2c162b78a9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L1206",
+      "symbol": {
+        "name": "HF50ACC321611-T",
+        "uuid": "07fdcfa828524881bb96b182875b5194",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L1206",
+        "uuid": "784a255cccaa4c4c96875a64538eb5f0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "阻抗@频率:31Ω@100MHz;误差:±25%;直流电阻(DCR):40mΩ;"
+    },
+    {
+      "name": "C1206X5R6R3-107MNE",
+      "uuid": "8eae87a27d474f338152fdbe68a7b058",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1206",
+      "symbol": {
+        "name": "C1206X5R6R3-107MNE",
+        "uuid": "f0f06504ff42424db634af058c3bff60",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1206",
+        "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:100uF;精度:±20%;额定电压:6.3V;温度系数:X5R;"
+    },
+    {
+      "name": "GCM3195C2A512JA16D",
+      "uuid": "59720723ac1e432cb5cef1d36e697138",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1206",
+      "symbol": {
+        "name": "GCM3195C2A512JA16D",
+        "uuid": "4237701892054a86b9455d0f504cc657",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1206",
+        "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:5.1nF;精度:±5%;额定电压:100V;温度系数:-;"
+    },
+    {
+      "name": "RL12JTNR47",
+      "uuid": "680f16a6e77c40dd97ac27038787eecf",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "R1206",
+      "symbol": {
+        "name": "RL12JTNR47",
+        "uuid": "5ce6cdd0c63a4031b14a4f72d55dcb3b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "R1206",
+        "uuid": "5a1c051c2d374964995f659053b54f02",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电阻类型:金属膜电阻;阻值:470mΩ;精度:±5%;功率:500mW;温度系数:±200ppm/℃;安装方式:贴片;"
+    },
+    {
+      "name": "C3216X7R2J332K115AA",
+      "uuid": "791c49570e754d80b728a534dc2fc33e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1206",
+      "symbol": {
+        "name": "C3216X7R2J332K115AA",
+        "uuid": "cd54518e9d7246c681000910efbb611c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1206",
+        "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:3.3nF;精度:±10%;额定电压:630V;材质(温度系数):X7R;"
+    }
+  ],
+  "47nH 1210": [
+    {
+      "name": "MLG0603P47NHTD25",
+      "uuid": "72326f84d3b745f782f0155bc9e4006d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTD25",
+        "uuid": "699c02dc71624503874290201f692921",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQG15HS47NH02D",
+      "uuid": "7f1a45d151b9468995b7cee57d4814b4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HS47NH02D",
+        "uuid": "279bc4068fc844d1bb51bde57e779bff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "MLG0603S47NHT000",
+      "uuid": "74c19fac009e4e2e80e0b48698d6130b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+      "symbol": {
+        "name": "MLG0603S47NHT000",
+        "uuid": "7f37eab29a444ddfac169520a179bfc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+        "uuid": "807861a97ce5485c86568264a616c3e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG0603P47NHT000",
+      "uuid": "6e8d724c5f714d74bcf82c5469046201",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHT000",
+        "uuid": "87d83c30f7ca4e0999c86caa1ca0fe22",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "MHQ1005P47NHTD25",
+      "uuid": "6bfebfd837f8495a90b3f2f3a7a0fd2f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MHQ1005P47NHTD25",
+        "uuid": "e25080f827614591b105e79f505fb851",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "SDCL0603Q47NHT02B03",
+      "uuid": "3e354dc9a07e410ead215dfec9af7ab4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q47NHT02B03",
+        "uuid": "0f245dab1f074299ad8da2909700346d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):2.6Ω;"
+    },
+    {
+      "name": "HKQ040247NH-T",
+      "uuid": "233002dd599c4f14957879ef6d93e282",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "HKQ040247NH-T",
+        "uuid": "0e332994e0544fe2a8864a4ead8ac251",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;直流电阻(DCR):5Ω;"
+    },
+    {
+      "name": "LQP02HQ47NH02E",
+      "uuid": "2a974fd431a44deb992f90991878ae32",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L01005",
+      "symbol": {
+        "name": "LQP02HQ47NH02E",
+        "uuid": "99a30ab65cf743fcb182bf3dc8b4d767",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L01005",
+        "uuid": "4e1c6876db3b49598ff94a664170bb5f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):-;"
+    },
+    {
+      "name": "LQP03TN47NH02D",
+      "uuid": "c0d12571c5f040198c86f791cc95e613",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-RD",
+      "symbol": {
+        "name": "LQP03TN47NH02D",
+        "uuid": "3039c25a3ca24a898851949f8c55edc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-RD",
+        "uuid": "d3e34cc8641b42ddb2a099009704ff48",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):3.6Ω;"
+    },
+    {
+      "name": "MLG1005S47NHT000",
+      "uuid": "d7e783cd029e41edb5dac66502831e96",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402-SMD_L1.0-W0.5-MLK1005S7N5JTD25",
+      "symbol": {
+        "name": "MLG1005S47NHT000",
+        "uuid": "d4732f7a94a64ec9893fd08c7fd5bb62",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402-SMD_L1.0-W0.5-MLK1005S7N5JTD25",
+        "uuid": "8800b4e359fa4ed5ae577cba660ee968",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;直流电阻(DCR):1.2Ω;"
+    },
+    {
+      "name": "SDCL0603Q47NHT02",
+      "uuid": "4ccf5b9f1fd94853810a13e7baf4a4f7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "SDCL0603Q47NHT02",
+        "uuid": "51343beda93d4e3e86c5b75603e58513",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:100mA;饱和电流(Isat):-;直流电阻(DCR):2.6Ω;"
+    },
+    {
+      "name": "LQP03HQ47NH02D",
+      "uuid": "be71dccc253446878d7acfdcbc43395c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L0.6-W0.3_LQP03HQ16NH02D",
+      "symbol": {
+        "name": "LQP03HQ47NH02D",
+        "uuid": "dc47d1953633468d9f0a13c07bd52af0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L0.6-W0.3_LQP03HQ16NH02D",
+        "uuid": "ed98f368ba1343078f0534145be73c7f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:130mA;饱和电流(Isat):-;直流电阻(DCR):2.5Ω;"
+    },
+    {
+      "name": "MLG0603S47NHTD25",
+      "uuid": "69cd8fff0974400f9cbbb4d4e7ac9012",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603S47NHTD25",
+        "uuid": "5f7925b14ac94d00b292340913d2bbf4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "MLG1005S47NHTD25",
+      "uuid": "f4d79b04e543407197f3550257f55858",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MLG1005S47NHTD25",
+        "uuid": "b0282c92a76a40998450a6d36572ae8b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:250mA;饱和电流(Isat):-;直流电阻(DCR):750mΩ;"
+    },
+    {
+      "name": "MLG0603P47NHTZ10",
+      "uuid": "8ea0a77a71324aa9b84c6b1cc68e0c74",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTZ10",
+        "uuid": "083bf218a2c44658a8877377fbe9de7a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQW15AN47NH00D",
+      "uuid": "31052bbbd9234192937d2a538c6c2437",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.0-W0.6",
+      "symbol": {
+        "name": "LQW15AN47NH00D",
+        "uuid": "8120f4f5bc5e4549acc746dd7daf2859",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.0-W0.6",
+        "uuid": "570ebd7e11e74ac0b1de9bc20d7ed4c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "MHQ1005P47NHT000",
+      "uuid": "8271ef5838774dd0b8c32735921cf1d1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "MHQ1005P47NHT000",
+        "uuid": "0eff37daee3b444ea756fadb08c4794d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:190mA;饱和电流(Isat):-;直流电阻(DCR):1.09Ω;"
+    },
+    {
+      "name": "LQG15HH47NH02D",
+      "uuid": "6cb80f73c3cc454fbb64362742e1be55",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HH47NH02D",
+        "uuid": "393fff50e62648479a61e778c0539398",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "VHF100505HQ47NHT",
+      "uuid": "20482b2321cb4ab184cabd18f6c027e0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "VHF100505HQ47NHT",
+        "uuid": "1ceb2884174c46be84ab4b6f046101e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;"
+    },
+    {
+      "name": "HP0603-47NH-N",
+      "uuid": "99108b7d1aa840a3a1e08da370b8090d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L1.6-W1.0",
+      "symbol": {
+        "name": "HP0603-47NH-N",
+        "uuid": "c85523c472e94a44b31b27195c66d7ba",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L1.6-W1.0",
+        "uuid": "9e4dcf6835c7403191b76c3cfa9ac9ac",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;精度:±3%;额定电流:680mA;饱和电流(Isat):-;直流电阻(DCR):240mΩ;"
+    },
+    {
+      "name": "CBW322513U201T",
+      "uuid": "649222ad3bca4f60bf745bd3440c7a2c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L1210",
+      "symbol": {
+        "name": "CBW322513U201T",
+        "uuid": "c2256ca8ffb740fd94b0a6303949a4dc",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L1210",
+        "uuid": "dbbf9fd966b2490783ffb7cbe50959a5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "阻抗@频率:200Ω@100MHz;误差:±25%;直流电阻(DCR):80mΩ;"
+    },
+    {
+      "name": "FM32X472K631ECG",
+      "uuid": "23264eb6f5f344b0b567e44cd54262ec",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "FM32X472K631ECG",
+        "uuid": "832766c41eb64347b6e5d909a23a070b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:4.7nF;精度:±10%;额定电压:630V;温度系数:X7R;"
+    },
+    {
+      "name": "TCJB226M010R0300",
+      "uuid": "005175222a994926b7e266108c8ce810",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CAP-SMD_L3.5-W2.8-FD",
+      "symbol": {
+        "name": "TCJB226M010R0300",
+        "uuid": "d2718656e7d94a269184b1ccc695ce6d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CAP-SMD_L3.5-W2.8-FD",
+        "uuid": "719cd517b77348dd96d0ab1eb8ec64e0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:22uF;精度:±20%;额定电压:10V;等效串联电阻(ESR):300mΩ@100kHz;"
+    },
+    {
+      "name": "FV32N152J202EGG",
+      "uuid": "ddff6c75878a4db49a8f1909e22c937c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "FV32N152J202EGG",
+        "uuid": "d523cd82e0904ed998e9086efe1d9d9a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:1.5nF;精度:±5%;额定电压:2kV;温度系数:C0G;"
+    },
+    {
+      "name": "GRT32EC81A476KE13K",
+      "uuid": "3c83927a3ac147e3a52ed81c73923cb5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "GRT32EC81A476KE13K",
+        "uuid": "2e2858a6a30d482abc7b18e6bfbe4495",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:47uF;精度:±10%;额定电压:10V;温度系数:X6S;"
+    },
+    {
+      "name": "C1210C104K2RACAUTO",
+      "uuid": "21190b56d0d7433889d2c1d8ede25280",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "C1210C104K2RACAUTO",
+        "uuid": "ce4326f5a1e846439c62aa9e7268ef0c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:100nF;精度:±10%;额定电压:200V;温度系数:X7R;"
+    },
+    {
+      "name": "C3225X7R1E105K115AM",
+      "uuid": "65b1956e338a4536b305e76dc2fc286a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "C3225X7R1E105K115AM",
+        "uuid": "eb726621472844698c17f9584b1480f7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;"
+    },
+    {
+      "name": "CGJ6N3X7S1H475K230AB",
+      "uuid": "d4ac04c5db7a4e4f8b471eac4ef8be5d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "CGJ6N3X7S1H475K230AB",
+        "uuid": "922c01903c6147519672cb4160da459a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:4.7uF;精度:±10%;额定电压:50V;温度系数:X7S;"
+    },
+    {
+      "name": "C3225C0G1H473J200AA",
+      "uuid": "151a80d45d82406a936a6c2917dc3be9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "C3225C0G1H473J200AA",
+        "uuid": "bca6a2e7ed9547cd9d79e77b505c73ee",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:47nF;精度:±5%;额定电压:50V;材质(温度系数):C0G;"
+    },
+    {
+      "name": "C3225X7T2E334M200AE",
+      "uuid": "ae4d800c96184bee913c508be7c01c5f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1210",
+      "symbol": {
+        "name": "C3225X7T2E334M200AE",
+        "uuid": "2b1f671476534fdc808a1dbfae069395",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1210",
+        "uuid": "d98380dbde964cff944f829800b236c1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:330nF;精度:±20%;额定电压:250V;材质(温度系数):X7T;"
+    }
+  ],
+  "47nH 1812": [
+    {
+      "name": "MLG0603P47NHTD25",
+      "uuid": "72326f84d3b745f782f0155bc9e4006d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201",
+      "symbol": {
+        "name": "MLG0603P47NHTD25",
+        "uuid": "699c02dc71624503874290201f692921",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201",
+        "uuid": "b0fdefaf5bcb425abea69dbd9abf103b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:110mA;饱和电流(Isat):-;直流电阻(DCR):2.18Ω;"
+    },
+    {
+      "name": "LQG15HS47NH02D",
+      "uuid": "7f1a45d151b9468995b7cee57d4814b4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0402",
+      "symbol": {
+        "name": "LQG15HS47NH02D",
+        "uuid": "279bc4068fc844d1bb51bde57e779bff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0402",
+        "uuid": "d8867d39abac470e83c3e5731e3084e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):720mΩ;"
+    },
+    {
+      "name": "MLG0603S47NHT000",
+      "uuid": "74c19fac009e4e2e80e0b48698d6130b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+      "symbol": {
+        "name": "MLG0603S47NHT000",
+        "uuid": "7f37eab29a444ddfac169520a179bfc9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L0201-SMD_L0.6-W0.3-MLG0603S15NHT000",
+        "uuid": "807861a97ce5485c86568264a616c3e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:47nH;精度:±3%;额定电流:50mA;直流电阻(DCR):2.2Ω;"
+    },
+    {
+      "name": "ACE1V4532-101-R",
+      "uuid": "31b7081d630b4f99a4c077ea1be28774",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "FILTER-SMD_4P-L4.5-W3.2-TL-A",
+      "symbol": {
+        "name": "ACE1V4532-101-R",
+        "uuid": "6ad2a276710c46679ba2a0c346b2c441",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "FILTER-SMD_4P-L4.5-W3.2-TL-A",
+        "uuid": "7016889d10df4d349a4d72927b1996f5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "通道数:2;电感@频率:100uH@100kHz;阻抗@频率:5kΩ@10MHz;直流电阻(DCR):2Ω;"
+    },
+    {
+      "name": "C4532CH3F121K160KA",
+      "uuid": "65e90f4041fc4c0eb81a3a9360183943",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532CH3F121K160KA",
+        "uuid": "48adf67ef7c144259b21a29d972ffc72",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:120pF;精度:±10%;额定电压:3kV;温度系数:-;"
+    },
+    {
+      "name": "CGA8L2X7R1H225K160KA",
+      "uuid": "b647f4a1b0004c67bdfdf86609520669",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "CGA8L2X7R1H225K160KA",
+        "uuid": "5d8f826e0e924b19836e3ecf4d0b9b74",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:2.2uF;精度:±10%;额定电压:50V;温度系数:X7R;"
+    },
+    {
+      "name": "18121C204JAT2A",
+      "uuid": "8ca714bdb24d43d2aa2b385780cc585e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "18121C204JAT2A",
+        "uuid": "d66ed82b05dd4dbc9feadbdc22a473cb",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:200nF;精度:±5%;额定电压:100V;材质(温度系数):X7R;"
+    },
+    {
+      "name": "C4532X7R2A155K230KA",
+      "uuid": "c87d2b5905e848549417dd20adceefc7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532X7R2A155K230KA",
+        "uuid": "3644c04a9346400cb05b359329e0b997",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:1.5uF;精度:±10%;额定电压:100V;材质(温度系数):X7R;"
+    },
+    {
+      "name": "C4532X7T2W334M160KA",
+      "uuid": "5ef02239b7334cdd84cc3325126e464c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532X7T2W334M160KA",
+        "uuid": "bffe01a176b346428b264780ff8be4cb",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:330nF;精度:±20%;额定电压:450V;材质(温度系数):X7T;"
+    },
+    {
+      "name": "CGA8N3X7R2E474M230KE",
+      "uuid": "5f4ed9ffc1064078a1eb9edcfd2944c8",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "CGA8N3X7R2E474M230KE",
+        "uuid": "19c1d918528f43de92631fc4ecd1c708",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:470nF;精度:±20%;额定电压:250V;材质(温度系数):X7R;"
+    },
+    {
+      "name": "C4532CH1H473K160KA",
+      "uuid": "d92365d673254457a24a00f9158c450d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532CH1H473K160KA",
+        "uuid": "5f4b059cb2b4490795ed8ef673892b2f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:47nF;精度:±10%;额定电压:50V;温度系数:-;"
+    },
+    {
+      "name": "C4532C0G2J223J320KA",
+      "uuid": "ea59d81311b74d03b36d0bd25da443f4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532C0G2J223J320KA",
+        "uuid": "07eca2d3ab7b4f4e916d9a94ab390481",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:22nF;精度:±5%;额定电压:630V;材质(温度系数):C0G;"
+    },
+    {
+      "name": "C4532JB2A155K230KA",
+      "uuid": "cbf2c1c95796480ea19d3d9774b1f92c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532JB2A155K230KA",
+        "uuid": "c78c794f05554f18b8b1ad21f12cf88b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:1.5uF;精度:±10%;额定电压:100V;温度系数:-;"
+    },
+    {
+      "name": "C4532X7S2A335M200KB",
+      "uuid": "ca0be8d8451a45c5a0fc65f6b67a63c0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C4532X7S2A335M200KB",
+        "uuid": "537e5254f21e4bbd88e3478f56a2693b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:3.3uF;精度:±20%;额定电压:100V;温度系数:X7S;"
+    },
+    {
+      "name": "1812LS-123XJLC",
+      "uuid": "886e769740c0419cbb676635926d5202",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L5.0-W3.8",
+      "symbol": {
+        "name": "1812LS-123XJLC",
+        "uuid": "de808a8e7c774cd4a13c117d499a72e4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "IND-SMD_L5.0-W3.8",
+        "uuid": "37a075eea2904739a677dc2087d383fc",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "电感值:12uH;精度:±5%;额定电流:310mA;直流电阻(DCR):2Ω;"
+    },
+    {
+      "name": "SMD1812P010TF/120",
+      "uuid": "4c0573e2c9524616b146661bb5ff81f1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SMD1812P010TF/120",
+        "uuid": "9b0aadc4d9ac4feeaa98072ba1ff280c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": ""
+    },
+    {
+      "name": "HF30ACB453215-TD25",
+      "uuid": "2a9fa1ae6a60471faa399e1b33471f25",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "L1812",
+      "symbol": {
+        "name": "HF30ACB453215-TD25",
+        "uuid": "f33e9d2c94044c7f8401b0f265069f59",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "L1812",
+        "uuid": "2894f11442d6455bb6e324397aee5497",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "阻抗@频率:70Ω@100MHz;误差:±25%;直流电阻(DCR):400mΩ;"
+    },
+    {
+      "name": "mSMD020-72V",
+      "uuid": "2b35be3558564f888f20933daf5f0661",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "MSMD020-72V",
+        "uuid": "fd672157c8ec42f4a2adf5bfe69900a0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):72V;最大电流(Imax):100A;保持电流(Ihold):200mA;跳闸电流(Itrip):400mA;"
+    },
+    {
+      "name": "TLC-MSMD035/30",
+      "uuid": "ef70bc445b914728a4feab357f2e30e7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "TLC-MSMD035/30",
+        "uuid": "311d87fe2b414517a1989c1a8c5afd2e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):30V;最大电流(Imax):40A;保持电流(Ihold):350mA;跳闸电流(Itrip):700mA;"
+    },
+    {
+      "name": "C1812C104J1GACAUTO",
+      "uuid": "0ca97d1f29a74c05b0ae55805a8a5d9a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "C1812",
+      "symbol": {
+        "name": "C1812C104J1GACAUTO",
+        "uuid": "0e170cbacc1c40478f09f5deb518dcf7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "C1812",
+        "uuid": "878fb90c579646bd98ea4e55790ad9e5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "容值:100nF;精度:±5%;额定电压:100V;温度系数:C0G;"
+    },
+    {
+      "name": "SMD1812P075TF",
+      "uuid": "03e2defee48d46a39467804d4450d056",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SMD1812P075TF_C139605",
+        "uuid": "b2866222e364401f9ee78fa144ba9610",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):13.2V;最大电流(Imax):100A;保持电流(Ihold):750mA;跳闸电流(Itrip):1.5A;"
+    },
+    {
+      "name": "JK-mSMD125SF",
+      "uuid": "34c02372cf4041599f8ca3f3970e6ea7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "JK-MSMD125SF",
+        "uuid": "80c3f495a7ca49e69e1bde4f19d596cb",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):16V;最大电流(Imax):100A;保持电流(Ihold):1.25A;跳闸电流(Itrip):2.5A;"
+    },
+    {
+      "name": "SMD1812P200TF",
+      "uuid": "4ebce2133c474514b6fe01c2b5799a19",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SMD1812P200TF_C209727",
+        "uuid": "2f8c30abfefd430db647c741fbfa4623",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "最大电压:8V;最大电流:100A;保持电流:2A;跳闸电流:3.5A;"
+    },
+    {
+      "name": "SCF075-1812R",
+      "uuid": "05e69281193f4377b36033fa680adcdf",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SCF075-1812R",
+        "uuid": "df0b35edfd78467eb90f08dc2e88f5e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "最大电压:16V;最大电流:100A;保持电流:750mA;跳闸电流:1.5A;"
+    },
+    {
+      "name": "SCF150-1812R",
+      "uuid": "d06e992c2b484e6a96337f3920e36538",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SCF150-1812R",
+        "uuid": "b35eb3a1d8664e088999968e8babfd42",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "最大电压:8V;最大电流:100A;保持电流:1.5A;跳闸电流:3A;"
+    },
+    {
+      "name": "SMD1812P125TF/16",
+      "uuid": "e8c3a45ca94d4f50bb775c8bcdaf0107",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SMD1812P125TF/16",
+        "uuid": "d4cb14872dcd411694a42cfac043887c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):16V;最大电流(Imax):100A;保持电流(Ihold):1.25A;跳闸电流(Itrip):2.5A;"
+    },
+    {
+      "name": "1812L125/6PR",
+      "uuid": "c3c9baa286614a5f87e1dc74ddf683b1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "1812L125/6PR",
+        "uuid": "5996d8c198924260b8e9fa5c2787487b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):16V;最大电流(Imax):100A;保持电流(Ihold):1.25A;跳闸电流(Itrip):2.5A;"
+    },
+    {
+      "name": "MF-MSMF125-2",
+      "uuid": "e8c9bb87530e44f9b9efacf2063e6493",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "MF-MSMF125-2",
+        "uuid": "08f1b74eab2d4622b1b450f174a45a94",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):6V;最大电流(Imax):100A;保持电流(Ihold):1.25A;跳闸电流(Itrip):2.5A;"
+    },
+    {
+      "name": "SCF110-24-1812R",
+      "uuid": "2bbb52474f974a3ba2151f5536f10fa6",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "SCF110-24-1812R",
+        "uuid": "06b9db184ce54df88d177bc0ec55c14d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "最大电压:24V;最大电流:100A;保持电流:1.1A;跳闸电流:2.2A;"
+    },
+    {
+      "name": "mSMD050-48V",
+      "uuid": "e146a76f55b942a48939af33ba7e9ba2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "F1812",
+      "symbol": {
+        "name": "MSMD050-48V",
+        "uuid": "99c24bdb519e4c0ab941cdbe11ea9d59",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "F1812",
+        "uuid": "3cd48c3f21284287ae4f26c5e2132672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "description": "耐压(Vmax):48V;最大电流(Imax):100A;保持电流(Ihold):500mA;跳闸电流(Itrip):1A;"
+    }
+  ]
+}
