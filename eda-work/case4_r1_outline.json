@@ -1,0 +1,82 @@
+{
+  "pcbUuid": "d20fcd23e9f4b231",
+  "requestedMm": {
+    "width": 42,
+    "height": 32
+  },
+  "requestedMil": {
+    "width": 1653.5433070866143,
+    "height": 1259.8425196850394
+  },
+  "createdId": "800b439cec936b5a",
+  "saved": true,
+  "outlineCount": 1,
+  "outlines": [
+    {
+      "id": "800b439cec936b5a",
+      "layer": 11,
+      "widthMil": 10,
+      "source": [
+        0,
+        0,
+        "L",
+        0,
+        1259.8425,
+        1653.5433,
+        1259.8425,
+        1653.5433,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "drc": [
+    {
+      "name": "Netlist Error",
+      "list": [
+        {
+          "name": "Netlist Error",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Netlist Error",
+              "errorObjType": "Netlist Error",
+              "ruleName": "Import Changes",
+              "ruleTypeName": "Import Changes",
+              "obj1": {
+                "typeName": "Schematic Netlist",
+                "suffix": ""
+              },
+              "obj2": {
+                "typeName": "PCB Netlist",
+                "suffix": ""
+              },
+              "objs": [
+                "err0"
+              ],
+              "explanation": {
+                "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                "param": {}
+              },
+              "globalIndex": "err0",
+              "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+            }
+          ],
+          "count": 1,
+          "title": [
+            "Netlist Error",
+            "(1)"
+          ],
+          "visible": true
+        }
+      ],
+      "visible": true,
+      "count": 1,
+      "title": [
+        "Netlist Error",
+        "(1)"
+      ]
+    }
+  ]
+}

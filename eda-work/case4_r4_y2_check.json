@@ -1,0 +1,194 @@
+{
+  "id": "7476eca2a60cc6dc",
+  "footprint": {
+    "libraryUuid": "d68c5dab861e46ecb125114904b982b4",
+    "uuid": "106bdc4354788e52",
+    "name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+  },
+  "x": 354.3307086614175,
+  "y": 1086.6141732283468,
+  "rotation": 90,
+  "padsState": [
+    {
+      "primitiveId": "e13",
+      "net": "$21N115",
+      "padNumber": "1"
+    },
+    {
+      "primitiveId": "e14",
+      "net": "GND",
+      "padNumber": "2"
+    },
+    {
+      "primitiveId": "e15",
+      "net": "$21N122",
+      "padNumber": "3"
+    },
+    {
+      "primitiveId": "e16",
+      "net": "GND",
+      "padNumber": "4"
+    }
+  ],
+  "pinCount": 4,
+  "pins": [
+    {
+      "number": "1",
+      "net": "$21N115",
+      "x": 387.8,
+      "y": 1043.3
+    },
+    {
+      "number": "2",
+      "net": "GND",
+      "x": 387.8,
+      "y": 1129.9
+    },
+    {
+      "number": "3",
+      "net": "$21N122",
+      "x": 320.9,
+      "y": 1129.9
+    },
+    {
+      "number": "4",
+      "net": "GND",
+      "x": 320.9,
+      "y": 1043.3
+    }
+  ],
+  "direct": [
+    {
+      "async": true,
+      "primitiveType": "ComponentPad",
+      "layer": 1,
+      "padNumber": "1",
+      "x": 387.8,
+      "y": 1043.3,
+      "rotation": 90,
+      "pad": [
+        "RECT",
+        55.1,
+        47.2,
+        0
+      ],
+      "net": "$21N115",
+      "hole": null,
+      "holeOffsetX": 0,
+      "holeOffsetY": 0,
+      "holeRotation": 0,
+      "metallization": true,
+      "padType": 0,
+      "specialPad": [],
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "heatWelding": null,
+      "primitiveLock": false,
+      "primitiveId": "7476eca2a60cc6dce13",
+      "parentComponentPrimitiveId": "7476eca2a60cc6dc"
+    },
+    {
+      "async": true,
+      "primitiveType": "ComponentPad",
+      "layer": 1,
+      "padNumber": "2",
+      "x": 387.8,
+      "y": 1129.9,
+      "rotation": 90,
+      "pad": [
+        "RECT",
+        55.1,
+        47.2,
+        0
+      ],
+      "net": "GND",
+      "hole": null,
+      "holeOffsetX": 0,
+      "holeOffsetY": 0,
+      "holeRotation": 0,
+      "metallization": true,
+      "padType": 0,
+      "specialPad": [],
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "heatWelding": null,
+      "primitiveLock": false,
+      "primitiveId": "7476eca2a60cc6dce14",
+      "parentComponentPrimitiveId": "7476eca2a60cc6dc"
+    },
+    {
+      "async": true,
+      "primitiveType": "ComponentPad",
+      "layer": 1,
+      "padNumber": "3",
+      "x": 320.9,
+      "y": 1129.9,
+      "rotation": 90,
+      "pad": [
+        "RECT",
+        55.1,
+        47.2,
+        0
+      ],
+      "net": "$21N122",
+      "hole": null,
+      "holeOffsetX": 0,
+      "holeOffsetY": 0,
+      "holeRotation": 0,
+      "metallization": true,
+      "padType": 0,
+      "specialPad": [],
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "heatWelding": null,
+      "primitiveLock": false,
+      "primitiveId": "7476eca2a60cc6dce15",
+      "parentComponentPrimitiveId": "7476eca2a60cc6dc"
+    },
+    {
+      "async": true,
+      "primitiveType": "ComponentPad",
+      "layer": 1,
+      "padNumber": "4",
+      "x": 320.9,
+      "y": 1043.3,
+      "rotation": 90,
+      "pad": [
+        "RECT",
+        55.1,
+        47.2,
+        0
+      ],
+      "net": "GND",
+      "hole": null,
+      "holeOffsetX": 0,
+      "holeOffsetY": 0,
+      "holeRotation": 0,
+      "metallization": true,
+      "padType": 0,
+      "specialPad": [],
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "heatWelding": null,
+      "primitiveLock": false,
+      "primitiveId": "7476eca2a60cc6dce16",
+      "parentComponentPrimitiveId": "7476eca2a60cc6dc"
+    }
+  ]
+}

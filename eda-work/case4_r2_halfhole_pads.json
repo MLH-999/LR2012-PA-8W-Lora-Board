@@ -1,0 +1,3226 @@
+{
+  "pcbUuid": "d20fcd23e9f4b231",
+  "requested": [
+    {
+      "number": "J1-1",
+      "xMm": 6,
+      "yMm": 0,
+      "net": "GND"
+    },
+    {
+      "number": "J1-2",
+      "xMm": 8,
+      "yMm": 0,
+      "net": "P3V3"
+    },
+    {
+      "number": "J1-3",
+      "xMm": 10,
+      "yMm": 0,
+      "net": "BUSY"
+    },
+    {
+      "number": "J1-4",
+      "xMm": 12,
+      "yMm": 0,
+      "net": "NSS"
+    },
+    {
+      "number": "J1-5",
+      "xMm": 14,
+      "yMm": 0,
+      "net": "SCK"
+    },
+    {
+      "number": "J1-6",
+      "xMm": 16,
+      "yMm": 0,
+      "net": "MOSI"
+    },
+    {
+      "number": "J1-7",
+      "xMm": 18,
+      "yMm": 0,
+      "net": "MISO"
+    },
+    {
+      "number": "J1-8",
+      "xMm": 20,
+      "yMm": 0,
+      "net": "NRESET"
+    },
+    {
+      "number": "J2-1",
+      "xMm": 22,
+      "yMm": 0,
+      "net": "GND"
+    },
+    {
+      "number": "J2-2",
+      "xMm": 24,
+      "yMm": 0,
+      "net": "3V6"
+    },
+    {
+      "number": "J2-3",
+      "xMm": 26,
+      "yMm": 0,
+      "net": "7V2"
+    },
+    {
+      "number": "J2-4",
+      "xMm": 28,
+      "yMm": 0,
+      "net": "DIO5"
+    },
+    {
+      "number": "J2-5",
+      "xMm": 30,
+      "yMm": 0,
+      "net": "DIO6"
+    },
+    {
+      "number": "J2-6",
+      "xMm": 32,
+      "yMm": 0,
+      "net": "DIO7"
+    },
+    {
+      "number": "J2-7",
+      "xMm": 34,
+      "yMm": 0,
+      "net": "DIO8"
+    },
+    {
+      "number": "J2-8",
+      "xMm": 36,
+      "yMm": 0,
+      "net": "GND"
+    },
+    {
+      "number": "J4-1",
+      "xMm": 6,
+      "yMm": 32,
+      "net": "GND"
+    },
+    {
+      "number": "J4-2",
+      "xMm": 8,
+      "yMm": 32,
+      "net": "GND"
+    },
+    {
+      "number": "J3-1",
+      "xMm": 34,
+      "yMm": 32,
+      "net": "$21N109"
+    },
+    {
+      "number": "J3-2",
+      "xMm": 36,
+      "yMm": 32,
+      "net": "GND"
+    }
+  ],
+  "createdIds": [
+    "cc989ff400d2e7ed",
+    "567fe9bc974aca74",
+    "72f03fde45f10fb5",
+    "2cc782999b17901c",
+    "3d076c8dd111a722",
+    "66fbbbc16425165d",
+    "872f094346220e35",
+    "5d4705b398030ef3",
+    "1c9d7134845e1126",
+    "dbc365f00d9470a3",
+    "f85ad7cded8e2c72",
+    "4c2b526fcfa81b27",
+    "c7404b1aaf2141a0",
+    "b32dfde8ccc4b26e",
+    "2d27f586ab426fff",
+    "e14c2c4c6dfdd7c1",
+    "b16ab64067b78227",
+    "42610a6db020332e",
+    "20d7d95e3f3d30da",
+    "8c86566262fa350e"
+  ],
+  "saved": true,
+  "count": 20,
+  "readback": [
+    {
+      "id": "cc989ff400d2e7ed",
+      "number": "J11",
+      "layer": 12,
+      "xMil": 236.2,
+      "yMil": 0,
+      "xMm": 5.999479999999999,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "GND",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "567fe9bc974aca74",
+      "number": "J12",
+      "layer": 12,
+      "xMil": 315,
+      "yMil": 0,
+      "xMm": 8.001,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "P3V3",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "72f03fde45f10fb5",
+      "number": "J13",
+      "layer": 12,
+      "xMil": 393.7,
+      "yMil": 0,
+      "xMm": 9.999979999999999,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "BUSY",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "2cc782999b17901c",
+      "number": "J14",
+      "layer": 12,
+      "xMil": 472.4,
+      "yMil": 0,
+      "xMm": 11.998959999999999,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "NSS",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "3d076c8dd111a722",
+      "number": "J15",
+      "layer": 12,
+      "xMil": 551.2,
+      "yMil": 0,
+      "xMm": 14.000480000000001,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "SCK",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "66fbbbc16425165d",
+      "number": "J16",
+      "layer": 12,
+      "xMil": 629.9,
+      "yMil": 0,
+      "xMm": 15.99946,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "MOSI",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "872f094346220e35",
+      "number": "J17",
+      "layer": 12,
+      "xMil": 708.7,
+      "yMil": 0,
+      "xMm": 18.000980000000002,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "MISO",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "5d4705b398030ef3",
+      "number": "J18",
+      "layer": 12,
+      "xMil": 787.4,
+      "yMil": 0,
+      "xMm": 19.999959999999998,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "NRESET",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "1c9d7134845e1126",
+      "number": "J21",
+      "layer": 12,
+      "xMil": 866.1,
+      "yMil": 0,
+      "xMm": 21.99894,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "GND",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "dbc365f00d9470a3",
+      "number": "J22",
+      "layer": 12,
+      "xMil": 944.9,
+      "yMil": 0,
+      "xMm": 24.000459999999997,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "3V6",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "f85ad7cded8e2c72",
+      "number": "J23",
+      "layer": 12,
+      "xMil": 1023.6,
+      "yMil": 0,
+      "xMm": 25.99944,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "7V2",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "4c2b526fcfa81b27",
+      "number": "J24",
+      "layer": 12,
+      "xMil": 1102.4,
+      "yMil": 0,
+      "xMm": 28.000960000000003,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "DIO5",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "c7404b1aaf2141a0",
+      "number": "J25",
+      "layer": 12,
+      "xMil": 1181.1,
+      "yMil": 0,
+      "xMm": 29.999939999999995,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "DIO6",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "b32dfde8ccc4b26e",
+      "number": "J26",
+      "layer": 12,
+      "xMil": 1259.8,
+      "yMil": 0,
+      "xMm": 31.99892,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "DIO7",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "2d27f586ab426fff",
+      "number": "J27",
+      "layer": 12,
+      "xMil": 1338.6,
+      "yMil": 0,
+      "xMm": 34.00044,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "DIO8",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "e14c2c4c6dfdd7c1",
+      "number": "J28",
+      "layer": 12,
+      "xMil": 1417.3,
+      "yMil": 0,
+      "xMm": 35.99942,
+      "yMm": 0,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "GND",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "b16ab64067b78227",
+      "number": "J41",
+      "layer": 12,
+      "xMil": 236.2,
+      "yMil": 1259.8,
+      "xMm": 5.999479999999999,
+      "yMm": 31.99892,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "GND",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "42610a6db020332e",
+      "number": "J42",
+      "layer": 12,
+      "xMil": 315,
+      "yMil": 1259.8,
+      "xMm": 8.001,
+      "yMm": 31.99892,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "GND",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "20d7d95e3f3d30da",
+      "number": "J31",
+      "layer": 12,
+      "xMil": 1338.6,
+      "yMil": 1259.8,
+      "xMm": 34.00044,
+      "yMm": 31.99892,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "$21N109",
+      "metallization": true,
+      "locked": false
+    },
+    {
+      "id": "8c86566262fa350e",
+      "number": "J32",
+      "layer": 12,
+      "xMil": 1417.3,
+      "yMil": 1259.8,
+      "xMm": 35.99942,
+      "yMm": 31.99892,
+      "pad": [
+        "ELLIPSE",
+        39.4,
+        39.4
+      ],
+      "hole": [
+        "ROUND",
+        25.590551181102363
+      ],
+      "net": "GND",
+      "metallization": true,
+      "locked": false
+    }
+  ],
+  "drc": [
+    {
+      "name": "Clearance Error",
+      "list": [
+        {
+          "name": "Board Outline to TH Pad",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e16"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err41",
+                  "position": {
+                    "x": 23.622049999999998,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "b16ab64067b78227",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e16"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "b16ab64067b78227"
+              ],
+              "globalIndex": "err41",
+              "pos": {
+                "x": 23.622049999999998,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e17"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err43",
+                  "position": {
+                    "x": 31.49606,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "42610a6db020332e",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e17"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "42610a6db020332e"
+              ],
+              "globalIndex": "err43",
+              "pos": {
+                "x": 31.49606,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "($21N109): e18"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err45",
+                  "position": {
+                    "x": 133.85827,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "20d7d95e3f3d30da",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "($21N109): e18"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "20d7d95e3f3d30da"
+              ],
+              "globalIndex": "err45",
+              "pos": {
+                "x": 133.85827,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e19"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err47",
+                  "position": {
+                    "x": 141.73228,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "8c86566262fa350e",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e19"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "8c86566262fa350e"
+              ],
+              "globalIndex": "err47",
+              "pos": {
+                "x": 141.73228,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e0"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err49",
+                  "position": {
+                    "x": 23.622049999999998,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "cc989ff400d2e7ed",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e0"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "cc989ff400d2e7ed"
+              ],
+              "globalIndex": "err49",
+              "pos": {
+                "x": 23.622049999999998,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(P3V3): e1"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err51",
+                  "position": {
+                    "x": 31.49606,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "567fe9bc974aca74",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(P3V3): e1"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "567fe9bc974aca74"
+              ],
+              "globalIndex": "err51",
+              "pos": {
+                "x": 31.49606,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(BUSY): e2"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err53",
+                  "position": {
+                    "x": 39.37008,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "72f03fde45f10fb5",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(BUSY): e2"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "72f03fde45f10fb5"
+              ],
+              "globalIndex": "err53",
+              "pos": {
+                "x": 39.37008,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(NSS): e3"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err55",
+                  "position": {
+                    "x": 47.24409,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "2cc782999b17901c",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(NSS): e3"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "2cc782999b17901c"
+              ],
+              "globalIndex": "err55",
+              "pos": {
+                "x": 47.24409,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(SCK): e4"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err57",
+                  "position": {
+                    "x": 55.11811,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "3d076c8dd111a722",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(SCK): e4"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "3d076c8dd111a722"
+              ],
+              "globalIndex": "err57",
+              "pos": {
+                "x": 55.11811,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(MOSI): e5"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err59",
+                  "position": {
+                    "x": 62.992129999999996,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "66fbbbc16425165d",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(MOSI): e5"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "66fbbbc16425165d"
+              ],
+              "globalIndex": "err59",
+              "pos": {
+                "x": 62.992129999999996,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(MISO): e6"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err61",
+                  "position": {
+                    "x": 70.86614,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "872f094346220e35",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(MISO): e6"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "872f094346220e35"
+              ],
+              "globalIndex": "err61",
+              "pos": {
+                "x": 70.86614,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(NRESET): e7"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err63",
+                  "position": {
+                    "x": 78.74016,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "5d4705b398030ef3",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(NRESET): e7"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "5d4705b398030ef3"
+              ],
+              "globalIndex": "err63",
+              "pos": {
+                "x": 78.74016,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e8"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err65",
+                  "position": {
+                    "x": 86.61417,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "1c9d7134845e1126",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e8"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "1c9d7134845e1126"
+              ],
+              "globalIndex": "err65",
+              "pos": {
+                "x": 86.61417,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(3V6): e9"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err67",
+                  "position": {
+                    "x": 94.48819,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "dbc365f00d9470a3",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(3V6): e9"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "dbc365f00d9470a3"
+              ],
+              "globalIndex": "err67",
+              "pos": {
+                "x": 94.48819,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(7V2): e10"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err69",
+                  "position": {
+                    "x": 102.3622,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "f85ad7cded8e2c72",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(7V2): e10"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "f85ad7cded8e2c72"
+              ],
+              "globalIndex": "err69",
+              "pos": {
+                "x": 102.3622,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(DIO5): e11"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err71",
+                  "position": {
+                    "x": 110.23622,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "4c2b526fcfa81b27",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO5): e11"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "4c2b526fcfa81b27"
+              ],
+              "globalIndex": "err71",
+              "pos": {
+                "x": 110.23622,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(DIO6): e12"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err73",
+                  "position": {
+                    "x": 118.11024,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "c7404b1aaf2141a0",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO6): e12"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "c7404b1aaf2141a0"
+              ],
+              "globalIndex": "err73",
+              "pos": {
+                "x": 118.11024,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(DIO7): e13"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err75",
+                  "position": {
+                    "x": 125.98425,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "b32dfde8ccc4b26e",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO7): e13"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "b32dfde8ccc4b26e"
+              ],
+              "globalIndex": "err75",
+              "pos": {
+                "x": 125.98425,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(DIO8): e14"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err77",
+                  "position": {
+                    "x": 133.85827,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "2d27f586ab426fff",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO8): e14"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "2d27f586ab426fff"
+              ],
+              "globalIndex": "err77",
+              "pos": {
+                "x": 133.85827,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to TH Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e15"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 11.8mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err79",
+                  "position": {
+                    "x": 141.73228,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "e14c2c4c6dfdd7c1",
+                  "obj2Type": "TH Pad",
+                  "minDistance": 0,
+                  "clearance": 1.1800000000000002,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e15"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "e14c2c4c6dfdd7c1"
+              ],
+              "globalIndex": "err79",
+              "pos": {
+                "x": 141.73228,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to TH Pad"
+            }
+          ],
+          "count": 20,
+          "title": [
+            "Board Outline",
+            "to",
+            "TH Pad",
+            "(20)"
+          ],
+          "visible": true
+        },
+        {
+          "name": "Board Outline to Hole",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(GND): e16"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err42",
+                  "position": {
+                    "x": 23.622049999999998,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "b16ab64067b78227",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e16"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "b16ab64067b78227"
+              ],
+              "globalIndex": "err42",
+              "pos": {
+                "x": 23.622049999999998,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(GND): e17"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err44",
+                  "position": {
+                    "x": 31.49606,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "42610a6db020332e",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e17"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "42610a6db020332e"
+              ],
+              "globalIndex": "err44",
+              "pos": {
+                "x": 31.49606,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "($21N109): e18"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err46",
+                  "position": {
+                    "x": 133.85827,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "20d7d95e3f3d30da",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "($21N109): e18"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "20d7d95e3f3d30da"
+              ],
+              "globalIndex": "err46",
+              "pos": {
+                "x": 133.85827,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(GND): e19"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err48",
+                  "position": {
+                    "x": 141.73228,
+                    "y": 125.98425
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "8c86566262fa350e",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e19"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "8c86566262fa350e"
+              ],
+              "globalIndex": "err48",
+              "pos": {
+                "x": 141.73228,
+                "y": 125.98425
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(GND): e0"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err50",
+                  "position": {
+                    "x": 23.622049999999998,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "cc989ff400d2e7ed",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e0"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "cc989ff400d2e7ed"
+              ],
+              "globalIndex": "err50",
+              "pos": {
+                "x": 23.622049999999998,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(P3V3): e1"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err52",
+                  "position": {
+                    "x": 31.49606,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "567fe9bc974aca74",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(P3V3): e1"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "567fe9bc974aca74"
+              ],
+              "globalIndex": "err52",
+              "pos": {
+                "x": 31.49606,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(BUSY): e2"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err54",
+                  "position": {
+                    "x": 39.37008,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "72f03fde45f10fb5",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(BUSY): e2"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "72f03fde45f10fb5"
+              ],
+              "globalIndex": "err54",
+              "pos": {
+                "x": 39.37008,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(NSS): e3"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err56",
+                  "position": {
+                    "x": 47.24409,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "2cc782999b17901c",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(NSS): e3"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "2cc782999b17901c"
+              ],
+              "globalIndex": "err56",
+              "pos": {
+                "x": 47.24409,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(SCK): e4"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err58",
+                  "position": {
+                    "x": 55.11811,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "3d076c8dd111a722",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(SCK): e4"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "3d076c8dd111a722"
+              ],
+              "globalIndex": "err58",
+              "pos": {
+                "x": 55.11811,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(MOSI): e5"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err60",
+                  "position": {
+                    "x": 62.992129999999996,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "66fbbbc16425165d",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(MOSI): e5"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "66fbbbc16425165d"
+              ],
+              "globalIndex": "err60",
+              "pos": {
+                "x": 62.992129999999996,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(MISO): e6"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err62",
+                  "position": {
+                    "x": 70.86614,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "872f094346220e35",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(MISO): e6"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "872f094346220e35"
+              ],
+              "globalIndex": "err62",
+              "pos": {
+                "x": 70.86614,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(NRESET): e7"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err64",
+                  "position": {
+                    "x": 78.74016,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "5d4705b398030ef3",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(NRESET): e7"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "5d4705b398030ef3"
+              ],
+              "globalIndex": "err64",
+              "pos": {
+                "x": 78.74016,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(GND): e8"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err66",
+                  "position": {
+                    "x": 86.61417,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "1c9d7134845e1126",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e8"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "1c9d7134845e1126"
+              ],
+              "globalIndex": "err66",
+              "pos": {
+                "x": 86.61417,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(3V6): e9"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err68",
+                  "position": {
+                    "x": 94.48819,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "dbc365f00d9470a3",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(3V6): e9"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "dbc365f00d9470a3"
+              ],
+              "globalIndex": "err68",
+              "pos": {
+                "x": 94.48819,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(7V2): e10"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err70",
+                  "position": {
+                    "x": 102.3622,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "f85ad7cded8e2c72",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(7V2): e10"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "f85ad7cded8e2c72"
+              ],
+              "globalIndex": "err70",
+              "pos": {
+                "x": 102.3622,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(DIO5): e11"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err72",
+                  "position": {
+                    "x": 110.23622,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "4c2b526fcfa81b27",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO5): e11"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "4c2b526fcfa81b27"
+              ],
+              "globalIndex": "err72",
+              "pos": {
+                "x": 110.23622,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(DIO6): e12"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err74",
+                  "position": {
+                    "x": 118.11024,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "c7404b1aaf2141a0",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO6): e12"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "c7404b1aaf2141a0"
+              ],
+              "globalIndex": "err74",
+              "pos": {
+                "x": 118.11024,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(DIO7): e13"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err76",
+                  "position": {
+                    "x": 125.98425,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "b32dfde8ccc4b26e",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO7): e13"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "b32dfde8ccc4b26e"
+              ],
+              "globalIndex": "err76",
+              "pos": {
+                "x": 125.98425,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(DIO8): e14"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err78",
+                  "position": {
+                    "x": 133.85827,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "2d27f586ab426fff",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(DIO8): e14"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "2d27f586ab426fff"
+              ],
+              "globalIndex": "err78",
+              "pos": {
+                "x": 133.85827,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            },
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Board Outline to Hole",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Board Outline",
+                "suffix": ": e0"
+              },
+              "obj2": {
+                "typeName": "Hole",
+                "suffix": "(GND): e15"
+              },
+              "layer": "Multi-Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6.9mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err80",
+                  "position": {
+                    "x": 141.73228,
+                    "y": 0
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "800b439cec936b5a",
+                  "obj1Type": "Board Outline",
+                  "obj2": "e14c2c4c6dfdd7c1",
+                  "obj2Type": "Hole",
+                  "minDistance": 0,
+                  "clearance": 0.6929000000000001,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "obj1Suffix": ": e0",
+                  "obj2Suffix": "(GND): e15"
+                }
+              },
+              "objs": [
+                "800b439cec936b5a",
+                "e14c2c4c6dfdd7c1"
+              ],
+              "globalIndex": "err80",
+              "pos": {
+                "x": 141.73228,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Hole"
+            }
+          ],
+          "count": 20,
+          "title": [
+            "Board Outline",
+            "to",
+            "Hole",
+            "(20)"
+          ],
+          "visible": true
+        }
+      ],
+      "visible": true,
+      "count": 40,
+      "title": [
+        "Clearance Error",
+        "(40)"
+      ]
+    },
+    {
+      "name": "Connection Error",
+      "list": [
+        {
+          "name": "GND",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "TH Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e16"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err82",
+                  "position": {
+                    "x": 23.62204724409449,
+                    "y": 125.98425196850394
+                  },
+                  "name": "Common",
+                  "obj1": "b16ab64067b78227",
+                  "obj1Type": "TH Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): e16"
+                }
+              },
+              "objs": [
+                "b16ab64067b78227"
+              ],
+              "globalIndex": "err82",
+              "pos": {
+                "x": 23.62204724409449,
+                "y": 125.98425196850394
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "TH Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e17"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err83",
+                  "position": {
+                    "x": 31.496062992125985,
+                    "y": 125.98425196850394
+                  },
+                  "name": "Common",
+                  "obj1": "42610a6db020332e",
+                  "obj1Type": "TH Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): e17"
+                }
+              },
+              "objs": [
+                "42610a6db020332e"
+              ],
+              "globalIndex": "err83",
+              "pos": {
+                "x": 31.496062992125985,
+                "y": 125.98425196850394
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "TH Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e8"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err84",
+                  "position": {
+                    "x": 86.61417322834646,
+                    "y": 0
+                  },
+                  "name": "Common",
+                  "obj1": "1c9d7134845e1126",
+                  "obj1Type": "TH Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): e8"
+                }
+              },
+              "objs": [
+                "1c9d7134845e1126"
+              ],
+              "globalIndex": "err84",
+              "pos": {
+                "x": 86.61417322834646,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "TH Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e15"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err85",
+                  "position": {
+                    "x": 141.73228346456693,
+                    "y": 0
+                  },
+                  "name": "Common",
+                  "obj1": "e14c2c4c6dfdd7c1",
+                  "obj1Type": "TH Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): e15"
+                }
+              },
+              "objs": [
+                "e14c2c4c6dfdd7c1"
+              ],
+              "globalIndex": "err85",
+              "pos": {
+                "x": 141.73228346456693,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "TH Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e0"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err86",
+                  "position": {
+                    "x": 23.62204724409449,
+                    "y": 0
+                  },
+                  "name": "Common",
+                  "obj1": "cc989ff400d2e7ed",
+                  "obj1Type": "TH Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): e0"
+                }
+              },
+              "objs": [
+                "cc989ff400d2e7ed"
+              ],
+              "globalIndex": "err86",
+              "pos": {
+                "x": 23.62204724409449,
+                "y": 0
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "TH Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "TH Pad",
+                "suffix": "(GND): e19"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err87",
+                  "position": {
+                    "x": 141.73228346456693,
+                    "y": 125.98425196850394
+                  },
+                  "name": "Common",
+                  "obj1": "8c86566262fa350e",
+                  "obj1Type": "TH Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    12
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): e19"
+                }
+              },
+              "objs": [
+                "8c86566262fa350e"
+              ],
+              "globalIndex": "err87",
+              "pos": {
+                "x": 141.73228346456693,
+                "y": 125.98425196850394
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            }
+          ],
+          "doNotTranslate": true,
+          "count": 6,
+          "title": "GND (6)",
+          "visible": true
+        }
+      ],
+      "visible": true,
+      "count": 6,
+      "title": [
+        "Connection Error",
+        "(6)"
+      ]
+    },
+    {
+      "name": "Netlist Error",
+      "list": [
+        {
+          "name": "Netlist Error",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Netlist Error",
+              "errorObjType": "Netlist Error",
+              "ruleName": "Import Changes",
+              "ruleTypeName": "Import Changes",
+              "obj1": {
+                "typeName": "Schematic Netlist",
+                "suffix": ""
+              },
+              "obj2": {
+                "typeName": "PCB Netlist",
+                "suffix": ""
+              },
+              "objs": [
+                "err81"
+              ],
+              "explanation": {
+                "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                "param": {}
+              },
+              "globalIndex": "err81",
+              "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+            }
+          ],
+          "count": 1,
+          "title": [
+            "Netlist Error",
+            "(1)"
+          ],
+          "visible": true
+        }
+      ],
+      "visible": true,
+      "count": 1,
+      "title": [
+        "Netlist Error",
+        "(1)"
+      ]
+    }
+  ]
+}
