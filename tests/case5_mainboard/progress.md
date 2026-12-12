@@ -97,3 +97,48 @@
 - 用户重新登录并打开工程（会话 69a72fbb），窗口内修复后状态完美（80/74/60/111/102，网表零差异），逐页 save 全 true，用户关窗后新会话读云：**仍是旧状态（58/151/0/0/0）**。
 - 排除法结论：非登录态问题、非"双会话覆盖"问题（单会话保存同样不落）、非 headless 问题（登录窗口也不落）。唯一成功落云的记录是昨晚用户旧窗口 code1 保存的 P2=151 状态。**API 路径的 save() 在当前客户端状态下不再触发云端上传**，根因未查明（mode query 报 ONLINE 与 switch 报 HALF_OFFLINE 互相矛盾，工具状态不可信）。
 - 下一步（待用户操作）：窗口内修复后由用户**手动 Ctrl+S / 关闭页签选保存**（走 GUI 原生保存链路），再关窗验证。
+
+## R50：用户窗口导线修复完成（2026-12-13 凌晨，会话 0e413137）
+
+- 用户窗口（origin:user，标题"三串锂电池充电板"）内跑完 R44 两轮幂等脚本：P1=80 / P2=74 / P3=60 / P4=111 / P5=102 根线，全量网表与 `case6_r19_full.net` 基线**逐网零差异**，ERC 0 error。
+- 等用户手动 Ctrl+S 逐页保存 + 关窗后云端终验。用户未执行保存即下达 PCB 任务。
+
+## R51～R65：P1 视觉清理尝试——未闭环，画布受损，禁止保存（2026-12-13 深夜）
+
+**起因**：用户要求清理 P1 乱线（导线重叠/游离）。审计发现 27 根多顶点乱线（历史失败的 canvas create 产生的折返/锯齿残渣）、3 个真漂浮岛（零长线+GND旗标+BAT-口；USB_CC2桩；GND桩，均已验证删除无损——USB_CC2/GND 网在基线中成员齐全）、同网名旗标 10 单位堆叠（P1 GND 四连、P2 BAT_SYS×2、P3 三对、P5 MCU-GND×2）。
+
+**踩坑记录（全部实证）**：
+1. `sch_PrimitiveWire.getAll()` 返回的 `line` 是**独立线段组** `[x1,y1,x2,y2, x3,y3,x4,y4,...]`（相邻段不共享端点），不是折线点列。按折线重建会产生对角线被 API 拒绝（WIRE_GEOMETRY_INVALID）。
+2. **压中点不导通铁律的反向后果**：把多顶点乱线化简为"联络点间最短路径"时，BFS 选了长边 bypass，分支线端压在长边中点上 → 连通性丢失（C 排电容 GND/BAT+、U1 各电源脚大面积掉网，网表导出实证）。
+3. 网表导出 `sch_ManufactureData.getNetlistFile` 读的是**已保存层**，滞后于画布：画布 368 线时导出仍与 162 线时逐字节一致；`save()` 后导出刷新但 API save 本身不可靠（见 R47-R49）。
+4. 旗标/端口导电点 = 其 `(x,y)` 原点（rot 0/90/180 实证），压原点即导通，偏 5 单位即断。
+5. R65 线段去重误删 197 根线（大量线被判定全冗余），随后泛洪修复过度补偿（+2343 根），**当前 P1 画布约 136 线，连通性未恢复，不可交付**。
+
+**恢复步骤（用户操作，二选一）**：
+- **方案 A（推荐）**：在 EDA 窗口直接**关闭工程/页签并选择"不保存"**，重新打开工程 → 回到最后一次 GUI 保存的状态；若回到的是 R50 修复态（80 线）则无损；若回到云端旧态（P1=58、P2=151 重复、P3/P4/P5=0），在新窗口里重跑 `eda-work/case6_r44_restore_wires.js` + `eda-work/case6_r44_namedwire.js`（均已验证幂等，重建后网表与 `case6_r19_full.net` 零差异、ERC 0 error）。
+- **方案 B**：信任云端旧状态的话，直接重开工程后跑上述两个脚本即可。
+- PCB 任务以 `case6_r19_full.net`（已验证基线）为网络依据，不依赖当前 P1 画布。
+
+**新增证据文件**：`case6_r51_audit.js/json`、`case6_r51b_islands.js/json`、`case6_r51c_clusterwires.js/json`、`case6_r52_p1_clean.js`、`case6_r52b_p1_clean.js/net/report.json`、`case6_r54_p1_repair.js/net`、`case6_r55.net`、`case6_r56_spec.json/p1_repair.js`、`case6_r57_p1_final.js/net/log.json`、`case6_r58_gen.py/p1_flood.js/net`、`case6_r59.net`、`case6_r60.net`、`case6_r61_micro.js`、`case6_r62_flags.js`、`case6_r63_verify.js/graph.json`、`case6_r64_frag.js`、`case6_r65_p1_template.js/gen.py/p1_finish.js/result.json`。
+
+## R66-R67 主板PCB启动（2026-12-13 凌晨，用户已休息，按"先评审后动手+自拟方案"执行）
+
+**评审方案**：`tests/case7_mainboard_pcb/review.md`（板框55×85、2层1.6mm FR4、
+50Ω论证：490MHz下λ/20≈12mm，馈线≤15mm用W=1.2mm/Z0≈85Ω双端失配约0.56dB可接受、
+模块槽PTH焊盘占位、TPS62933×2与IP2326 EP过孔阵列散热、电流宽度表、5项待拍板项）。
+
+**R66 板框+安装孔**：
+- `dmt_Pcb.createPcb('Handheld_Mainboard')` 创建成功 → PCB3 uuid=`5ba8e82ccfbe7d07`（第一次传对象参数返回null，第二次传板名字符串成功；已验证2层叠层 FR4 59.45mil）。
+- 板框 55×85mm（2165.35×3346.46mil，layer 11 polyline，id 3e4f1c5b284af08a），saved=true。
+- 4×M2.5 安装孔（孔2.7mm/盘4.5mm，距边4mm，net=GND）。
+- DRC：无几何错误；4×Connection Error（GND孔孤立，待铺铜消解）+ 1×Netlist Error（空PCB vs 原理图，预期内）。
+
+**R67 左右模块槽焊盘组**：
+- 44 pads：每侧 控制排8（y=76）+ 电源排8（y=78）@2.0mm间距 PTH 1.4/0.7mm + ANT组3（y=80.5）+ U.FL占位3（y=82.8）。网络名取 `case6_r19_full.net`（J1/J2=左 _L、J8/J9=右 _R、SPI/P3V3/MCU-GND 共用）。
+- 教训1：Pad.create 的 SMD 矩形焊盘（layer 1 + RECT + 无孔）本版 API 报 `Cannot read properties of undefined (reading 'primitiveId')`，3 种 hole 写法（null/['NONE']/[]/['ROUND',0]）均失败≥2次 → 按停止规则改用已验证 PTH 方案（castellated 模块焊主板 PTH 焊盘是常规工艺）。
+- 教训2：U.FL 占位 3 焊盘原按 0.9mm 间距放 1.4mm 盘 → 焊盘互相重叠，16×Clearance Error。已删除重建为 2.0mm 间距（`case7_r67b_ufl_fix.js`），重建后 Clearance 清零。
+- 教训3：独立焊盘编号含 '-' 会被 API 吞掉（'J1-1'→'J11'），占位编号已避开歧义（读回核对用坐标+网络）。
+- 修后 DRC：30×Connection Error（全部焊盘待布线，预期内）+ 1×Netlist Error（Import Changes，待原理图器件导入后消解）。无几何/间距错误。
+- 存证：`eda-work/case7_r67_pcb.pdf`（getPdfFile merged；PCB 侧无 getPngFile API，PDF 为证据载体）。
+
+**新增证据文件**：`case7_r66_probe.js`、`case7_r66_outline.js`、`case7_r66b_holes.js`、`case7_r67_module_sockets.js`、`case7_r67b_ufl_fix.js`、`k7_pdf.js`、`case7_pdf.py`、`case7_r67_pcb.pdf`。
