@@ -1,8 +1,8 @@
 # 案例 3：P23 二级 PA 增量改版进度（执行模型：K3.1 Pro）
 
-## 当前状态：R21 已修正 L30 串联匹配及 LR2012 EP33 映射，ERC 与在线重开验收通过（2026-12-11）
+## 当前状态：R22 已修复 P22 残线与 P23 移动断线，在线重开及 42 项网表审计通过（2026-12-12）
 
-> 当前原理图已闭环：L30 为 5.6nH 串联输入匹配；LR2012 目标符号 EP 已由 0 改为 33，目标器件已关联原符号和 `QFN32_L5.0-W5.0-P0.5-EP3.6` 封装，U3 已同步且坐标不变。最终 ERC `error=0`、`fatalError=0`，三页在线保存、关闭重开及逐网回归通过。PCB 仍处于评审前阶段，未动 PCB。
+> 当前原理图已闭环：P23 因器件移动造成的输入、栅极、偏置、馈电、输出及接地断点已全部按原拓扑重建；P22 仅清除 6 根无连接漂浮残线并保留必要共点短接线，器件、位号、取值和布局未改。P21 本轮未动。最终 ERC `error=0`，P22/P23 在线保存、关闭重开及 42 项逐脚网表审计全部通过。PCB 未动。
 
 - 工程：`major_pcb/LR2012一级原理图`；P21=LR2012 主体，P22=一级 PA，P23=二级 PA。
 - 目标：一级 `PA_OUT≈27dBm` 直接驱动二级 HTL7G06S009P；二级 7.2V、IDQ≈200mA、目标输出约 39dBm（8W）。
@@ -166,6 +166,16 @@ Q_PA2 漏极
 - 最终网表与 R20 相比只有 GND 的 `U3-0 → U3-33`，92 个器件记录和所有其它网络逐引脚不变；L30 输入/栅极网络、PA_OUT、PA2_OUT、PA2_VGG 均通过。
 - 证据：`eda-work/case3_r21_finalize_symbol.json`、`eda-work/case3_r21_symbol_source_diff.json`、`eda-work/case3_r21_bind_positional.json`、`eda-work/case3_r21_reopen_verify.json`、`eda-work/case3_r21_online_reopen.net`、`eda-work/case3_r21_netcheck_final.json`。
 
+## R22：P22 残线与 P23 移动断线修复（2026-12-12）
+
+- 原因：P23 器件被移动后导线未跟随，造成 PA_OUT 输入、L30、栅极、偏置、漏极馈电、输出和多处接地的真实断点；P22 另有无连接漂浮残线。
+- 未改器件、位号、取值和用户当前布局，只重建导线。最终拓扑保持：`PA_OUT → C56 → C57/C58 输入并联节点 → L30 串联 → Q_PA2 栅极`；R30=51Ω 接 PA2_VGG；`7V2 → FB4 → 7V2_PA → L32 → 漏极`；`漏极 → L31 → C61 节点 → C62 → PA2_OUT`。
+- 匿名信号节点使用单根多段导线带分支；独立共端点短线和长线压中点均不能作为导通依据。P22 的 `(310,525)`、`(255,570)` 分别承载 `Q3-1/R6-1`、`R5-1/P3V3` 共点连接，已保留 5 单位短回路线，禁止误删。
+- P22 清除的 6 根残线：`03855e301384d432`、`235905eeda2c0228`、`bf97de2e609206b1`、`48e8a0313fdfa5dd`、`2ff2cfe442284736`、`e23e8a1927b3e370`。
+- 在线保存并关闭重开后：P22 保持 25 个器件、29 根导线；P23 保持 23 个器件、25 根导线。ERC 无 error；P22/P23 所有器件引脚均有网络，42/42 项联合逐脚审计通过，P21 未改。
+- 证据：`eda-work/repair_final_online_reopen.json`、`eda-work/repair_final_online_reopen.net`、`eda-work/repair_r2_p23_audit.json`；审计脚本 `eda-work/repair_r2_p23_audit.py`。
+- 最终截图：`eda-work/repair_P22_final.png`、`eda-work/repair_P23_final.png`，已核对链路连续，无断线、跨接及明显文字重叠。
+
 ## 提交范围
 
-仅暂存案例 3 的脚本、网表、核对结果、进度记录和截图；不暂存 `eda-work/eda_local.py`，不纳入其它无关历史临时文件。
+仅暂存本轮 `eda-work/repair_*` 脚本、网表、核对结果、截图和进度记录；不暂存 `eda-work/eda_local.py`，不纳入其它无关历史临时文件。
