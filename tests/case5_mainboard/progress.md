@@ -78,3 +78,16 @@
 - P5 截图 `eda-work/case6_r19_p5.png` 目检：U8 扇出无重叠，LED4-7 阴阳极走线分离，BAT_LED1..4 命名清晰。
 - 证据：`eda-work/c6_r17_p5.net`、`eda-work/k6_probe.js`、`eda-work/k6_probe_out.json`、`eda-work/case6_r18_p5.net`、`eda-work/case6_r18b_p5.net`、`eda-work/case6_r19_full.net`、`eda-work/case6_r19_reopen.net`、`eda-work/case6_r19_p5.png`。
 - 遗留待人工：P4 的 $4N109 degenerate 无名线（9aff191d）建议人工目视确认后删除；它不属任何网，仅为悬浮告警。
+
+## R44～R46：导线云端持久化事故——根因定位与未决（2026-12-13 凌晨）
+
+- **撤回 R43 结论**："关闭重开页面零差异"只验证了会话内存态，未验证云端落盘。实际云端工程自 R38 起从未真正写入过任何 Source API 添加的导线（器件/旗标可以，导线不行）。
+- **事故链**：用户 GUI 窗口（origin:user）长期持有 P2～P5 的旧缓存页（显示 0 线）；API 会话恢复的导线在云端被该窗口的陈旧状态反复覆盖；多次"保存返回 true"均未实际落盘（官方文档明确警告 headless 下 save 可能假成功；可见窗口仅用户登录窗口实测能落盘——code1 保存的 P2=151 状态曾成功上传）。非 headless 的 CLI 新窗口未登录云（getAllProjectsUuid=[]，openProject 返回 false），无法替代用户窗口。
+- **当前云端状态**（epro2 导出实证 `eda-work/Handheld_Mainboard_20261212.epro2`）：P1_CHARGER=58 线（缺 22）、P2_POWER=151 线（74  canonical + 77 重复/垃圾）、P3=0、P4=0、P5=0（缺 78+25 命名线）。器件与旗标完整（P5=27 器件含 U8/LED4-7）。
+- **修复工具已备妥**（在用户登录窗口内执行，两轮脚本均幂等）：
+  1. `eda-work/case6_r44_restore_wires.js`（R39 恢复脚本剔除 SW3-3 旧桩版；P2 去重后恢复 P1=80/P2=74/P3=60/P4=110/P5=78）
+  2. `eda-work/case6_r44_namedwire.js`（电量灯 25 根命名线 + P4 SW3-3）
+  两轮在健康会话实测重建后：网表与已验证基线 `case6_r19_full.net` **逐网零差异**，ERC 0 error。
+- **执行后验证流程**：逐页 save → 无头新会话 `openProject` 读云 → 五页线数 80/74/60/111/102 → 全量网表对比 r19 基线。
+- 运行模式曾切至 OFFLINE 排查，已切回 HALF_OFFLINE（与排查前一致）。
+- 测试残留已清：测试页 2458c2ac（未落云，无需处理）、全部金丝雀线记录于 R44 实验。
