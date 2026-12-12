@@ -1,0 +1,57 @@
+{
+  "onlineReopenPass": true,
+  "pageCompare": {
+    "P1_CHARGER": {
+      "pass": true,
+      "beforeParts": 42,
+      "afterParts": 42,
+      "beforeNetflags": 45,
+      "afterNetflags": 45,
+      "beforeWires": 80,
+      "afterWires": 80
+    },
+    "P2_POWER": {
+      "pass": true,
+      "beforeParts": 31,
+      "afterParts": 31,
+      "beforeNetflags": 74,
+      "afterNetflags": 74,
+      "beforeWires": 74,
+      "afterWires": 74
+    },
+    "P3_MODPOWER": {
+      "pass": true,
+      "beforeParts": 26,
+      "afterParts": 26,
+      "beforeNetflags": 60,
+      "afterNetflags": 60,
+      "beforeWires": 60,
+      "afterWires": 60
+    },
+    "P4_MCU_HMI": {
+      "pass": true,
+      "beforeParts": 30,
+      "afterParts": 30,
+      "beforeNetflags": 111,
+      "afterNetflags": 111,
+      "beforeWires": 111,
+      "afterWires": 111
+    },
+    "P5_MODULES": {
+      "pass": true,
+      "beforeParts": 18,
+      "afterParts": 18,
+      "beforeNetflags": 78,
+      "afterNetflags": 78,
+      "beforeWires": 78,
+      "afterWires": 78
+    }
+  },
+  "ercErrorCount": 0,
+  "ercWarningCount": 114,
+  "p5PartOriginCollisions": [],
+  "p5NetflagOriginCollisions": [],
+  "p5PartNetflagOriginCollisions": [],
+  "p5CoordinateCheckPass": true,
+  "netlist": "eda-work/case5_r40_online_reopen.net"
+}
