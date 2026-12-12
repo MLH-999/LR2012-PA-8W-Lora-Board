@@ -1,5 +1,7 @@
 # 案例5：手持发射机主板进度（执行模型：K3.1 Pro）
 
+> 当前状态：R40 已恢复五页丢失导线，131/131 项主板审计通过，在线保存关闭重开后五页完全一致（2026-12-12）。
+
 ## 范围与边界
 
 - 主板：3S 锂电池、Type-C / IP2326、两路 TPS62933F、3.3V LDO、STM32F103C8T6、人机接口、左右同脚序射频模块接口。
@@ -31,6 +33,16 @@
 - 最终 ERC：**0 error / 114 warning**；警告保留，未宣称 warning-free。
 - `eda-work/case5_r37_online_reopen_audit.json`：P5 器件同原点、旗标同原点、器件与旗标同原点冲突均为 0。
 - 视觉限制：P5 PNG 导出接口两次 `REQUEST_TIMEOUT`，系统 `PIL.ImageGrab` 亦失败；没有最终 P5 视觉截图。坐标自动检查不替代人工视觉审查，该项保留为待人工关闭。
+
+## R38～R40：主板五页导线丢失恢复（2026-12-12）
+
+- R38 逐页读回发现：P1_CHARGER 缺失 22 根导线；P2_POWER、P3_MODPOWER、P4_MCU_HMI、P5_MODULES 分别为 0 根导线，共缺失 345 根。当前器件和旗标数量与 R37 终版一致，缺失的是导线本身。
+- R39 按 R37 在线重开后的已通过审计快照逐点恢复，未重新设计、未改器件/位号/旗标；P1 补 22 根，P2 补 74 根，P3 补 60 根，P4 补 111 根，P5 补 78 根，合计 345 根，全部读回无缺失。
+- 恢复后立即重跑主板逐脚审计：`eda-work/case5_r39_netlist_audit.json` 为 **131/131 通过、0 失败**。
+- R40 已在线保存、关闭五页并重开；重开前后五页器件、旗标和导线逐点完全一致。最终线数：P1=80、P2=74、P3=60、P4=111、P5=78；ERC **0 error / 114 warning**。
+- R40 重开后新网表再次通过 `eda-work/case5_r40_netlist_audit.json`：**131/131 通过、0 失败**；与 R37 终版 99 个网络语义完全一致。
+- 五页最终截图已导出并人工复核，恢复后均为完整绿色导线。
+- 证据：`eda-work/case5_r38_open_audit.json/.net`、`eda-work/case5_r39_restore_wires.js`、`eda-work/case5_r39_restored.json/.net`、`eda-work/case5_r39_netlist_audit.json`、`eda-work/case5_r40_online_reopen.json/.net`、`eda-work/case5_r40_online_reopen_audit.json`、`eda-work/case5_r40_netlist_audit.json`、`eda-work/case5_r40_reopen_compare.json`、`eda-work/case5_r40_P*.png`。
 
 ## BOM 与供货核查
 
