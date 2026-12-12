@@ -1,0 +1,2319 @@
+{
+  "U1": {
+    "primitiveId": "832e02f5691ae448",
+    "designator": "U1",
+    "x": 370,
+    "y": 620,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "IP2326.1",
+    "properties": {
+      "LCSC Part Name": "支持15W快充的2节/3节串联锂电池升压充电IC",
+      "Supplier Part": "C2832094",
+      "Manufacturer": "INJOINIC(英集芯)",
+      "Manufacturer Part": "IP2326",
+      "Supplier Footprint": "VQFN-24-EP(4x4)",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/IP2326/2988389.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "28f8de79a502232d",
+      "Designator": "U1",
+      "Footprint": "0796f98a4df160b8",
+      "3D Model": "12827167658848359cc215f26847ede4|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "VQFN-24_L4.0-W4.0-H1.0-P0.50-BL-EP2.5",
+      "3D Model Transform": "157.48,157.48,0,90,0,0,-0.001,0.001,0",
+      "The Chip Type": "充电芯片；均衡芯片",
+      "Voltage - Supply": "4.5V~9.5V",
+      "Charge Current - Max": "1.5A",
+      "Charging Saturation Voltage": "8.4V",
+      "Type of Battery": "锂离子/聚合物",
+      "Number of Cells": "2~3",
+      "Operating Temperature": "-40℃~+150℃",
+      "Battery Temperature Detection": "支持",
+      "Supply Current (Iq)": "700nA",
+      "Name": "={Manufacturer Part}",
+      "Description": "工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;",
+      "Unique ID": "",
+      "Device": "17102c861b23075d",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "832e02f5691ae448-e5",
+        "pinNumber": "1",
+        "pinName": "DM",
+        "x": 295,
+        "y": 675
+      },
+      {
+        "pinId": "832e02f5691ae448-e9",
+        "pinNumber": "2",
+        "pinName": "DP",
+        "x": 295,
+        "y": 665
+      },
+      {
+        "pinId": "832e02f5691ae448-e13",
+        "pinNumber": "3",
+        "pinName": "VSET",
+        "x": 295,
+        "y": 655
+      },
+      {
+        "pinId": "832e02f5691ae448-e17",
+        "pinNumber": "4",
+        "pinName": "NTC",
+        "x": 295,
+        "y": 645
+      },
+      {
+        "pinId": "832e02f5691ae448-e21",
+        "pinNumber": "5",
+        "pinName": "BAT_STAT",
+        "x": 295,
+        "y": 635
+      },
+      {
+        "pinId": "832e02f5691ae448-e25",
+        "pinNumber": "6",
+        "pinName": "LED",
+        "x": 295,
+        "y": 625
+      },
+      {
+        "pinId": "832e02f5691ae448-e29",
+        "pinNumber": "7",
+        "pinName": "TIME_SET",
+        "x": 295,
+        "y": 615
+      },
+      {
+        "pinId": "832e02f5691ae448-e33",
+        "pinNumber": "8",
+        "pinName": "VIN_UVSET",
+        "x": 295,
+        "y": 605
+      },
+      {
+        "pinId": "832e02f5691ae448-e37",
+        "pinNumber": "9",
+        "pinName": "VIN_OVSET",
+        "x": 295,
+        "y": 595
+      },
+      {
+        "pinId": "832e02f5691ae448-e41",
+        "pinNumber": "10",
+        "pinName": "CON_SEL",
+        "x": 295,
+        "y": 585
+      },
+      {
+        "pinId": "832e02f5691ae448-e45",
+        "pinNumber": "11",
+        "pinName": "ISET",
+        "x": 295,
+        "y": 575
+      },
+      {
+        "pinId": "832e02f5691ae448-e49",
+        "pinNumber": "12",
+        "pinName": "EN",
+        "x": 295,
+        "y": 565
+      },
+      {
+        "pinId": "832e02f5691ae448-e53",
+        "pinNumber": "13",
+        "pinName": "VIN",
+        "x": 445,
+        "y": 565
+      },
+      {
+        "pinId": "832e02f5691ae448-e57",
+        "pinNumber": "14",
+        "pinName": "BST",
+        "x": 445,
+        "y": 575
+      },
+      {
+        "pinId": "832e02f5691ae448-e61",
+        "pinNumber": "15",
+        "pinName": "LX",
+        "x": 445,
+        "y": 585
+      },
+      {
+        "pinId": "832e02f5691ae448-e65",
+        "pinNumber": "16",
+        "pinName": "LX",
+        "x": 445,
+        "y": 595
+      },
+      {
+        "pinId": "832e02f5691ae448-e69",
+        "pinNumber": "17",
+        "pinName": "LX",
+        "x": 445,
+        "y": 605
+      },
+      {
+        "pinId": "832e02f5691ae448-e73",
+        "pinNumber": "18",
+        "pinName": "PGND",
+        "x": 445,
+        "y": 615
+      },
+      {
+        "pinId": "832e02f5691ae448-e77",
+        "pinNumber": "19",
+        "pinName": "VSYS",
+        "x": 445,
+        "y": 625
+      },
+      {
+        "pinId": "832e02f5691ae448-e81",
+        "pinNumber": "20",
+        "pinName": "VSYS",
+        "x": 445,
+        "y": 635
+      },
+      {
+        "pinId": "832e02f5691ae448-e85",
+        "pinNumber": "21",
+        "pinName": "VOUT",
+        "x": 445,
+        "y": 645
+      },
+      {
+        "pinId": "832e02f5691ae448-e89",
+        "pinNumber": "22",
+        "pinName": "VOUT",
+        "x": 445,
+        "y": 655
+      },
+      {
+        "pinId": "832e02f5691ae448-e93",
+        "pinNumber": "23",
+        "pinName": "VBATM",
+        "x": 445,
+        "y": 665
+      },
+      {
+        "pinId": "832e02f5691ae448-e97",
+        "pinNumber": "24",
+        "pinName": "VBAT_GND",
+        "x": 445,
+        "y": 675
+      },
+      {
+        "pinId": "832e02f5691ae448-e101",
+        "pinNumber": "25",
+        "pinName": "EP",
+        "x": 370,
+        "y": 695
+      }
+    ]
+  },
+  "U2": {
+    "primitiveId": "0c0f520fd9ef1cc2",
+    "designator": "U2",
+    "x": 797,
+    "y": 641,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "CW1035ALAP.1",
+    "properties": {
+      "LCSC Part Name": "CW1035ALAP",
+      "Supplier Part": "C2688808",
+      "Manufacturer": "Cellwise(赛微)",
+      "Manufacturer Part": "CW1035ALAP",
+      "Supplier Footprint": "SOP-8",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/CW1035ALAP/2794784.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "f27b5c3f6b6fbd13",
+      "Designator": "U2",
+      "Footprint": "887325a2c8566cc3",
+      "3D Model": "c8b58303d9984c29bf7c055a90c16db8|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "SOP-8_L5.0-W3.9-P1.27-LS6.0-BL",
+      "3D Model Transform": "196.85,236.22,0,0,0,0,0,0,0",
+      "The Chip Type": "-",
+      "Voltage - Supply": "4V~13.5V",
+      "Charging Saturation Voltage": "4.225V",
+      "End-Off Voltage": "2.7V",
+      "Type of Battery": "锂离子/聚合物",
+      "Number of Cells": "2~3",
+      "Operating Temperature": "-30℃~+85℃",
+      "Name": "={Manufacturer Part}",
+      "Description": "工作电压:4V~13.5V;电池类型:锂离子/聚合物;电池节数:2~3;",
+      "Unique ID": "",
+      "Device": "5d0ed1cfde879384",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "0c0f520fd9ef1cc2-e5",
+        "pinNumber": "1",
+        "pinName": "VDD",
+        "x": 762,
+        "y": 656
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e9",
+        "pinNumber": "2",
+        "pinName": "VC2",
+        "x": 762,
+        "y": 646
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e13",
+        "pinNumber": "3",
+        "pinName": "VM",
+        "x": 762,
+        "y": 636
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e17",
+        "pinNumber": "4",
+        "pinName": "CO",
+        "x": 762,
+        "y": 626
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e21",
+        "pinNumber": "5",
+        "pinName": "OT",
+        "x": 832,
+        "y": 626
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e25",
+        "pinNumber": "6",
+        "pinName": "DO",
+        "x": 832,
+        "y": 636
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e29",
+        "pinNumber": "7",
+        "pinName": "VC1",
+        "x": 832,
+        "y": 646
+      },
+      {
+        "pinId": "0c0f520fd9ef1cc2-e33",
+        "pinNumber": "8",
+        "pinName": "VSS",
+        "x": 832,
+        "y": 656
+      }
+    ]
+  },
+  "U3": {
+    "primitiveId": "540c02474938de11",
+    "designator": "U3",
+    "x": 560,
+    "y": 422,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "WAFER-PH2.0-2PLB.1",
+    "properties": {
+      "LCSC Part Name": "1x2P 间距:2mm 立贴 系列:PH",
+      "Supplier Part": "C3029431",
+      "Manufacturer": "XUNPU(讯普)",
+      "Manufacturer Part": "WAFER-PH2.0-2PLB",
+      "Supplier Footprint": "SMD,P=2mm",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/WAFER-PH2.0-2PLB/3561443.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "3f0f80b65d80a66d",
+      "Designator": "U3",
+      "Footprint": "523a2c9ac592485a",
+      "3D Model": "5e466f1342274b019e8e137e40d7e1e5|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "CONN-TH_2P-P2.00_XUNPU_WAFER-PH2.0-2PLB",
+      "3D Model Transform": "314.96,295.275,0,0,0,0,0,-35.433,0",
+      "Pins Structure": "1x2P",
+      "Pitch": "2mm",
+      "Mounting Type": "立贴",
+      "Reference Series": "PH",
+      "Number of Pins": "2P",
+      "Number of Rows": "1",
+      "Number of PINs Per Row": "2",
+      "Row Spacing": "-",
+      "Current Rating": "2A",
+      "Contact Material": "黄铜",
+      "Contact Plating": "锡",
+      "Operating Temperature": "-25℃~+85℃",
+      "Voltage Rating": "250V",
+      "Plastic Material": "LCP",
+      "Flame Retardant Rating": "-",
+      "Supplementary Features": "辅助焊脚",
+      "Color": "米色",
+      "Z-Height of the Board": "6.2mm",
+      "X-Length of Bottom Edge on Board (Spacing Line)": "8mm",
+      "Y-Width of Bottom Edge on Board": "5.45mm",
+      "Name": "={Manufacturer Part}",
+      "Description": "插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;",
+      "Device": "b20b89d9a9a97c34",
+      "Unique ID": "gge32",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "540c02474938de11-e5",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 580,
+        "y": 417
+      },
+      {
+        "pinId": "540c02474938de11-e9",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 580,
+        "y": 427
+      },
+      {
+        "pinId": "540c02474938de11-e13",
+        "pinNumber": "3",
+        "pinName": "3",
+        "x": 550,
+        "y": 447
+      },
+      {
+        "pinId": "540c02474938de11-e17",
+        "pinNumber": "4",
+        "pinName": "4",
+        "x": 550,
+        "y": 397
+      }
+    ]
+  },
+  "Q1": {
+    "primitiveId": "c5ae5c32af7b51d2",
+    "designator": "Q1",
+    "x": 1010,
+    "y": 633.0000000000001,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "FS4468.1",
+    "properties": {
+      "LCSC Part Name": "1个N沟道 耐压:30V 电流:10A",
+      "Supplier Part": "C5441148",
+      "Manufacturer": "FOSAN(富捷/富信)",
+      "Manufacturer Part": "FS4468",
+      "Supplier Footprint": "SOP-8",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/FS4468/6326896.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "aaf7157eb0e9c48e",
+      "Designator": "Q1",
+      "Footprint": "1885e417fef3c76c",
+      "3D Model": "75c24a7891ee4dd6bdac16a7163ff87e|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1",
+      "3D Model Transform": "192.913,236.22,0,0,0,0,0,0,0",
+      "Number": "1个N沟道",
+      "Drain to Source Voltage": "30V",
+      "Current - Continuous Drain(Id)": "10A",
+      "RDS(on)": "-",
+      "Pd - Power Dissipation": "2.8W",
+      "Gate Threshold Voltage (Vgs(th))": "2V",
+      "Gate Charge(Qg)": "11.6nC@10V",
+      "Input Capacitance(Ciss)": "770pF@25V",
+      "Reverse Transfer Capacitance (Crss@Vds)": "90pF@25V",
+      "Operating Temperature": "-55℃~+150℃",
+      "Configuration": "-",
+      "Name": "={Manufacturer Part}",
+      "Description": "数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):10A;导通电阻(RDS(on)):-;耗散功率(Pd):2.8W;阈值电压(Vgs(th)):2V;",
+      "Unique ID": "gge3",
+      "Device": "8e3c245611f995b0",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "c5ae5c32af7b51d2-e3",
+        "pinNumber": "8",
+        "pinName": "D",
+        "x": 1040,
+        "y": 653.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e7",
+        "pinNumber": "7",
+        "pinName": "D",
+        "x": 1040,
+        "y": 643.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e11",
+        "pinNumber": "6",
+        "pinName": "D",
+        "x": 1040,
+        "y": 633.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e15",
+        "pinNumber": "5",
+        "pinName": "D",
+        "x": 1040,
+        "y": 623.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e19",
+        "pinNumber": "4",
+        "pinName": "G",
+        "x": 980,
+        "y": 623.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e23",
+        "pinNumber": "3",
+        "pinName": "S",
+        "x": 980,
+        "y": 633.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e27",
+        "pinNumber": "2",
+        "pinName": "S",
+        "x": 980,
+        "y": 643.0000000000001
+      },
+      {
+        "pinId": "c5ae5c32af7b51d2-e31",
+        "pinNumber": "1",
+        "pinName": "S",
+        "x": 980,
+        "y": 653.0000000000001
+      }
+    ]
+  },
+  "Q2": {
+    "primitiveId": "6386f938dc8001d3",
+    "designator": "Q2",
+    "x": 952,
+    "y": 441,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "SI2300_C5224175.1",
+    "properties": {
+      "LCSC Part Name": "N沟道 耐压:20V 电流:6A",
+      "Supplier Part": "C5224175",
+      "Manufacturer": "ElecSuper(静芯微)",
+      "Manufacturer Part": "SI2300",
+      "Supplier Footprint": "SOT-23",
+      "JLCPCB Part Class": "",
+      "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20221027/B0EA53FCE9CBA311112362F254E29257.pdf",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "5a81b961dd81ac3d",
+      "Designator": "Q2",
+      "Footprint": "78bfb4ca93990433",
+      "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+      "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+      "Type": "N沟道",
+      "Drain Source Voltage (Vdss)": "20V",
+      "Continuous Drain Current (Id)": "6A",
+      "Power Dissipation (Pd)": "350mW",
+      "Drain Source On Resistance (RDS(on)@Vgs,Id)": "22mΩ@10V,6.0A",
+      "Gate Threshold Voltage (Vgs(th)@Id)": "1V@250uA",
+      "Total Gate Charge (Qg@Vgs)": "4.1nC",
+      "Input Capacitance (Ciss@Vds)": "311pF",
+      "Reverse Transfer Capacitance (Crss@Vds)": "88pF",
+      "Name": "={Manufacturer Part}",
+      "Description": "类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;",
+      "Device": "8d4ace5da6f5264c",
+      "Unique ID": "gge20_1",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "6386f938dc8001d3-e3",
+        "pinNumber": "2",
+        "pinName": "S",
+        "x": 972,
+        "y": 441
+      },
+      {
+        "pinId": "6386f938dc8001d3-e7",
+        "pinNumber": "1",
+        "pinName": "G",
+        "x": 952,
+        "y": 411
+      },
+      {
+        "pinId": "6386f938dc8001d3-e11",
+        "pinNumber": "3",
+        "pinName": "D",
+        "x": 932,
+        "y": 441
+      }
+    ]
+  },
+  "Q3": {
+    "primitiveId": "877fee63ad68b5e7",
+    "designator": "Q3",
+    "x": 845,
+    "y": 415,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "SI2300_C5224175.1",
+    "properties": {
+      "LCSC Part Name": "N沟道 耐压:20V 电流:6A",
+      "Supplier Part": "C5224175",
+      "Manufacturer": "ElecSuper(静芯微)",
+      "Manufacturer Part": "SI2300",
+      "Supplier Footprint": "SOT-23",
+      "JLCPCB Part Class": "",
+      "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20221027/B0EA53FCE9CBA311112362F254E29257.pdf",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "5a81b961dd81ac3d",
+      "Designator": "Q3",
+      "Footprint": "78bfb4ca93990433",
+      "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+      "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+      "Type": "N沟道",
+      "Drain Source Voltage (Vdss)": "20V",
+      "Continuous Drain Current (Id)": "6A",
+      "Power Dissipation (Pd)": "350mW",
+      "Drain Source On Resistance (RDS(on)@Vgs,Id)": "22mΩ@10V,6.0A",
+      "Gate Threshold Voltage (Vgs(th)@Id)": "1V@250uA",
+      "Total Gate Charge (Qg@Vgs)": "4.1nC",
+      "Input Capacitance (Ciss@Vds)": "311pF",
+      "Reverse Transfer Capacitance (Crss@Vds)": "88pF",
+      "Name": "={Manufacturer Part}",
+      "Description": "类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;",
+      "Device": "8d4ace5da6f5264c",
+      "Unique ID": "gge20_2",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "877fee63ad68b5e7-e3",
+        "pinNumber": "2",
+        "pinName": "S",
+        "x": 865,
+        "y": 415
+      },
+      {
+        "pinId": "877fee63ad68b5e7-e7",
+        "pinNumber": "1",
+        "pinName": "G",
+        "x": 845,
+        "y": 385
+      },
+      {
+        "pinId": "877fee63ad68b5e7-e11",
+        "pinNumber": "3",
+        "pinName": "D",
+        "x": 825,
+        "y": 415
+      }
+    ]
+  },
+  "L1": {
+    "primitiveId": "d3bc58f746557fad",
+    "designator": "L1",
+    "x": 500,
+    "y": 595,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "FXL0420-2R2-M.1",
+    "properties": {
+      "LCSC Part Name": "2.2uH ±20% 5A",
+      "Supplier Part": "C167206",
+      "Manufacturer": "cjiang(长江微电)",
+      "Manufacturer Part": "FXL0420-2R2-M",
+      "Supplier Footprint": "SMD,4.4x4.2mm",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/FXL0420-2R2-M/178589.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "5bd9f7cf16c2c81c",
+      "Designator": "L1",
+      "Footprint": "65bd367cf8b7f676",
+      "3D Model": "e9b3d3f4fa134185b54d517730715f16|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "IND-SMD_L4.2-W4.4-H2.0",
+      "3D Model Transform": "173.228,165.354,0,0,0,0,0,0,0",
+      "Value": "2.2uH",
+      "Tolerance": "±20%",
+      "Current Rating": "4.5A",
+      "Current - Saturation(Isat)": "5A",
+      "DC Resistance(DCR)": "58mΩ",
+      "Type": "一体成型电感",
+      "Name": "={Value}",
+      "Description": "电感值:2.2uH;精度:±20%;额定电流:4.5A;饱和电流(Isat):5A;类型:一体成型电感;",
+      "Unique ID": "gge4",
+      "Device": "1bb418ec0b4e0d10",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "d3bc58f746557fad-e3",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 520,
+        "y": 595
+      },
+      {
+        "pinId": "d3bc58f746557fad-e7",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 480,
+        "y": 595
+      }
+    ]
+  },
+  "LED1": {
+    "primitiveId": "879345d963367add",
+    "designator": "LED1",
+    "x": 186,
+    "y": 630,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "0603White light_C2290.1",
+    "properties": {
+      "LCSC Part Name": "0603 白灯 高亮",
+      "Supplier Part": "C2290",
+      "Manufacturer": "KENTO",
+      "Manufacturer Part": "NC",
+      "Supplier Footprint": "0603",
+      "JLCPCB Part Class": "Basic Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/KT-0603W/2663.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "no",
+      "Convert to PCB": "yes",
+      "Symbol": "595d53bc6824ab18",
+      "Designator": "LED1",
+      "Footprint": "92a2792994562e6f",
+      "3D Model": "69daf87d236b4f268260e1d4a354a21e|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "LED0603-R-RD_WHITE",
+      "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+      "Illumination Color": "白色",
+      "Voltage - Forward(Vf)": "2.6V~3.1V",
+      "Power(Watts)": "100mW",
+      "Forward Current": "5mA",
+      "Diode Configuration": "独立二极管",
+      "Lens Color": "黄色透镜",
+      "Luminous Intensity": "360mcd",
+      "Viewing Angle": "120°",
+      "Mounting Style": "正贴",
+      "Name": "={Manufacturer Part}",
+      "Description": "发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;二极管配置:独立二极管;透镜颜色:黄色透镜;发光强度:360mcd;发光角度:120°;载带方式:正贴;",
+      "Unique ID": "gge18",
+      "Device": "147760fae7465832",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "879345d963367add-e5",
+        "pinNumber": "2",
+        "pinName": "K",
+        "x": 166,
+        "y": 625
+      },
+      {
+        "pinId": "879345d963367add-e11",
+        "pinNumber": "1",
+        "pinName": "A",
+        "x": 206,
+        "y": 625
+      }
+    ]
+  },
+  "R17": {
+    "primitiveId": "1e34860a39c5e547",
+    "designator": "R17",
+    "x": 913,
+    "y": 595,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "HNTC-103F3435FA.1",
+    "properties": {
+      "LCSC Part Name": "HNTC-103F3435FA",
+      "Supplier Part": "C52204610",
+      "Manufacturer": "R+O(宏嘉诚)",
+      "Manufacturer Part": "HNTC-103F3435FA",
+      "Supplier Footprint": "插件,P=2mm",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/HNTC-103F3435FA/55044717.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "386d9edd76cf65fa",
+      "Designator": "R17",
+      "Footprint": "792df5e217563011",
+      "Resistance @ 25℃": "10kΩ",
+      "B Constant (25℃/50℃)": "-",
+      "Resistance Tolerance": "±1%",
+      "B Constant (25℃/85℃)": "3435K",
+      "Power(Watts)": "3.5mW",
+      "B Constant Tolerance": "±1%",
+      "Operating Temperature": "-30℃~125℃",
+      "Dissipation Factor": "2mW/℃",
+      "Thermal Time Constant": "15s",
+      "Name": "={Manufacturer Part}",
+      "Description": "阻值:10kΩ;B值(25℃/50℃):-;电阻精度:±1%;功率:3.5mW;B值精度:±1%;",
+      "Unique ID": "gge29",
+      "Device": "cfcd7f760646b05c",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "1e34860a39c5e547-e3",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 893,
+        "y": 595
+      },
+      {
+        "pinId": "1e34860a39c5e547-e7",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 933,
+        "y": 595
+      }
+    ]
+  },
+  "H1": {
+    "primitiveId": "e2e752ee1a394f9a",
+    "designator": "H1",
+    "x": 719,
+    "y": 436.00000000000006,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "2.54-1*4P母.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "H1",
+      "Supplier Part": "C2718488",
+      "Supplier Footprint": "插件",
+      "Symbol": "589e42907d7f2867",
+      "Footprint": "d03423ff7edd9b95",
+      "3D Model": "d187812051054f85879fcaa51a310d8e|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "HDR-TH_4P-P2.54-V-F",
+      "3D Model Transform": "419.6842,98.464,0,0,0,0,0,0,-118.11",
+      "Description": "",
+      "Name": "",
+      "Device": "4949c22c908e548e",
+      "Unique ID": "gge33",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "e2e752ee1a394f9a-e5",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 739,
+        "y": 421.00000000000006
+      },
+      {
+        "pinId": "e2e752ee1a394f9a-e9",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 739,
+        "y": 431.00000000000006
+      },
+      {
+        "pinId": "e2e752ee1a394f9a-e13",
+        "pinNumber": "3",
+        "pinName": "3",
+        "x": 739,
+        "y": 441.00000000000006
+      },
+      {
+        "pinId": "e2e752ee1a394f9a-e17",
+        "pinNumber": "4",
+        "pinName": "4",
+        "x": 739,
+        "y": 451.00000000000006
+      }
+    ]
+  },
+  "C1": {
+    "primitiveId": "4efafcddc078f8d6",
+    "designator": "C1",
+    "x": 469,
+    "y": 533,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C1",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "10uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge6",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "4efafcddc078f8d6-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 469,
+        "y": 513
+      },
+      {
+        "pinId": "4efafcddc078f8d6-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 469,
+        "y": 553
+      }
+    ]
+  },
+  "C2": {
+    "primitiveId": "9712a21ba417753e",
+    "designator": "C2",
+    "x": 472,
+    "y": 575,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C2",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "0.1uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge15",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "9712a21ba417753e-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 492,
+        "y": 575
+      },
+      {
+        "pinId": "9712a21ba417753e-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 452,
+        "y": 575
+      }
+    ]
+  },
+  "C3": {
+    "primitiveId": "ffc00fc5ee6f145c",
+    "designator": "C3",
+    "x": 495,
+    "y": 635,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C3",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "22uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge9",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "ffc00fc5ee6f145c-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 515,
+        "y": 635
+      },
+      {
+        "pinId": "ffc00fc5ee6f145c-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 475,
+        "y": 635
+      }
+    ]
+  },
+  "C4": {
+    "primitiveId": "e4dcb6d894d40e33",
+    "designator": "C4",
+    "x": 495,
+    "y": 655,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C4",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "22uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge10",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "e4dcb6d894d40e33-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 515,
+        "y": 655
+      },
+      {
+        "pinId": "e4dcb6d894d40e33-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 475,
+        "y": 655
+      }
+    ]
+  },
+  "C5": {
+    "primitiveId": "ce946060725183ae",
+    "designator": "C5",
+    "x": 495,
+    "y": 675,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C5",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "10uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge11",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "ce946060725183ae-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 515,
+        "y": 675
+      },
+      {
+        "pinId": "ce946060725183ae-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 475,
+        "y": 675
+      }
+    ]
+  },
+  "C6": {
+    "primitiveId": "b0c67f70ad42acc2",
+    "designator": "C6",
+    "x": 495,
+    "y": 695,
+    "rotation": 180,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C6",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "10uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge12",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "b0c67f70ad42acc2-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 515,
+        "y": 695
+      },
+      {
+        "pinId": "b0c67f70ad42acc2-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 475,
+        "y": 695
+      }
+    ]
+  },
+  "C7": {
+    "primitiveId": "6103a3a539f385d4",
+    "designator": "C7",
+    "x": 540,
+    "y": 615,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C7",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "10uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge5",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "6103a3a539f385d4-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 540,
+        "y": 595
+      },
+      {
+        "pinId": "6103a3a539f385d4-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 540,
+        "y": 635
+      }
+    ]
+  },
+  "C8": {
+    "primitiveId": "77b10b73804437ff",
+    "designator": "C8",
+    "x": 668,
+    "y": 626,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C8",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "100nF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge25",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "77b10b73804437ff-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 668,
+        "y": 606
+      },
+      {
+        "pinId": "77b10b73804437ff-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 668,
+        "y": 646
+      }
+    ]
+  },
+  "C9": {
+    "primitiveId": "e28c5cdf9d9edb1d",
+    "designator": "C9",
+    "x": 678,
+    "y": 688,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C9",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "1uF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge23",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "e28c5cdf9d9edb1d-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 678,
+        "y": 668
+      },
+      {
+        "pinId": "e28c5cdf9d9edb1d-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 678,
+        "y": 708
+      }
+    ]
+  },
+  "C10": {
+    "primitiveId": "bd5931d53e6b7b5e",
+    "designator": "C10",
+    "x": 738,
+    "y": 616,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C10",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "1nF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge26",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "bd5931d53e6b7b5e-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 738,
+        "y": 596
+      },
+      {
+        "pinId": "bd5931d53e6b7b5e-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 738,
+        "y": 636
+      }
+    ]
+  },
+  "C11": {
+    "primitiveId": "105fb343177b6415",
+    "designator": "C11",
+    "x": 892,
+    "y": 666,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "CapAcitance.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "C11",
+      "Supplier Footprint": "0603",
+      "Symbol": "456d91e2dc698156",
+      "Footprint": "390f1068c1a59b53",
+      "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+      "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+      "Value": "100nF",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge21",
+      "Device": "a813c6bdfd3a4eec",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "105fb343177b6415-e17",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 892,
+        "y": 646
+      },
+      {
+        "pinId": "105fb343177b6415-e29",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 892,
+        "y": 686
+      }
+    ]
+  },
+  "R1": {
+    "primitiveId": "990576af2a4bae7a",
+    "designator": "R1",
+    "x": 217,
+    "y": 605,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R1",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "120K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge38",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "990576af2a4bae7a-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 237,
+        "y": 605
+      },
+      {
+        "pinId": "990576af2a4bae7a-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 197,
+        "y": 605
+      }
+    ]
+  },
+  "R2": {
+    "primitiveId": "525a0656f6314fe9",
+    "designator": "R2",
+    "x": 231,
+    "y": 530,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R2",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "68K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Device": "4bea67a444885485",
+      "Unique ID": "gge39",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "525a0656f6314fe9-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 251,
+        "y": 530
+      },
+      {
+        "pinId": "525a0656f6314fe9-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 211,
+        "y": 530
+      }
+    ]
+  },
+  "R3": {
+    "primitiveId": "25bb6adc76ebc4d5",
+    "designator": "R3",
+    "x": 231,
+    "y": 625,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "no",
+      "Designator": "R3",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "NC",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge17",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "25bb6adc76ebc4d5-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 251,
+        "y": 625
+      },
+      {
+        "pinId": "25bb6adc76ebc4d5-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 211,
+        "y": 625
+      }
+    ]
+  },
+  "R4": {
+    "primitiveId": "3851166bda5bd0ac",
+    "designator": "R4",
+    "x": 246,
+    "y": 567,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R4",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "60K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge14",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "3851166bda5bd0ac-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 266,
+        "y": 567
+      },
+      {
+        "pinId": "3851166bda5bd0ac-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 226,
+        "y": 567
+      }
+    ]
+  },
+  "R5": {
+    "primitiveId": "a3018f2d5cc4102a",
+    "designator": "R5",
+    "x": 254,
+    "y": 669,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R5",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "51K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge31",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "a3018f2d5cc4102a-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 274,
+        "y": 669
+      },
+      {
+        "pinId": "a3018f2d5cc4102a-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 234,
+        "y": 669
+      }
+    ]
+  },
+  "R6": {
+    "primitiveId": "597c15864fa8f3ca",
+    "designator": "R6",
+    "x": 255,
+    "y": 696,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R6",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "68K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge37",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "597c15864fa8f3ca-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 275,
+        "y": 696
+      },
+      {
+        "pinId": "597c15864fa8f3ca-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 235,
+        "y": 696
+      }
+    ]
+  },
+  "R7": {
+    "primitiveId": "75fd564c4e3a9a7b",
+    "designator": "R7",
+    "x": 266,
+    "y": 585,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R7",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "1K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge13",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "75fd564c4e3a9a7b-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 286,
+        "y": 585
+      },
+      {
+        "pinId": "75fd564c4e3a9a7b-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 246,
+        "y": 585
+      }
+    ]
+  },
+  "R8": {
+    "primitiveId": "f153f3faed211b75",
+    "designator": "R8",
+    "x": 267,
+    "y": 615,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R8",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "120K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge16",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "f153f3faed211b75-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 287,
+        "y": 615
+      },
+      {
+        "pinId": "f153f3faed211b75-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 247,
+        "y": 615
+      }
+    ]
+  },
+  "R9": {
+    "primitiveId": "34c4d34e73edda6c",
+    "designator": "R9",
+    "x": 504,
+    "y": 555,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R9",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "0.5R",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge7",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "34c4d34e73edda6c-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 524,
+        "y": 555
+      },
+      {
+        "pinId": "34c4d34e73edda6c-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 484,
+        "y": 555
+      }
+    ]
+  },
+  "R10": {
+    "primitiveId": "9bd2d3874db30ab5",
+    "designator": "R10",
+    "x": 540,
+    "y": 533,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R10",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "5K1",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge8",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "9bd2d3874db30ab5-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 540,
+        "y": 553
+      },
+      {
+        "pinId": "9bd2d3874db30ab5-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 540,
+        "y": 513
+      }
+    ]
+  },
+  "R11": {
+    "primitiveId": "b42381bc82830200",
+    "designator": "R11",
+    "x": 698,
+    "y": 646,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R11",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "1K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge24",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "b42381bc82830200-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 718,
+        "y": 646
+      },
+      {
+        "pinId": "b42381bc82830200-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 678,
+        "y": 646
+      }
+    ]
+  },
+  "R12": {
+    "primitiveId": "6a3c39529dd88943",
+    "designator": "R12",
+    "x": 700,
+    "y": 668,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R12",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "1K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge22",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "6a3c39529dd88943-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 720,
+        "y": 668
+      },
+      {
+        "pinId": "6a3c39529dd88943-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 680,
+        "y": 668
+      }
+    ]
+  },
+  "R13": {
+    "primitiveId": "ca930c1016269a18",
+    "designator": "R13",
+    "x": 708,
+    "y": 612,
+    "rotation": 90,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R13",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "100K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge28",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "ca930c1016269a18-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 708,
+        "y": 632
+      },
+      {
+        "pinId": "ca930c1016269a18-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 708,
+        "y": 592
+      }
+    ]
+  },
+  "R14": {
+    "primitiveId": "6dbe872973d4fe8a",
+    "designator": "R14",
+    "x": 866,
+    "y": 595,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R14",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "1K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge30",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "6dbe872973d4fe8a-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 886,
+        "y": 595
+      },
+      {
+        "pinId": "6dbe872973d4fe8a-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 846,
+        "y": 595
+      }
+    ]
+  },
+  "R15": {
+    "primitiveId": "96be3bdcd1364be8",
+    "designator": "R15",
+    "x": 876,
+    "y": 623,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R15",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "1K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge27",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "96be3bdcd1364be8-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 896,
+        "y": 623
+      },
+      {
+        "pinId": "96be3bdcd1364be8-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 856,
+        "y": 623
+      }
+    ]
+  },
+  "R16": {
+    "primitiveId": "556d4591cf67e851",
+    "designator": "R16",
+    "x": 868,
+    "y": 646,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R16",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "1K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Unique ID": "gge20",
+      "Device": "4bea67a444885485",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "556d4591cf67e851-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 888,
+        "y": 646
+      },
+      {
+        "pinId": "556d4591cf67e851-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 848,
+        "y": 646
+      }
+    ]
+  },
+  "R18": {
+    "primitiveId": "a5ccd531cbf6467d",
+    "designator": "R18",
+    "x": 981,
+    "y": 402,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R18",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "10K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Device": "4bea67a444885485",
+      "Unique ID": "gge24_1",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "a5ccd531cbf6467d-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 1001,
+        "y": 402
+      },
+      {
+        "pinId": "a5ccd531cbf6467d-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 961,
+        "y": 402
+      }
+    ]
+  },
+  "R19": {
+    "primitiveId": "56ca0efadb8ee068",
+    "designator": "R19",
+    "x": 881,
+    "y": 380,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "电阻.1",
+    "properties": {
+      "Convert to PCB": "yes",
+      "Add into BOM": "yes",
+      "Designator": "R19",
+      "Supplier Footprint": "0603",
+      "Symbol": "c8cb7d7a62a526fe",
+      "Footprint": "b9fdb1ca2f3d0f9f",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Value": "10K",
+      "Name": "={Value}",
+      "Description": "",
+      "Sim Model": "",
+      "Sim Model Title": "",
+      "Sim Model Path": "",
+      "NGSpice Model": "",
+      "NGSpice Model Title": "",
+      "NGspice Model Path": "",
+      "Device": "4bea67a444885485",
+      "Unique ID": "gge24_2",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "56ca0efadb8ee068-e17",
+        "pinNumber": "2",
+        "pinName": "2",
+        "x": 901,
+        "y": 380
+      },
+      {
+        "pinId": "56ca0efadb8ee068-e29",
+        "pinNumber": "1",
+        "pinName": "1",
+        "x": 861,
+        "y": 380
+      }
+    ]
+  }
+}

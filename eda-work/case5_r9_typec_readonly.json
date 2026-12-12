@@ -1,0 +1,1830 @@
+{
+  "parts": [
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "832e02f5691ae448",
+      "componentType": "part",
+      "x": 370,
+      "y": 620,
+      "subPartName": "IP2326.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "17102c861b23075d",
+        "name": "IP2326"
+      },
+      "symbol": {
+        "uuid": "28f8de79a502232d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "IP2326"
+      },
+      "footprint": {
+        "uuid": "0796f98a4df160b8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "VQFN-24_L4.0-W4.0-P0.50-BL-EP2.5"
+      },
+      "designator": "U1",
+      "name": "={Manufacturer Part}",
+      "uniqueId": "gge1",
+      "manufacturer": "INJOINIC(英集芯)",
+      "manufacturerId": "IP2326",
+      "supplier": "LCSC",
+      "supplierId": "C2832094",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "支持15W快充的2节/3节串联锂电池升压充电IC",
+        "Supplier Footprint": "VQFN-24-EP(4x4)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/IP2326/2988389.html",
+        "The Chip Type": "充电芯片；均衡芯片",
+        "Voltage - Supply": "4.5V~9.5V",
+        "Charge Current - Max": "1.5A",
+        "Charging Saturation Voltage": "8.4V",
+        "Type of Battery": "锂离子/聚合物",
+        "Number of Cells": "2~3",
+        "Operating Temperature": "-40℃~+150℃",
+        "Battery Temperature Detection": "支持",
+        "Supply Current (Iq)": "700nA",
+        "Description": "工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "3851166bda5bd0ac",
+      "componentType": "part",
+      "x": 246,
+      "y": 567,
+      "subPartName": "电阻.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "4bea67a444885485",
+        "name": "Res_0603"
+      },
+      "symbol": {
+        "uuid": "c8cb7d7a62a526fe",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "电阻"
+      },
+      "footprint": {
+        "uuid": "b9fdb1ca2f3d0f9f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      },
+      "designator": "R4",
+      "name": "={Value}",
+      "uniqueId": "gge14",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "Value": "90.9K",
+        "Supplier Footprint": "0603",
+        "Description": "",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": ""
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "597c15864fa8f3ca",
+      "componentType": "part",
+      "x": 255,
+      "y": 696,
+      "subPartName": "电阻.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "4bea67a444885485",
+        "name": "Res_0603"
+      },
+      "symbol": {
+        "uuid": "c8cb7d7a62a526fe",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "电阻"
+      },
+      "footprint": {
+        "uuid": "b9fdb1ca2f3d0f9f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      },
+      "designator": "R6",
+      "name": "={Value}",
+      "uniqueId": "gge37",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "Value": "NC",
+        "Supplier Footprint": "0603",
+        "Description": "",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": ""
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "93291aaee3349586",
+      "componentType": "part",
+      "x": 1030,
+      "y": 250,
+      "subPartName": "TYPE-C 6P(073).1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "c796e31168c4649b",
+        "name": "TYPE-C 6P(073)"
+      },
+      "symbol": {
+        "uuid": "e4002aed30e1de6d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TYPE-C 6P(073)"
+      },
+      "footprint": {
+        "uuid": "592153b4200ff728",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TYPE-C-SMD_TYPE-C-6P-073"
+      },
+      "designator": "USB1",
+      "name": "={Manufacturer Part}",
+      "uniqueId": "gge40",
+      "manufacturer": "SHOU HAN(首韩)",
+      "manufacturerId": "TYPE-C 6P(073)",
+      "supplier": "LCSC",
+      "supplierId": "C668623",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "Type-C 母 卧贴",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200618/C668623_A4B260DED7AC1949BAC6AE39E9F4CD80.pdf",
+        "Connector Type": "Type-C",
+        "Standard": "USB 3.1",
+        "Gender": "母",
+        "Mounting Style": "卧贴",
+        "Number of Contacts": "6P",
+        "Number of Ports": "1",
+        "Current Rating - Power (Max)": "3A",
+        "Operating Temperature Range": "-25℃~+85℃",
+        "Rated Voltage (Max)": "5V",
+        "Connect-Disconnect Life": "1万次",
+        "Core Colour": "黑色",
+        "Description": "连接器类型:Type-C;标准:USB 3.1;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度范围:-25℃~+85℃;"
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "33cce78abf73a47f",
+      "componentType": "part",
+      "x": 820,
+      "y": 190,
+      "subPartName": "电阻.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "4bea67a444885485",
+        "name": "Res_0603"
+      },
+      "symbol": {
+        "uuid": "c8cb7d7a62a526fe",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "电阻"
+      },
+      "footprint": {
+        "uuid": "b9fdb1ca2f3d0f9f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      },
+      "designator": "R20",
+      "name": "={Value}",
+      "uniqueId": "gge41",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "Supplier Footprint": "0603",
+        "Value": "5.1K",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": "",
+        "Description": ""
+      }
+    },
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "011d386b0a768a2e",
+      "componentType": "part",
+      "x": 820,
+      "y": 310,
+      "subPartName": "电阻.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "4bea67a444885485",
+        "name": "Res_0603"
+      },
+      "symbol": {
+        "uuid": "c8cb7d7a62a526fe",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "电阻"
+      },
+      "footprint": {
+        "uuid": "b9fdb1ca2f3d0f9f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      },
+      "designator": "R21",
+      "name": "={Value}",
+      "uniqueId": "gge42",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "Supplier Footprint": "0603",
+        "Value": "5.1K",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": "",
+        "Description": ""
+      }
+    }
+  ],
+  "source": {
+    "USB1": {
+      "primitiveId": "93291aaee3349586",
+      "designator": "USB1",
+      "x": 1030,
+      "y": 250,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "TYPE-C 6P(073).1",
+      "properties": {
+        "LCSC Part Name": "Type-C 母 卧贴",
+        "Supplier Part": "C668623",
+        "Manufacturer": "SHOU HAN(首韩)",
+        "Manufacturer Part": "TYPE-C 6P(073)",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200618/C668623_A4B260DED7AC1949BAC6AE39E9F4CD80.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "e4002aed30e1de6d",
+        "Designator": "USB1",
+        "Footprint": "592153b4200ff728",
+        "3D Model": "5572357f2a5242b0b12e4512f7b213ab",
+        "3D Model Title": "TYPE-C-SMD_TYPE-C-6P-073",
+        "3D Model Transform": "351.968,281.49546,0,0,0,0,0.002,-46.967,-39.37",
+        "Connector Type": "Type-C",
+        "Standard": "USB 3.1",
+        "Gender": "母",
+        "Mounting Style": "卧贴",
+        "Number of Contacts": "6P",
+        "Number of Ports": "1",
+        "Current Rating - Power (Max)": "3A",
+        "Operating Temperature Range": "-25℃~+85℃",
+        "Rated Voltage (Max)": "5V",
+        "Connect-Disconnect Life": "1万次",
+        "Core Colour": "黑色",
+        "Name": "={Manufacturer Part}",
+        "Description": "连接器类型:Type-C;标准:USB 3.1;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度范围:-25℃~+85℃;",
+        "Device": "c796e31168c4649b",
+        "Unique ID": "gge40",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "93291aaee3349586-e3",
+          "pinNumber": "7",
+          "pinName": "EH",
+          "x": 1080,
+          "y": 250
+        },
+        {
+          "pinId": "93291aaee3349586-e7",
+          "pinNumber": "A12",
+          "pinName": "GND",
+          "x": 980,
+          "y": 220
+        },
+        {
+          "pinId": "93291aaee3349586-e11",
+          "pinNumber": "A9",
+          "pinName": "VBUS",
+          "x": 980,
+          "y": 230
+        },
+        {
+          "pinId": "93291aaee3349586-e15",
+          "pinNumber": "A5",
+          "pinName": "CC1",
+          "x": 980,
+          "y": 250
+        },
+        {
+          "pinId": "93291aaee3349586-e19",
+          "pinNumber": "B5",
+          "pinName": "CC2",
+          "x": 980,
+          "y": 240
+        },
+        {
+          "pinId": "93291aaee3349586-e23",
+          "pinNumber": "B9",
+          "pinName": "VBUS",
+          "x": 980,
+          "y": 260
+        },
+        {
+          "pinId": "93291aaee3349586-e27",
+          "pinNumber": "B12",
+          "pinName": "GND",
+          "x": 980,
+          "y": 270
+        }
+      ]
+    },
+    "R4": {
+      "primitiveId": "3851166bda5bd0ac",
+      "designator": "R4",
+      "x": 246,
+      "y": 567,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "电阻.1",
+      "properties": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R4",
+        "Supplier Footprint": "0603",
+        "Symbol": "c8cb7d7a62a526fe",
+        "Footprint": "b9fdb1ca2f3d0f9f",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Value": "90.9K",
+        "Name": "={Value}",
+        "Description": "",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": "",
+        "Unique ID": "gge14",
+        "Device": "4bea67a444885485",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "3851166bda5bd0ac-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 266,
+          "y": 567
+        },
+        {
+          "pinId": "3851166bda5bd0ac-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 226,
+          "y": 567
+        }
+      ]
+    },
+    "R6": {
+      "primitiveId": "597c15864fa8f3ca",
+      "designator": "R6",
+      "x": 255,
+      "y": 696,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "电阻.1",
+      "properties": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R6",
+        "Supplier Footprint": "0603",
+        "Symbol": "c8cb7d7a62a526fe",
+        "Footprint": "b9fdb1ca2f3d0f9f",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Value": "NC",
+        "Name": "={Value}",
+        "Description": "",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": "",
+        "Unique ID": "gge37",
+        "Device": "4bea67a444885485",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "597c15864fa8f3ca-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 275,
+          "y": 696
+        },
+        {
+          "pinId": "597c15864fa8f3ca-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 235,
+          "y": 696
+        }
+      ]
+    },
+    "R20": {
+      "primitiveId": "33cce78abf73a47f",
+      "designator": "R20",
+      "x": 820,
+      "y": 190,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "电阻.1",
+      "properties": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R20",
+        "Supplier Footprint": "0603",
+        "Symbol": "c8cb7d7a62a526fe",
+        "Footprint": "b9fdb1ca2f3d0f9f",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Value": "5.1K",
+        "Name": "={Value}",
+        "Description": "",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": "",
+        "Device": "4bea67a444885485",
+        "Unique ID": "gge41",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "33cce78abf73a47f-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 840,
+          "y": 190
+        },
+        {
+          "pinId": "33cce78abf73a47f-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 800,
+          "y": 190
+        }
+      ]
+    },
+    "R21": {
+      "primitiveId": "011d386b0a768a2e",
+      "designator": "R21",
+      "x": 820,
+      "y": 310,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "电阻.1",
+      "properties": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R21",
+        "Supplier Footprint": "0603",
+        "Symbol": "c8cb7d7a62a526fe",
+        "Footprint": "b9fdb1ca2f3d0f9f",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Value": "5.1K",
+        "Name": "={Value}",
+        "Description": "",
+        "Sim Model": "",
+        "Sim Model Title": "",
+        "Sim Model Path": "",
+        "NGSpice Model": "",
+        "NGSpice Model Title": "",
+        "NGspice Model Path": "",
+        "Device": "4bea67a444885485",
+        "Unique ID": "gge42",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "011d386b0a768a2e-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 840,
+          "y": 310
+        },
+        {
+          "pinId": "011d386b0a768a2e-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 800,
+          "y": 310
+        }
+      ]
+    },
+    "U1": {
+      "primitiveId": "832e02f5691ae448",
+      "designator": "U1",
+      "x": 370,
+      "y": 620,
+      "rotation": 0,
+      "mirror": false,
+      "subPartName": "IP2326.1",
+      "properties": {
+        "LCSC Part Name": "支持15W快充的2节/3节串联锂电池升压充电IC",
+        "Supplier Part": "C2832094",
+        "Manufacturer": "INJOINIC(英集芯)",
+        "Manufacturer Part": "IP2326",
+        "Supplier Footprint": "VQFN-24-EP(4x4)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/IP2326/2988389.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "28f8de79a502232d",
+        "Designator": "U1",
+        "Footprint": "0796f98a4df160b8",
+        "3D Model": "12827167658848359cc215f26847ede4|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "VQFN-24_L4.0-W4.0-H1.0-P0.50-BL-EP2.5",
+        "3D Model Transform": "157.48,157.48,0,90,0,0,-0.001,0.001,0",
+        "The Chip Type": "充电芯片；均衡芯片",
+        "Voltage - Supply": "4.5V~9.5V",
+        "Charge Current - Max": "1.5A",
+        "Charging Saturation Voltage": "8.4V",
+        "Type of Battery": "锂离子/聚合物",
+        "Number of Cells": "2~3",
+        "Operating Temperature": "-40℃~+150℃",
+        "Battery Temperature Detection": "支持",
+        "Supply Current (Iq)": "700nA",
+        "Name": "={Manufacturer Part}",
+        "Description": "工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;",
+        "Unique ID": "",
+        "Device": "17102c861b23075d",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": ""
+      },
+      "pins": [
+        {
+          "pinId": "832e02f5691ae448-e5",
+          "pinNumber": "1",
+          "pinName": "DM",
+          "x": 295,
+          "y": 675
+        },
+        {
+          "pinId": "832e02f5691ae448-e9",
+          "pinNumber": "2",
+          "pinName": "DP",
+          "x": 295,
+          "y": 665
+        },
+        {
+          "pinId": "832e02f5691ae448-e13",
+          "pinNumber": "3",
+          "pinName": "VSET",
+          "x": 295,
+          "y": 655
+        },
+        {
+          "pinId": "832e02f5691ae448-e17",
+          "pinNumber": "4",
+          "pinName": "NTC",
+          "x": 295,
+          "y": 645
+        },
+        {
+          "pinId": "832e02f5691ae448-e21",
+          "pinNumber": "5",
+          "pinName": "BAT_STAT",
+          "x": 295,
+          "y": 635
+        },
+        {
+          "pinId": "832e02f5691ae448-e25",
+          "pinNumber": "6",
+          "pinName": "LED",
+          "x": 295,
+          "y": 625
+        },
+        {
+          "pinId": "832e02f5691ae448-e29",
+          "pinNumber": "7",
+          "pinName": "TIME_SET",
+          "x": 295,
+          "y": 615
+        },
+        {
+          "pinId": "832e02f5691ae448-e33",
+          "pinNumber": "8",
+          "pinName": "VIN_UVSET",
+          "x": 295,
+          "y": 605
+        },
+        {
+          "pinId": "832e02f5691ae448-e37",
+          "pinNumber": "9",
+          "pinName": "VIN_OVSET",
+          "x": 295,
+          "y": 595
+        },
+        {
+          "pinId": "832e02f5691ae448-e41",
+          "pinNumber": "10",
+          "pinName": "CON_SEL",
+          "x": 295,
+          "y": 585
+        },
+        {
+          "pinId": "832e02f5691ae448-e45",
+          "pinNumber": "11",
+          "pinName": "ISET",
+          "x": 295,
+          "y": 575
+        },
+        {
+          "pinId": "832e02f5691ae448-e49",
+          "pinNumber": "12",
+          "pinName": "EN",
+          "x": 295,
+          "y": 565
+        },
+        {
+          "pinId": "832e02f5691ae448-e53",
+          "pinNumber": "13",
+          "pinName": "VIN",
+          "x": 445,
+          "y": 565
+        },
+        {
+          "pinId": "832e02f5691ae448-e57",
+          "pinNumber": "14",
+          "pinName": "BST",
+          "x": 445,
+          "y": 575
+        },
+        {
+          "pinId": "832e02f5691ae448-e61",
+          "pinNumber": "15",
+          "pinName": "LX",
+          "x": 445,
+          "y": 585
+        },
+        {
+          "pinId": "832e02f5691ae448-e65",
+          "pinNumber": "16",
+          "pinName": "LX",
+          "x": 445,
+          "y": 595
+        },
+        {
+          "pinId": "832e02f5691ae448-e69",
+          "pinNumber": "17",
+          "pinName": "LX",
+          "x": 445,
+          "y": 605
+        },
+        {
+          "pinId": "832e02f5691ae448-e73",
+          "pinNumber": "18",
+          "pinName": "PGND",
+          "x": 445,
+          "y": 615
+        },
+        {
+          "pinId": "832e02f5691ae448-e77",
+          "pinNumber": "19",
+          "pinName": "VSYS",
+          "x": 445,
+          "y": 625
+        },
+        {
+          "pinId": "832e02f5691ae448-e81",
+          "pinNumber": "20",
+          "pinName": "VSYS",
+          "x": 445,
+          "y": 635
+        },
+        {
+          "pinId": "832e02f5691ae448-e85",
+          "pinNumber": "21",
+          "pinName": "VOUT",
+          "x": 445,
+          "y": 645
+        },
+        {
+          "pinId": "832e02f5691ae448-e89",
+          "pinNumber": "22",
+          "pinName": "VOUT",
+          "x": 445,
+          "y": 655
+        },
+        {
+          "pinId": "832e02f5691ae448-e93",
+          "pinNumber": "23",
+          "pinName": "VBATM",
+          "x": 445,
+          "y": 665
+        },
+        {
+          "pinId": "832e02f5691ae448-e97",
+          "pinNumber": "24",
+          "pinName": "VBAT_GND",
+          "x": 445,
+          "y": 675
+        },
+        {
+          "pinId": "832e02f5691ae448-e101",
+          "pinNumber": "25",
+          "pinName": "EP",
+          "x": 370,
+          "y": 695
+        }
+      ]
+    }
+  },
+  "usbWires": [],
+  "search": {
+    "TYPE-C-31-M-12": [
+      {
+        "uuid": "74d31c19993b4b9581f3175a7da4b280",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "连接器",
+          "USB连接器"
+        ],
+        "ordinal": 0,
+        "name": "TYPE-C-31-M-12",
+        "symbolName": "TYPE-C-31-M-12",
+        "symbolUuid": "8de51be61d8845edaaae6c1109a76c83",
+        "footprintName": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "footprintUuid": "6be549a13f5d4c07a7d9efa614d32ed9",
+        "model3DName": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "model3DUuid": "2a22bb5af8894b85972aeeacf9cd92d0",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230219/3E861F43795E38979FD2C74B28EE327C.jpg",
+        "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+        "manufacturer": "韩国韩荣",
+        "manufacturerId": "TYPE-C-31-M-12",
+        "supplier": "LCSC",
+        "supplierId": "C165948",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C165948",
+          "Manufacturer": "韩国韩荣",
+          "Manufacturer Part": "TYPE-C-31-M-12",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "8de51be61d8845edaaae6c1109a76c83",
+          "Designator": "USBC?",
+          "Footprint": "6be549a13f5d4c07a7d9efa614d32ed9",
+          "3D Model": "2a22bb5af8894b85972aeeacf9cd92d0",
+          "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-43.307,-33.465",
+          "Connector Type": "Type-C",
+          "Protocol Standard": "-",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "5A",
+          "Voltage Rating": "20V",
+          "Connect-Disconnect Life": "1万次",
+          "Length": "7.35mm",
+          "Operating Temperature": "-30℃~+80℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;"
+        },
+        "symbol": {
+          "name": "TYPE-C-31-M-12",
+          "uuid": "8de51be61d8845edaaae6c1109a76c83",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "uuid": "6be549a13f5d4c07a7d9efa614d32ed9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "uuid": "2a22bb5af8894b85972aeeacf9cd92d0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "1d1bc0c5db3f439b9aa6905f9826706d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "连接器",
+          "USB连接器"
+        ],
+        "ordinal": 1,
+        "name": "TYPE-C-31-M-12A",
+        "symbolName": "TYPE-C-31-M-12A",
+        "symbolUuid": "d25b6b544b0546199616e1a16c710f4c",
+        "footprintName": "USB-C-SMD_TYPE-C-31-M-12A",
+        "footprintUuid": "f11eaab4f3f54f2db57722d141f436c3",
+        "model3DName": "USB-C-SMD_TYPE-C-31-M-12A",
+        "model3DUuid": "5328bfb13ed649e8a9ad528bb3d92809",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/85C854E9299FF9721BA0A36BD9210A1A.jpg",
+        "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:6A;工作温度:-30℃~+80℃;",
+        "manufacturer": "韩国韩荣",
+        "manufacturerId": "TYPE-C-31-M-12A",
+        "supplier": "LCSC",
+        "supplierId": "C5337088",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C5337088",
+          "Manufacturer": "韩国韩荣",
+          "Manufacturer Part": "TYPE-C-31-M-12A",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12A/6102654.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "d25b6b544b0546199616e1a16c710f4c",
+          "Designator": "U?",
+          "Footprint": "f11eaab4f3f54f2db57722d141f436c3",
+          "3D Model": "5328bfb13ed649e8a9ad528bb3d92809",
+          "3D Model Title": "USB-C-SMD_TYPE-C-31-M-12A",
+          "3D Model Transform": "351.9678,305.1175,0,0,0,0,0,-41.575,-39.37",
+          "Connector Type": "Type-C",
+          "Protocol Standard": "-",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "6A",
+          "Voltage Rating": "20V",
+          "Connect-Disconnect Life": "1万次",
+          "Supplementary Features": "-",
+          "Center Height": "-",
+          "Length": "7.35mm",
+          "Detection color": "-",
+          "Operating Temperature": "-30℃~+80℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:6A;工作温度:-30℃~+80℃;"
+        },
+        "symbol": {
+          "name": "TYPE-C-31-M-12A",
+          "uuid": "d25b6b544b0546199616e1a16c710f4c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_TYPE-C-31-M-12A",
+          "uuid": "f11eaab4f3f54f2db57722d141f436c3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_TYPE-C-31-M-12A",
+          "uuid": "5328bfb13ed649e8a9ad528bb3d92809",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "0a2735b307dc41b78f7ce2686deb6e32",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+        "symbolName": "USB_C_RECEPTACLE_HRO_TYPE-C-31-M-12",
+        "symbolUuid": "b704c44e6a7545438f4d7c14805a9794",
+        "footprintName": "USB-SMD_TYPE-C16PIN-1",
+        "footprintUuid": "badf96daed4743028e7c06f9b3a60d2d",
+        "model3DName": "USB-SMD_TYPE-C16PIN-1",
+        "model3DUuid": "6f428c6d676743a9a8fdca83b6bbefbd",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+        "supplier": "LCSC",
+        "supplierId": "C9900015525",
+        "otherProperty": {
+          "LCSC Part Name": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+          "Supplier Part": "C9900015525",
+          "Manufacturer": "",
+          "Manufacturer Part": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+          "Supplier Footprint": "USB_C_Receptacle_USB2.0",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b704c44e6a7545438f4d7c14805a9794",
+          "Designator": "U?",
+          "Footprint": "badf96daed4743028e7c06f9b3a60d2d",
+          "3D Model": "6f428c6d676743a9a8fdca83b6bbefbd",
+          "3D Model Title": "USB-SMD_TYPE-C16PIN-1",
+          "3D Model Transform": "351.9678,301.181,0,180,0,0,0,-44.293,-43.307",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "USB_C_RECEPTACLE_HRO_TYPE-C-31-M-12",
+          "uuid": "b704c44e6a7545438f4d7c14805a9794",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-SMD_TYPE-C16PIN-1",
+          "uuid": "badf96daed4743028e7c06f9b3a60d2d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-SMD_TYPE-C16PIN-1",
+          "uuid": "6f428c6d676743a9a8fdca83b6bbefbd",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "468039249c054f008682bba24aa9694f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "连接器",
+          "USB连接器"
+        ],
+        "ordinal": 3,
+        "name": "USB-TYPE-C-018",
+        "symbolName": "USB-TYPE-C-018",
+        "symbolUuid": "25603998ce294b7c9bd8e4ae9e83447c",
+        "footprintName": "USB-C_SMD-TYPE-C-31-M-12",
+        "footprintUuid": "3a99a26691c94639ac164b9c86674ca5",
+        "model3DName": "USB-C_SMD-TYPE-C-31-M-12",
+        "model3DUuid": "35058e297fd54ee2afd2de30c3ce7155",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20250824/7AB0E9B85A018DCDEBA2350A77FC9EE4.jpg",
+        "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:3A;工作温度:-25℃~+85℃;",
+        "manufacturer": "DEALON(德艺隆)",
+        "manufacturerId": "USB-TYPE-C-018",
+        "supplier": "LCSC",
+        "supplierId": "C2927038",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C2927038",
+          "Manufacturer": "DEALON(德艺隆)",
+          "Manufacturer Part": "USB-TYPE-C-018",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/USB-TYPE-C-018/3252507.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "25603998ce294b7c9bd8e4ae9e83447c",
+          "Designator": "USB?",
+          "Footprint": "3a99a26691c94639ac164b9c86674ca5",
+          "3D Model": "35058e297fd54ee2afd2de30c3ce7155",
+          "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-45.041,-39.37",
+          "Connector Type": "Type-C",
+          "Protocol Standard": "-",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "3A",
+          "Voltage Rating": "5V",
+          "Connect-Disconnect Life": "1万次",
+          "Length": "7.35mm",
+          "Operating Temperature": "-25℃~+85℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:3A;工作温度:-25℃~+85℃;"
+        },
+        "symbol": {
+          "name": "USB-TYPE-C-018",
+          "uuid": "25603998ce294b7c9bd8e4ae9e83447c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12",
+          "uuid": "3a99a26691c94639ac164b9c86674ca5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12",
+          "uuid": "35058e297fd54ee2afd2de30c3ce7155",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "08718b399b2d4d9da150a6b4214346ef",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "连接器",
+          "USB连接器"
+        ],
+        "ordinal": 4,
+        "name": "TYPEC-304A-ACP16W",
+        "symbolName": "TYPEC-304A-ACP16W",
+        "symbolUuid": "975ba3619c1e4c6da95b55c1a9c9dc19",
+        "footprintName": "USB-C_SMD-TYPE-C-31-M-12",
+        "footprintUuid": "3a99a26691c94639ac164b9c86674ca5",
+        "model3DName": "USB-C_SMD-TYPE-C-31-M-12",
+        "model3DUuid": "35058e297fd54ee2afd2de30c3ce7155",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230107/ACB7E9C384CBAF354E005D12EA5E4EA0.jpg",
+        "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:-;工作温度:-45℃~+85℃;",
+        "manufacturer": "XUNPU(讯普)",
+        "manufacturerId": "TYPEC-304A-ACP16W",
+        "supplier": "LCSC",
+        "supplierId": "C2909607",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C2909607",
+          "Manufacturer": "XUNPU(讯普)",
+          "Manufacturer Part": "TYPEC-304A-ACP16W",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TYPEC-304A-ACP16W/3187110.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "975ba3619c1e4c6da95b55c1a9c9dc19",
+          "Designator": "USB?",
+          "Footprint": "3a99a26691c94639ac164b9c86674ca5",
+          "3D Model": "35058e297fd54ee2afd2de30c3ce7155",
+          "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-45.041,-39.37",
+          "Connector Type": "Type-C",
+          "Protocol Standard": "-",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "-",
+          "Voltage Rating": "-",
+          "Connect-Disconnect Life": "1万次",
+          "Supplementary Features": "-",
+          "Center Height": "-",
+          "Length": "7.35mm",
+          "Detection color": "白色",
+          "Operating Temperature": "-45℃~+85℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:-;工作温度:-45℃~+85℃;"
+        },
+        "symbol": {
+          "name": "TYPEC-304A-ACP16W",
+          "uuid": "975ba3619c1e4c6da95b55c1a9c9dc19",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12",
+          "uuid": "3a99a26691c94639ac164b9c86674ca5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12",
+          "uuid": "35058e297fd54ee2afd2de30c3ce7155",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "C165948": [
+      {
+        "uuid": "74d31c19993b4b9581f3175a7da4b280",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "连接器",
+          "USB连接器"
+        ],
+        "ordinal": 0,
+        "name": "TYPE-C-31-M-12",
+        "symbolName": "TYPE-C-31-M-12",
+        "symbolUuid": "8de51be61d8845edaaae6c1109a76c83",
+        "footprintName": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "footprintUuid": "6be549a13f5d4c07a7d9efa614d32ed9",
+        "model3DName": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "model3DUuid": "2a22bb5af8894b85972aeeacf9cd92d0",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230219/3E861F43795E38979FD2C74B28EE327C.jpg",
+        "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+        "manufacturer": "韩国韩荣",
+        "manufacturerId": "TYPE-C-31-M-12",
+        "supplier": "LCSC",
+        "supplierId": "C165948",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C165948",
+          "Manufacturer": "韩国韩荣",
+          "Manufacturer Part": "TYPE-C-31-M-12",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "8de51be61d8845edaaae6c1109a76c83",
+          "Designator": "USBC?",
+          "Footprint": "6be549a13f5d4c07a7d9efa614d32ed9",
+          "3D Model": "2a22bb5af8894b85972aeeacf9cd92d0",
+          "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-43.307,-33.465",
+          "Connector Type": "Type-C",
+          "Protocol Standard": "-",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "5A",
+          "Voltage Rating": "20V",
+          "Connect-Disconnect Life": "1万次",
+          "Length": "7.35mm",
+          "Operating Temperature": "-30℃~+80℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;"
+        },
+        "symbol": {
+          "name": "TYPE-C-31-M-12",
+          "uuid": "8de51be61d8845edaaae6c1109a76c83",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "uuid": "6be549a13f5d4c07a7d9efa614d32ed9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "uuid": "2a22bb5af8894b85972aeeacf9cd92d0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "TYPE-C 16P": [
+      {
+        "uuid": "7ac17a146e154db7bf623a53fd39b361",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "TYPE-C_C9900008394",
+        "symbolName": "TYPE-C",
+        "symbolUuid": "f262c4c881dc4209ae6f5a79a1641980",
+        "footprintName": "USB-C-SMD_TYPE-C-16P-1",
+        "footprintUuid": "8d1390b1686b45e4a750f293312d5295",
+        "model3DName": "USB-C-SMD_TYPE-C-16P-1",
+        "model3DUuid": "97aea4f0a35b494d862e835903ba13b3",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TYPE-C",
+        "supplier": "LCSC",
+        "supplierId": "C9900008394",
+        "otherProperty": {
+          "LCSC Part Name": "TYPE-C",
+          "Supplier Part": "C9900008394",
+          "Manufacturer": "",
+          "Manufacturer Part": "TYPE-C",
+          "Supplier Footprint": "TYPE-C-16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f262c4c881dc4209ae6f5a79a1641980",
+          "Designator": "U?",
+          "Footprint": "8d1390b1686b45e4a750f293312d5295",
+          "3D Model": "97aea4f0a35b494d862e835903ba13b3",
+          "3D Model Title": "USB-C-SMD_TYPE-C-16P-1",
+          "3D Model Transform": "351.9678,307.4797,0,0,0,0,0,-43.307,-39.37",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPE-C",
+          "uuid": "f262c4c881dc4209ae6f5a79a1641980",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_TYPE-C-16P-1",
+          "uuid": "8d1390b1686b45e4a750f293312d5295",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_TYPE-C-16P-1",
+          "uuid": "97aea4f0a35b494d862e835903ba13b3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "9f13c156ab864763858f62761224479e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "TYPE-C-16PIN",
+        "symbolName": "TYPE-C-16PIN",
+        "symbolUuid": "82c5048755134a7e9c624662132c58ac",
+        "footprintName": "USB-TYPE-C-SMD_C9900062935",
+        "footprintUuid": "71fb976274094f5585ebe614aa1d0ba8",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TYPE-C-16PIN",
+        "supplier": "LCSC",
+        "supplierId": "C9900062935",
+        "otherProperty": {
+          "LCSC Part Name": "TYPE-C-16PIN",
+          "Supplier Part": "C9900062935",
+          "Manufacturer": "",
+          "Manufacturer Part": "TYPE-C-16PIN",
+          "Supplier Footprint": "立贴TYPE-C-16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "82c5048755134a7e9c624662132c58ac",
+          "Designator": "U?",
+          "Footprint": "71fb976274094f5585ebe614aa1d0ba8",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPE-C-16PIN",
+          "uuid": "82c5048755134a7e9c624662132c58ac",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-TYPE-C-SMD_C9900062935",
+          "uuid": "71fb976274094f5585ebe614aa1d0ba8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "9566112f771d423197199bde25b5b05c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "USB-3.1插座TYPE-C母座",
+        "symbolName": "USB-3.1TYPE-C",
+        "symbolUuid": "ae0f28c161574be3b3b8893a322234f0",
+        "footprintName": "USB-C-SMD_GT-USB-7010E-1",
+        "footprintUuid": "b91da6e1d9364360b106247f8dc47904",
+        "model3DName": "USB-C-SMD_GT-USB-7010E-1",
+        "model3DUuid": "5ff77b5571fd47008f784fe724b4bb3c",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "USB-3.1插座TYPE-C母座",
+        "supplier": "LCSC",
+        "supplierId": "C9900005891",
+        "otherProperty": {
+          "LCSC Part Name": "USB-3.1插座TYPE-C母座",
+          "Supplier Part": "C9900005891",
+          "Manufacturer": "",
+          "Manufacturer Part": "USB-3.1插座TYPE-C母座",
+          "Supplier Footprint": "TYPE-C母座16P贴片",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ae0f28c161574be3b3b8893a322234f0",
+          "Designator": "U?",
+          "Footprint": "b91da6e1d9364360b106247f8dc47904",
+          "3D Model": "5ff77b5571fd47008f784fe724b4bb3c",
+          "3D Model Title": "USB-C-SMD_GT-USB-7010E-1",
+          "3D Model Transform": "351.9678,298.4246,0,180,0,0,0,-45.63,-39.37",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "USB-3.1TYPE-C",
+          "uuid": "ae0f28c161574be3b3b8893a322234f0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_GT-USB-7010E-1",
+          "uuid": "b91da6e1d9364360b106247f8dc47904",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_GT-USB-7010E-1",
+          "uuid": "5ff77b5571fd47008f784fe724b4bb3c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "1a971da2aebe4423aab6d767cc2d591b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "TYPE-C16PIN母座 板上四脚三次molding",
+        "symbolName": "TYPE-C16PIN母座 板上四脚三次MOLDING",
+        "symbolUuid": "a0591fbfaf1a4330bc41a7b03440c0d7",
+        "footprintName": "USB-SMD_TYPE-C16PIN",
+        "footprintUuid": "ee4827d437684f718e4ab04083cb1a4c",
+        "model3DName": "USB-SMD_TYPE-C16PIN-1",
+        "model3DUuid": "6f428c6d676743a9a8fdca83b6bbefbd",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TYPE-C16PIN母座 板上四脚三次molding",
+        "supplier": "LCSC",
+        "supplierId": "C9900000202",
+        "otherProperty": {
+          "LCSC Part Name": "TYPE-C16PIN母座 板上四脚三次molding",
+          "Supplier Part": "C9900000202",
+          "Manufacturer": "",
+          "Manufacturer Part": "TYPE-C16PIN母座 板上四脚三次molding",
+          "Supplier Footprint": "TYPE-C16PIN",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "a0591fbfaf1a4330bc41a7b03440c0d7",
+          "Designator": "U?",
+          "Footprint": "ee4827d437684f718e4ab04083cb1a4c",
+          "3D Model": "6f428c6d676743a9a8fdca83b6bbefbd",
+          "3D Model Title": "USB-SMD_TYPE-C16PIN-1",
+          "3D Model Transform": "351.9678,301.181,0,180,0,0,0,-45.275,-43.307",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPE-C16PIN母座 板上四脚三次MOLDING",
+          "uuid": "a0591fbfaf1a4330bc41a7b03440c0d7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-SMD_TYPE-C16PIN",
+          "uuid": "ee4827d437684f718e4ab04083cb1a4c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-SMD_TYPE-C16PIN-1",
+          "uuid": "6f428c6d676743a9a8fdca83b6bbefbd",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "3d2f0300bdc640d58c88a596cc6978e0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "TYPEC-16P",
+        "symbolName": "TYPEC-16P",
+        "symbolUuid": "5b0833914df944cd89e83250923ff447",
+        "footprintName": "TYPE-C-SMD_TYPE-CF3.1",
+        "footprintUuid": "5088e273bf5a466391302368683a478e",
+        "model3DName": "TYPE-C-SMD_TYPE-CF3.1",
+        "model3DUuid": "2159a774b29b4ebcbde9d5f128c9e19d",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TYPEC-16P",
+        "supplier": "LCSC",
+        "supplierId": "C9900013342",
+        "otherProperty": {
+          "LCSC Part Name": "TYPEC-16P",
+          "Supplier Part": "C9900013342",
+          "Manufacturer": "",
+          "Manufacturer Part": "TYPEC-16P",
+          "Supplier Footprint": "TYPEC16P180°",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "5b0833914df944cd89e83250923ff447",
+          "Designator": "U?",
+          "Footprint": "5088e273bf5a466391302368683a478e",
+          "3D Model": "2159a774b29b4ebcbde9d5f128c9e19d",
+          "3D Model Title": "TYPE-C-SMD_TYPE-CF3.1",
+          "3D Model Transform": "351.9678,305.118,0,0,0,0,0,-45.276,-47.244",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPEC-16P",
+          "uuid": "5b0833914df944cd89e83250923ff447",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "TYPE-C-SMD_TYPE-CF3.1",
+          "uuid": "5088e273bf5a466391302368683a478e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "TYPE-C-SMD_TYPE-CF3.1",
+          "uuid": "2159a774b29b4ebcbde9d5f128c9e19d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "ca0f41a4a04c41af9b863a6f03160e28",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 5,
+        "name": "YKF-M216F3D4",
+        "symbolName": "YKF-M216F3D4",
+        "symbolUuid": "169326cde15740518f4e89224ab34e52",
+        "footprintName": "TYPE-C-SMD_6PFS-4J-H7.05-IPX6",
+        "footprintUuid": "5a261a350aba417ebb9afefb51c61499",
+        "model3DName": "TYPE-C-SMD_6PFS-4J-H7.05-IPX6",
+        "model3DUuid": "8a6eb7b1ec7c49bd8a6ca6b51d2bdca0",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "YKF-M216F3D4",
+        "supplier": "LCSC",
+        "supplierId": "C9900027978",
+        "otherProperty": {
+          "LCSC Part Name": "YKF-M216F3D4",
+          "Supplier Part": "C9900027978",
+          "Manufacturer": "",
+          "Manufacturer Part": "YKF-M216F3D4",
+          "Supplier Footprint": "TYPE-C-16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "169326cde15740518f4e89224ab34e52",
+          "Designator": "U?",
+          "Footprint": "5a261a350aba417ebb9afefb51c61499",
+          "3D Model": "8a6eb7b1ec7c49bd8a6ca6b51d2bdca0",
+          "3D Model Title": "TYPE-C-SMD_6PFS-4J-H7.05-IPX6",
+          "3D Model Transform": "393.3063,293.3065,0,0,0,0,0,-39.37,-43.307",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "YKF-M216F3D4",
+          "uuid": "169326cde15740518f4e89224ab34e52",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "TYPE-C-SMD_6PFS-4J-H7.05-IPX6",
+          "uuid": "5a261a350aba417ebb9afefb51c61499",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "TYPE-C-SMD_6PFS-4J-H7.05-IPX6",
+          "uuid": "8a6eb7b1ec7c49bd8a6ca6b51d2bdca0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "d01f2f074f2a419fbf606383a3ad7508",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 6,
+        "name": "TypeC-16PIN",
+        "symbolName": "TYPEC-16PIN",
+        "symbolUuid": "6dd02f60e1734c93a2b301986c835fdd",
+        "footprintName": "USB-C-SMD_TYPE-C-6PIN-2MD-073",
+        "footprintUuid": "6d2767aa336740248ada56badb85c7f3",
+        "model3DName": "USB-C-SMD_TYPE-C-6PIN-2MD-073",
+        "model3DUuid": "3a41b9ec9b654a0fad4d118405ec6290",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TypeC-16PIN",
+        "supplier": "LCSC",
+        "supplierId": "C9900016187",
+        "otherProperty": {
+          "LCSC Part Name": "TypeC-16PIN",
+          "Supplier Part": "C9900016187",
+          "Manufacturer": "",
+          "Manufacturer Part": "TypeC-16PIN",
+          "Supplier Footprint": "TypeC-16PIN",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "6dd02f60e1734c93a2b301986c835fdd",
+          "Designator": "U?",
+          "Footprint": "6d2767aa336740248ada56badb85c7f3",
+          "3D Model": "3a41b9ec9b654a0fad4d118405ec6290",
+          "3D Model Title": "USB-C-SMD_TYPE-C-6PIN-2MD-073",
+          "3D Model Transform": "351.9678,298.4246,0,0,0,0,0,-47.244,-35.433",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPEC-16PIN",
+          "uuid": "6dd02f60e1734c93a2b301986c835fdd",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_TYPE-C-6PIN-2MD-073",
+          "uuid": "6d2767aa336740248ada56badb85c7f3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_TYPE-C-6PIN-2MD-073",
+          "uuid": "3a41b9ec9b654a0fad4d118405ec6290",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "f5f114c1c0f74a0996bc12679ba8e9b4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 7,
+        "name": "Type-C-TOP",
+        "symbolName": "TYPE-C-TOP",
+        "symbolUuid": "f5379f602f984a28a89370fb06d8ed5e",
+        "footprintName": "USB-SMD_TYPE-C16PIN-1",
+        "footprintUuid": "badf96daed4743028e7c06f9b3a60d2d",
+        "model3DName": "USB-SMD_TYPE-C16PIN-1",
+        "model3DUuid": "6f428c6d676743a9a8fdca83b6bbefbd",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "Type-C-TOP",
+        "supplier": "LCSC",
+        "supplierId": "C9900004366",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C-TOP",
+          "Supplier Part": "C9900004366",
+          "Manufacturer": "",
+          "Manufacturer Part": "Type-C-TOP",
+          "Supplier Footprint": "Type-C16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f5379f602f984a28a89370fb06d8ed5e",
+          "Designator": "U?",
+          "Footprint": "badf96daed4743028e7c06f9b3a60d2d",
+          "3D Model": "6f428c6d676743a9a8fdca83b6bbefbd",
+          "3D Model Title": "USB-SMD_TYPE-C16PIN-1",
+          "3D Model Transform": "351.9678,301.181,0,180,0,0,0,-44.293,-43.307",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPE-C-TOP",
+          "uuid": "f5379f602f984a28a89370fb06d8ed5e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-SMD_TYPE-C16PIN-1",
+          "uuid": "badf96daed4743028e7c06f9b3a60d2d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-SMD_TYPE-C16PIN-1",
+          "uuid": "6f428c6d676743a9a8fdca83b6bbefbd",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "f4067e226cac4bd7ad04d35bf5707af5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 8,
+        "name": "TCR22_32X11602-XX",
+        "symbolName": "TCR22_32X11602-XX",
+        "symbolUuid": "d0dbdc39a360445e87cce01bc068757b",
+        "footprintName": "TYPE-C-SMD_16P-UCB11L69P16",
+        "footprintUuid": "3008b7d6d34d48f7a2e5beb03c0ae2b7",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TCR22_32X11602-XX",
+        "supplier": "LCSC",
+        "supplierId": "C9900023125",
+        "otherProperty": {
+          "LCSC Part Name": "TCR22_32X11602-XX",
+          "Supplier Part": "C9900023125",
+          "Manufacturer": "",
+          "Manufacturer Part": "TCR22_32X11602-XX",
+          "Supplier Footprint": "TYPE-C-SMD_16P-UCB11L69P16",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "d0dbdc39a360445e87cce01bc068757b",
+          "Designator": "U?",
+          "Footprint": "3008b7d6d34d48f7a2e5beb03c0ae2b7",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TCR22_32X11602-XX",
+          "uuid": "d0dbdc39a360445e87cce01bc068757b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "TYPE-C-SMD_16P-UCB11L69P16",
+          "uuid": "3008b7d6d34d48f7a2e5beb03c0ae2b7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "d15d81a4d8c94b449baad201cc76b8d1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 9,
+        "name": "Type-C-TOP_1",
+        "symbolName": "TYPE-C-TOP_1",
+        "symbolUuid": "26be85d6bafe4a5a8c836d7c47287d11",
+        "footprintName": "USB-C-SMD_TYPE-C16PIN",
+        "footprintUuid": "2f683582c1da45eeabb7fe70a9f9f8d4",
+        "model3DName": "USB-C-SMD_TYPE-C16PIN",
+        "model3DUuid": "d6783d3a2268456b863f42d3286191d0",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "Type-C-TOP_1",
+        "supplier": "LCSC",
+        "supplierId": "C9900005857",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C-TOP_1",
+          "Supplier Part": "C9900005857",
+          "Manufacturer": "",
+          "Manufacturer Part": "Type-C-TOP_1",
+          "Supplier Footprint": "Type-C16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "26be85d6bafe4a5a8c836d7c47287d11",
+          "Designator": "U?",
+          "Footprint": "2f683582c1da45eeabb7fe70a9f9f8d4",
+          "3D Model": "d6783d3a2268456b863f42d3286191d0",
+          "3D Model Title": "USB-C-SMD_TYPE-C16PIN",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-41.85,-39.37",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TYPE-C-TOP_1",
+          "uuid": "26be85d6bafe4a5a8c836d7c47287d11",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_TYPE-C16PIN",
+          "uuid": "2f683582c1da45eeabb7fe70a9f9f8d4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_TYPE-C16PIN",
+          "uuid": "d6783d3a2268456b863f42d3286191d0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "54c94980268f426e8bb21072f22d936b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 10,
+        "name": "CQ-USB- TYPE-C 16P母座四脚插板有柱",
+        "symbolName": "CQ-USB- TYPE-C 16P母座四脚插板有柱",
+        "symbolUuid": "71cf5bac6077406794d536ac053c43c4",
+        "footprintName": "USB-C-SMD_CQ-USB-TYPE-C",
+        "footprintUuid": "000f678c554a409890588492101f980a",
+        "model3DName": "USB-C-SMD_CQ-USB-TYPE-C",
+        "model3DUuid": "22b6d8748f5649508d0e7e76e2412d2e",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "CQ-USB- TYPE-C 16P母座四脚插板有柱",
+        "supplier": "LCSC",
+        "supplierId": "C9900026759",
+        "otherProperty": {
+          "LCSC Part Name": "CQ-USB- TYPE-C 16P母座四脚插板有柱",
+          "Supplier Part": "C9900026759",
+          "Manufacturer": "",
+          "Manufacturer Part": "CQ-USB- TYPE-C 16P母座四脚插板有柱",
+          "Supplier Footprint": "USB-TYPE-C-SMD-16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "71cf5bac6077406794d536ac053c43c4",
+          "Designator": "USB?",
+          "Footprint": "000f678c554a409890588492101f980a",
+          "3D Model": "22b6d8748f5649508d0e7e76e2412d2e",
+          "3D Model Title": "USB-C-SMD_CQ-USB-TYPE-C",
+          "3D Model Transform": "351.9678,307.4797,0,0,0,0,0,-47.239,-59.055",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "CQ-USB- TYPE-C 16P母座四脚插板有柱",
+          "uuid": "71cf5bac6077406794d536ac053c43c4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_CQ-USB-TYPE-C",
+          "uuid": "000f678c554a409890588492101f980a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_CQ-USB-TYPE-C",
+          "uuid": "22b6d8748f5649508d0e7e76e2412d2e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "fafc5d2de09d4595b0cc7abedc0530e6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 11,
+        "name": "USB3.1TYPE-C16P",
+        "symbolName": "USB3.1TYPE-C16P",
+        "symbolUuid": "ddf6b4a961904b0e8967696126378ed5",
+        "footprintName": "USB-C-SMD_TYPE-C-16PIN",
+        "footprintUuid": "fed7492987814608a00d6e46c70456ec",
+        "model3DName": "USB-C-SMD_TYPE-C-16PIN",
+        "model3DUuid": "d9eeaf12559949358a6abfb49919ec6d",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "USB3.1TYPE-C16P",
+        "supplier": "LCSC",
+        "supplierId": "C9900012665",
+        "otherProperty": {
+          "LCSC Part Name": "USB3.1TYPE-C16P",
+          "Supplier Part": "C9900012665",
+          "Manufacturer": "",
+          "Manufacturer Part": "USB3.1TYPE-C16P",
+          "Supplier Footprint": "USB3.1_TYPE-C_16P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ddf6b4a961904b0e8967696126378ed5",
+          "Designator": "USB?",
+          "Footprint": "fed7492987814608a00d6e46c70456ec",
+          "3D Model": "d9eeaf12559949358a6abfb49919ec6d",
+          "3D Model Title": "USB-C-SMD_TYPE-C-16PIN",
+          "3D Model Transform": "452.755,311.023,0,0,0,0,0,-52.52,-31.496",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "USB3.1TYPE-C16P",
+          "uuid": "ddf6b4a961904b0e8967696126378ed5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "USB-C-SMD_TYPE-C-16PIN",
+          "uuid": "fed7492987814608a00d6e46c70456ec",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "USB-C-SMD_TYPE-C-16PIN",
+          "uuid": "d9eeaf12559949358a6abfb49919ec6d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "componentCount": 147,
+  "groupCount": 73,
+  "lcscBoundCount": 47,
+  "missingLcscCount": 100,
+  "missingGroups": [
+    {
+      "device": "CAP_0603",
+      "value": "10uF",
+      "footprint": "C0603",
+      "designators": [
+        "C7",
+        "C1",
+        "C5",
+        "C6"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "0.5R",
+      "footprint": "R0603",
+      "designators": [
+        "R9"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "5K1",
+      "footprint": "R0603",
+      "designators": [
+        "R10"
+      ]
+    },
+    {
+      "device": "CAP_0603",
+      "value": "22uF",
+      "footprint": "C0603",
+      "designators": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "1K",
+      "footprint": "R0603",
+      "designators": [
+        "R7",
+        "R16",
+        "R12",
+        "R11",
+        "R15",
+        "R14",
+        "R47",
+        "R48"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "90.9K",
+      "footprint": "R0603",
+      "designators": [
+        "R4"
+      ]
+    },
+    {
+      "device": "CAP_0603",
+      "value": "0.1uF",
+      "footprint": "C0603",
+      "designators": [
+        "C2"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "120K",
+      "footprint": "R0603",
+      "designators": [
+        "R8",
+        "R1"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "NC",
+      "footprint": "R0603",
+      "designators": [
+        "R3",
+        "R6"
+      ]
+    },
+    {
+      "device": "CAP_0603",
+      "value": "100nF",
+      "footprint": "C0603",
+      "designators": [
+        "C11",
+        "C8"
+      ]
+    },
+    {
+      "device": "CAP_0603",
+      "value": "1uF",
+      "footprint": "C0603",
+      "designators": [
+        "C9"
+      ]
+    },
+    {
+      "device": "CAP_0603",
+      "value": "1nF",
+      "footprint": "C0603",
+      "designators": [
+        "C10"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "100K",
+      "footprint": "R0603",
+      "designators": [
+        "R13",
+        "R30",
+        "R38",
+        "R31",
+        "R39",
+        "R32",
+        "R40",
+        "R33",
+        "R41"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "51K",
+      "footprint": "R0603",
+      "designators": [
+        "R5"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "68K",
+      "footprint": "R0603",
+      "designators": [
+        "R2"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "10K",
+      "footprint": "R0603",
+      "designators": [
+        "R18",
+        "R19",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R44",
+        "R45",
+        "R46",
+        "R49",
+        "R50",
+        "R51"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "5.1K",
+      "footprint": "R0603",
+      "designators": [
+        "R20",
+        "R21"
+      ]
+    },
+    {
+      "device": "CAP_1206",
+      "value": "10uF/25V X7R",
+      "footprint": "C1206",
+      "designators": [
+        "C12",
+        "C13",
+        "C20",
+        "C21"
+      ]
+    },
+    {
+      "device": "CAP_0805",
+      "value": "100nF/50V",
+      "footprint": "C0805",
+      "designators": [
+        "C14",
+        "C17",
+        "C18",
+        "C22",
+        "C25",
+        "C26",
+        "C30",
+        "C31",
+        "C44",
+        "C46",
+        "C48",
+        "C50"
+      ]
+    },
+    {
+      "device": "CAP_1206",
+      "value": "22uF/25V X7R",
+      "footprint": "C1206",
+      "designators": [
+        "C15",
+        "C16"
+      ]
+    },
+    {
+      "device": "CAP_0805",
+      "value": "33nF/50V",
+      "footprint": "C0805",
+      "designators": [
+        "C19",
+        "C27"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "80.0K 1%",
+      "footprint": "R0603",
+      "designators": [
+        "R22"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "10.0K 1%",
+      "footprint": "R0603",
+      "designators": [
+        "R23",
+        "R25"
+      ]
+    },
+    {
+      "device": "CAP_1206",
+      "value": "22uF/16V X7R",
+      "footprint": "C1206",
+      "designators": [
+        "C23",
+        "C24"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "35.0K 1%",
+      "footprint": "R0603",
+      "designators": [
+        "R24"
+      ]
+    },
+    {
+      "device": "CAP_0805",
+      "value": "1uF/10V",
+      "footprint": "C0805",
+      "designators": [
+        "C28",
+        "C29"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "100K 1%",
+      "footprint": "R0603",
+      "designators": [
+        "R26",
+        "R28"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "22K 1%",
+      "footprint": "R0603",
+      "designators": [
+        "R27"
+      ]
+    },
+    {
+      "device": "CAP_0805",
+      "value": "100nF",
+      "footprint": "C0805",
+      "designators": [
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "C40"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "33K 1%",
+      "footprint": "R0603",
+      "designators": [
+        "R29"
+      ]
+    },
+    {
+      "device": "CAP_1206",
+      "value": "4.7uF/10V",
+      "footprint": "C1206",
+      "designators": [
+        "C39"
+      ]
+    },
+    {
+      "device": "CAP_0805",
+      "value": "12pF C0G",
+      "footprint": "C0805",
+      "designators": [
+        "C41",
+        "C42"
+      ]
+    },
+    {
+      "device": "Res_0603",
+      "value": "4.7K",
+      "footprint": "R0603",
+      "designators": [
+        "R42",
+        "R43"
+      ]
+    },
+    {
+      "device": "CAP_0805",
+      "value": "10uF/16V",
+      "footprint": "C0805",
+      "designators": [
+        "C43",
+        "C45",
+        "C47",
+        "C49"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "workbook": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\tests\\case5_mainboard\\LR2012_Handheld_Mainboard_BOM_供货核查.xlsx",
+  "componentCount": 147,
+  "procurementGroupCount": 56,
+  "bindingCounts": {
+    "候选未回写EDA": 24,
+    "未选型": 4,
+    "EDA已绑定": 28
+  },
+  "procurementCounts": {
+    "有库存": 40,
+    "未选型": 4,
+    "停产": 2,
+    "缺货": 6,
+    "接口未核验": 4
+  },
+  "scenarios": {
+    "1": {
+      "verifiedPartialCostCNY": 204.1285,
+      "missingPriceRows": 8,
+      "insufficientOrUnverifiedRows": 16
+    },
+    "10": {
+      "verifiedPartialCostCNY": 607.0066,
+      "missingPriceRows": 8,
+      "insufficientOrUnverifiedRows": 16
+    },
+    "100": {
+      "verifiedPartialCostCNY": 4588.4904,
+      "missingPriceRows": 8,
+      "insufficientOrUnverifiedRows": 17
+    },
+    "1000": {
+      "verifiedPartialCostCNY": 36898.7336,
+      "missingPriceRows": 8,
+      "insufficientOrUnverifiedRows": 22
+    }
+  },
+  "massProductionReady": false,
+  "reasons": [
+    "未选型或商品接口未核验",
+    "多个物料零库存/停产",
+    "充电NTC装配方案未关闭",
+    "主板以外物料和制造测试费用不在本表"
+  ]
+}
