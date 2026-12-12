@@ -1,0 +1,214 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+USB1
+FOOTPRINT
+TYPE-C-SMD_TYPE-C-6P-073
+PARTTYPE
+TYPE-C 6P(073)
+DESCRIPTION
+连接器类型:Type-C;标准:USB 3.1;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度范围:-25℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TYPE-C 6P(073)
+PCB Layer
+Default
+Symbol
+TYPE-C 6P(073)
+Designator
+USB1
+Unique ID
+gge123
+Name
+TYPE-C 6P(073)
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+Type-C 母 卧贴
+Supplier Part
+C668623
+Manufacturer
+SHOU HAN(首韩)
+Manufacturer Part
+TYPE-C 6P(073)
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20200618/C668623_A4B260DED7AC1949BAC6AE39E9F4CD80.pdf
+Supplier
+LCSC
+3D Model Title
+TYPE-C-SMD_TYPE-C-6P-073
+Connector Type
+Type-C
+Standard
+USB 3.1
+Gender
+母
+Mounting Style
+卧贴
+Number of Contacts
+6P
+Number of Ports
+1
+Current Rating - Power (Max)
+3A
+Operating Temperature Range
+-25℃~+85℃
+Rated Voltage (Max)
+5V
+Connect-Disconnect Life
+1万次
+Core Colour
+黑色
+Description
+连接器类型:Type-C;标准:USB 3.1;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度范围:-25℃~+85℃;
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge124
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+5.1K
+Name
+5.1K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge125
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+5.1K
+Name
+5.1K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
+GND 
+USB1-7 TYPE-C 6P(073)-EH Passive 
+USB1-A12 TYPE-C 6P(073)-GND Passive 
+USB1-B12 TYPE-C 6P(073)-GND Passive 
+R1-1 Res_0603-1 Input   
+R2-1 Res_0603-1 Input   
+)
+(
+VCC 
+USB1-A9 TYPE-C 6P(073)-VBUS Passive 
+USB1-B9 TYPE-C 6P(073)-VBUS Passive 
+)
+(
+$1N4 
+USB1-A5 TYPE-C 6P(073)-CC1 Passive 
+R1-2 Res_0603-2 Input   
+)
+(
+$1N5 
+USB1-B5 TYPE-C 6P(073)-CC2 Passive 
+R2-2 Res_0603-2 Input   
+)

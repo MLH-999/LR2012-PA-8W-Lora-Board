@@ -1,0 +1,11 @@
+const projectId='5da3c7180c2b4eb09df36a0045f82e65',schematicName='SCH_Handheld_Mainboard',pageName='P1_CHARGER';
+const id={projectId,schematicName,pageName};const out={};
+const check=(r,l)=>{if(r&&r.ok===false)throw new Error(l+': '+JSON.stringify(r.error));return r;};
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(!p||p.uuid!==projectId)throw new Error('Unexpected project');
+const tab=await eda.dmt_EditorControl.openDocument('1643c4caa4ecc645');await eda.dmt_EditorControl.waitForDocumentReady(tab,30000);await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:60000});
+const wires=(await eda.sch_PrimitiveWire.getAll())||[];for(const w of wires){const a=w.line||[];if(a.length===4&&((a[0]===630&&a[1]===530&&a[2]===650&&a[3]===530)||(a[0]===670&&a[1]===530&&a[2]===650&&a[3]===530)))check(await eda.sch_SourcePrimitiveWire.remove({...id,primitiveId:w.primitiveId}),'remove R21 wire');}
+const comps=(await eda.sch_PrimitiveComponent.getAll())||[];for(const c of comps)if(c.componentType==='netflag'&&c.y===530&&(c.x===630||c.x===670))check(await eda.sch_SourcePrimitiveComponent.removeNetFlag({...id,primitiveId:c.primitiveId}),'remove R21 flag');
+const old=await eda.sch_SourcePrimitiveComponent.get({...id,designator:'R21'});if(old&&old.value)check(await eda.sch_SourcePrimitiveComponent.remove({...id,primitiveId:old.value.primitiveId}),'remove R21');
+await eda.sch_SourcePrimitiveComponent.add({...id,libraryUuid:projectId,name:'Res_0603',x:800,y:330,designator:'R21',rotation:0,properties:{Value:'5.1K'}});await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:60000});
+const r=(await eda.sch_SourcePrimitiveComponent.get({...id,designator:'R21'})).value;for(const [num,net]of[['1','USB_CC2'],['2','GND']]){const pin=r.pins.find(p=>String(p.pinNumber)===num);const dir=pin.x>=r.x?1:-1,end=[pin.x+dir*20,pin.y];check(await eda.sch_SourcePrimitiveWire.add({...id,line:[[pin.x,pin.y],end]}),'wire');check(await eda.sch_SourcePrimitiveComponent.addNetFlag({...id,type:net==='GND'?'Ground':'Power',net,x:end[0],y:end[1],rotation:0}),'flag');}
+await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:60000});out.erc=await eda.sch_Drc.check(false,false,true);const f=await eda.sch_ManufactureData.getNetlistFile('case5_r14_charger_final','Protel2');out.netlist=await f.text();out.saved=await eda.sch_Document.save();return out;

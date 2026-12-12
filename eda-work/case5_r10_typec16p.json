@@ -1,0 +1,128 @@
+{
+  "removedWires": [
+    "5e257115ffe94e9e",
+    "14613b51da4d6c5d",
+    "3b951373dfdae188",
+    "79853b1d1c20b7ee",
+    "6a08d6ad44ea7580",
+    "0cb25213214518e3",
+    "542525024193a136"
+  ],
+  "removedFlags": [
+    "64a116e63e1a3a3f",
+    "4e10044cd00fa726",
+    "5357200ea2dce49e",
+    "38d0d4879bfde94f",
+    "a71d86951e68fec6",
+    "723c550f505037fd",
+    "ed98d29ffbc82f9a"
+  ],
+  "addedFlags": [],
+  "addedWires": [],
+  "usb": {
+    "ok": true,
+    "value": {
+      "primitiveId": "010935105dddd7c5",
+      "designator": "USB1"
+    }
+  },
+  "usbPins": [
+    {
+      "pinNumber": "A1B12",
+      "pinName": "GND",
+      "x": 995,
+      "y": 305
+    },
+    {
+      "pinNumber": "A4B9",
+      "pinName": "VBUS",
+      "x": 995,
+      "y": 295
+    },
+    {
+      "pinNumber": "B8",
+      "pinName": "SBU2",
+      "x": 995,
+      "y": 285
+    },
+    {
+      "pinNumber": "A5",
+      "pinName": "CC1",
+      "x": 995,
+      "y": 275
+    },
+    {
+      "pinNumber": "B7",
+      "pinName": "DN2",
+      "x": 995,
+      "y": 265
+    },
+    {
+      "pinNumber": "A6",
+      "pinName": "DP1",
+      "x": 995,
+      "y": 255
+    },
+    {
+      "pinNumber": "A7",
+      "pinName": "DN1",
+      "x": 995,
+      "y": 245
+    },
+    {
+      "pinNumber": "B6",
+      "pinName": "DP2",
+      "x": 995,
+      "y": 235
+    },
+    {
+      "pinNumber": "A8",
+      "pinName": "SBU1",
+      "x": 995,
+      "y": 225
+    },
+    {
+      "pinNumber": "B5",
+      "pinName": "CC2",
+      "x": 995,
+      "y": 215
+    },
+    {
+      "pinNumber": "B4A9",
+      "pinName": "VBUS",
+      "x": 995,
+      "y": 205
+    },
+    {
+      "pinNumber": "B1A12",
+      "pinName": "GND",
+      "x": 995,
+      "y": 195
+    },
+    {
+      "pinNumber": "4",
+      "pinName": "EH",
+      "x": 1065,
+      "y": 225
+    },
+    {
+      "pinNumber": "3",
+      "pinName": "EH",
+      "x": 1065,
+      "y": 215
+    },
+    {
+      "pinNumber": "2",
+      "pinName": "EH",
+      "x": 1065,
+      "y": 205
+    },
+    {
+      "pinNumber": "1",
+      "pinName": "EH",
+      "x": 1065,
+      "y": 195
+    }
+  ],
+  "fatal": "16P symbol does not expose recognizable D+/D- pins; no new wires were added"
+}

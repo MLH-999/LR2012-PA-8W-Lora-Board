@@ -1,0 +1,268 @@
+{
+  "X8821WVS-04-9TSN": [
+    {
+      "uuid": "299586eb7bf74aea9b91cba3f2537ff3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "classification": [
+        "连接器",
+        "线对板针座"
+      ],
+      "ordinal": 0,
+      "name": "X8821WVS-04-9TSN",
+      "symbolName": "X8821WVS-04-9TSN",
+      "symbolUuid": "efb9ea86f6a3450699b0a70a386f08f2",
+      "footprintName": "CONN-SMD_X8821WVS-04-9TSN",
+      "footprintUuid": "a516e16922e847e285ba234133daa0ed",
+      "model3DName": "CONN-SMD_X8821WVS-04-9TSN",
+      "model3DUuid": "4404e50e22b94a7cbd2000cc176b7f80",
+      "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/72A8B0091759902BB673B33458555A29.jpg",
+      "description": "插针结构:1x4P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;",
+      "manufacturer": "XKB Connection(中国星坤)",
+      "manufacturerId": "X8821WVS-04-9TSN",
+      "supplier": "LCSC",
+      "supplierId": "C397439",
+      "otherProperty": {
+        "LCSC Part Name": "1x4P 间距:2.5mm 立贴 系列:XH",
+        "Supplier Part": "C397439",
+        "Manufacturer": "XKB Connection(中国星坤)",
+        "Manufacturer Part": "X8821WVS-04-9TSN",
+        "Supplier Footprint": "SMD,P=2.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211009/AAA077386C50D5602F86EB65F85D0562.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "efb9ea86f6a3450699b0a70a386f08f2",
+        "Designator": "CN?",
+        "Footprint": "a516e16922e847e285ba234133daa0ed",
+        "3D Model": "4404e50e22b94a7cbd2000cc176b7f80",
+        "3D Model Title": "CONN-SMD_X8821WVS-04-9TSN",
+        "3D Model Transform": "590.55,326.771,0,0,0,0,0,-26.22,0",
+        "Pins Structure": "1x4P",
+        "Pitch": "2.5mm",
+        "Mounting Style": "立贴",
+        "Reference Series": "XH",
+        "Number of Pins": "4P",
+        "Number of Rows": "1",
+        "Number of PINs Per Row": "4",
+        "Row Spacing": "-",
+        "Current Rating (Max)": "3A",
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Operating Temperature Range": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:1x4P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;"
+      },
+      "symbol": {
+        "name": "X8821WVS-04-9TSN",
+        "uuid": "efb9ea86f6a3450699b0a70a386f08f2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CONN-SMD_X8821WVS-04-9TSN",
+        "uuid": "a516e16922e847e285ba234133daa0ed",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "model3D": {
+        "name": "CONN-SMD_X8821WVS-04-9TSN",
+        "uuid": "4404e50e22b94a7cbd2000cc176b7f80",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ],
+  "X8821WVS-03-9TSN": [
+    {
+      "uuid": "c65cffe0b8634592aad6d3f2b528afd9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "classification": [
+        "连接器",
+        "线对板针座"
+      ],
+      "ordinal": 0,
+      "name": "X8821WVS-03-9TSN",
+      "symbolName": "X8821WVS-03-9TSN",
+      "symbolUuid": "035c5b3be5114e18a0218e080ea93f5e",
+      "footprintName": "CONN-SMD_X8821WVS-03-9TSN",
+      "footprintUuid": "fff7bb4db3a84083aa40f2eeb15feb71",
+      "model3DName": "CONN-SMD_X8821WVS-03-9TSN",
+      "model3DUuid": "47f42f4d8dac42d6b96ffdaf589ec490",
+      "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/CCCF845835724DE7F661C7A284A63A2E.jpg",
+      "description": "插针结构:1x3P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;",
+      "manufacturer": "XKB Connection(中国星坤)",
+      "manufacturerId": "X8821WVS-03-9TSN",
+      "supplier": "LCSC",
+      "supplierId": "C397438",
+      "otherProperty": {
+        "LCSC Part Name": "1x3P 间距:2.5mm 立贴 系列:XH",
+        "Supplier Part": "C397438",
+        "Manufacturer": "XKB Connection(中国星坤)",
+        "Manufacturer Part": "X8821WVS-03-9TSN",
+        "Supplier Footprint": "SMD,P=2.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211009/AAA077386C50D5602F86EB65F85D0562.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "035c5b3be5114e18a0218e080ea93f5e",
+        "Designator": "CN?",
+        "Footprint": "fff7bb4db3a84083aa40f2eeb15feb71",
+        "3D Model": "47f42f4d8dac42d6b96ffdaf589ec490",
+        "3D Model Title": "CONN-SMD_X8821WVS-03-9TSN",
+        "3D Model Transform": "492.125,326.771,0,0,0,0,0,-31.496,0",
+        "Pins Structure": "1x3P",
+        "Pitch": "2.5mm",
+        "Mounting Style": "立贴",
+        "Reference Series": "XH",
+        "Number of Pins": "3P",
+        "Number of Rows": "1",
+        "Number of PINs Per Row": "3",
+        "Row Spacing": "-",
+        "Current Rating (Max)": "3A",
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Operating Temperature Range": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:1x3P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;"
+      },
+      "symbol": {
+        "name": "X8821WVS-03-9TSN",
+        "uuid": "035c5b3be5114e18a0218e080ea93f5e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CONN-SMD_X8821WVS-03-9TSN",
+        "uuid": "fff7bb4db3a84083aa40f2eeb15feb71",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "model3D": {
+        "name": "CONN-SMD_X8821WVS-03-9TSN",
+        "uuid": "47f42f4d8dac42d6b96ffdaf589ec490",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ],
+  "X8821WVS-05-9TSN": [
+    {
+      "uuid": "ddb6730c494a4d9b8c19613a5694430f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "classification": [
+        "连接器",
+        "线对板针座"
+      ],
+      "ordinal": 0,
+      "name": "X8821WVS-05-9TSN",
+      "symbolName": "X8821WVS-05-9TSN",
+      "symbolUuid": "62a045f9bf634800b1ead144cbc0e519",
+      "footprintName": "CONN-SMD_X8821WVS-05-9TSN",
+      "footprintUuid": "a5ffc7da42b34671aaa1e1f8b7493f15",
+      "model3DName": "CONN-SMD_X8821WVS-05-9TSN",
+      "model3DUuid": "27c3fba81e06422386e58addf2cde916",
+      "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/1CE4CD472CE09FD0A20231114A77322C.jpg",
+      "description": "插针结构:1x5P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;",
+      "manufacturer": "XKB Connection(中国星坤)",
+      "manufacturerId": "X8821WVS-05-9TSN",
+      "supplier": "LCSC",
+      "supplierId": "C397440",
+      "otherProperty": {
+        "LCSC Part Name": "1x5P 间距:2.5mm 立贴 系列:XH",
+        "Supplier Part": "C397440",
+        "Manufacturer": "XKB Connection(中国星坤)",
+        "Manufacturer Part": "X8821WVS-05-9TSN",
+        "Supplier Footprint": "SMD,P=2.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211009/AAA077386C50D5602F86EB65F85D0562.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "62a045f9bf634800b1ead144cbc0e519",
+        "Designator": "CN?",
+        "Footprint": "a5ffc7da42b34671aaa1e1f8b7493f15",
+        "3D Model": "27c3fba81e06422386e58addf2cde916",
+        "3D Model Title": "CONN-SMD_X8821WVS-05-9TSN",
+        "3D Model Transform": "688.975,326.771,0,0,0,0,0,-29.685,0",
+        "Pins Structure": "1x5P",
+        "Pitch": "2.5mm",
+        "Mounting Style": "立贴",
+        "Reference Series": "XH",
+        "Number of Pins": "5P",
+        "Number of Rows": "1",
+        "Number of PINs Per Row": "5",
+        "Row Spacing": "-",
+        "Current Rating (Max)": "3A",
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Operating Temperature Range": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:1x5P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;"
+      },
+      "symbol": {
+        "name": "X8821WVS-05-9TSN",
+        "uuid": "62a045f9bf634800b1ead144cbc0e519",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CONN-SMD_X8821WVS-05-9TSN",
+        "uuid": "a5ffc7da42b34671aaa1e1f8b7493f15",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "model3D": {
+        "name": "CONN-SMD_X8821WVS-05-9TSN",
+        "uuid": "27c3fba81e06422386e58addf2cde916",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "uuid": "0926a5ac2ac54c88bcb5c39e3fa90b45",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "classification": [],
+      "ordinal": 1,
+      "name": "白色,XHB2.54-5P,立式贴片",
+      "symbolName": "白色,XHB2.54-5P,立式贴片",
+      "symbolUuid": "f985ff7f5c354463a360d8203900c1fe",
+      "footprintName": "CONN-SMD_X8821WVS-05-9TSN",
+      "footprintUuid": "a5ffc7da42b34671aaa1e1f8b7493f15",
+      "model3DName": "CONN-SMD_X8821WVS-05-9TSN",
+      "model3DUuid": "27c3fba81e06422386e58addf2cde916",
+      "description": "",
+      "manufacturer": "",
+      "manufacturerId": "白色,XHB2.54-5P,立式贴片",
+      "supplier": "LCSC",
+      "supplierId": "C9900014027",
+      "otherProperty": {
+        "LCSC Part Name": "白色,XHB2.54-5P,立式贴片",
+        "Supplier Part": "C9900014027",
+        "Manufacturer": "",
+        "Manufacturer Part": "白色,XHB2.54-5P,立式贴片",
+        "Supplier Footprint": "白色，XHB2.54-5P，立式贴片",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "f985ff7f5c354463a360d8203900c1fe",
+        "Designator": "U?",
+        "Footprint": "a5ffc7da42b34671aaa1e1f8b7493f15",
+        "3D Model": "27c3fba81e06422386e58addf2cde916",
+        "3D Model Title": "CONN-SMD_X8821WVS-05-9TSN",
+        "3D Model Transform": "688.975,326.771,0,0,0,0,0,-29.685,0",
+        "Name": "={Manufacturer Part}",
+        "Description": ""
+      },
+      "symbol": {
+        "name": "白色,XHB2.54-5P,立式贴片",
+        "uuid": "f985ff7f5c354463a360d8203900c1fe",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "footprint": {
+        "name": "CONN-SMD_X8821WVS-05-9TSN",
+        "uuid": "a5ffc7da42b34671aaa1e1f8b7493f15",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      "model3D": {
+        "name": "CONN-SMD_X8821WVS-05-9TSN",
+        "uuid": "27c3fba81e06422386e58addf2cde916",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ]
+}

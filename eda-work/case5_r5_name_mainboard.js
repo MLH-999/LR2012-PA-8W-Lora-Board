@@ -1,0 +1,18 @@
+const project = await eda.dmt_Project.getCurrentProjectInfo();
+if (!project || project.uuid !== '5da3c7180c2b4eb09df36a0045f82e65') throw new Error('Unexpected project');
+const schematicUuid = 'c59b414f8abbd8a4';
+const pageUuid = '1643c4caa4ecc645';
+const tabId = await eda.dmt_EditorControl.openDocument(pageUuid);
+await eda.dmt_EditorControl.waitForDocumentReady(tabId, 30000);
+const results = {};
+results.boardRename = await eda.dmt_Board.modifyBoardName('Board1_2', 'Handheld_Mainboard');
+await eda.dmt_Project.waitForReady();
+results.schematicRename = await eda.dmt_Schematic.modifySchematicName(schematicUuid, 'SCH_Handheld_Mainboard');
+await eda.dmt_Project.waitForReady();
+results.pageRename = await eda.dmt_Schematic.modifySchematicPageName(pageUuid, 'P1_CHARGER');
+await eda.dmt_Project.waitForReady();
+await eda.sch_Document.waitForAllDocsConsistent({timeoutMs: 60000});
+results.results = results;
+results.boards = (await eda.dmt_Board.getAllBoardsInfo()).map(b => ({name:b.name, schematic:b.schematic?.uuid, pages:b.schematic?.page?.map(p=>({name:p.name,uuid:p.uuid}))}));
+results.schematic = await eda.dmt_Schematic.getSchematicInfo(schematicUuid);
+return results;

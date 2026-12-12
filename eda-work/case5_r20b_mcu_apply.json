@@ -1,0 +1,1910 @@
+{
+  "search": {
+    "NX3225GD-8MHZ-STD-CRA-3": [
+      {
+        "uuid": "b3a54ecd979846b3bffdaed0d36ab1b7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "振荡器/谐振器",
+          "无源晶振"
+        ],
+        "ordinal": 0,
+        "name": "NX3225GD-8MHZ-STD-CRA-3",
+        "symbolName": "NX3225GD-8MHZ-STD-CRA-3",
+        "symbolUuid": "b615cda6ae5b4875ad82432ac979300f",
+        "footprintName": "OSC-SMD_2P-L3.2-W2.5",
+        "footprintUuid": "ef894b3404364547862283486a31c376",
+        "model3DName": "OSC-SMD-2P_L3.2-W2.5-H0.8",
+        "model3DUuid": "1b1551956e074eb4a73d024b6831a08a",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230104/C44D13CC58F67C06E3C8C7975B47392D.jpg",
+        "description": "晶振类型:-;频率:8MHz;常温频差:±50ppm;负载电容:8pF;频率稳定度:±150ppm;",
+        "manufacturer": "NDK",
+        "manufacturerId": "NX3225GD-8MHZ-STD-CRA-3",
+        "supplier": "LCSC",
+        "supplierId": "C889706",
+        "otherProperty": {
+          "LCSC Part Name": "8MHz ±50ppm 8pF",
+          "Supplier Part": "C889706",
+          "Manufacturer": "NDK",
+          "Manufacturer Part": "NX3225GD-8MHZ-STD-CRA-3",
+          "Supplier Footprint": "SMD3225-2P",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/NX3225GD-8MHZ-STD-CRA-3/959232.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b615cda6ae5b4875ad82432ac979300f",
+          "Designator": "X?",
+          "Footprint": "ef894b3404364547862283486a31c376",
+          "3D Model": "1b1551956e074eb4a73d024b6831a08a",
+          "3D Model Title": "OSC-SMD-2P_L3.2-W2.5-H0.8",
+          "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+          "Type": "-",
+          "Value": "8MHz",
+          "Normal temperature Frequency Tolerance": "±50ppm",
+          "Load Capacitance": "8pF",
+          "Frequency Stability": "±150ppm",
+          "Equivalent Series Resistance(ESR)": "500Ω",
+          "Operating Temperature": "-40℃~+150℃",
+          "Name": "={Value}",
+          "Description": "晶振类型:-;频率:8MHz;常温频差:±50ppm;负载电容:8pF;频率稳定度:±150ppm;"
+        },
+        "symbol": {
+          "name": "NX3225GD-8MHZ-STD-CRA-3",
+          "uuid": "b615cda6ae5b4875ad82432ac979300f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "OSC-SMD_2P-L3.2-W2.5",
+          "uuid": "ef894b3404364547862283486a31c376",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "OSC-SMD-2P_L3.2-W2.5-H0.8",
+          "uuid": "1b1551956e074eb4a73d024b6831a08a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "Header1X4": [],
+    "Header1X5": [],
+    "Header1X3": [],
+    "轻触开关 4.5x4.5": [
+      {
+        "uuid": "76080cc24f024b778440d018264de1c6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "B3F-4055",
+        "symbolName": "B3F-4055_C9900023790",
+        "symbolUuid": "1a91e195f091492f953d31ae4a092161",
+        "footprintName": "SW-TH_4P-L12.0-W12.0-P5.00-LS12.5",
+        "footprintUuid": "410160dcbb684cc99360b4181a12bc47",
+        "model3DName": "SW-TH_4P-L12.0-W12.0-P5.00-LS12.5",
+        "model3DUuid": "7313330cfbcf439981db3a700e07703f",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "B3F-4055",
+        "supplier": "LCSC",
+        "supplierId": "C9900023790",
+        "otherProperty": {
+          "LCSC Part Name": "B3F-4055",
+          "Supplier Part": "C9900023790",
+          "Manufacturer": "",
+          "Manufacturer Part": "B3F-4055",
+          "Supplier Footprint": "B3F-4055轻触开关4脚按键12*12*6",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "1a91e195f091492f953d31ae4a092161",
+          "Designator": "SW?",
+          "Footprint": "410160dcbb684cc99360b4181a12bc47",
+          "3D Model": "7313330cfbcf439981db3a700e07703f",
+          "3D Model Title": "SW-TH_4P-L12.0-W12.0-P5.00-LS12.5",
+          "3D Model Transform": "542.968,472.47937,0,0,0,0,0,0.005,-137.795",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "B3F-4055_C9900023790",
+          "uuid": "1a91e195f091492f953d31ae4a092161",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SW-TH_4P-L12.0-W12.0-P5.00-LS12.5",
+          "uuid": "410160dcbb684cc99360b4181a12bc47",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SW-TH_4P-L12.0-W12.0-P5.00-LS12.5",
+          "uuid": "7313330cfbcf439981db3a700e07703f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "9581d26bbf03476eb563edd90ad8c7cf",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "TS24C351006B",
+        "symbolName": "TS24C351006B",
+        "symbolUuid": "ff86d1f522e64002bed5806fcd48862c",
+        "footprintName": "SW-SMD_TS24C351006B",
+        "footprintUuid": "3376c5c5be1047c68acb096ce3280e6f",
+        "model3DName": "SW-SMD_TS24C351006B",
+        "model3DUuid": "8d0a233664e6432cb78418d19783a968",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "TS24C351006B",
+        "supplier": "LCSC",
+        "supplierId": "C9900308279",
+        "otherProperty": {
+          "LCSC Part Name": "TS24C351006B",
+          "Supplier Part": "C9900308279",
+          "Manufacturer": "",
+          "Manufacturer Part": "TS24C351006B",
+          "Supplier Footprint": "轻触开关2X3侧按全包1.6X4.0X2.9-100克力",
+          "JLCPCB Part Class": "",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ff86d1f522e64002bed5806fcd48862c",
+          "Designator": "U?",
+          "Footprint": "3376c5c5be1047c68acb096ce3280e6f",
+          "Name": "={Manufacturer Part}",
+          "3D Model": "8d0a233664e6432cb78418d19783a968",
+          "3D Model Title": "SW-SMD_TS24C351006B",
+          "3D Model Transform": "157.48,120.0785,0,0,0,0,0,14.961,-15.748",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "TS24C351006B",
+          "uuid": "ff86d1f522e64002bed5806fcd48862c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SW-SMD_TS24C351006B",
+          "uuid": "3376c5c5be1047c68acb096ce3280e6f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SW-SMD_TS24C351006B",
+          "uuid": "8d0a233664e6432cb78418d19783a968",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "a6453fd9292148c397e348c06f1dc6c2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "轻触开关4.5X4.5X5贴片直插",
+        "symbolName": "轻触开关4.5X4.5X5贴片直插",
+        "symbolUuid": "583f761c16b249e2b14a655cb44b8f63",
+        "footprintName": "SW-TH_GT-TCG73X_C9900012729",
+        "footprintUuid": "62874950427243c1a1bca5fc13603072",
+        "model3DName": "SW-TH_GT-TCG73X_C9900012729",
+        "model3DUuid": "b5757c37d00c4b48a196e787d689995a",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "轻触开关4.5X4.5X5贴片直插",
+        "supplier": "LCSC",
+        "supplierId": "C9900012729",
+        "otherProperty": {
+          "LCSC Part Name": "轻触开关4.5X4.5X5贴片直插",
+          "Supplier Part": "C9900012729",
+          "Manufacturer": "",
+          "Manufacturer Part": "轻触开关4.5X4.5X5贴片直插",
+          "Supplier Footprint": "SW-TH",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "583f761c16b249e2b14a655cb44b8f63",
+          "Designator": "SW?",
+          "Footprint": "62874950427243c1a1bca5fc13603072",
+          "3D Model": "b5757c37d00c4b48a196e787d689995a",
+          "3D Model Title": "SW-TH_GT-TCG73X_C9900012729",
+          "3D Model Transform": "177.165,188.976,0,0,0,0,-0.001,-25.983,-78.74",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "轻触开关4.5X4.5X5贴片直插",
+          "uuid": "583f761c16b249e2b14a655cb44b8f63",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SW-TH_GT-TCG73X_C9900012729",
+          "uuid": "62874950427243c1a1bca5fc13603072",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SW-TH_GT-TCG73X_C9900012729",
+          "uuid": "b5757c37d00c4b48a196e787d689995a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "596aa3a6105f4a66b4a6691dbc5cbcff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "轻触开关4.5x4.5x8mm",
+        "symbolName": "轻触开关4.5X4.5X8MM",
+        "symbolUuid": "f9e015b291514c969b25c70ee979a3dc",
+        "footprintName": "SW-SMD_4P-L4.5-W4.5-P3.00-LS6.8",
+        "footprintUuid": "dfdf9b03f12f44d7b3bac2a9dba0da90",
+        "model3DName": "SW-SMD_4P-L4.5-W4.5-H6.5-P3.00-LS6.8",
+        "model3DUuid": "6b7215f5178848afa04cfc5565cbf6a1",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "轻触开关4.5x4.5x8mm",
+        "supplier": "LCSC",
+        "supplierId": "C9900000897",
+        "otherProperty": {
+          "LCSC Part Name": "轻触开关4.5x4.5x8mm",
+          "Supplier Part": "C9900000897",
+          "Manufacturer": "",
+          "Manufacturer Part": "轻触开关4.5x4.5x8mm",
+          "Supplier Footprint": "SMD-4_L4.5-W4.5-P3.00-LS6.8",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f9e015b291514c969b25c70ee979a3dc",
+          "Designator": "U?",
+          "Footprint": "dfdf9b03f12f44d7b3bac2a9dba0da90",
+          "3D Model": "6b7215f5178848afa04cfc5565cbf6a1",
+          "3D Model Title": "SW-SMD_4P-L4.5-W4.5-H6.5-P3.00-LS6.8",
+          "3D Model Transform": "267.716,177.165,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "轻触开关4.5X4.5X8MM",
+          "uuid": "f9e015b291514c969b25c70ee979a3dc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SW-SMD_4P-L4.5-W4.5-P3.00-LS6.8",
+          "uuid": "dfdf9b03f12f44d7b3bac2a9dba0da90",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SW-SMD_4P-L4.5-W4.5-H6.5-P3.00-LS6.8",
+          "uuid": "6b7215f5178848afa04cfc5565cbf6a1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "4b0f91cdee8d4d3d96ae2ecd6e6f266e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "4.5x4.5x5.5塑料头轻触开关",
+        "symbolName": "4.5x4.5x5.5",
+        "symbolUuid": "947dce0393b24fbf9a450cc7df8df0ab",
+        "footprintName": "KEY-SMD_4P-L4.5-W4.5-P3.00-LS7.0",
+        "footprintUuid": "5e73dcad3e014c4c85e9bd56f9f2b12f",
+        "model3DName": "KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00",
+        "model3DUuid": "cfe78015896a4dc7a0b39dd893dc1e5d",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20221228/8FE8A2686BA2EB7F7CC09D4A051EE62E.jpg",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "4.5x4.5x5.5塑料头轻触开关",
+        "supplier": "LCSC",
+        "supplierId": "C10855",
+        "otherProperty": {
+          "LCSC Part Name": "4.5x4.5x5.5 塑料头",
+          "Supplier Part": "C10855",
+          "Manufacturer": "",
+          "Manufacturer Part": "4.5x4.5x5.5塑料头轻触开关",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "947dce0393b24fbf9a450cc7df8df0ab",
+          "Designator": "KEY?",
+          "Footprint": "5e73dcad3e014c4c85e9bd56f9f2b12f",
+          "3D Model": "cfe78015896a4dc7a0b39dd893dc1e5d",
+          "3D Model Title": "KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00",
+          "3D Model Transform": "255.71563,177.165,0,0,0,0,0.3,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "4.5x4.5x5.5",
+          "uuid": "947dce0393b24fbf9a450cc7df8df0ab",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "KEY-SMD_4P-L4.5-W4.5-P3.00-LS7.0",
+          "uuid": "5e73dcad3e014c4c85e9bd56f9f2b12f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00",
+          "uuid": "cfe78015896a4dc7a0b39dd893dc1e5d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "1cc81dc46857455c9bdbea7414496081",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 5,
+        "name": "轻触开关/软触开关(无声)/贴片6*6*5_C9900014294",
+        "symbolName": "轻触开关/软触开关(无声)/贴片6*6*5_C9900014294",
+        "symbolUuid": "0f4e61af558d49b3bd42fe907c486a17",
+        "footprintName": "SW-SMD_L6.0-W5.9-LS6.6",
+        "footprintUuid": "aa91cf2525c7423994510acae666a4e7",
+        "model3DName": "SW-SMD_L6.0-W5.9-LS6.6",
+        "model3DUuid": "32c202309ab949db9989306602160a76",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "轻触开关/软触开关(无声)/贴片6*6*5",
+        "supplier": "LCSC",
+        "supplierId": "C9900014294",
+        "otherProperty": {
+          "LCSC Part Name": "轻触开关/软触开关(无声)/贴片6*6*5",
+          "Supplier Part": "C9900014294",
+          "Manufacturer": "",
+          "Manufacturer Part": "轻触开关/软触开关(无声)/贴片6*6*5",
+          "Supplier Footprint": "轻触开关/软触开关(无声)/贴片6*6*5",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "0f4e61af558d49b3bd42fe907c486a17",
+          "Designator": "U?",
+          "Footprint": "aa91cf2525c7423994510acae666a4e7",
+          "3D Model": "32c202309ab949db9989306602160a76",
+          "3D Model Title": "SW-SMD_L6.0-W5.9-LS6.6",
+          "3D Model Transform": "259.842,236.22,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "轻触开关/软触开关(无声)/贴片6*6*5_C9900014294",
+          "uuid": "0f4e61af558d49b3bd42fe907c486a17",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SW-SMD_L6.0-W5.9-LS6.6",
+          "uuid": "aa91cf2525c7423994510acae666a4e7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SW-SMD_L6.0-W5.9-LS6.6",
+          "uuid": "32c202309ab949db9989306602160a76",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "LED_0603": [
+      {
+        "uuid": "8129980bb65545fba821b4e431b65752",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "LED_0603",
+        "symbolName": "LED_0603",
+        "symbolUuid": "94d54890e3b64c779f11a87659dfab4e",
+        "footprintName": "LED0603-RD_RED",
+        "footprintUuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+        "model3DName": "LED0603-RD_RED",
+        "model3DUuid": "74041d3a270d435c8600a9ab9b7641c0",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "LED_0603",
+        "supplier": "LCSC",
+        "supplierId": "C9900015761",
+        "otherProperty": {
+          "LCSC Part Name": "LED_0603",
+          "Supplier Part": "C9900015761",
+          "Manufacturer": "",
+          "Manufacturer Part": "LED_0603",
+          "Supplier Footprint": "LEDRED",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "94d54890e3b64c779f11a87659dfab4e",
+          "Designator": "U?",
+          "Footprint": "dbc9dd21ec144c16b38c127d4f56d0b8",
+          "3D Model": "74041d3a270d435c8600a9ab9b7641c0",
+          "3D Model Title": "LED0603-RD_RED",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,-0.002,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "LED_0603",
+          "uuid": "94d54890e3b64c779f11a87659dfab4e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD_RED",
+          "uuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_RED",
+          "uuid": "74041d3a270d435c8600a9ab9b7641c0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "014a9ccd99e54265a76ae6944f06fe56",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "HX_R_002(RED)",
+        "symbolName": "HX_R_002(RED)",
+        "symbolUuid": "94462966cd444d11bd0f7c36256747a9",
+        "footprintName": "LED0603-R-RD_RED",
+        "footprintUuid": "4c8396db0cd94d7db77f46f95fbcc9f6",
+        "model3DName": "LED0603-RD_RED",
+        "model3DUuid": "74041d3a270d435c8600a9ab9b7641c0",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "HX_R_002(RED)",
+        "supplier": "LCSC",
+        "supplierId": "C9900010499",
+        "otherProperty": {
+          "LCSC Part Name": "HX_R_002(RED)",
+          "Supplier Part": "C9900010499",
+          "Manufacturer": "",
+          "Manufacturer Part": "HX_R_002(RED)",
+          "Supplier Footprint": "LED0603正贴",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "94462966cd444d11bd0f7c36256747a9",
+          "Designator": "LED?",
+          "Footprint": "4c8396db0cd94d7db77f46f95fbcc9f6",
+          "3D Model": "74041d3a270d435c8600a9ab9b7641c0",
+          "3D Model Title": "LED0603-RD_RED",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "HX_R_002(RED)",
+          "uuid": "94462966cd444d11bd0f7c36256747a9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-R-RD_RED",
+          "uuid": "4c8396db0cd94d7db77f46f95fbcc9f6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_RED",
+          "uuid": "74041d3a270d435c8600a9ab9b7641c0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "07c2e9d598db4d7e92e724f5a1103c7a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "LED_C9900104747",
+        "symbolName": "LED_C9900104747",
+        "symbolUuid": "c59031df8ef1427f939cc3d1b9ec06d7",
+        "footprintName": "LED0603-RD",
+        "footprintUuid": "52397efb0c114c5ca131f1a452e65163",
+        "model3DName": "LED0603-RD",
+        "model3DUuid": "1f0d29a91be547639d425604e9b96ebb",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "LED",
+        "supplier": "LCSC",
+        "supplierId": "C9900104747",
+        "otherProperty": {
+          "LCSC Part Name": "LED",
+          "Supplier Part": "C9900104747",
+          "Manufacturer": "",
+          "Manufacturer Part": "LED",
+          "Supplier Footprint": "LED-0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "c59031df8ef1427f939cc3d1b9ec06d7",
+          "Designator": "U?",
+          "Footprint": "52397efb0c114c5ca131f1a452e65163",
+          "3D Model": "1f0d29a91be547639d425604e9b96ebb",
+          "3D Model Title": "LED0603-RD",
+          "3D Model Transform": "63.7794,32.283,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "LED_C9900104747",
+          "uuid": "c59031df8ef1427f939cc3d1b9ec06d7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD",
+          "uuid": "52397efb0c114c5ca131f1a452e65163",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD",
+          "uuid": "1f0d29a91be547639d425604e9b96ebb",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "90403349072e4e06bdc75de12568b51d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "0603,0m6mm_HEIGHTCHIPLED,GREEN",
+        "symbolName": "0603,0M6MM_HEIGHTCHIPLED,GREEN",
+        "symbolUuid": "ea01642ccabd418584903dbb86488420",
+        "footprintName": "LED0603-RD_GREEN",
+        "footprintUuid": "fad17916ca1c4395b59422ab04c78e7d",
+        "model3DName": "LED0603-RD_GREEN",
+        "model3DUuid": "7761174b67d9475ab0dbce38062fb2f9",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "0603,0m6mm_HEIGHTCHIPLED,GREEN",
+        "supplier": "LCSC",
+        "supplierId": "C9900023193",
+        "otherProperty": {
+          "LCSC Part Name": "0603,0m6mm_HEIGHTCHIPLED,GREEN",
+          "Supplier Part": "C9900023193",
+          "Manufacturer": "",
+          "Manufacturer Part": "0603,0m6mm_HEIGHTCHIPLED,GREEN",
+          "Supplier Footprint": "LED-0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ea01642ccabd418584903dbb86488420",
+          "Designator": "U?",
+          "Footprint": "fad17916ca1c4395b59422ab04c78e7d",
+          "3D Model": "7761174b67d9475ab0dbce38062fb2f9",
+          "3D Model Title": "LED0603-RD_GREEN",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "0603,0M6MM_HEIGHTCHIPLED,GREEN",
+          "uuid": "ea01642ccabd418584903dbb86488420",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD_GREEN",
+          "uuid": "fad17916ca1c4395b59422ab04c78e7d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_GREEN",
+          "uuid": "7761174b67d9475ab0dbce38062fb2f9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "6978ff990cf24f15a58ff7f2cc67ee43",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "FC-1608Y0XK-600H08",
+        "symbolName": "FC-1608Y0XK-600H08",
+        "symbolUuid": "72e4ce649bd344b791a29404150254c7",
+        "footprintName": "LED0603-RD-WHITE-EH",
+        "footprintUuid": "2ec77ff793474480ad7ebc39f4d631c1",
+        "model3DName": "LED0603-RD-WHITE-EH",
+        "model3DUuid": "859ff9afb37344f3becbc2fe9e55ecfe",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "FC-1608Y0XK-600H08",
+        "supplier": "LCSC",
+        "supplierId": "C9900108711",
+        "otherProperty": {
+          "LCSC Part Name": "FC-1608Y0XK-600H08",
+          "Supplier Part": "C9900108711",
+          "Manufacturer": "",
+          "Manufacturer Part": "FC-1608Y0XK-600H08",
+          "Supplier Footprint": "LED-0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "72e4ce649bd344b791a29404150254c7",
+          "Designator": "U?",
+          "Footprint": "2ec77ff793474480ad7ebc39f4d631c1",
+          "3D Model": "859ff9afb37344f3becbc2fe9e55ecfe",
+          "3D Model Title": "LED0603-RD-WHITE-EH",
+          "3D Model Transform": "62.992,31.8897,0,180,0,0,0,0,-15.748",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "FC-1608Y0XK-600H08",
+          "uuid": "72e4ce649bd344b791a29404150254c7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD-WHITE-EH",
+          "uuid": "2ec77ff793474480ad7ebc39f4d631c1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD-WHITE-EH",
+          "uuid": "859ff9afb37344f3becbc2fe9e55ecfe",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "4605292692604863ba331c3e8401ef8c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 5,
+        "name": "KTR-Q0603SUBC蓝色",
+        "symbolName": "KTR-Q0603SUBC蓝色",
+        "symbolUuid": "f0c5759c08864a3ca1b5f149c8f43588",
+        "footprintName": "LED0603_L1.6-W0.8-RD_BLUE",
+        "footprintUuid": "c0ed8ba8b7814bef9e239cbfce587aeb",
+        "model3DName": "LED0603_L1.6-W0.8-RD_BLUE",
+        "model3DUuid": "e39a27a7687146839cf86b20aa8b0718",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "KTR-Q0603SUBC蓝色",
+        "supplier": "LCSC",
+        "supplierId": "C2858619",
+        "otherProperty": {
+          "LCSC Part Name": "KTR-Q0603SUBC蓝色",
+          "Supplier Part": "C2858619",
+          "Manufacturer": "",
+          "Manufacturer Part": "KTR-Q0603SUBC蓝色",
+          "Supplier Footprint": "LED0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f0c5759c08864a3ca1b5f149c8f43588",
+          "Designator": "U?",
+          "Footprint": "c0ed8ba8b7814bef9e239cbfce587aeb",
+          "3D Model": "e39a27a7687146839cf86b20aa8b0718",
+          "3D Model Title": "LED0603_L1.6-W0.8-RD_BLUE",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "KTR-Q0603SUBC蓝色",
+          "uuid": "f0c5759c08864a3ca1b5f149c8f43588",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603_L1.6-W0.8-RD_BLUE",
+          "uuid": "c0ed8ba8b7814bef9e239cbfce587aeb",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603_L1.6-W0.8-RD_BLUE",
+          "uuid": "e39a27a7687146839cf86b20aa8b0718",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "0603 红灯": [
+      {
+        "uuid": "8f7f23578b944bbfa09b958efdb612e1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "LED灯,0603,红色",
+        "symbolName": "LED灯,0603,红色",
+        "symbolUuid": "e4044b16b95547a698666b8f0e171ba6",
+        "footprintName": "LED0603-RD_RED",
+        "footprintUuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+        "model3DName": "LED0603-RD_RED",
+        "model3DUuid": "74041d3a270d435c8600a9ab9b7641c0",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "LED灯,0603,红色",
+        "supplier": "LCSC",
+        "supplierId": "C9900011153",
+        "otherProperty": {
+          "LCSC Part Name": "LED灯,0603,红色",
+          "Supplier Part": "C9900011153",
+          "Manufacturer": "",
+          "Manufacturer Part": "LED灯,0603,红色",
+          "Supplier Footprint": "0603-LED红灯",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "e4044b16b95547a698666b8f0e171ba6",
+          "Designator": "U?",
+          "Footprint": "dbc9dd21ec144c16b38c127d4f56d0b8",
+          "3D Model": "74041d3a270d435c8600a9ab9b7641c0",
+          "3D Model Title": "LED0603-RD_RED",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,-0.002,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "LED灯,0603,红色",
+          "uuid": "e4044b16b95547a698666b8f0e171ba6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD_RED",
+          "uuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_RED",
+          "uuid": "74041d3a270d435c8600a9ab9b7641c0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "5219c9f1b4274a58b7f99b0e7a742a03",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "HQ-C3014TRKT-0.2w",
+        "symbolName": "HQ-C3014TRKT-0.2W",
+        "symbolUuid": "f643e7e914d94636bb4f8d0d05d82624",
+        "footprintName": "LED-SMD_L3.0-W1.4-FD_RED",
+        "footprintUuid": "a0f3ba28e133423c9a335901daec1ab3",
+        "model3DName": "LED-SMD_L3.0-W1.4-FD_RED",
+        "model3DUuid": "ce05d1990d3b46bda07b738aefb30e00",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "HQ-C3014TRKT-0.2w",
+        "supplier": "LCSC",
+        "supplierId": "C9900000995",
+        "otherProperty": {
+          "LCSC Part Name": "HQ-C3014TRKT-0.2w",
+          "Supplier Part": "C9900000995",
+          "Manufacturer": "",
+          "Manufacturer Part": "HQ-C3014TRKT-0.2w",
+          "Supplier Footprint": "3014_LED红灯",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f643e7e914d94636bb4f8d0d05d82624",
+          "Designator": "LED?",
+          "Footprint": "a0f3ba28e133423c9a335901daec1ab3",
+          "3D Model": "ce05d1990d3b46bda07b738aefb30e00",
+          "3D Model Title": "LED-SMD_L3.0-W1.4-FD_RED",
+          "3D Model Transform": "118.11,55.118,0,0,0,0,7.875,-0.007,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "HQ-C3014TRKT-0.2W",
+          "uuid": "f643e7e914d94636bb4f8d0d05d82624",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-SMD_L3.0-W1.4-FD_RED",
+          "uuid": "a0f3ba28e133423c9a335901daec1ab3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-SMD_L3.0-W1.4-FD_RED",
+          "uuid": "ce05d1990d3b46bda07b738aefb30e00",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "ef79df2479c74a8696b654c3836dcf5d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "2511-R2-E1",
+        "symbolName": "2511-R2-E1",
+        "symbolUuid": "c379dcaf6c4a402c9e3151324165eab1",
+        "footprintName": "LED-SMD_L3.2-W1.3-RD_RED",
+        "footprintUuid": "1dda708f0e5343f3b2aa8bfee022142c",
+        "model3DName": "LED-SMD_L3.2-W1.3-RD_RED",
+        "model3DUuid": "edbb3e1d41a94681849d609565d2d8d5",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "2511-R2-E1",
+        "supplier": "LCSC",
+        "supplierId": "C9900023833",
+        "otherProperty": {
+          "LCSC Part Name": "2511-R2-E1",
+          "Supplier Part": "C9900023833",
+          "Manufacturer": "",
+          "Manufacturer Part": "2511-R2-E1",
+          "Supplier Footprint": "反贴红灯1205小胶体",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "c379dcaf6c4a402c9e3151324165eab1",
+          "Designator": "U?",
+          "Footprint": "1dda708f0e5343f3b2aa8bfee022142c",
+          "3D Model": "edbb3e1d41a94681849d609565d2d8d5",
+          "3D Model Title": "LED-SMD_L3.2-W1.3-RD_RED",
+          "3D Model Transform": "125.984,49.2125,0,180,0,0,0,0,-33.465",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "2511-R2-E1",
+          "uuid": "c379dcaf6c4a402c9e3151324165eab1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-SMD_L3.2-W1.3-RD_RED",
+          "uuid": "1dda708f0e5343f3b2aa8bfee022142c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-SMD_L3.2-W1.3-RD_RED",
+          "uuid": "edbb3e1d41a94681849d609565d2d8d5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "21e399c5b7834fde801a8bfa9d55db57",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "红灯 0603",
+        "symbolName": "红灯 0603",
+        "symbolUuid": "b10f1e54b3d1485ab29448e4aa8539ec",
+        "footprintName": "LED0603-RD_RED",
+        "footprintUuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+        "model3DName": "LED0603-RD_RED",
+        "model3DUuid": "74041d3a270d435c8600a9ab9b7641c0",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "红灯 0603",
+        "supplier": "LCSC",
+        "supplierId": "C9900023214",
+        "otherProperty": {
+          "LCSC Part Name": "红灯 0603",
+          "Supplier Part": "C9900023214",
+          "Manufacturer": "",
+          "Manufacturer Part": "红灯 0603",
+          "Supplier Footprint": "LED 0603R",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b10f1e54b3d1485ab29448e4aa8539ec",
+          "Designator": "LED?",
+          "Footprint": "dbc9dd21ec144c16b38c127d4f56d0b8",
+          "3D Model": "74041d3a270d435c8600a9ab9b7641c0",
+          "3D Model Title": "LED0603-RD_RED",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,-0.002,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "红灯 0603",
+          "uuid": "b10f1e54b3d1485ab29448e4aa8539ec",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD_RED",
+          "uuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_RED",
+          "uuid": "74041d3a270d435c8600a9ab9b7641c0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "c6a0792141524acf8f3f6e005a5f6d37",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "3mm无边翠绿红灯平脚双灯灯座",
+        "symbolName": "3MM无边翠绿红灯平脚双灯灯座",
+        "symbolUuid": "ffa2c559b280430586bdcd65abc6266a",
+        "footprintName": "LED-TH_4P-L11.5-W4.4-P2.54-TL",
+        "footprintUuid": "b6773dee68f448d5aa35f13a3e083143",
+        "model3DName": "LED-TH_4P-L11.5-W4.4-P2.54-TL",
+        "model3DUuid": "51f312ee2d8a4a9bb2391d1fcefd96bc",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "3mm无边翠绿红灯平脚双灯灯座",
+        "supplier": "LCSC",
+        "supplierId": "C2959766",
+        "otherProperty": {
+          "LCSC Part Name": "3mm无边翠绿红灯平脚双灯灯座",
+          "Supplier Part": "C2959766",
+          "Manufacturer": "",
+          "Manufacturer Part": "3mm无边翠绿红灯平脚双灯灯座",
+          "Supplier Footprint": "LED-2x2.54",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ffa2c559b280430586bdcd65abc6266a",
+          "Designator": "U?",
+          "Footprint": "b6773dee68f448d5aa35f13a3e083143",
+          "3D Model": "51f312ee2d8a4a9bb2391d1fcefd96bc",
+          "3D Model Title": "LED-TH_4P-L11.5-W4.4-P2.54-TL",
+          "3D Model Transform": "452.755,173.228,0,0,0,0,-155.866,0,-129.921",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "3MM无边翠绿红灯平脚双灯灯座",
+          "uuid": "ffa2c559b280430586bdcd65abc6266a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-TH_4P-L11.5-W4.4-P2.54-TL",
+          "uuid": "b6773dee68f448d5aa35f13a3e083143",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-TH_4P-L11.5-W4.4-P2.54-TL",
+          "uuid": "51f312ee2d8a4a9bb2391d1fcefd96bc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "dfc27144d96c4466a7e868905bce37fc",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 5,
+        "name": "红灯 侧贴",
+        "symbolName": "红灯 侧贴",
+        "symbolUuid": "dca673384be049f5a658affacb3fe3a5",
+        "footprintName": "LED-SMD_L1.7-W1.1-R-RD_RED",
+        "footprintUuid": "791f2d76967144e482dfd1b17b4ea237",
+        "model3DName": "LED-SMD_L1.7-W1.1-R-RD_RED",
+        "model3DUuid": "3d2233c43c3f449f9087c04c78af934e",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "红灯 侧贴",
+        "supplier": "LCSC",
+        "supplierId": "C9900019431",
+        "otherProperty": {
+          "LCSC Part Name": "红灯 侧贴",
+          "Supplier Part": "C9900019431",
+          "Manufacturer": "",
+          "Manufacturer Part": "红灯 侧贴",
+          "Supplier Footprint": "0602",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "dca673384be049f5a658affacb3fe3a5",
+          "Designator": "LED?",
+          "Footprint": "791f2d76967144e482dfd1b17b4ea237",
+          "3D Model": "3d2233c43c3f449f9087c04c78af934e",
+          "3D Model Title": "LED-SMD_L1.7-W1.1-R-RD_RED",
+          "3D Model Transform": "66.929,43.307,0,0,0,0,0,11.575,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "红灯 侧贴",
+          "uuid": "dca673384be049f5a658affacb3fe3a5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-SMD_L1.7-W1.1-R-RD_RED",
+          "uuid": "791f2d76967144e482dfd1b17b4ea237",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-SMD_L1.7-W1.1-R-RD_RED",
+          "uuid": "3d2233c43c3f449f9087c04c78af934e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "0603 绿灯": [
+      {
+        "uuid": "7026ee718566441ba255053e9114bc26",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "LED0603-RDl绿灯",
+        "symbolName": "LED0603-RDL绿灯",
+        "symbolUuid": "7a5343604bf14729a85d3c16f9c4cd84",
+        "footprintName": "LED0603-RD_GREEN",
+        "footprintUuid": "fad17916ca1c4395b59422ab04c78e7d",
+        "model3DName": "LED0603-RD_GREEN",
+        "model3DUuid": "7761174b67d9475ab0dbce38062fb2f9",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "LED0603-RDl绿灯",
+        "supplier": "LCSC",
+        "supplierId": "C9900014849",
+        "otherProperty": {
+          "LCSC Part Name": "LED0603-RDl绿灯",
+          "Supplier Part": "C9900014849",
+          "Manufacturer": "",
+          "Manufacturer Part": "LED0603-RDl绿灯",
+          "Supplier Footprint": "LED0603-RDl绿灯",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "7a5343604bf14729a85d3c16f9c4cd84",
+          "Designator": "LED?",
+          "Footprint": "fad17916ca1c4395b59422ab04c78e7d",
+          "3D Model": "7761174b67d9475ab0dbce38062fb2f9",
+          "3D Model Title": "LED0603-RD_GREEN",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "LED0603-RDL绿灯",
+          "uuid": "7a5343604bf14729a85d3c16f9c4cd84",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD_GREEN",
+          "uuid": "fad17916ca1c4395b59422ab04c78e7d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_GREEN",
+          "uuid": "7761174b67d9475ab0dbce38062fb2f9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "7754d324b8114f8f86796f08a21124ff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "插件长脚5MM绿灯",
+        "symbolName": "插件长脚5MM绿灯",
+        "symbolUuid": "a317c39675a64e52b6522ff88db6e3ee",
+        "footprintName": "LED-TH_BD6.9-P2.54_C9900018540",
+        "footprintUuid": "9e1bf3b080f0492abee66cfe38079b00",
+        "model3DName": "LED-TH_BD6.9-P2.54_C9900018540",
+        "model3DUuid": "5ecc3a06f43a4093aab6bc2365c7505e",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "插件长脚5MM绿灯",
+        "supplier": "LCSC",
+        "supplierId": "C9900018540",
+        "otherProperty": {
+          "LCSC Part Name": "插件长脚5MM绿灯",
+          "Supplier Part": "C9900018540",
+          "Manufacturer": "",
+          "Manufacturer Part": "插件长脚5MM绿灯",
+          "Supplier Footprint": "LED5绿灯(加5*23MM灯柱)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "a317c39675a64e52b6522ff88db6e3ee",
+          "Designator": "LED?",
+          "Footprint": "9e1bf3b080f0492abee66cfe38079b00",
+          "3D Model": "5ecc3a06f43a4093aab6bc2365c7505e",
+          "3D Model Title": "LED-TH_BD6.9-P2.54_C9900018540",
+          "3D Model Transform": "234.252,271.05528,0,0,0,0,-17.716,0,-196.85",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "插件长脚5MM绿灯",
+          "uuid": "a317c39675a64e52b6522ff88db6e3ee",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-TH_BD6.9-P2.54_C9900018540",
+          "uuid": "9e1bf3b080f0492abee66cfe38079b00",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-TH_BD6.9-P2.54_C9900018540",
+          "uuid": "5ecc3a06f43a4093aab6bc2365c7505e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "53393b66fa0c4f4b9e21a095beef9611",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "高亮黄绿灯-0603",
+        "symbolName": "高亮黄绿灯-0603",
+        "symbolUuid": "974bff68e5994dc2841fc0fcaa9b2c84",
+        "footprintName": "LED0603-RD_GREEN",
+        "footprintUuid": "fad17916ca1c4395b59422ab04c78e7d",
+        "model3DName": "LED0603-RD_GREEN",
+        "model3DUuid": "7761174b67d9475ab0dbce38062fb2f9",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "高亮黄绿灯-0603",
+        "supplier": "LCSC",
+        "supplierId": "C9900015671",
+        "otherProperty": {
+          "LCSC Part Name": "高亮黄绿灯-0603",
+          "Supplier Part": "C9900015671",
+          "Manufacturer": "",
+          "Manufacturer Part": "高亮黄绿灯-0603",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "974bff68e5994dc2841fc0fcaa9b2c84",
+          "Designator": "LED?",
+          "Footprint": "fad17916ca1c4395b59422ab04c78e7d",
+          "3D Model": "7761174b67d9475ab0dbce38062fb2f9",
+          "3D Model Title": "LED0603-RD_GREEN",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "高亮黄绿灯-0603",
+          "uuid": "974bff68e5994dc2841fc0fcaa9b2c84",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0603-RD_GREEN",
+          "uuid": "fad17916ca1c4395b59422ab04c78e7d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0603-RD_GREEN",
+          "uuid": "7761174b67d9475ab0dbce38062fb2f9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "8a60b120c94d4e1baee8789b245a29d3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "0402_LED绿灯",
+        "symbolName": "0402_LED绿灯",
+        "symbolUuid": "670b67b53d534d749bc4c27c637b95aa",
+        "footprintName": "LED0402-RD_GREEN",
+        "footprintUuid": "2604291cc1824b74b395b12a31b60f6b",
+        "model3DName": "LED0402_L1.0-W0.5-H0.2",
+        "model3DUuid": "080bb9bd520f4b34ac21e218e7b036d6",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "0402_LED绿灯",
+        "supplier": "LCSC",
+        "supplierId": "C9900005854",
+        "otherProperty": {
+          "LCSC Part Name": "0402_LED绿灯",
+          "Supplier Part": "C9900005854",
+          "Manufacturer": "",
+          "Manufacturer Part": "0402_LED绿灯",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "670b67b53d534d749bc4c27c637b95aa",
+          "Designator": "U?",
+          "Footprint": "2604291cc1824b74b395b12a31b60f6b",
+          "3D Model": "080bb9bd520f4b34ac21e218e7b036d6",
+          "3D Model Title": "LED0402_L1.0-W0.5-H0.2",
+          "3D Model Transform": "40.1574,19.685,0,0,0,0,0,-0.0005,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "0402_LED绿灯",
+          "uuid": "670b67b53d534d749bc4c27c637b95aa",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED0402-RD_GREEN",
+          "uuid": "2604291cc1824b74b395b12a31b60f6b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED0402_L1.0-W0.5-H0.2",
+          "uuid": "080bb9bd520f4b34ac21e218e7b036d6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "98bc516884a343349e4e8505fd1bc43a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "90度LED绿灯",
+        "symbolName": "90度LED绿灯",
+        "symbolUuid": "614a537716c149728aaa5b8526c10ef6",
+        "footprintName": "LED-TH_L8.4-W4.5-P2.54-D0.5_GREEN",
+        "footprintUuid": "044b980db9624a57ad063cc463cd9297",
+        "model3DName": "LED-TH_L8.4-W4.5-P2.54-D0.5_GREEN",
+        "model3DUuid": "bbf435ed06d247f7876e6578480c6931",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "90度LED绿灯",
+        "supplier": "LCSC",
+        "supplierId": "C9900001869",
+        "otherProperty": {
+          "LCSC Part Name": "90度LED绿灯",
+          "Supplier Part": "C9900001869",
+          "Manufacturer": "",
+          "Manufacturer Part": "90度LED绿灯",
+          "Supplier Footprint": "LED-TH",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "614a537716c149728aaa5b8526c10ef6",
+          "Designator": "LED?",
+          "Footprint": "044b980db9624a57ad063cc463cd9297",
+          "3D Model": "bbf435ed06d247f7876e6578480c6931",
+          "3D Model Title": "LED-TH_L8.4-W4.5-P2.54-D0.5_GREEN",
+          "3D Model Transform": "181.102,330.708,0,0,0,0,0,-120.866,-78.74",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "90度LED绿灯",
+          "uuid": "614a537716c149728aaa5b8526c10ef6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-TH_L8.4-W4.5-P2.54-D0.5_GREEN",
+          "uuid": "044b980db9624a57ad063cc463cd9297",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-TH_L8.4-W4.5-P2.54-D0.5_GREEN",
+          "uuid": "bbf435ed06d247f7876e6578480c6931",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "a12fc34f56134c848e8cf52cf8f7fb50",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 5,
+        "name": "绿灯 侧帖",
+        "symbolName": "绿灯 侧帖",
+        "symbolUuid": "488871bcd94544108a2cee3ee87afdd4",
+        "footprintName": "LED-SMD_L1.7-W1.1-R-RD_RED",
+        "footprintUuid": "791f2d76967144e482dfd1b17b4ea237",
+        "model3DName": "LED-SMD_L1.7-W1.1-R-RD_RED",
+        "model3DUuid": "3d2233c43c3f449f9087c04c78af934e",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "绿灯 侧帖",
+        "supplier": "LCSC",
+        "supplierId": "C9900019430",
+        "otherProperty": {
+          "LCSC Part Name": "绿灯 侧帖",
+          "Supplier Part": "C9900019430",
+          "Manufacturer": "",
+          "Manufacturer Part": "绿灯 侧帖",
+          "Supplier Footprint": "0602",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "488871bcd94544108a2cee3ee87afdd4",
+          "Designator": "LED?",
+          "Footprint": "791f2d76967144e482dfd1b17b4ea237",
+          "3D Model": "3d2233c43c3f449f9087c04c78af934e",
+          "3D Model Title": "LED-SMD_L1.7-W1.1-R-RD_RED",
+          "3D Model Transform": "66.929,43.307,0,0,0,0,0,11.575,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "绿灯 侧帖",
+          "uuid": "488871bcd94544108a2cee3ee87afdd4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "LED-SMD_L1.7-W1.1-R-RD_RED",
+          "uuid": "791f2d76967144e482dfd1b17b4ea237",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LED-SMD_L1.7-W1.1-R-RD_RED",
+          "uuid": "3d2233c43c3f449f9087c04c78af934e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ]
+  },
+  "renamed": true,
+  "page": {
+    "titleBlockData": {
+      "Symbol": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "Drawing-Symbol_A4"
+      },
+      "Company": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "嘉立创EDA"
+      },
+      "Drawed": {
+        "showTitle": false,
+        "showValue": true,
+        "value": ""
+      },
+      "Reviewed": {
+        "showTitle": false,
+        "showValue": true,
+        "value": ""
+      },
+      "Part Number": {
+        "showTitle": false,
+        "showValue": true,
+        "value": ""
+      },
+      "Version": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "V1.0"
+      },
+      "Page Size": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "A4"
+      },
+      "@Project Name": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "三串锂电池充电板"
+      },
+      "@Update Date": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "2026-12-12"
+      },
+      "@Create Date": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "2026-12-12"
+      },
+      "Device": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "Drawing-Symbol_A4"
+      },
+      "@Board Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "Handheld_Mainboard"
+      },
+      "@Page Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "P4_MCU_HMI"
+      },
+      "@Create Time": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "14:22:16"
+      },
+      "@Page Count": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 4
+      },
+      "@Page No": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 4
+      },
+      "@Schematic Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "SCH_Handheld_Mainboard"
+      },
+      "@Update Time": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "14:22:49"
+      },
+      "@Assembly Variant": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "Basic"
+      },
+      "Border": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "1"
+      },
+      "Title Block Position": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "3"
+      },
+      "Size": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "A4"
+      },
+      "Width": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 1170
+      },
+      "Height": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 825
+      },
+      "Region Start": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "1"
+      },
+      "X Region Count": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 6
+      },
+      "Y Region Count": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 4
+      },
+      "Blade Width": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 10
+      },
+      "Color": {
+        "showTitle": null,
+        "showValue": null,
+        "value": ""
+      },
+      "Title Block": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "1"
+      },
+      "Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": ""
+      },
+      "Description": {
+        "showTitle": null,
+        "showValue": null,
+        "value": ""
+      },
+      "ID": {}
+    },
+    "showTitleBlock": true,
+    "itemType": "Schematic Page",
+    "uuid": "c55c15acd9947f77",
+    "name": "P4_MCU_HMI",
+    "parentSchematicUuid": "c59b414f8abbd8a4"
+  },
+  "mcu": {
+    "primitiveId": "fc2be3eee7c92c5b",
+    "designator": "U7",
+    "x": 560,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "subPartName": "STM32F103C8T6.1",
+    "properties": {
+      "LCSC Part Name": "主流增强型ARM Cortex-M3 MCU，具有64 KB Flash、72 MHz CPU、电机控制、USB和CAN",
+      "Supplier Part": "C8734",
+      "Manufacturer": "ST(意法半导体)",
+      "Manufacturer Part": "STM32F103C8T6",
+      "Supplier Footprint": "LQFP-48(7x7)",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/STM32F103C8T6/9243.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "83de3f15bc4b153f",
+      "Designator": "U7",
+      "Footprint": "a816b561dd172f8e",
+      "3D Model": "093be70396ff421eb2cdb946d5311efc",
+      "3D Model Title": "LQFP-48_L7.0-W7.0-H1.4-LS9.0-P0.50",
+      "3D Model Transform": "354.331,354.331,0,0,0,0,0,0,0",
+      "CPU Core": "ARM Cortex-M3",
+      "CPU Maximum Speed": "72MHz",
+      "Core Size": "32 Bit",
+      "Program Storage Size": "64KB",
+      "Program Memory Type": "FLASH",
+      "RAM Size": "20KB",
+      "EEPROM": "-",
+      "Number of I/O": "37",
+      "ADC (Bit)": "12bit",
+      "Oscillator Type": "内置",
+      "Voltage - Supply": "2V~3.6V",
+      "Operating Temperature": "-40℃~+85℃",
+      "Name": "={Manufacturer Part}",
+      "Description": "CPU内核:ARM Cortex-M3;CPU最大主频:72MHz;CPU位数:32 Bit;",
+      "Device": "0f8041777c03822f",
+      "Unique ID": "gge101",
+      "Reuse Block": "",
+      "Group ID": "",
+      "Channel ID": ""
+    },
+    "pins": [
+      {
+        "pinId": "fc2be3eee7c92c5b-e5",
+        "pinNumber": "1",
+        "pinName": "VBAT",
+        "x": 475,
+        "y": 615
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e9",
+        "pinNumber": "2",
+        "pinName": "PC13-TAMPER-RTC",
+        "x": 475,
+        "y": 605
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e13",
+        "pinNumber": "3",
+        "pinName": "PC14-OSC32_IN",
+        "x": 475,
+        "y": 595
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e17",
+        "pinNumber": "4",
+        "pinName": "PC15-OSC32_OUT",
+        "x": 475,
+        "y": 585
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e21",
+        "pinNumber": "5",
+        "pinName": "PD0-OSC_IN",
+        "x": 475,
+        "y": 575
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e25",
+        "pinNumber": "6",
+        "pinName": "PD1-OSC_OUT",
+        "x": 475,
+        "y": 565
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e29",
+        "pinNumber": "7",
+        "pinName": "NRST",
+        "x": 475,
+        "y": 555
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e33",
+        "pinNumber": "8",
+        "pinName": "VSSA",
+        "x": 475,
+        "y": 545
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e37",
+        "pinNumber": "9",
+        "pinName": "VDDA",
+        "x": 475,
+        "y": 535
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e41",
+        "pinNumber": "10",
+        "pinName": "PA0-WKUP",
+        "x": 475,
+        "y": 525
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e45",
+        "pinNumber": "11",
+        "pinName": "PA1",
+        "x": 475,
+        "y": 515
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e49",
+        "pinNumber": "12",
+        "pinName": "PA2",
+        "x": 475,
+        "y": 505
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e53",
+        "pinNumber": "13",
+        "pinName": "PA3",
+        "x": 475,
+        "y": 495
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e57",
+        "pinNumber": "14",
+        "pinName": "PA4",
+        "x": 475,
+        "y": 485
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e61",
+        "pinNumber": "15",
+        "pinName": "PA5",
+        "x": 475,
+        "y": 475
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e65",
+        "pinNumber": "16",
+        "pinName": "PA6",
+        "x": 475,
+        "y": 465
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e69",
+        "pinNumber": "17",
+        "pinName": "PA7",
+        "x": 475,
+        "y": 455
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e73",
+        "pinNumber": "18",
+        "pinName": "PB0",
+        "x": 475,
+        "y": 445
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e77",
+        "pinNumber": "19",
+        "pinName": "PB1",
+        "x": 475,
+        "y": 435
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e81",
+        "pinNumber": "20",
+        "pinName": "PB2",
+        "x": 475,
+        "y": 425
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e85",
+        "pinNumber": "21",
+        "pinName": "PB10",
+        "x": 475,
+        "y": 415
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e89",
+        "pinNumber": "22",
+        "pinName": "PB11",
+        "x": 475,
+        "y": 405
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e93",
+        "pinNumber": "23",
+        "pinName": "VSS_1",
+        "x": 475,
+        "y": 395
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e97",
+        "pinNumber": "24",
+        "pinName": "VDD_1",
+        "x": 475,
+        "y": 385
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e101",
+        "pinNumber": "25",
+        "pinName": "PB12",
+        "x": 645,
+        "y": 385
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e105",
+        "pinNumber": "26",
+        "pinName": "PB13",
+        "x": 645,
+        "y": 395
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e109",
+        "pinNumber": "27",
+        "pinName": "PB14",
+        "x": 645,
+        "y": 405
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e113",
+        "pinNumber": "28",
+        "pinName": "PB15",
+        "x": 645,
+        "y": 415
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e117",
+        "pinNumber": "29",
+        "pinName": "PA8",
+        "x": 645,
+        "y": 425
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e121",
+        "pinNumber": "30",
+        "pinName": "PA9",
+        "x": 645,
+        "y": 435
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e125",
+        "pinNumber": "31",
+        "pinName": "PA10",
+        "x": 645,
+        "y": 445
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e129",
+        "pinNumber": "32",
+        "pinName": "PA11",
+        "x": 645,
+        "y": 455
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e133",
+        "pinNumber": "33",
+        "pinName": "PA12",
+        "x": 645,
+        "y": 465
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e137",
+        "pinNumber": "34",
+        "pinName": "PA13",
+        "x": 645,
+        "y": 475
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e141",
+        "pinNumber": "35",
+        "pinName": "VSS_2",
+        "x": 645,
+        "y": 485
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e145",
+        "pinNumber": "36",
+        "pinName": "VDD_2",
+        "x": 645,
+        "y": 495
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e149",
+        "pinNumber": "37",
+        "pinName": "PA14",
+        "x": 645,
+        "y": 505
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e153",
+        "pinNumber": "38",
+        "pinName": "PA15",
+        "x": 645,
+        "y": 515
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e157",
+        "pinNumber": "39",
+        "pinName": "PB3",
+        "x": 645,
+        "y": 525
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e161",
+        "pinNumber": "40",
+        "pinName": "PB4",
+        "x": 645,
+        "y": 535
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e165",
+        "pinNumber": "41",
+        "pinName": "PB5",
+        "x": 645,
+        "y": 545
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e169",
+        "pinNumber": "42",
+        "pinName": "PB6",
+        "x": 645,
+        "y": 555
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e173",
+        "pinNumber": "43",
+        "pinName": "PB7",
+        "x": 645,
+        "y": 565
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e177",
+        "pinNumber": "44",
+        "pinName": "BOOT0",
+        "x": 645,
+        "y": 575
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e181",
+        "pinNumber": "45",
+        "pinName": "PB8",
+        "x": 645,
+        "y": 585
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e185",
+        "pinNumber": "46",
+        "pinName": "PB9",
+        "x": 645,
+        "y": 595
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e189",
+        "pinNumber": "47",
+        "pinName": "VSS_3",
+        "x": 645,
+        "y": 605
+      },
+      {
+        "pinId": "fc2be3eee7c92c5b-e193",
+        "pinNumber": "48",
+        "pinName": "VDD_3",
+        "x": 645,
+        "y": 615
+      }
+    ]
+  },
+  "saved": true
+}

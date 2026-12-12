@@ -1,0 +1,8151 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U1
+FOOTPRINT
+VQFN-24_L4.0-W4.0-P0.50-BL-EP2.5
+PARTTYPE
+IP2326
+DESCRIPTION
+工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+IP2326
+PCB Layer
+Default
+Symbol
+IP2326
+Designator
+U1
+Unique ID
+gge1
+Name
+IP2326
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+支持15W快充的2节/3节串联锂电池升压充电IC
+Supplier Part
+C2832094
+Manufacturer
+INJOINIC(英集芯)
+Manufacturer Part
+IP2326
+Supplier Footprint
+VQFN-24-EP(4x4)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/IP2326/2988389.html
+Supplier
+LCSC
+3D Model Title
+VQFN-24_L4.0-W4.0-H1.0-P0.50-BL-EP2.5
+The Chip Type
+充电芯片；均衡芯片
+Voltage - Supply
+4.5V~9.5V
+Charge Current - Max
+1.5A
+Charging Saturation Voltage
+8.4V
+Type of Battery
+锂离子/聚合物
+Number of Cells
+2~3
+Operating Temperature
+-40℃~+150℃
+Battery Temperature Detection
+支持
+Supply Current (Iq)
+700nA
+Description
+工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+SOP-8_L5.0-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+CW1035ALAP
+DESCRIPTION
+工作电压:4V~13.5V;电池类型:锂离子/聚合物;电池节数:2~3;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CW1035ALAP
+PCB Layer
+Default
+Symbol
+CW1035ALAP
+Designator
+U2
+Unique ID
+gge2
+Name
+CW1035ALAP
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+CW1035ALAP
+Supplier Part
+C2688808
+Manufacturer
+Cellwise(赛微)
+Manufacturer Part
+CW1035ALAP
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CW1035ALAP/2794784.html
+Supplier
+LCSC
+3D Model Title
+SOP-8_L5.0-W3.9-P1.27-LS6.0-BL
+The Chip Type
+-
+Voltage - Supply
+4V~13.5V
+Charging Saturation Voltage
+4.225V
+End-Off Voltage
+2.7V
+Type of Battery
+锂离子/聚合物
+Number of Cells
+2~3
+Operating Temperature
+-30℃~+85℃
+Description
+工作电压:4V~13.5V;电池类型:锂离子/聚合物;电池节数:2~3;
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+FS4468
+DESCRIPTION
+数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):10A;导通电阻(RDS(on)):-;耗散功率(Pd):2.8W;阈值电压(Vgs(th)):2V;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FS4468
+PCB Layer
+Default
+Symbol
+FS4468
+Designator
+Q1
+Unique ID
+gge3
+Name
+FS4468
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+1个N沟道 耐压:30V 电流:10A
+Supplier Part
+C5441148
+Manufacturer
+FOSAN(富捷/富信)
+Manufacturer Part
+FS4468
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/FS4468/6326896.html
+Supplier
+LCSC
+3D Model Title
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1
+Number
+1个N沟道
+Drain to Source Voltage
+30V
+Current - Continuous Drain(Id)
+10A
+RDS(on)
+-
+Pd - Power Dissipation
+2.8W
+Gate Threshold Voltage (Vgs(th))
+2V
+Gate Charge(Qg)
+11.6nC@10V
+Input Capacitance(Ciss)
+770pF@25V
+Reverse Transfer Capacitance (Crss@Vds)
+90pF@25V
+Operating Temperature
+-55℃~+150℃
+Configuration
+-
+Description
+数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):10A;导通电阻(RDS(on)):-;耗散功率(Pd):2.8W;阈值电压(Vgs(th)):2V;
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+IND-SMD_L4.4-W4.2
+PARTTYPE
+FXL0420-2R2-M
+DESCRIPTION
+电感值:2.2uH;精度:±20%;额定电流:4.5A;饱和电流(Isat):5A;类型:一体成型电感;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FXL0420-2R2-M
+PCB Layer
+Default
+Symbol
+FXL0420-2R2-M
+Designator
+L1
+Unique ID
+gge4
+Name
+2.2uH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+2.2uH ±20% 5A
+Supplier Part
+C167206
+Manufacturer
+cjiang(长江微电)
+Manufacturer Part
+FXL0420-2R2-M
+Supplier Footprint
+SMD,4.4x4.2mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/FXL0420-2R2-M/178589.html
+Supplier
+LCSC
+3D Model Title
+IND-SMD_L4.2-W4.4-H2.0
+Value
+2.2uH
+Tolerance
+±20%
+Current Rating
+4.5A
+Current - Saturation(Isat)
+5A
+DC Resistance(DCR)
+58mΩ
+Type
+一体成型电感
+Description
+电感值:2.2uH;精度:±20%;额定电流:4.5A;饱和电流(Isat):5A;类型:一体成型电感;
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C7
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge5
+Value
+10uF
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C1
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge6
+Value
+10uF
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R9
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R9
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge7
+Name
+0.5R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+0.5R
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R10
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R10
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge8
+Name
+5K1
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+5K1
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C3
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge9
+Value
+22uF
+Name
+22uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C4
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge10
+Value
+22uF
+Name
+22uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C5
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge11
+Value
+10uF
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C6
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge12
+Value
+10uF
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R7
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge13
+Value
+1K
+Name
+1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Designator
+R4
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge14
+Value
+90.9K
+Name
+90.9K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Convert to PCB
+yes
+Add into BOM
+yes
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C2
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge15
+Value
+0.1uF
+Name
+0.1uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R8
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge16
+Value
+120K
+Name
+120K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+R3
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge17
+Value
+NC
+Name
+NC
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+LED1
+FOOTPRINT
+LED0603-R-RD_WHITE
+PARTTYPE
+KT-0603W
+DESCRIPTION
+发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;二极管配置:独立二极管;透镜颜色:黄色透镜;发光强度:360mcd;发光角度:120°;载带方式:正贴;
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+KT-0603W
+PCB Layer
+Default
+Symbol
+0603White light_C2290
+Designator
+LED1
+Unique ID
+gge18
+Name
+NC
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer Part
+NC
+LCSC Part Name
+0603 白灯 高亮
+Supplier Part
+C2290
+Manufacturer
+KENTO
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0603W/2663.html
+Supplier
+LCSC
+3D Model Title
+LED0603-R-RD_WHITE
+Illumination Color
+白色
+Voltage - Forward(Vf)
+2.6V~3.1V
+Power(Watts)
+100mW
+Forward Current
+5mA
+Diode Configuration
+独立二极管
+Lens Color
+黄色透镜
+Luminous Intensity
+360mcd
+Viewing Angle
+120°
+Mounting Style
+正贴
+Description
+发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;二极管配置:独立二极管;透镜颜色:黄色透镜;发光强度:360mcd;发光角度:120°;载带方式:正贴;
+
+*
+]
+[
+DESIGNATOR
+R16
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R16
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge20
+Name
+1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+1K
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C11
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge21
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R12
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R12
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge22
+Value
+1K
+Name
+1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C9
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge23
+Name
+1uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+1uF
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R11
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R11
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge24
+Value
+1K
+Name
+1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C8
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge25
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C10
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge26
+Name
+1nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+1nF
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R15
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R15
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge27
+Value
+1K
+Name
+1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R13
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R13
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge28
+Value
+100K
+Name
+100K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R17
+FOOTPRINT
+RES-TH_BD2.5-P2.00_HNTC-103F3470FB
+PARTTYPE
+HNTC-103F3435FA
+DESCRIPTION
+阻值:10kΩ;B值(25℃/50℃):-;电阻精度:±1%;功率:3.5mW;B值精度:±1%;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HNTC-103F3435FA
+PCB Layer
+Default
+Symbol
+HNTC-103F3435FA
+Designator
+R17
+Unique ID
+gge29
+Name
+HNTC-103F3435FA
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+HNTC-103F3435FA
+Supplier Part
+C52204610
+Manufacturer
+R+O(宏嘉诚)
+Manufacturer Part
+HNTC-103F3435FA
+Supplier Footprint
+插件,P=2mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/HNTC-103F3435FA/55044717.html
+Supplier
+LCSC
+Resistance @ 25℃
+10kΩ
+B Constant (25℃/50℃)
+-
+Resistance Tolerance
+±1%
+B Constant (25℃/85℃)
+3435K
+Power(Watts)
+3.5mW
+B Constant Tolerance
+±1%
+Operating Temperature
+-30℃~125℃
+Dissipation Factor
+2mW/℃
+Thermal Time Constant
+15s
+Description
+阻值:10kΩ;B值(25℃/50℃):-;电阻精度:±1%;功率:3.5mW;B值精度:±1%;
+
+*
+]
+[
+DESIGNATOR
+R14
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R14
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge30
+Value
+1K
+Name
+1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R5
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge31
+Value
+51K
+Name
+51K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+CONN-TH_2P-P2.00_XUNPU_WAFER-PH2.0-2PLB
+PARTTYPE
+WAFER-PH2.0-2PLB
+DESCRIPTION
+插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WAFER-PH2.0-2PLB
+PCB Layer
+Default
+Symbol
+WAFER-PH2.0-2PLB
+Designator
+U3
+Unique ID
+gge32
+Name
+WAFER-PH2.0-2PLB
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+1x2P 间距:2mm 立贴 系列:PH
+Supplier Part
+C3029431
+Manufacturer
+XUNPU(讯普)
+Manufacturer Part
+WAFER-PH2.0-2PLB
+Supplier Footprint
+SMD,P=2mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/WAFER-PH2.0-2PLB/3561443.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_2P-P2.00_XUNPU_WAFER-PH2.0-2PLB
+Pins Structure
+1x2P
+Pitch
+2mm
+Mounting Type
+立贴
+Reference Series
+PH
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Row Spacing
+-
+Current Rating
+2A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+250V
+Plastic Material
+LCP
+Flame Retardant Rating
+-
+Supplementary Features
+辅助焊脚
+Color
+米色
+Z-Height of the Board
+6.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+8mm
+Y-Width of Bottom Edge on Board
+5.45mm
+Description
+插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+
+*
+]
+[
+DESIGNATOR
+H1
+FOOTPRINT
+HDR-TH_4P-P2.54-V-F
+PARTTYPE
+HDR-F_2.54_1x4P
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HDR-F_2.54_1x4P
+PCB Layer
+Default
+Symbol
+2.54-1*4P母
+Designator
+H1
+Unique ID
+gge33
+Name
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Part
+C2718488
+Supplier Footprint
+插件
+3D Model Title
+HDR-TH_4P-P2.54-V-F
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Designator
+R6
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge37
+Value
+NC
+Name
+NC
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Convert to PCB
+yes
+Add into BOM
+yes
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge38
+Value
+120K
+Name
+120K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge39
+Value
+68K
+Name
+68K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+Q2
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR_1
+PARTTYPE
+SI2300_C5224175
+DESCRIPTION
+类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+SI2300_C5224175
+PCB Layer
+Default
+Symbol
+SI2300_C5224175
+Designator
+Q2
+Unique ID
+gge20_1
+Name
+SI2300
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+N沟道 耐压:20V 电流:6A
+Supplier Part
+C5224175
+Manufacturer
+ElecSuper(静芯微)
+Manufacturer Part
+SI2300
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20221027/B0EA53FCE9CBA311112362F254E29257.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Type
+N沟道
+Drain Source Voltage (Vdss)
+20V
+Continuous Drain Current (Id)
+6A
+Power Dissipation (Pd)
+350mW
+Drain Source On Resistance (RDS(on)@Vgs,Id)
+22mΩ@10V,6.0A
+Gate Threshold Voltage (Vgs(th)@Id)
+1V@250uA
+Total Gate Charge (Qg@Vgs)
+4.1nC
+Input Capacitance (Ciss@Vds)
+311pF
+Reverse Transfer Capacitance (Crss@Vds)
+88pF
+Description
+类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;
+
+*
+]
+[
+DESIGNATOR
+R18
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R18
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge24_1
+Value
+10K
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+Q3
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR_1
+PARTTYPE
+SI2300_C5224175
+DESCRIPTION
+类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+SI2300_C5224175
+PCB Layer
+Default
+Symbol
+SI2300_C5224175
+Designator
+Q3
+Unique ID
+gge20_2
+Name
+SI2300
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+N沟道 耐压:20V 电流:6A
+Supplier Part
+C5224175
+Manufacturer
+ElecSuper(静芯微)
+Manufacturer Part
+SI2300
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20221027/B0EA53FCE9CBA311112362F254E29257.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Type
+N沟道
+Drain Source Voltage (Vdss)
+20V
+Continuous Drain Current (Id)
+6A
+Power Dissipation (Pd)
+350mW
+Drain Source On Resistance (RDS(on)@Vgs,Id)
+22mΩ@10V,6.0A
+Gate Threshold Voltage (Vgs(th)@Id)
+1V@250uA
+Total Gate Charge (Qg@Vgs)
+4.1nC
+Input Capacitance (Ciss@Vds)
+311pF
+Reverse Transfer Capacitance (Crss@Vds)
+88pF
+Description
+类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;
+
+*
+]
+[
+DESIGNATOR
+R19
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R19
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge24_2
+Value
+10K
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+USB1
+FOOTPRINT
+USB-C_SMD-TYPE-C-31-M-12_1
+PARTTYPE
+TYPE-C-31-M-12
+DESCRIPTION
+连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TYPE-C-31-M-12
+PCB Layer
+Default
+Symbol
+TYPE-C-31-M-12
+Designator
+USB1
+Unique ID
+gge40
+LCSC Part Name
+Type-C 母 卧贴
+Supplier Part
+C165948
+Manufacturer
+韩国韩荣
+Manufacturer Part
+TYPE-C-31-M-12
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html
+Supplier
+LCSC
+3D Model Title
+USB-C_SMD-TYPE-C-31-M-12_1
+Connector Type
+Type-C
+Protocol Standard
+-
+Gender
+母
+Mounting Type
+卧贴
+Number of Contacts
+16P
+Number of Ports
+1
+Current Rating-Power
+5A
+Voltage Rating
+20V
+Connect-Disconnect Life
+1万次
+Length
+7.35mm
+Operating Temperature
+-30℃~+80℃
+Name
+TYPE-C-31-M-12
+Description
+连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R20
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R20
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge41
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+5.1K
+Name
+5.1K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R21
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R21
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge42
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+5.1K
+Name
+5.1K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+F1
+FOOTPRINT
+F1206
+PARTTYPE
+1206TD-3A
+DESCRIPTION
+类型:贴片式保险丝;额定电流:3A;额定电压:72V;分断能力:50A@72VDC;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+1206TD-3A
+PCB Layer
+Default
+Name
+1206TD-3A
+Designator
+F1
+Symbol
+1206TD-3A
+Unique ID
+gge43
+LCSC Part Name
+3A 72V
+Supplier Part
+C2838915
+Manufacturer
+prosemi(普罗森美)
+Manufacturer Part
+1206TD-3A
+Supplier Footprint
+1206
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/1206TD-3A/3014611.html
+Supplier
+LCSC
+3D Model Title
+F1206_L3.2-W1.7-H0.6
+Type
+贴片式保险丝
+Current Rating
+3A
+Voltage Rating (DC)
+72V
+Operating Temperature
+-55℃~+150℃
+Melting I2t
+1.5
+Interrupt Rating
+50A@72VDC
+Diameter (φD)
+-
+Length
+3.2mm
+Width
+1.6mm
+Height
+0.6mm
+Pitch
+-
+Description
+类型:贴片式保险丝;额定电流:3A;额定电压:72V;分断能力:50A@72VDC;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+3A/72V
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+SMA_L4.4-W2.6-LS5.0-RD
+PARTTYPE
+SMAJ15A
+DESCRIPTION
+极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):18.5V;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+SMAJ15A
+PCB Layer
+Default
+Symbol
+SMAJ15A_C143119
+Designator
+D1
+Unique ID
+gge44
+LCSC Part Name
+TVS 15V截止 16.39A峰值脉冲
+Supplier Part
+C143119
+Manufacturer
+FMS(美丽微)
+Manufacturer Part
+SMAJ15A
+Supplier Footprint
+SMA(DO-214AC)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/SMAJ15A/154450.html
+Supplier
+LCSC
+3D Model Title
+SMA_L4.4-W2.6-LS5.0-RD
+Polarity
+单向
+Reverse Stand-Off Voltage (Vrwm)
+15V
+Clamping Voltage
+24.4V
+Peak Pulse Current (Ipp)
+16.4A@10/1000us
+Peak Pulse Power Dissipation (Ppp)
+400W@10/1000us
+Voltage - Breakdown
+18.5V
+Reverse Leakage Current (Ir)
+5uA
+Number of Channels
+单路
+Operating Temperature
+-55℃~+150℃
+Type
+TVS
+Name
+SMAJ15A
+Description
+极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):18.5V;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+15V TVS
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR
+PARTTYPE
+TPS62933FDRLR
+DESCRIPTION
+功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TPS62933FDRLR
+PCB Layer
+Default
+Symbol
+TPS62933FDRLR
+Designator
+U4
+Unique ID
+gge45
+LCSC Part Name
+降压型 3A 3.8V~30V
+Supplier Part
+C5219272
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+TPS62933FDRLR
+Supplier Footprint
+SOT-583
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/ds/symlink/tps62933f.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR
+Function
+降压型
+Voltage - Supply
+3.8V~30V
+Output Voltage
+800mV~22V
+Output Current
+3A
+Frequency - Switching
+2.2MHz
+Operating Temperature
+-40℃~+150℃@(TJ)
+Synchronous Rectifier
+是
+Number of Outputs
+1
+Topology
+降压式
+Quiescent Current
+125uA
+Switch tube (built-in/external)
+内置
+Output Type
+可调
+Features
+轻载高效模式；逐波限流；可调软启动；过流保护；EMI优化(抖频模式)
+Name
+TPS62933FDRLR
+Description
+功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L2
+FOOTPRINT
+IND-SMD_L8.0-W8.0_ABG08A40
+PARTTYPE
+CKCS8040-6.8uH/M
+DESCRIPTION
+电感值:6.8uH;精度:±20%;额定电流:3.6A;饱和电流(Isat):4.55A;类型:磁胶屏蔽电感;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CKCS8040-6.8uH/M
+PCB Layer
+Default
+Name
+CKCS8040-6.8UH/M
+Designator
+L2
+Symbol
+CKCS8040-6.8UH/M
+Unique ID
+gge46
+LCSC Part Name
+6.8uH ±20% 4.55A
+Supplier Part
+C5291896
+Manufacturer
+CENKER(岑科)
+Manufacturer Part
+CKCS8040-6.8uH/M
+Supplier Footprint
+SMD,8x8mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CKCS8040-6.8uH%252FM/6035955.html
+Supplier
+LCSC
+3D Model Title
+IND-SMD_L8.0-W8.0-H4.2_ABG08A40
+Value
+6.8uH 3.6A
+Tolerance
+±20%
+Current Rating
+3.6A
+Current - Saturation(Isat)
+4.55A
+DC Resistance(DCR)
+24mΩ
+Type
+磁胶屏蔽电感
+Description
+电感值:6.8uH;精度:±20%;额定电流:3.6A;饱和电流(Isat):4.55A;类型:磁胶屏蔽电感;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C12
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge47
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+10uF/25V X7R
+Name
+10uF/25V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C13
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C13
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge48
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+10uF/25V X7R
+Name
+10uF/25V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C14
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C14
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge49
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C15
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C15
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge50
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+22uF/25V X7R
+Name
+22uF/25V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C16
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C16
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge51
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+22uF/25V X7R
+Name
+22uF/25V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C17
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C17
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge52
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C18
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C18
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge53
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C19
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C19
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge54
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+33nF/50V
+Name
+33nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R22
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R22
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge55
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+80.0K 1%
+Name
+80.0K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R23
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R23
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge56
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10.0K 1%
+Name
+10.0K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U5
+FOOTPRINT
+SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR
+PARTTYPE
+TPS62933FDRLR
+DESCRIPTION
+功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TPS62933FDRLR
+PCB Layer
+Default
+Symbol
+TPS62933FDRLR
+Designator
+U5
+Unique ID
+gge57
+LCSC Part Name
+降压型 3A 3.8V~30V
+Supplier Part
+C5219272
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+TPS62933FDRLR
+Supplier Footprint
+SOT-583
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/ds/symlink/tps62933f.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR
+Function
+降压型
+Voltage - Supply
+3.8V~30V
+Output Voltage
+800mV~22V
+Output Current
+3A
+Frequency - Switching
+2.2MHz
+Operating Temperature
+-40℃~+150℃@(TJ)
+Synchronous Rectifier
+是
+Number of Outputs
+1
+Topology
+降压式
+Quiescent Current
+125uA
+Switch tube (built-in/external)
+内置
+Output Type
+可调
+Features
+轻载高效模式；逐波限流；可调软启动；过流保护；EMI优化(抖频模式)
+Name
+TPS62933FDRLR
+Description
+功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L3
+FOOTPRINT
+IND-SMD_L5.0-W5.0
+PARTTYPE
+APSWPA5040S4R7MTF
+DESCRIPTION
+电感值:4.7uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.5A;类型:磁胶屏蔽绕线电感;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+APSWPA5040S4R7MTF
+PCB Layer
+Default
+Symbol
+APSWPA5040S4R7MTF
+Designator
+L3
+Unique ID
+gge58
+LCSC Part Name
+4.7uH ±20% 3.5A
+Supplier Part
+C5363753
+Manufacturer
+APV(爱普微)
+Manufacturer Part
+APSWPA5040S4R7MTF
+Supplier Footprint
+SMD,5x5mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20230530/A928E36C9C0D5568E2FD40B807FF4643.pdf
+Supplier
+LCSC
+3D Model Title
+IND-SMD_L5.0-W5.0-H2.1
+Value
+4.7uH 3A
+Tolerance
+±20%
+Rated Current
+3A
+Saturation Current (Isat)
+3.5A
+DC Resistance (DCR)
+41mΩ
+Type
+磁胶屏蔽绕线电感
+Ratings
+-
+Name
+4.7uH 3A
+Description
+电感值:4.7uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.5A;类型:磁胶屏蔽绕线电感;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C20
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C20
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge59
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+10uF/25V X7R
+Name
+10uF/25V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C21
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C21
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge60
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+10uF/25V X7R
+Name
+10uF/25V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C22
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C22
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge61
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C23
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C23
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge62
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+22uF/16V X7R
+Name
+22uF/16V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C24
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C24
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge63
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+22uF/16V X7R
+Name
+22uF/16V X7R
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C25
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C25
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge64
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C26
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C26
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge65
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C27
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C27
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge66
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+33nF/50V
+Name
+33nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R24
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R24
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge67
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+35.0K 1%
+Name
+35.0K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R25
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R25
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge68
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10.0K 1%
+Name
+10.0K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U6
+FOOTPRINT
+SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR
+PARTTYPE
+TLV75533PDBVR
+DESCRIPTION
+输出极性:正极;工作电压:5.5V;输出电压:3.3V;输出电流:500mA;电源纹波抑制比(PSRR):46dB@(100kHz);输出类型:固定;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TLV75533PDBVR
+PCB Layer
+Default
+Symbol
+TLV75533PDBVR
+Designator
+U6
+Unique ID
+gge69
+LCSC Part Name
+3.3V 500mA 5.5V
+Supplier Part
+C404027
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+TLV75533PDBVR
+Supplier Footprint
+SOT-23-5
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/ds/symlink/tlv755p.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95
+Output Configuration
+正极
+Voltage - Supply
+5.5V
+Output Voltage
+3.3V
+Output Current
+500mA
+Power Supply Rejection Ratio (PSRR)
+46dB@(100kHz)
+Voltage Dropout
+238mV@(500mA)
+standby current
+25uA
+Noise
+71.5uVrms
+Features
+使能控制；输出放电；内置软启动；短路保护；过流保护；热关断；输入欠压保护
+Operating Temperature
+-40℃~+125℃@(Tj)
+Output Type
+固定
+Number of Outputs
+1
+Name
+TLV75533PDBVR
+Description
+输出极性:正极;工作电压:5.5V;输出电压:3.3V;输出电流:500mA;电源纹波抑制比(PSRR):46dB@(100kHz);输出类型:固定;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C28
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C28
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge70
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+1uF/10V
+Name
+1uF/10V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C29
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C29
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge71
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+1uF/10V
+Name
+1uF/10V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C30
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C30
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge72
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C31
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C31
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge73
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF/50V
+Name
+100nF/50V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q4
+FOOTPRINT
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+AO4407A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AO4407A
+PCB Layer
+Default
+Name
+AO4407A_C3019374
+Designator
+Q4
+Symbol
+AO4407A_C3019374
+Unique ID
+gge74
+LCSC Part Name
+AO4407A
+Supplier Part
+C3019374
+Manufacturer
+
+Manufacturer Part
+AO4407A
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q5
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+S8050
+DESCRIPTION
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+S8050
+PCB Layer
+Default
+Symbol
+S8050_C2931719
+Designator
+Q5
+Unique ID
+gge75
+LCSC Part Name
+NPN 电流:500mA 电压:25V
+Supplier Part
+C2931719
+Manufacturer
+Doeshare(德芯)
+Manufacturer Part
+S8050
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/S8050/3273402.html
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+type
+NPN
+Current - Collector(Ic)
+500mA
+Collector - Emitter Voltage VCEO
+25V
+Pd - Power Dissipation
+300mW
+DC Current Gain
+400
+Transition frequency(fT)
+150MHz
+Current - Collector Cutoff
+100nA
+Vce Saturation(VCE(sat))
+600mV
+Operating Temperature
+-
+Emitter-Base Voltage(Vebo)
+5V
+Number
+1个NPN
+Configuration
+独立式
+Name
+S8050
+Description
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R30
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R30
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge76
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R34
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R34
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge77
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R38
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R38
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge78
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q6
+FOOTPRINT
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+AO4407A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AO4407A
+PCB Layer
+Default
+Name
+AO4407A_C3019374
+Designator
+Q6
+Symbol
+AO4407A_C3019374
+Unique ID
+gge79
+LCSC Part Name
+AO4407A
+Supplier Part
+C3019374
+Manufacturer
+
+Manufacturer Part
+AO4407A
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q7
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+S8050
+DESCRIPTION
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+S8050
+PCB Layer
+Default
+Symbol
+S8050_C2931719
+Designator
+Q7
+Unique ID
+gge80
+LCSC Part Name
+NPN 电流:500mA 电压:25V
+Supplier Part
+C2931719
+Manufacturer
+Doeshare(德芯)
+Manufacturer Part
+S8050
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/S8050/3273402.html
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+type
+NPN
+Current - Collector(Ic)
+500mA
+Collector - Emitter Voltage VCEO
+25V
+Pd - Power Dissipation
+300mW
+DC Current Gain
+400
+Transition frequency(fT)
+150MHz
+Current - Collector Cutoff
+100nA
+Vce Saturation(VCE(sat))
+600mV
+Operating Temperature
+-
+Emitter-Base Voltage(Vebo)
+5V
+Number
+1个NPN
+Configuration
+独立式
+Name
+S8050
+Description
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R31
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R31
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge81
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R35
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R35
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge82
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R39
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R39
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge83
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q8
+FOOTPRINT
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+AO4407A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AO4407A
+PCB Layer
+Default
+Name
+AO4407A_C3019374
+Designator
+Q8
+Symbol
+AO4407A_C3019374
+Unique ID
+gge84
+LCSC Part Name
+AO4407A
+Supplier Part
+C3019374
+Manufacturer
+
+Manufacturer Part
+AO4407A
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q9
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+S8050
+DESCRIPTION
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+S8050
+PCB Layer
+Default
+Symbol
+S8050_C2931719
+Designator
+Q9
+Unique ID
+gge85
+LCSC Part Name
+NPN 电流:500mA 电压:25V
+Supplier Part
+C2931719
+Manufacturer
+Doeshare(德芯)
+Manufacturer Part
+S8050
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/S8050/3273402.html
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+type
+NPN
+Current - Collector(Ic)
+500mA
+Collector - Emitter Voltage VCEO
+25V
+Pd - Power Dissipation
+300mW
+DC Current Gain
+400
+Transition frequency(fT)
+150MHz
+Current - Collector Cutoff
+100nA
+Vce Saturation(VCE(sat))
+600mV
+Operating Temperature
+-
+Emitter-Base Voltage(Vebo)
+5V
+Number
+1个NPN
+Configuration
+独立式
+Name
+S8050
+Description
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R32
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R32
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge86
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R36
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R36
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge87
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R40
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R40
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge88
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q10
+FOOTPRINT
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+PARTTYPE
+AO4407A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AO4407A
+PCB Layer
+Default
+Name
+AO4407A_C3019374
+Designator
+Q10
+Symbol
+AO4407A_C3019374
+Unique ID
+gge89
+LCSC Part Name
+AO4407A
+Supplier Part
+C3019374
+Manufacturer
+
+Manufacturer Part
+AO4407A
+Supplier Footprint
+SOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q11
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+S8050
+DESCRIPTION
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+S8050
+PCB Layer
+Default
+Symbol
+S8050_C2931719
+Designator
+Q11
+Unique ID
+gge90
+LCSC Part Name
+NPN 电流:500mA 电压:25V
+Supplier Part
+C2931719
+Manufacturer
+Doeshare(德芯)
+Manufacturer Part
+S8050
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/S8050/3273402.html
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+type
+NPN
+Current - Collector(Ic)
+500mA
+Collector - Emitter Voltage VCEO
+25V
+Pd - Power Dissipation
+300mW
+DC Current Gain
+400
+Transition frequency(fT)
+150MHz
+Current - Collector Cutoff
+100nA
+Vce Saturation(VCE(sat))
+600mV
+Operating Temperature
+-
+Emitter-Base Voltage(Vebo)
+5V
+Number
+1个NPN
+Configuration
+独立式
+Name
+S8050
+Description
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R33
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R33
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge91
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R37
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R37
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge92
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R26
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R26
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge94
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K 1%
+Name
+100K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R27
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R27
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge95
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+22K 1%
+Name
+22K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C32
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C32
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge96
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R28
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R28
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge97
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K 1%
+Name
+100K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R29
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R29
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge98
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+33K 1%
+Name
+33K 1%
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C33
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C33
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge99
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R41
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R41
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge100
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U7
+FOOTPRINT
+LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL
+PARTTYPE
+STM32F103C8T6
+DESCRIPTION
+CPU内核:ARM Cortex-M3;CPU最大主频:72MHz;CPU位数:32 Bit;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+STM32F103C8T6
+PCB Layer
+Default
+Symbol
+STM32F103C8T6
+Designator
+U7
+Unique ID
+gge101
+LCSC Part Name
+主流增强型ARM Cortex-M3 MCU，具有64 KB Flash、72 MHz CPU、电机控制、USB和CAN
+Supplier Part
+C8734
+Manufacturer
+ST(意法半导体)
+Manufacturer Part
+STM32F103C8T6
+Supplier Footprint
+LQFP-48(7x7)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/STM32F103C8T6/9243.html
+Supplier
+LCSC
+3D Model Title
+LQFP-48_L7.0-W7.0-H1.4-LS9.0-P0.50
+CPU Core
+ARM Cortex-M3
+CPU Maximum Speed
+72MHz
+Core Size
+32 Bit
+Program Storage Size
+64KB
+Program Memory Type
+FLASH
+RAM Size
+20KB
+EEPROM
+-
+Number of I/O
+37
+ADC (Bit)
+12bit
+Oscillator Type
+内置
+Voltage - Supply
+2V~3.6V
+Operating Temperature
+-40℃~+85℃
+Name
+STM32F103C8T6
+Description
+CPU内核:ARM Cortex-M3;CPU最大主频:72MHz;CPU位数:32 Bit;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Y1
+FOOTPRINT
+OSC-SMD_2P-L3.2-W2.5
+PARTTYPE
+NX3225GD-8MHZ-STD-CRA-3
+DESCRIPTION
+晶振类型:-;频率:8MHz;常温频差:±50ppm;负载电容:8pF;频率稳定度:±150ppm;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NX3225GD-8MHZ-STD-CRA-3
+PCB Layer
+Default
+Symbol
+NX3225GD-8MHZ-STD-CRA-3
+Designator
+Y1
+Unique ID
+gge102
+LCSC Part Name
+8MHz ±50ppm 8pF
+Supplier Part
+C889706
+Manufacturer
+NDK
+Manufacturer Part
+NX3225GD-8MHZ-STD-CRA-3
+Supplier Footprint
+SMD3225-2P
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/NX3225GD-8MHZ-STD-CRA-3/959232.html
+Supplier
+LCSC
+3D Model Title
+OSC-SMD-2P_L3.2-W2.5-H0.8
+Type
+-
+Value
+8MHz CL8pF
+Normal temperature Frequency Tolerance
+±50ppm
+Load Capacitance
+8pF
+Frequency Stability
+±150ppm
+Equivalent Series Resistance(ESR)
+500Ω
+Operating Temperature
+-40℃~+150℃
+Name
+8MHz CL8pF
+Description
+晶振类型:-;频率:8MHz;常温频差:±50ppm;负载电容:8pF;频率稳定度:±150ppm;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C34
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C34
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge103
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C35
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C35
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge104
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C36
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C36
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge105
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C37
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C37
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge106
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C38
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C38
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge107
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C39
+FOOTPRINT
+C1206
+PARTTYPE
+CAP_1206
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C39
+Device
+CAP_1206
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge108
+Supplier Footprint
+1206
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+4.7uF/10V
+Name
+4.7uF/10V
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C40
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C40
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge109
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+100nF
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C41
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C41
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge110
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+12pF C0G
+Name
+12pF C0G
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C42
+FOOTPRINT
+C0805
+PARTTYPE
+CAP_0805
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C42
+Device
+CAP_0805
+PCB Layer
+Default
+Symbol
+Capacitance
+Unique ID
+gge111
+Supplier Footprint
+0805
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+12pF C0G
+Name
+12pF C0G
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R42
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R42
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge112
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+4.7K
+Name
+4.7K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R43
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R43
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge113
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+4.7K
+Name
+4.7K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R44
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R44
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge114
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R45
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R45
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge115
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R46
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R46
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge116
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R47
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R47
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge117
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+1K
+Name
+1K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R49
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R49
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge119
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R50
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R50
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge120
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R51
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R51
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge121
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Name
+10K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+LED2
+FOOTPRINT
+LED0603-RD_1
+PARTTYPE
+NCD0603G1
+DESCRIPTION
+灯头类型:-;发光颜色:翠绿色;正向压降(Vf):2.6V~3.6V;功率:72mW;测试电流:20mA;波长:515nm~530nm;二极管配置:独立二极管;透镜颜色:-;色温:-;发光强度:900mcd;发光角度:130°;载带方式:-;工作温度:-30℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NCD0603G1
+PCB Layer
+Default
+Symbol
+FC-D1608UGK-520D10
+Designator
+LED2
+Unique ID
+gge122
+LCSC Part Name
+片式发光二极管
+Supplier Part
+C84267
+Manufacturer
+国星光电
+Manufacturer Part
+NCD0603G1
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/NCD0603G1/85436.html
+Supplier
+LCSC
+3D Model Title
+LED0603-RD_1
+Lamp Holder Type
+-
+Illumination Color
+翠绿色
+Voltage - Forward(Vf)
+2.6V~3.6V
+Power(Watts)
+72mW
+Test Current
+20mA
+Wavelength - Dominant
+515nm~530nm
+Peak Wavelength
+520nm
+Diode Configuration
+独立二极管
+Lens Color
+-
+Color Temperature
+-
+Luminous Intensity
+900mcd
+Viewing Angle
+130°
+Mounting Style
+-
+Operating Temperature
+-30℃~+85℃
+Half wave width
+30nm
+Emitting Material
+-
+Lumens
+-
+ESD Withstand Voltage
+-
+Name
+NCD0603G1
+Description
+灯头类型:-;发光颜色:翠绿色;正向压降(Vf):2.6V~3.6V;功率:72mW;测试电流:20mA;波长:515nm~530nm;二极管配置:独立二极管;透镜颜色:-;色温:-;发光强度:900mcd;发光角度:130°;载带方式:-;工作温度:-30℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+GREEN
+
+*
+]
+[
+DESIGNATOR
+J5
+FOOTPRINT
+CONN-SMD_X8821WVS-04-9TSN
+PARTTYPE
+X8821WVS-04-9TSN
+DESCRIPTION
+插针结构:1x4P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+X8821WVS-04-9TSN
+PCB Layer
+Default
+Symbol
+X8821WVS-04-9TSN
+Designator
+J5
+Unique ID
+gge124
+LCSC Part Name
+1x4P 间距:2.5mm 立贴 系列:XH
+Supplier Part
+C397439
+Manufacturer
+XKB Connection(中国星坤)
+Manufacturer Part
+X8821WVS-04-9TSN
+Supplier Footprint
+SMD,P=2.5mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20211009/AAA077386C50D5602F86EB65F85D0562.pdf
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_X8821WVS-04-9TSN
+Pins Structure
+1x4P
+Pitch
+2.5mm
+Mounting Style
+立贴
+Reference Series
+XH
+Number of Pins
+4P
+Number of Rows
+1
+Number of PINs Per Row
+4
+Row Spacing
+-
+Current Rating (Max)
+3A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature Range
+-
+Name
+X8821WVS-04-9TSN
+Description
+插针结构:1x4P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+OLED
+
+*
+]
+[
+DESIGNATOR
+J6
+FOOTPRINT
+CONN-SMD_X8821WVS-05-9TSN
+PARTTYPE
+X8821WVS-05-9TSN
+DESCRIPTION
+插针结构:1x5P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+X8821WVS-05-9TSN
+PCB Layer
+Default
+Symbol
+X8821WVS-05-9TSN
+Designator
+J6
+Unique ID
+gge125
+LCSC Part Name
+1x5P 间距:2.5mm 立贴 系列:XH
+Supplier Part
+C397440
+Manufacturer
+XKB Connection(中国星坤)
+Manufacturer Part
+X8821WVS-05-9TSN
+Supplier Footprint
+SMD,P=2.5mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20211009/AAA077386C50D5602F86EB65F85D0562.pdf
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_X8821WVS-05-9TSN
+Pins Structure
+1x5P
+Pitch
+2.5mm
+Mounting Style
+立贴
+Reference Series
+XH
+Number of Pins
+5P
+Number of Rows
+1
+Number of PINs Per Row
+5
+Row Spacing
+-
+Current Rating (Max)
+3A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature Range
+-
+Name
+X8821WVS-05-9TSN
+Description
+插针结构:1x5P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+SWD
+
+*
+]
+[
+DESIGNATOR
+J7
+FOOTPRINT
+CONN-SMD_X8821WVS-03-9TSN
+PARTTYPE
+X8821WVS-03-9TSN
+DESCRIPTION
+插针结构:1x3P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+X8821WVS-03-9TSN
+PCB Layer
+Default
+Symbol
+X8821WVS-03-9TSN
+Designator
+J7
+Unique ID
+gge126
+LCSC Part Name
+1x3P 间距:2.5mm 立贴 系列:XH
+Supplier Part
+C397438
+Manufacturer
+XKB Connection(中国星坤)
+Manufacturer Part
+X8821WVS-03-9TSN
+Supplier Footprint
+SMD,P=2.5mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20211009/AAA077386C50D5602F86EB65F85D0562.pdf
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_X8821WVS-03-9TSN
+Pins Structure
+1x3P
+Pitch
+2.5mm
+Mounting Style
+立贴
+Reference Series
+XH
+Number of Pins
+3P
+Number of Rows
+1
+Number of PINs Per Row
+3
+Row Spacing
+-
+Current Rating (Max)
+3A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature Range
+-
+Name
+X8821WVS-03-9TSN
+Description
+插针结构:1x3P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+UART1
+
+*
+]
+[
+DESIGNATOR
+SW1
+FOOTPRINT
+KEY-SMD_4P-L4.5-W4.5-P3.00-LS7.0
+PARTTYPE
+4.5x4.5x5.5塑料头轻触开关
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+4.5x4.5x5.5塑料头轻触开关
+PCB Layer
+Default
+Symbol
+4.5x4.5x5.5
+Designator
+SW1
+Unique ID
+gge127
+LCSC Part Name
+4.5x4.5x5.5 塑料头
+Supplier Part
+C10855
+Manufacturer
+
+Manufacturer Part
+4.5x4.5x5.5塑料头轻触开关
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00
+Name
+4.5x4.5x5.5塑料头轻触开关
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+PTT
+
+*
+]
+[
+DESIGNATOR
+SW2
+FOOTPRINT
+KEY-SMD_4P-L4.5-W4.5-P3.00-LS7.0
+PARTTYPE
+4.5x4.5x5.5塑料头轻触开关
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+4.5x4.5x5.5塑料头轻触开关
+PCB Layer
+Default
+Symbol
+4.5x4.5x5.5
+Designator
+SW2
+Unique ID
+gge128
+LCSC Part Name
+4.5x4.5x5.5 塑料头
+Supplier Part
+C10855
+Manufacturer
+
+Manufacturer Part
+4.5x4.5x5.5塑料头轻触开关
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00
+Name
+4.5x4.5x5.5塑料头轻触开关
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+UP
+
+*
+]
+[
+DESIGNATOR
+SW3
+FOOTPRINT
+KEY-SMD_4P-L4.5-W4.5-P3.00-LS7.0
+PARTTYPE
+4.5x4.5x5.5塑料头轻触开关
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+4.5x4.5x5.5塑料头轻触开关
+PCB Layer
+Default
+Symbol
+4.5x4.5x5.5
+Designator
+SW3
+Unique ID
+gge129
+LCSC Part Name
+4.5x4.5x5.5 塑料头
+Supplier Part
+C10855
+Manufacturer
+
+Manufacturer Part
+4.5x4.5x5.5塑料头轻触开关
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00
+Name
+4.5x4.5x5.5塑料头轻触开关
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+DOWN
+
+*
+]
+[
+DESIGNATOR
+SW4
+FOOTPRINT
+KEY-SMD_4P-L4.5-W4.5-P3.00-LS7.0
+PARTTYPE
+4.5x4.5x5.5塑料头轻触开关
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+4.5x4.5x5.5塑料头轻触开关
+PCB Layer
+Default
+Symbol
+4.5x4.5x5.5
+Designator
+SW4
+Unique ID
+gge130
+LCSC Part Name
+4.5x4.5x5.5 塑料头
+Supplier Part
+C10855
+Manufacturer
+
+Manufacturer Part
+4.5x4.5x5.5塑料头轻触开关
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+KEY-SMD_4P-L4.5-W4.5-H3.8-LS6.5-P3.00
+Name
+4.5x4.5x5.5塑料头轻触开关
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+RESET
+
+*
+]
+[
+DESIGNATOR
+R48
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R48
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Unique ID
+gge131
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+1K
+Name
+1K
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+LED3
+FOOTPRINT
+LED0603-RD_RED
+PARTTYPE
+NCD0603R1_C84263
+DESCRIPTION
+灯头类型:-;发光颜色:红色;正向压降(Vf):1.6V~2.6V;功率:65mW;测试电流:25mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:-;色温:-;发光强度:220mcd;发光角度:130°;载带方式:-;工作温度:-30℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NCD0603R1_C84263
+PCB Layer
+Default
+Symbol
+FC-DA1608HRK-620D
+Designator
+LED3
+Unique ID
+gge132
+LCSC Part Name
+片式发光二极管
+Supplier Part
+C84263
+Manufacturer
+国星光电
+Manufacturer Part
+NCD0603R1
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/NCD0603R1/85432.html
+Supplier
+LCSC
+3D Model Title
+LED0603-RD_RED
+Lamp Holder Type
+-
+Illumination Color
+红色
+Voltage - Forward(Vf)
+1.6V~2.6V
+Power(Watts)
+65mW
+Test Current
+25mA
+Wavelength - Dominant
+615nm~630nm
+Peak Wavelength
+630nm
+Diode Configuration
+独立二极管
+Lens Color
+-
+Color Temperature
+-
+Luminous Intensity
+220mcd
+Viewing Angle
+130°
+Mounting Style
+-
+Operating Temperature
+-30℃~+85℃
+Half wave width
+15nm
+Emitting Material
+-
+Lumens
+-
+ESD Withstand Voltage
+-
+Name
+NCD0603R1
+Description
+灯头类型:-;发光颜色:红色;正向压降(Vf):1.6V~2.6V;功率:65mW;测试电流:25mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:-;色温:-;发光强度:220mcd;发光角度:130°;载带方式:-;工作温度:-30℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+RED
+
+*
+]
+(
+USB_DM 
+U1-1 IP2326-DM Passive 
+USB1-B7 TYPE-C-31-M-12-DN2 Passive 
+USB1-A7 TYPE-C-31-M-12-DN1 Passive 
+)
+(
+USB_DP 
+U1-2 IP2326-DP Passive 
+USB1-A6 TYPE-C-31-M-12-DP1 Passive 
+USB1-B6 TYPE-C-31-M-12-DP2 Passive 
+)
+(
+$1N70 
+U1-3 IP2326-VSET Passive 
+R6-2 Res_0603-2 Input   
+)
+(
+$1N26 
+U1-4 IP2326-NTC Passive 
+R5-2 Res_0603-2 Input   
+)
+(
+BAT_STAT 
+U1-5 IP2326-BAT_STAT Passive 
+Q3-1 SI2300_C5224175-G Passive 
+R19-1 Res_0603-1 Input   
+U7-11 STM32F103C8T6-PA1 Passive 
+)
+(
+LED 
+U1-6 IP2326-LED Passive 
+R3-2 Res_0603-2 Input   
+Q2-1 SI2300_C5224175-G Passive 
+R18-1 Res_0603-1 Input   
+)
+(
+$1N24 
+U1-7 IP2326-TIME_SET Passive 
+R8-2 Res_0603-2 Input   
+)
+(
+$1N71 
+U1-8 IP2326-VIN_UVSET Passive 
+R1-2 Res_0603-2 Input   
+)
+(
+OVSET 
+U1-9 IP2326-VIN_OVSET Passive 
+R2-2 Res_0603-2 Input   
+)
+(
+$1N16 
+U1-10 IP2326-CON_SEL Passive 
+R7-2 Res_0603-2 Input   
+)
+(
+$1N18 
+U1-11 IP2326-ISET Passive 
+R4-2 Res_0603-2 Input   
+)
+(
+VIN 
+U1-12 IP2326-EN Passive 
+L1-2 FXL0420-2R2-M-2 Passive 
+C7-1 CAP_0603-1 Input   
+R9-2 Res_0603-2 Input   
+R10-2 Res_0603-2 Input   
+U3-2 WAFER-PH2.0-2PLB-2 Passive 
+USB1-A4B9 TYPE-C-31-M-12-VBUS Passive 
+USB1-B4A9 TYPE-C-31-M-12-VBUS Passive 
+R28-1 Res_0603-1 Input   
+)
+(
+$1N5 
+U1-13 IP2326-VIN Passive 
+C1-2 CAP_0603-2 Input   
+R9-1 Res_0603-1 Input   
+)
+(
+$1N20 
+U1-14 IP2326-BST Passive 
+C2-2 CAP_0603-2 Input   
+)
+(
+$1N1 
+U1-15 IP2326-LX Passive 
+U1-16 IP2326-LX Passive 
+U1-17 IP2326-LX Passive 
+L1-1 FXL0420-2R2-M-1 Passive 
+C2-1 CAP_0603-1 Input   
+)
+(
+GND 
+U1-18 IP2326-PGND Passive 
+U1-25 IP2326-EP Passive 
+U2-8 CW1035ALAP-VSS Passive 
+Q1-3 FS4468-S Passive 
+Q1-2 FS4468-S Passive 
+Q1-1 FS4468-S Passive 
+C7-2 CAP_0603-2 Input   
+C1-1 CAP_0603-1 Input   
+R10-1 Res_0603-1 Input   
+C3-1 CAP_0603-1 Input   
+C4-1 CAP_0603-1 Input   
+C5-1 CAP_0603-1 Input   
+C6-1 CAP_0603-1 Input   
+R7-1 Res_0603-1 Input   
+R4-1 Res_0603-1 Input   
+R8-1 Res_0603-1 Input   
+LED1-2 KT-0603W-K Passive 
+C11-2 CAP_0603-2 Input   
+C9-2 CAP_0603-2 Input   
+C8-1 CAP_0603-1 Input   
+C10-1 CAP_0603-1 Input   
+R13-1 Res_0603-1 Input   
+R17-2 HNTC-103F3435FA-2 Passive 
+R5-1 Res_0603-1 Input   
+R6-1 Res_0603-1 Input   
+R1-1 Res_0603-1 Input   
+R2-1 Res_0603-1 Input   
+Q2-2 SI2300_C5224175-S Passive 
+R18-2 Res_0603-2 Input   
+Q3-2 SI2300_C5224175-S Passive 
+R19-2 Res_0603-2 Input   
+USB1-A1B12 TYPE-C-31-M-12-GND Passive 
+USB1-B1A12 TYPE-C-31-M-12-GND Passive 
+USB1-4 TYPE-C-31-M-12-EH Passive 
+USB1-3 TYPE-C-31-M-12-EH Passive 
+USB1-2 TYPE-C-31-M-12-EH Passive 
+USB1-1 TYPE-C-31-M-12-EH Passive 
+R20-2 Res_0603-2 Input   
+R21-2 Res_0603-2 Input   
+)
+(
+$1N10 
+U1-19 IP2326-VSYS Passive 
+U1-20 IP2326-VSYS Passive 
+C3-2 CAP_0603-2 Input   
+C4-2 CAP_0603-2 Input   
+)
+(
+BAT+ 
+U1-21 IP2326-VOUT Passive 
+U1-22 IP2326-VOUT Passive 
+C5-2 CAP_0603-2 Input   
+C6-2 CAP_0603-2 Input   
+R12-1 Res_0603-1 Input   
+C9-1 CAP_0603-1 Input   
+H1-1 HDR-F_2.54_1x4P-1 Passive 
+F1-1 1206TD-3A-1 Passive 
+D1-1 SMAJ15A-K Passive 
+)
+(
+$1N43 
+U2-1 CW1035ALAP-VDD Passive 
+R12-2 Res_0603-2 Input   
+)
+(
+$1N46 
+U2-2 CW1035ALAP-VC2 Passive 
+R11-2 Res_0603-2 Input   
+)
+(
+$1N48 
+U2-3 CW1035ALAP-VM Passive 
+C10-2 CAP_0603-2 Input   
+R13-2 Res_0603-2 Input   
+)
+(
+$1N55 
+U2-5 CW1035ALAP-OT Passive 
+R14-1 Res_0603-1 Input   
+)
+(
+$1N50 
+U2-6 CW1035ALAP-DO Passive 
+R15-1 Res_0603-1 Input   
+)
+(
+$1N38 
+U2-7 CW1035ALAP-VC1 Passive 
+R16-1 Res_0603-1 Input   
+)
+(
+MCU-GND 
+Q1-8 FS4468-D Passive 
+Q1-7 FS4468-D Passive 
+Q1-6 FS4468-D Passive 
+Q1-5 FS4468-D Passive 
+U3-1 WAFER-PH2.0-2PLB-1 Passive 
+H1-4 HDR-F_2.54_1x4P-4 Passive 
+D1-2 SMAJ15A-A Passive 
+U4-4 TPS62933FDRLR-GND Passive 
+C12-2 CAP_1206-2 Input   
+C13-2 CAP_1206-2 Input   
+C14-2 CAP_0805-2 Input   
+C15-2 CAP_1206-2 Input   
+C16-2 CAP_1206-2 Input   
+C17-2 CAP_0805-2 Input   
+C19-2 CAP_0805-2 Input   
+R23-2 Res_0603-2 Input   
+U5-4 TPS62933FDRLR-GND Passive 
+C20-2 CAP_1206-2 Input   
+C21-2 CAP_1206-2 Input   
+C22-2 CAP_0805-2 Input   
+C23-2 CAP_1206-2 Input   
+C24-2 CAP_1206-2 Input   
+C25-2 CAP_0805-2 Input   
+C27-2 CAP_0805-2 Input   
+R25-2 Res_0603-2 Input   
+U6-2 TLV75533PDBVR-GND Passive 
+C28-2 CAP_0805-2 Input   
+C29-2 CAP_0805-2 Input   
+C30-2 CAP_0805-2 Input   
+C31-2 CAP_0805-2 Input   
+Q5-2 S8050-E Input   
+R38-2 Res_0603-2 Input   
+Q7-2 S8050-E Input   
+R39-2 Res_0603-2 Input   
+Q9-2 S8050-E Input   
+R40-2 Res_0603-2 Input   
+Q11-2 S8050-E Input   
+R27-2 Res_0603-2 Input   
+C32-2 CAP_0805-2 Input   
+R29-2 Res_0603-2 Input   
+C33-2 CAP_0805-2 Input   
+R41-2 Res_0603-2 Input   
+U7-8 STM32F103C8T6-VSSA Passive 
+U7-23 STM32F103C8T6-VSS_1 Passive 
+U7-35 STM32F103C8T6-VSS_2 Passive 
+U7-47 STM32F103C8T6-VSS_3 Passive 
+C34-2 CAP_0805-2 Input   
+C35-2 CAP_0805-2 Input   
+C36-2 CAP_0805-2 Input   
+C37-2 CAP_0805-2 Input   
+C38-2 CAP_0805-2 Input   
+C39-2 CAP_1206-2 Input   
+C40-2 CAP_0805-2 Input   
+C41-2 CAP_0805-2 Input   
+C42-2 CAP_0805-2 Input   
+R45-2 Res_0603-2 Input   
+R46-2 Res_0603-2 Input   
+LED2-1 NCD0603G1-K Input   
+J5-2 X8821WVS-04-9TSN-2 Passive 
+J6-5 X8821WVS-05-9TSN-5 Passive 
+J7-3 X8821WVS-03-9TSN-3 Passive 
+SW1-3 4.5x4.5x5.5塑料头轻触开关-3 Passive 
+SW2-3 4.5x4.5x5.5塑料头轻触开关-3 Passive 
+SW3-3 4.5x4.5x5.5塑料头轻触开关-3 Passive 
+SW4-3 4.5x4.5x5.5塑料头轻触开关-3 Passive 
+LED3-1 NCD0603R1_C84263-K Input   
+)
+(
+$1N51 
+Q1-4 FS4468-G Passive 
+R15-2 Res_0603-2 Input   
+)
+(
+$1N22 
+R3-1 Res_0603-1 Input   
+LED1-1 KT-0603W-A Passive 
+)
+(
+B1+ 
+R16-2 Res_0603-2 Input   
+C11-1 CAP_0603-1 Input   
+)
+(
+B2+ 
+R11-1 Res_0603-1 Input   
+C8-2 CAP_0603-2 Input   
+)
+(
+$1N56 
+R17-1 HNTC-103F3435FA-1 Passive 
+R14-2 Res_0603-2 Input   
+)
+(
+$1N81 
+H1-2 HDR-F_2.54_1x4P-2 Passive 
+Q3-3 SI2300_C5224175-D Passive 
+)
+(
+$1N75 
+H1-3 HDR-F_2.54_1x4P-3 Passive 
+Q2-3 SI2300_C5224175-D Passive 
+)
+(
+USB_CC1 
+USB1-A5 TYPE-C-31-M-12-CC1 Passive 
+R20-1 Res_0603-1 Input   
+)
+(
+USB_CC2 
+USB1-B5 TYPE-C-31-M-12-CC2 Passive 
+R21-1 Res_0603-1 Input   
+)
+(
+BAT_SYS 
+F1-2 1206TD-3A-2 Passive 
+U4-2 TPS62933FDRLR-EN Passive 
+U4-3 TPS62933FDRLR-VIN Passive 
+C12-1 CAP_1206-1 Input   
+C13-1 CAP_1206-1 Input   
+C14-1 CAP_0805-1 Input   
+U5-2 TPS62933FDRLR-EN Passive 
+U5-3 TPS62933FDRLR-VIN Passive 
+C20-1 CAP_1206-1 Input   
+C21-1 CAP_1206-1 Input   
+C22-1 CAP_0805-1 Input   
+R26-1 Res_0603-1 Input   
+)
+(
+SW_7V2 
+U4-5 TPS62933FDRLR-SW Passive 
+L2-1 CKCS8040-6.8uH/M-1 Passive 
+C18-2 CAP_0805-2 Input   
+)
+(
+BST_7V2 
+U4-6 TPS62933FDRLR-BST Passive 
+C18-1 CAP_0805-1 Input   
+)
+(
+SS_7V2 
+U4-7 TPS62933FDRLR-SS Passive 
+C19-1 CAP_0805-1 Input   
+)
+(
+FB_7V2 
+U4-8 TPS62933FDRLR-FB Passive 
+R22-2 Res_0603-2 Input   
+R23-1 Res_0603-1 Input   
+)
+(
+7V2 
+L2-2 CKCS8040-6.8uH/M-2 Passive 
+C15-1 CAP_1206-1 Input   
+C16-1 CAP_1206-1 Input   
+C17-1 CAP_0805-1 Input   
+R22-1 Res_0603-1 Input   
+Q4-3 AO4407A-S Passive 
+R30-1 Res_0603-1 Input   
+Q8-3 AO4407A-S Passive 
+R32-1 Res_0603-1 Input   
+)
+(
+SW_3V6 
+U5-5 TPS62933FDRLR-SW Passive 
+L3-1 APSWPA5040S4R7MTF-1 Passive 
+C26-2 CAP_0805-2 Input   
+)
+(
+BST_3V6 
+U5-6 TPS62933FDRLR-BST Passive 
+C26-1 CAP_0805-1 Input   
+)
+(
+SS_3V6 
+U5-7 TPS62933FDRLR-SS Passive 
+C27-1 CAP_0805-1 Input   
+)
+(
+FB_3V6 
+U5-8 TPS62933FDRLR-FB Passive 
+R24-2 Res_0603-2 Input   
+R25-1 Res_0603-1 Input   
+)
+(
+3V6 
+L3-2 APSWPA5040S4R7MTF-2 Passive 
+C23-1 CAP_1206-1 Input   
+C24-1 CAP_1206-1 Input   
+C25-1 CAP_0805-1 Input   
+R24-1 Res_0603-1 Input   
+U6-1 TLV75533PDBVR-IN Passive 
+U6-3 TLV75533PDBVR-EN Passive 
+C28-1 CAP_0805-1 Input   
+C30-1 CAP_0805-1 Input   
+Q6-3 AO4407A-S Passive 
+R31-1 Res_0603-1 Input   
+Q10-3 AO4407A-S Passive 
+R33-1 Res_0603-1 Input   
+)
+(
+P3V3 
+U6-5 TLV75533PDBVR-OUT Passive 
+C29-1 CAP_0805-1 Input   
+C31-1 CAP_0805-1 Input   
+U7-1 STM32F103C8T6-VBAT Passive 
+U7-9 STM32F103C8T6-VDDA Passive 
+U7-24 STM32F103C8T6-VDD_1 Passive 
+U7-36 STM32F103C8T6-VDD_2 Passive 
+U7-48 STM32F103C8T6-VDD_3 Passive 
+C34-1 CAP_0805-1 Input   
+C35-1 CAP_0805-1 Input   
+C36-1 CAP_0805-1 Input   
+C37-1 CAP_0805-1 Input   
+C38-1 CAP_0805-1 Input   
+C39-1 CAP_1206-1 Input   
+R42-1 Res_0603-1 Input   
+R43-1 Res_0603-1 Input   
+R44-1 Res_0603-1 Input   
+R49-1 Res_0603-1 Input   
+R50-1 Res_0603-1 Input   
+R51-1 Res_0603-1 Input   
+J5-1 X8821WVS-04-9TSN-1 Passive 
+J6-1 X8821WVS-05-9TSN-1 Passive 
+)
+(
+MOD_L_7V2 
+Q4-8 AO4407A-D Passive 
+)
+(
+G_L_7V2 
+Q4-4 AO4407A-G Passive 
+Q5-3 S8050-C Input   
+R30-2 Res_0603-2 Input   
+)
+(
+B_L_7V2 
+Q5-1 S8050-B Input   
+R34-2 Res_0603-2 Input   
+R38-1 Res_0603-1 Input   
+)
+(
+MOD_L_PWR_EN 
+R34-1 Res_0603-1 Input   
+R35-1 Res_0603-1 Input   
+U7-45 STM32F103C8T6-PB8 Passive 
+)
+(
+MOD_L_3V6 
+Q6-8 AO4407A-D Passive 
+)
+(
+G_L_3V6 
+Q6-4 AO4407A-G Passive 
+Q7-3 S8050-C Input   
+R31-2 Res_0603-2 Input   
+)
+(
+B_L_3V6 
+Q7-1 S8050-B Input   
+R35-2 Res_0603-2 Input   
+R39-1 Res_0603-1 Input   
+)
+(
+MOD_R_7V2 
+Q8-8 AO4407A-D Passive 
+)
+(
+G_R_7V2 
+Q8-4 AO4407A-G Passive 
+Q9-3 S8050-C Input   
+R32-2 Res_0603-2 Input   
+)
+(
+B_R_7V2 
+Q9-1 S8050-B Input   
+R36-2 Res_0603-2 Input   
+R40-1 Res_0603-1 Input   
+)
+(
+MOD_R_PWR_EN 
+R36-1 Res_0603-1 Input   
+R37-1 Res_0603-1 Input   
+U7-46 STM32F103C8T6-PB9 Passive 
+)
+(
+MOD_R_3V6 
+Q10-8 AO4407A-D Passive 
+)
+(
+G_R_3V6 
+Q10-4 AO4407A-G Passive 
+Q11-3 S8050-C Input   
+R33-2 Res_0603-2 Input   
+)
+(
+B_R_3V6 
+Q11-1 S8050-B Input   
+R37-2 Res_0603-2 Input   
+R41-1 Res_0603-1 Input   
+)
+(
+BAT_ADC 
+R26-2 Res_0603-2 Input   
+R27-1 Res_0603-1 Input   
+C32-1 CAP_0805-1 Input   
+U7-10 STM32F103C8T6-PA0-WKUP Passive 
+)
+(
+VBUS_SENSE 
+R28-2 Res_0603-2 Input   
+R29-1 Res_0603-1 Input   
+C33-1 CAP_0805-1 Input   
+U7-33 STM32F103C8T6-PA12 Passive 
+)
+(
+PTT 
+U7-2 STM32F103C8T6-PC13-TAMPER-RTC Passive 
+R49-2 Res_0603-2 Input   
+SW1-1 4.5x4.5x5.5塑料头轻触开关-1 Passive 
+)
+(
+KEY_UP 
+U7-3 STM32F103C8T6-PC14-OSC32_IN Passive 
+R50-2 Res_0603-2 Input   
+SW2-1 4.5x4.5x5.5塑料头轻触开关-1 Passive 
+)
+(
+KEY_DOWN 
+U7-4 STM32F103C8T6-PC15-OSC32_OUT Passive 
+R51-2 Res_0603-2 Input   
+SW3-1 4.5x4.5x5.5塑料头轻触开关-1 Passive 
+)
+(
+OSC_IN 
+U7-5 STM32F103C8T6-PD0-OSC_IN Passive 
+Y1-1 NX3225GD-8MHZ-STD-CRA-3-1 Input   
+C41-1 CAP_0805-1 Input   
+)
+(
+OSC_OUT 
+U7-6 STM32F103C8T6-PD1-OSC_OUT Passive 
+Y1-2 NX3225GD-8MHZ-STD-CRA-3-GND Input   
+C42-1 CAP_0805-1 Input   
+)
+(
+NRST 
+U7-7 STM32F103C8T6-NRST Passive 
+C40-1 CAP_0805-1 Input   
+R44-2 Res_0603-2 Input   
+J6-4 X8821WVS-05-9TSN-4 Passive 
+SW4-1 4.5x4.5x5.5塑料头轻触开关-1 Passive 
+)
+(
+LED_GREEN 
+U7-12 STM32F103C8T6-PA2 Passive 
+R47-1 Res_0603-1 Input   
+)
+(
+LED_RED 
+U7-13 STM32F103C8T6-PA3 Passive 
+R48-1 Res_0603-1 Input   
+)
+(
+NSS_L 
+U7-14 STM32F103C8T6-PA4 Passive 
+)
+(
+SPI1_SCK 
+U7-15 STM32F103C8T6-PA5 Passive 
+)
+(
+SPI1_MISO 
+U7-16 STM32F103C8T6-PA6 Passive 
+)
+(
+SPI1_MOSI 
+U7-17 STM32F103C8T6-PA7 Passive 
+)
+(
+NSS_R 
+U7-18 STM32F103C8T6-PB0 Passive 
+)
+(
+BUSY_L 
+U7-19 STM32F103C8T6-PB1 Passive 
+)
+(
+BOOT1 
+U7-20 STM32F103C8T6-PB2 Passive 
+R46-1 Res_0603-1 Input   
+)
+(
+BUSY_R 
+U7-21 STM32F103C8T6-PB10 Passive 
+)
+(
+DIO5_R 
+U7-25 STM32F103C8T6-PB12 Passive 
+)
+(
+DIO6_R 
+U7-26 STM32F103C8T6-PB13 Passive 
+)
+(
+DIO7_R 
+U7-27 STM32F103C8T6-PB14 Passive 
+)
+(
+DIO8_R 
+U7-28 STM32F103C8T6-PB15 Passive 
+)
+(
+DIO7_L 
+U7-29 STM32F103C8T6-PA8 Passive 
+)
+(
+UART1_TX 
+U7-30 STM32F103C8T6-PA9 Passive 
+J7-1 X8821WVS-03-9TSN-1 Passive 
+)
+(
+UART1_RX 
+U7-31 STM32F103C8T6-PA10 Passive 
+J7-2 X8821WVS-03-9TSN-2 Passive 
+)
+(
+DIO8_L 
+U7-32 STM32F103C8T6-PA11 Passive 
+)
+(
+SWDIO 
+U7-34 STM32F103C8T6-PA13 Passive 
+J6-2 X8821WVS-05-9TSN-2 Passive 
+)
+(
+SWCLK 
+U7-37 STM32F103C8T6-PA14 Passive 
+J6-3 X8821WVS-05-9TSN-3 Passive 
+)
+(
+NRESET_L 
+U7-38 STM32F103C8T6-PA15 Passive 
+)
+(
+NRESET_R 
+U7-39 STM32F103C8T6-PB3 Passive 
+)
+(
+DIO5_L 
+U7-40 STM32F103C8T6-PB4 Passive 
+)
+(
+DIO6_L 
+U7-41 STM32F103C8T6-PB5 Passive 
+)
+(
+OLED_SCL 
+U7-42 STM32F103C8T6-PB6 Passive 
+R42-2 Res_0603-2 Input   
+J5-3 X8821WVS-04-9TSN-3 Passive 
+)
+(
+OLED_SDA 
+U7-43 STM32F103C8T6-PB7 Passive 
+R43-2 Res_0603-2 Input   
+J5-4 X8821WVS-04-9TSN-4 Passive 
+)
+(
+BOOT0 
+U7-44 STM32F103C8T6-BOOT0 Passive 
+R45-1 Res_0603-1 Input   
+)
+(
+GREEN_A 
+R47-2 Res_0603-2 Input   
+LED2-2 NCD0603G1-A Input   
+)
+(
+RED_A 
+R48-2 Res_0603-2 Input   
+LED3-2 NCD0603R1_C84263-A Input   
+)
