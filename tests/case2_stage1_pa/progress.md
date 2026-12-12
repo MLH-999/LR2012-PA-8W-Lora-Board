@@ -1,6 +1,6 @@
 # 进度：LR2012 一级原理图与一级 PA（执行模型：K3.1 Pro）
 
-## 当前状态：电源整改及 R21 EP33 引脚封装映射已完成，ERC 清零（2026-12-11）
+## 当前状态：R5 已修复 VBAT/VPAX 实际断线，在线重开与 34 项检查通过（2026-12-12）
 
 - 工程：`major_pcb/LR2012一级原理图`；P21 为 LR2012 主体，P22 为一级 PA。
 - 三轮均执行“写入→`waitForAllDocsConsistent`→读回→ERC→Protel2 网表→截图→在线保存”。未重画整页，未改动 SPI/BUSY/NRESET 等控制口的直连方式。
@@ -103,8 +103,19 @@
 - 证据：`docs/p21_state_k31pro.png`、`docs/p22_state_k31pro.png`、`eda-work/p21p22_k8_online_reopened.net`、`eda-work/k8_online_reopen_verify_result.json`。
 - GitHub commit：`94fe442c557157453680d34e7805f7805b19a952`。
 
+## R5：VBAT/VPAX 电源断线修复（2026-12-12）
+
+- 当前在线截图和逐脚网表发现：FB2、C52、C53、C54、C55 的所有引脚均无网络；VBAT 只剩 U3-17 单脚，VPAX 两侧去耦均未接入。此前仅凭 ERC=0 验收不充分，本轮以实际网表连接为准。
+- 只补 10 根短导线，不改器件、位号、取值和布局：`P3V3 → FB2 → VBAT`，C52=470pF、C53=4.7µF 对地；C54=2.2µF 接 VPAX1 对地，C55=2.2µF 接 VPAX 对地。
+- 最终网表：`P3V3` 含 FB2-1；`VBAT = U3-17 + FB2-2 + C52-1 + C53-1`；`VPAX1 = U3-13 + FB3-1 + C54-1`；`VPAX = U3-2 + FB3-2 + C55-1`；四只新增电容另一端均接 GND。
+- 34/34 项检查通过，覆盖 VDCC、VBAT、VPAX、VR_PA、SIMO、32M 晶振、NRESET、射频开关供电和接地。除原先悬空的 FB2/C52～C55 共 10 个引脚外，其它器件引脚网络零变化。
+- 已在线保存、关闭并重开 P21：重开前后均为 44 个器件、110 根导线；52 个网络语义完全一致；ERC `error=0`、`fatalError=0`。
+- 证据：`eda-work/power_audit_r1_current.json`、`eda-work/power_audit_r1_current.net`、`eda-work/power_audit_r2_connected.json`、`eda-work/power_audit_r2_checks.json`、`eda-work/power_audit_r3_online_reopen.json`、`eda-work/power_audit_r3_online_reopen.net`、`eda-work/power_audit_r3_checks.json`、`eda-work/power_audit_r3_reopen_compare.json`。
+- 最终截图：`eda-work/power_audit_P21_fixed.png`，已确认磁珠、电容和电源/地旗标之间导线连续。
+
 ## 本轮提交
 
 - R1～R3 已提交并推送：`d7df1a31328ea8ef14d396176804f2d2f84f16d2`。
 - R4 仅提交 VPAX 修正、快速检查证据、最终截图和本进度记录；不暂存 `eda-work/eda_local.py`，不纳入无关历史临时文件。
 - R4 提交信息：`K3.1-Pro修正VPAX：补FB3磁珠并将两侧电容改为2.2uF`。
+- R5 仅提交本轮 `eda-work/power_audit_*` 修复脚本、网表、审计结果和截图，以及本进度记录；不纳入其它无关文件。

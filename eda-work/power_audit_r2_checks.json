@@ -1,0 +1,296 @@
+{
+  "netlist": "C:\\Users\\Administrator\\Documents\\kimi\\Workspaces\\LR2012+PA（8W）+参赛\\LR2012-PA-8W-Lora-Board\\eda-work\\power_audit_r2_connected.net",
+  "checksPassed": 34,
+  "checksTotal": 34,
+  "failed": [],
+  "checks": [
+    {
+      "check": "VDCC1仅接磁珠输入",
+      "pass": true,
+      "expectedNet": "VDCC1",
+      "missing": [],
+      "actualRefs": [
+        "FB1-1",
+        "U3-12"
+      ]
+    },
+    {
+      "check": "VDCC2磁珠后与滤波电容",
+      "pass": true,
+      "expectedNet": "VDCC",
+      "missing": [],
+      "actualRefs": [
+        "C16-2",
+        "C17-2",
+        "FB1-2",
+        "U3-26"
+      ]
+    },
+    {
+      "check": "VBAT磁珠馈电及470pF/4.7uF",
+      "pass": true,
+      "expectedNet": "VBAT",
+      "missing": [],
+      "actualRefs": [
+        "C52-1",
+        "C53-1",
+        "FB2-2",
+        "U3-17"
+      ]
+    },
+    {
+      "check": "VPAX1磁珠输入及2.2uF",
+      "pass": true,
+      "expectedNet": "VPAX1",
+      "missing": [],
+      "actualRefs": [
+        "C54-1",
+        "FB3-1",
+        "U3-13"
+      ]
+    },
+    {
+      "check": "VPAX2磁珠输出及2.2uF",
+      "pass": true,
+      "expectedNet": "VPAX",
+      "missing": [],
+      "actualRefs": [
+        "C55-1",
+        "FB3-2",
+        "U3-2"
+      ]
+    },
+    {
+      "check": "FB2输入接P3V3",
+      "pass": true,
+      "ref": "FB2-1",
+      "expectedNet": "P3V3",
+      "actualNet": "P3V3"
+    },
+    {
+      "check": "C16-1接地",
+      "pass": true,
+      "ref": "C16-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C17-1接地",
+      "pass": true,
+      "ref": "C17-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C52-2接地",
+      "pass": true,
+      "ref": "C52-2",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C53-2接地",
+      "pass": true,
+      "ref": "C53-2",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C54-2接地",
+      "pass": true,
+      "ref": "C54-2",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C55-2接地",
+      "pass": true,
+      "ref": "C55-2",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "VR_PA去耦",
+      "pass": true,
+      "expectedNet": "VR_PA",
+      "missing": [],
+      "actualRefs": [
+        "C11-2",
+        "C18-2",
+        "L2-1",
+        "L6-1",
+        "L6-2",
+        "U3-1",
+        "U3-27",
+        "U3-28"
+      ]
+    },
+    {
+      "check": "C11-1接地",
+      "pass": true,
+      "ref": "C11-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C18-1接地",
+      "pass": true,
+      "ref": "C18-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "U3-15接地",
+      "pass": true,
+      "ref": "U3-15",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "U3-30接地",
+      "pass": true,
+      "ref": "U3-30",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "U3-33接地",
+      "pass": true,
+      "ref": "U3-33",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "SIMO LXB接L7-1",
+      "pass": true,
+      "ref": "U3-14",
+      "expectedNet": "$21N196",
+      "actualNet": "$21N196"
+    },
+    {
+      "check": "SIMO LXA接L7-2",
+      "pass": true,
+      "ref": "U3-16",
+      "expectedNet": "$21N179",
+      "actualNet": "$21N179"
+    },
+    {
+      "check": "SIMO两端不得短路",
+      "pass": true,
+      "L7-1": "$21N196",
+      "L7-2": "$21N179"
+    },
+    {
+      "check": "32M晶振XTA",
+      "pass": true,
+      "expectedNet": "$21N115",
+      "missing": [],
+      "actualRefs": [
+        "C19-2",
+        "U3-4",
+        "Y2-1"
+      ]
+    },
+    {
+      "check": "32M晶振XTB",
+      "pass": true,
+      "expectedNet": "$21N122",
+      "missing": [],
+      "actualRefs": [
+        "C20-2",
+        "U3-5",
+        "Y2-3"
+      ]
+    },
+    {
+      "check": "C19-1接地",
+      "pass": true,
+      "ref": "C19-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "C20-1接地",
+      "pass": true,
+      "ref": "C20-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "NRESET上拉及滤波",
+      "pass": true,
+      "expectedNet": "NRESET",
+      "missing": [],
+      "actualRefs": [
+        "C21-2",
+        "J1-8",
+        "R4-1",
+        "U3-20"
+      ]
+    },
+    {
+      "check": "NRESET上拉P3V3",
+      "pass": true,
+      "ref": "R4-2",
+      "expectedNet": "P3V3",
+      "actualNet": "P3V3"
+    },
+    {
+      "check": "NRESET电容接地",
+      "pass": true,
+      "ref": "C21-1",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "U4-8射频开关供电",
+      "pass": true,
+      "ref": "U4-8",
+      "expectedNet": "P3V3",
+      "actualNet": "P3V3"
+    },
+    {
+      "check": "U4-9射频开关供电",
+      "pass": true,
+      "ref": "U4-9",
+      "expectedNet": "P3V3",
+      "actualNet": "P3V3"
+    },
+    {
+      "check": "U4-12射频开关EP接地",
+      "pass": true,
+      "ref": "U4-12",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "U4-13射频开关EP接地",
+      "pass": true,
+      "ref": "U4-13",
+      "expectedNet": "GND",
+      "actualNet": "GND"
+    },
+    {
+      "check": "其它器件引脚网络零变化",
+      "pass": true,
+      "changedRefs": [
+        "C52-1",
+        "C52-2",
+        "C53-1",
+        "C53-2",
+        "C54-1",
+        "C54-2",
+        "C55-1",
+        "C55-2",
+        "FB2-1",
+        "FB2-2"
+      ],
+      "unexpectedRefs": []
+    },
+    {
+      "check": "电源及去耦器件无悬空引脚",
+      "pass": true,
+      "missing": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+const projectId='d68c5dab861e46ecb125114904b982b4',pageUuid='8176075c0e165cd6',id={projectId,schematicName:'Schematic1',pageName:'P22'},out={restored:[]};
+const tab=await eda.dmt_EditorControl.openDocument(pageUuid);await eda.dmt_EditorControl.waitForDocumentReady(tab||pageUuid,30000);
+for(const [x,y] of [[310,525],[255,570]]){const r=await eda.sch_SourcePrimitiveWire.add({...id,line:[[x,y],[x,y-5],[x,y]]});if(r&&r.ok===false)throw new Error(JSON.stringify(r.error));out.restored.push([x,y]);}
+await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:60000});await eda.dmt_EditorControl.openDocument(pageUuid);out.erc=await eda.sch_Drc.check(false,false,true);const f=await eda.sch_ManufactureData.getNetlistFile('repair_final_p22_p23','Protel2');out.netlist=await f.text();out.saved=await eda.sch_Document.save();return out;
