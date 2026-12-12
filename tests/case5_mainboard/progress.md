@@ -65,3 +65,16 @@
 3. 完成四组未选型和候选参数确认，回写 EDA 后再生成正式采购 BOM。
 4. 关闭充电 NTC 方案；完成固件双模块 TX 互斥、PTT 超时、低压禁止 TX 与上电时序。
 5. 8W 演示仅接频谱仪/功率计并经过足额衰减器或假负载；1W 日常版本仍需核对当地频段、占空比和法规。
+
+## R41～R43：电量灯电路收尾修复（2026-12-12 案例6 收尾）
+
+- R41 根因定位：LED5 区域存在一根 degenerate 乱线（primitiveId e096b55f，BAT_LED2_A 名下 16 点折返）与一根横跨 LED5 阴阳两极的 MCU-GND 桥线（be217e37），两线同压 K/A 引脚导致 LED5-1 被并入 BAT_LED2_A（R17 网表实证），与"批量加线"无关。U8-4 孤立（$5N164）系一根无名旧 L 形桩（d374121f，(95,730)→(75,700)）独占 GND 引脚。
+- R41 修复（P5）：删 e096b55f、be217e37；LED5 阳极改为 R54-1 垂线 (460,755)→(630,755)→(630,770) 单根 L 形 BAT_LED2_A 命名线，阴极 (560,770)→(590,770) MCU-GND 命名线，保证每引脚只被一根线端点压中。同轮重加 U8-4 GND 桩 (95,730)→(55,730)。
+- R42 排障：删无名旧桩与一根重复 MCU-GND 桩后 U8-4 再次悬空——确认**两根端点完全重合的同名导线会被编辑器合并为一个组，删任一 id 即删全组**。单根重加后 U8-4 并入 MCU-GND。
+- R42 修复（P4）：SW3-3（680,300）补 MCU-GND 命名桩 (680,300)→(695,300)，与旁边 degenerate 无名线（9aff191d，现 $4N109 悬浮告警）保持 5 单位间距未触碰。SW3-3 回归 MCU-GND，与 R40 基线一致。
+- R43 验证：全量网表 `eda-work/case6_r19_full.net` 与 R40 基线逐网对比——无网消失、无引脚丢失；新增 8 个 BAT_LED 网；MCU-GND 仅 +5（LED4/5/6/7-1、U8-4，SW3-3 属恢复基线无 diff）；P3V3+U8-8、OLED_SCL+U8-6、OLED_SDA+U8-7。差异与方案完全一致。
+- ERC **0 error / 115 warning**（含 $4N109 悬浮 1 条 = P4 degenerate 无名遗留线；NETOBJECTONGRID 114 条，较基线 111 多 3 条来自本轮新桩的半网格端点，warning 保留未隐藏）。
+- 持久化：在线 save 后关闭 P4/P5 重开，重开前后网表逐网零差异（`eda-work/case6_r19_reopen.net`）。
+- P5 截图 `eda-work/case6_r19_p5.png` 目检：U8 扇出无重叠，LED4-7 阴阳极走线分离，BAT_LED1..4 命名清晰。
+- 证据：`eda-work/c6_r17_p5.net`、`eda-work/k6_probe.js`、`eda-work/k6_probe_out.json`、`eda-work/case6_r18_p5.net`、`eda-work/case6_r18b_p5.net`、`eda-work/case6_r19_full.net`、`eda-work/case6_r19_reopen.net`、`eda-work/case6_r19_p5.png`。
+- 遗留待人工：P4 的 $4N109 degenerate 无名线（9aff191d）建议人工目视确认后删除；它不属任何网，仅为悬浮告警。
