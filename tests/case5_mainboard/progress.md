@@ -142,3 +142,19 @@
 - 存证：`eda-work/case7_r67_pcb.pdf`（getPdfFile merged；PCB 侧无 getPngFile API，PDF 为证据载体）。
 
 **新增证据文件**：`case7_r66_probe.js`、`case7_r66_outline.js`、`case7_r66b_holes.js`、`case7_r67_module_sockets.js`、`case7_r67b_ufl_fix.js`、`k7_pdf.js`、`case7_pdf.py`、`case7_r67_pcb.pdf`。
+
+## R68 PCB导入前网表闸门（2026-12-13 凌晨）——未通过，已停止
+
+- 计划执行 `pcb_Document.importChanges('c59b414f8abbd8a4', true)` 把 153 器件同步进 PCB3。
+- 导入前对比当前画布网表（`case7_r68_now.net`）与已验证基线（`case6_r19_full.net`）：
+  **语义级不一致**——107 vs 116 网；基线独有 9 网（含 **MCU-GND**、USB_DP、$1N×11）；
+  现状独有 21+ 网（$1N132~$1N489 等碎片化新网）；8 网引脚集不同（VIN、BAT+、GND、
+  BAT_STAT、USB_DM、B1+、LED、B2+）。器件属性字段顺序差异已排除（非连通性差异）。
+- 结论：P1 画布仍处于 R50-R65 损伤态（断线导致网络碎片化），**importChanges 会把错误
+  连通性固化进 PCB，已按停止规则取消导入**。
+- 恢复路径不变：用户 GUI 关工程选"不保存"重开，或重跑 case6_r44 两个脚本；
+  恢复判据 = 重导网表语义对比与 case6_r19_full.net 完全一致（107 网、无差异网）。
+- 恢复后再执行 importChanges（脚本模式照抄 case4_r3_import_changes.js，pcbUuid 换
+  5ba8e82ccfbe7d07）。注意导入前需处理占位焊盘编号与 J1/J2/J8/J9 器件封装的对应关系。
+
+**新增证据文件**：`case7_r68_netexport.js`、`case7_r68_now.net`。
