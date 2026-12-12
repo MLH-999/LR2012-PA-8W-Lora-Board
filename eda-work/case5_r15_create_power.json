@@ -1,0 +1,2796 @@
+{
+  "search": {
+    "SWPA5040S6R8MT": [
+      {
+        "uuid": "f62b316e35854d6dbbddb1cc25be233d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 0,
+        "name": "SWPA5040S6R8MT",
+        "symbolName": "SWPA5040S6R8M",
+        "symbolUuid": "f9c8368df63d4f68a070f345bf771330",
+        "footprintName": "IND-SMD_L5.0-W5.0_SWPA5040S",
+        "footprintUuid": "30645e94d466402380984a14fec8f385",
+        "model3DName": "IND-SMD_L5.0-W5.0-H4.0",
+        "model3DUuid": "bd3f7ae1fbb24d1889a82856c85797f1",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20221229/3202C83252665E50CE4C78C0C3ABF7C6.jpg",
+        "description": "电感值:6.8uH;精度:±20%;额定电流:2.5A;饱和电流(Isat):2.9A;类型:-;",
+        "manufacturer": "Sunlord(顺络)",
+        "manufacturerId": "SWPA5040S6R8MT",
+        "supplier": "LCSC",
+        "supplierId": "C36411",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±20% 2.9A",
+          "Supplier Part": "C36411",
+          "Manufacturer": "Sunlord(顺络)",
+          "Manufacturer Part": "SWPA5040S6R8MT",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20231024/317626D2AA2F8AB4113C1875E432E6E1.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f9c8368df63d4f68a070f345bf771330",
+          "Designator": "L?",
+          "Footprint": "30645e94d466402380984a14fec8f385",
+          "3D Model": "bd3f7ae1fbb24d1889a82856c85797f1",
+          "3D Model Title": "IND-SMD_L5.0-W5.0-H4.0",
+          "3D Model Transform": "196.85,196.85394,0,0,0,0,0,0,0",
+          "Value": "6.8uH",
+          "Tolerance": "±20%",
+          "Rated Current": "2.5A",
+          "Saturation Current (Isat)": "2.9A",
+          "DC Resistance (DCR)": "56mΩ",
+          "Type": "-",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:6.8uH;精度:±20%;额定电流:2.5A;饱和电流(Isat):2.9A;类型:-;"
+        },
+        "symbol": {
+          "name": "SWPA5040S6R8M",
+          "uuid": "f9c8368df63d4f68a070f345bf771330",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L5.0-W5.0_SWPA5040S",
+          "uuid": "30645e94d466402380984a14fec8f385",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L5.0-W5.0-H4.0",
+          "uuid": "bd3f7ae1fbb24d1889a82856c85797f1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "f50895aa5a8040cb9363fe5749de2f2f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 1,
+        "name": "APSWPA5040S6R8MTF",
+        "symbolName": "APSWPA5040S6R8MTF",
+        "symbolUuid": "1905d48074b84eff9158bc13fb070cf1",
+        "footprintName": "IND-SMD_L5.0-W5.0",
+        "footprintUuid": "4de6e59045f34c7ba2f10b79ca46f622",
+        "model3DName": "IND-SMD_L5.0-W5.0-H2.1",
+        "model3DUuid": "e753f207bf1c497f9d1d1cbffe665366",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230302/D5C7087796B33791389CA61CB4F73734.jpg",
+        "description": "电感值:6.8uH;精度:±20%;额定电流:2.5A;饱和电流(Isat):2.9A;类型:磁胶屏蔽绕线电感;",
+        "manufacturer": "APV(爱普微)",
+        "manufacturerId": "APSWPA5040S6R8MTF",
+        "supplier": "LCSC",
+        "supplierId": "C5363749",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±20% 2.9A",
+          "Supplier Part": "C5363749",
+          "Manufacturer": "APV(爱普微)",
+          "Manufacturer Part": "APSWPA5040S6R8MTF",
+          "Supplier Footprint": "SMD,5x5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230530/A928E36C9C0D5568E2FD40B807FF4643.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "1905d48074b84eff9158bc13fb070cf1",
+          "Designator": "U?",
+          "Footprint": "4de6e59045f34c7ba2f10b79ca46f622",
+          "3D Model": "e753f207bf1c497f9d1d1cbffe665366",
+          "3D Model Title": "IND-SMD_L5.0-W5.0-H2.1",
+          "3D Model Transform": "196.85,197.6374,0,90,0,0,0,0,0",
+          "Value": "6.8uH",
+          "Tolerance": "±20%",
+          "Rated Current": "2.5A",
+          "Saturation Current (Isat)": "2.9A",
+          "DC Resistance (DCR)": "56mΩ",
+          "Type": "磁胶屏蔽绕线电感",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:6.8uH;精度:±20%;额定电流:2.5A;饱和电流(Isat):2.9A;类型:磁胶屏蔽绕线电感;"
+        },
+        "symbol": {
+          "name": "APSWPA5040S6R8MTF",
+          "uuid": "1905d48074b84eff9158bc13fb070cf1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L5.0-W5.0",
+          "uuid": "4de6e59045f34c7ba2f10b79ca46f622",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L5.0-W5.0-H2.1",
+          "uuid": "e753f207bf1c497f9d1d1cbffe665366",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "SWPA5040S4R7MT": [
+      {
+        "uuid": "c97f77c4e570486cac952cd3c4c96431",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 0,
+        "name": "SWPA5040S4R7MT",
+        "symbolName": "SWPA5040S4R7MT",
+        "symbolUuid": "346fb912224b49128cedac807768c4bb",
+        "footprintName": "IND-SMD_L5.0-W5.0-P3.60_SMNR5040",
+        "footprintUuid": "21b1519f6aaa4a35b4b4ed778b62f0b8",
+        "model3DName": "IND-SMD_L5.0-W5.0-H4.0",
+        "model3DUuid": "bd3f7ae1fbb24d1889a82856c85797f1",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20221230/5D3F3B60A52BBE34E311D98E7E335D50.jpg",
+        "description": "电感值:4.7uH;精度:±20%;额定电流:-;类型:绕线电感;",
+        "manufacturer": "Sunlord(顺络)",
+        "manufacturerId": "SWPA5040S4R7MT",
+        "supplier": "LCSC",
+        "supplierId": "C48496",
+        "otherProperty": {
+          "LCSC Part Name": "4.7uH ±20%",
+          "Supplier Part": "C48496",
+          "Manufacturer": "Sunlord(顺络)",
+          "Manufacturer Part": "SWPA5040S4R7MT",
+          "Supplier Footprint": "SMD,5x5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SWPA5040S4R7MT/49503.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "346fb912224b49128cedac807768c4bb",
+          "Designator": "L?",
+          "Footprint": "21b1519f6aaa4a35b4b4ed778b62f0b8",
+          "3D Model": "bd3f7ae1fbb24d1889a82856c85797f1",
+          "3D Model Title": "IND-SMD_L5.0-W5.0-H4.0",
+          "3D Model Transform": "196.85,196.85394,0,0,0,0,0,0,0",
+          "Value": "4.7uH",
+          "Tolerance": "±20%",
+          "Current Rating": "-",
+          "DC Resistance(DCR)": "-",
+          "Type": "绕线电感",
+          "Application Grade": "消费级",
+          "Name": "={Value}",
+          "Description": "电感值:4.7uH;精度:±20%;额定电流:-;类型:绕线电感;"
+        },
+        "symbol": {
+          "name": "SWPA5040S4R7MT",
+          "uuid": "346fb912224b49128cedac807768c4bb",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L5.0-W5.0-P3.60_SMNR5040",
+          "uuid": "21b1519f6aaa4a35b4b4ed778b62f0b8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L5.0-W5.0-H4.0",
+          "uuid": "bd3f7ae1fbb24d1889a82856c85797f1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "5c9f52d6deaa4bafa5cd3aea5ed8fc0b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 1,
+        "name": "APSWPA5040S4R7MTF",
+        "symbolName": "APSWPA5040S4R7MTF",
+        "symbolUuid": "c0808992a5b2499197dfe71d003110bd",
+        "footprintName": "IND-SMD_L5.0-W5.0",
+        "footprintUuid": "4de6e59045f34c7ba2f10b79ca46f622",
+        "model3DName": "IND-SMD_L5.0-W5.0-H2.1",
+        "model3DUuid": "e753f207bf1c497f9d1d1cbffe665366",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230302/506E47422A09B19D9186F26A565C579B.jpg",
+        "description": "电感值:4.7uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.5A;类型:磁胶屏蔽绕线电感;",
+        "manufacturer": "APV(爱普微)",
+        "manufacturerId": "APSWPA5040S4R7MTF",
+        "supplier": "LCSC",
+        "supplierId": "C5363753",
+        "otherProperty": {
+          "LCSC Part Name": "4.7uH ±20% 3.5A",
+          "Supplier Part": "C5363753",
+          "Manufacturer": "APV(爱普微)",
+          "Manufacturer Part": "APSWPA5040S4R7MTF",
+          "Supplier Footprint": "SMD,5x5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230530/A928E36C9C0D5568E2FD40B807FF4643.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "c0808992a5b2499197dfe71d003110bd",
+          "Designator": "L?",
+          "Footprint": "4de6e59045f34c7ba2f10b79ca46f622",
+          "3D Model": "e753f207bf1c497f9d1d1cbffe665366",
+          "3D Model Title": "IND-SMD_L5.0-W5.0-H2.1",
+          "3D Model Transform": "196.85,197.6374,0,90,0,0,0,0,0",
+          "Value": "4.7uH",
+          "Tolerance": "±20%",
+          "Rated Current": "3A",
+          "Saturation Current (Isat)": "3.5A",
+          "DC Resistance (DCR)": "41mΩ",
+          "Type": "磁胶屏蔽绕线电感",
+          "Ratings": "-",
+          "Name": "={Value}",
+          "Description": "电感值:4.7uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.5A;类型:磁胶屏蔽绕线电感;"
+        },
+        "symbol": {
+          "name": "APSWPA5040S4R7MTF",
+          "uuid": "c0808992a5b2499197dfe71d003110bd",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L5.0-W5.0",
+          "uuid": "4de6e59045f34c7ba2f10b79ca46f622",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L5.0-W5.0-H2.1",
+          "uuid": "e753f207bf1c497f9d1d1cbffe665366",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "6.8uH 4A": [
+      {
+        "uuid": "7aa455cf9e9f4bd9a08a548b01808a48",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "6.8UH(LIKESMCJ)",
+        "symbolName": "6.8UH(LIKESMCJ)",
+        "symbolUuid": "4658923ab9bb4e2f8afa44aacba0d6a4",
+        "footprintName": "IND-SMD_L6.9-W6.5",
+        "footprintUuid": "75d919b7ac8945988a72553c71c2452d",
+        "model3DName": "IND-SMD_L6.9-W6.5-H3.0",
+        "model3DUuid": "6f678965f8344c4fac60a580c783e862",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "6.8UH(LIKESMCJ)",
+        "supplier": "LCSC",
+        "supplierId": "C9900012358",
+        "otherProperty": {
+          "LCSC Part Name": "6.8UH(LIKESMCJ)",
+          "Supplier Part": "C9900012358",
+          "Manufacturer": "",
+          "Manufacturer Part": "6.8UH(LIKESMCJ)",
+          "Supplier Footprint": "6.8uH",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "4658923ab9bb4e2f8afa44aacba0d6a4",
+          "Designator": "L?",
+          "Footprint": "75d919b7ac8945988a72553c71c2452d",
+          "3D Model": "6f678965f8344c4fac60a580c783e862",
+          "3D Model Title": "IND-SMD_L6.9-W6.5-H3.0",
+          "3D Model Transform": "270.0782,254.724,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "6.8UH(LIKESMCJ)",
+          "uuid": "4658923ab9bb4e2f8afa44aacba0d6a4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L6.9-W6.5",
+          "uuid": "75d919b7ac8945988a72553c71c2452d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L6.9-W6.5-H3.0",
+          "uuid": "6f678965f8344c4fac60a580c783e862",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "add4d11cc25741628bd9854f3693cb68",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "LQH5BPB",
+        "symbolName": "LQH5BPB",
+        "symbolUuid": "6ab42fb1139646a688e9fdd794259770",
+        "footprintName": "IND-SMD_L5.0-W5.0",
+        "footprintUuid": "4de6e59045f34c7ba2f10b79ca46f622",
+        "model3DName": "IND-SMD_L5.0-W5.0-H2.1",
+        "model3DUuid": "e753f207bf1c497f9d1d1cbffe665366",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "LQH5BPB",
+        "supplier": "LCSC",
+        "supplierId": "C9900006814",
+        "otherProperty": {
+          "LCSC Part Name": "LQH5BPB",
+          "Supplier Part": "C9900006814",
+          "Manufacturer": "",
+          "Manufacturer Part": "LQH5BPB",
+          "Supplier Footprint": "6.8uH",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "6ab42fb1139646a688e9fdd794259770",
+          "Designator": "L?",
+          "Footprint": "4de6e59045f34c7ba2f10b79ca46f622",
+          "3D Model": "e753f207bf1c497f9d1d1cbffe665366",
+          "3D Model Title": "IND-SMD_L5.0-W5.0-H2.1",
+          "3D Model Transform": "196.85,197.6374,0,90,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "LQH5BPB",
+          "uuid": "6ab42fb1139646a688e9fdd794259770",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L5.0-W5.0",
+          "uuid": "4de6e59045f34c7ba2f10b79ca46f622",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L5.0-W5.0-H2.1",
+          "uuid": "e753f207bf1c497f9d1d1cbffe665366",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "fa576eff4c80423e97894a63ce175846",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "4A",
+        "symbolName": "4A",
+        "symbolUuid": "8e8860007f3947c5906a183a9d0d8878",
+        "footprintName": "F1210",
+        "footprintUuid": "573de6b75b3b43d7a44cab7a5f2a8acc",
+        "model3DName": "F1210_L3.2-W2.6-H0.6",
+        "model3DUuid": "84c19708847a4cde8ee1761803c0b7e5",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "4A",
+        "supplier": "LCSC",
+        "supplierId": "C9900013395",
+        "otherProperty": {
+          "LCSC Part Name": "4A",
+          "Supplier Part": "C9900013395",
+          "Manufacturer": "",
+          "Manufacturer Part": "4A",
+          "Supplier Footprint": "F1210",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "8e8860007f3947c5906a183a9d0d8878",
+          "Designator": "U?",
+          "Footprint": "573de6b75b3b43d7a44cab7a5f2a8acc",
+          "3D Model": "84c19708847a4cde8ee1761803c0b7e5",
+          "3D Model Title": "F1210_L3.2-W2.6-H0.6",
+          "3D Model Transform": "125.984,102.362,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "4A",
+          "uuid": "8e8860007f3947c5906a183a9d0d8878",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1210",
+          "uuid": "573de6b75b3b43d7a44cab7a5f2a8acc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1210_L3.2-W2.6-H0.6",
+          "uuid": "84c19708847a4cde8ee1761803c0b7e5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "2170d16130fe4443aedb307a20aabd25",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "贴片电感"
+        ],
+        "ordinal": 3,
+        "name": "HX CYH125-6.8UH",
+        "symbolName": "HX CYH125-6.8UH",
+        "symbolUuid": "66e8506c6f314ccea7ab172ad5fa0f8b",
+        "footprintName": "IND-SMD_L12.5-W12.5_HXCYH125-6.8UH",
+        "footprintUuid": "46ee7add35f64ed88ac713a559f06139",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230914/67FE4BAA88767E5A061624C44C29B296.jpg",
+        "description": "电感值:6.8uH;精度:±30%;额定电流:7.2A;直流电阻(DCR):14mΩ;",
+        "manufacturer": "hanxia(韩下)",
+        "manufacturerId": "HX CYH125-6.8UH",
+        "supplier": "LCSC",
+        "supplierId": "C7587708",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±30%",
+          "Supplier Part": "C7587708",
+          "Manufacturer": "hanxia(韩下)",
+          "Manufacturer Part": "HX CYH125-6.8UH",
+          "Supplier Footprint": "SMD,12.5x12.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520CYH125-6.8UH/8703808.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "66e8506c6f314ccea7ab172ad5fa0f8b",
+          "Designator": "L?",
+          "Footprint": "46ee7add35f64ed88ac713a559f06139",
+          "Value": "6.8uH",
+          "Tolerance": "±30%",
+          "Current Rating": "7.2A",
+          "DC Resistance(DCR)": "14mΩ",
+          "Name": "={Value}",
+          "Description": "电感值:6.8uH;精度:±30%;额定电流:7.2A;直流电阻(DCR):14mΩ;"
+        },
+        "symbol": {
+          "name": "HX CYH125-6.8UH",
+          "uuid": "66e8506c6f314ccea7ab172ad5fa0f8b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L12.5-W12.5_HXCYH125-6.8UH",
+          "uuid": "46ee7add35f64ed88ac713a559f06139",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "06802fe78ad340aeb5e1c5a599b40a80",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "一体成型电感"
+        ],
+        "ordinal": 4,
+        "name": "CYA1050-6.8UH",
+        "symbolName": "CYA1050-6.8UH",
+        "symbolUuid": "5f5b1f270d404e22a96e74dc78bbd4ee",
+        "footprintName": "IND-SMD_L11.6-W10.1",
+        "footprintUuid": "1dce80d4ebd945a5ae6fbf96bc868269",
+        "model3DName": "IND-SMD_L11.6-W10.1-H4.0",
+        "model3DUuid": "ac12291101034cb3933812538e57e62f",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230912/361961F62E6B6E7775995F62E3023D0A.jpg",
+        "description": "贴片/功率/一体成型电感",
+        "manufacturer": "SHOU HAN(首韩)",
+        "manufacturerId": "CYA1050-6.8UH",
+        "supplier": "LCSC",
+        "supplierId": "C7529414",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±20% 13A",
+          "Supplier Part": "C7529414",
+          "Manufacturer": "SHOU HAN(首韩)",
+          "Manufacturer Part": "CYA1050-6.8UH",
+          "Supplier Footprint": "SMD,11.6x10.1mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CYA1050-6.8UH/8629801.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "5f5b1f270d404e22a96e74dc78bbd4ee",
+          "Designator": "L?",
+          "Footprint": "1dce80d4ebd945a5ae6fbf96bc868269",
+          "3D Model": "ac12291101034cb3933812538e57e62f",
+          "3D Model Title": "IND-SMD_L11.6-W10.1-H4.0",
+          "3D Model Transform": "456.692,397.67637,0,0,0,0,0,0,0",
+          "Value": "6.8uH",
+          "Tolerance": "±20%",
+          "Current Rating": "8A",
+          "Current - Saturation(Isat)": "13A",
+          "DC Resistance(DCR)": "19.2mΩ",
+          "Application Grade": "消费级",
+          "Name": "={Value}",
+          "Description": "贴片/功率/一体成型电感"
+        },
+        "symbol": {
+          "name": "CYA1050-6.8UH",
+          "uuid": "5f5b1f270d404e22a96e74dc78bbd4ee",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L11.6-W10.1",
+          "uuid": "1dce80d4ebd945a5ae6fbf96bc868269",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L11.6-W10.1-H4.0",
+          "uuid": "ac12291101034cb3933812538e57e62f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "dff2a977231643d6b85653b0269eface",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 5,
+        "name": "CKCS6045-6.8uH/M",
+        "symbolName": "CKCS6045-6.8UH/M",
+        "symbolUuid": "ed3839e2472d459ba4e1cc0197728331",
+        "footprintName": "IND-SMD_L6.0-W6.0",
+        "footprintUuid": "a43ef6f12a7e4cd590c7efb8b97768e6",
+        "model3DName": "IND-SMD_L6.0-W6.0-H4.5",
+        "model3DUuid": "30081a2752cd45e4871fd4480d5f295c",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/5BA18CA86C649B333E53ED1E13FB469C.jpg",
+        "description": "电感值:6.8uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.9A;类型:磁胶屏蔽电感;",
+        "manufacturer": "CENKER(岑科)",
+        "manufacturerId": "CKCS6045-6.8uH/M",
+        "supplier": "LCSC",
+        "supplierId": "C354631",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±20%",
+          "Supplier Part": "C354631",
+          "Manufacturer": "CENKER(岑科)",
+          "Manufacturer Part": "CKCS6045-6.8uH/M",
+          "Supplier Footprint": "SMD,6x6mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CKCS6045-6.8uH%252FM/330256.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ed3839e2472d459ba4e1cc0197728331",
+          "Designator": "L?",
+          "Footprint": "a43ef6f12a7e4cd590c7efb8b97768e6",
+          "3D Model": "30081a2752cd45e4871fd4480d5f295c",
+          "3D Model Title": "IND-SMD_L6.0-W6.0-H4.5",
+          "3D Model Transform": "236.22,237.007,0,90,0,0,-0.005,0,0",
+          "Value": "6.8uH",
+          "Tolerance": "±20%",
+          "Current Rating": "3A",
+          "Current - Saturation(Isat)": "3.9A",
+          "DC Resistance(DCR)": "35mΩ",
+          "Type": "磁胶屏蔽电感",
+          "Name": "={Value}",
+          "Description": "电感值:6.8uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.9A;类型:磁胶屏蔽电感;"
+        },
+        "symbol": {
+          "name": "CKCS6045-6.8UH/M",
+          "uuid": "ed3839e2472d459ba4e1cc0197728331",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L6.0-W6.0",
+          "uuid": "a43ef6f12a7e4cd590c7efb8b97768e6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L6.0-W6.0-H4.5",
+          "uuid": "30081a2752cd45e4871fd4480d5f295c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "a42173b10a5943e68b916c1f8c2b6f29",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 6,
+        "name": "ZENR6045T6R8M-6.8uH",
+        "symbolName": "ZENR6045T6R8M-6.8UH",
+        "symbolUuid": "0af7a433fc5c401a8f956c045dd2f55f",
+        "footprintName": "IND-SMD_L6.0-W6.0_CKCS6020",
+        "footprintUuid": "ca8014ceb031475599518e5316055c29",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20250109/F897C9B1C29EC660A184F7D9FD0BE273.jpg",
+        "description": "电感值:6.8uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.9A;类型:磁胶屏蔽电感;",
+        "manufacturer": "ZE(增益)",
+        "manufacturerId": "ZENR6045T6R8M-6.8uH",
+        "supplier": "LCSC",
+        "supplierId": "C42428116",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±20% 3.9A 磁胶电感，SMD,6x6x4.5mm 低阻抗，焊锡平整易贴板，大电流",
+          "Supplier Part": "C42428116",
+          "Manufacturer": "ZE(增益)",
+          "Manufacturer Part": "ZENR6045T6R8M-6.8uH",
+          "Supplier Footprint": "SMD,6x6mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/ZENR6045T6R8M-6.8uH/44447731.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "0af7a433fc5c401a8f956c045dd2f55f",
+          "Designator": "L?",
+          "Footprint": "ca8014ceb031475599518e5316055c29",
+          "Value": "6.8uH",
+          "Tolerance": "±20%",
+          "Current Rating": "3A",
+          "Current - Saturation(Isat)": "3.9A",
+          "DC Resistance(DCR)": "31mΩ",
+          "Type": "磁胶屏蔽电感",
+          "Name": "={Value}",
+          "Description": "电感值:6.8uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.9A;类型:磁胶屏蔽电感;"
+        },
+        "symbol": {
+          "name": "ZENR6045T6R8M-6.8UH",
+          "uuid": "0af7a433fc5c401a8f956c045dd2f55f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L6.0-W6.0_CKCS6020",
+          "uuid": "ca8014ceb031475599518e5316055c29",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "45330fa45af54e86b916648a528099f1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电感/线圈/变压器",
+          "功率电感"
+        ],
+        "ordinal": 7,
+        "name": "CKCS8040-6.8uH/M",
+        "symbolName": "CKCS8040-6.8UH/M",
+        "symbolUuid": "9b70347dc32e4297be3a129d7c4c66a6",
+        "footprintName": "IND-SMD_L8.0-W8.0_ABG08A40",
+        "footprintUuid": "93698c6bd48c4267af68e36a0b1a2af3",
+        "model3DName": "IND-SMD_L8.0-W8.0-H4.2_ABG08A40",
+        "model3DUuid": "8544412029e343698e43deaf1b773a72",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20240410/68FE9C92C3364760D6E62430D7E38322.jpg",
+        "description": "电感值:6.8uH;精度:±20%;额定电流:3.6A;饱和电流(Isat):4.55A;类型:磁胶屏蔽电感;",
+        "manufacturer": "CENKER(岑科)",
+        "manufacturerId": "CKCS8040-6.8uH/M",
+        "supplier": "LCSC",
+        "supplierId": "C5291896",
+        "otherProperty": {
+          "LCSC Part Name": "6.8uH ±20% 4.55A",
+          "Supplier Part": "C5291896",
+          "Manufacturer": "CENKER(岑科)",
+          "Manufacturer Part": "CKCS8040-6.8uH/M",
+          "Supplier Footprint": "SMD,8x8mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CKCS8040-6.8uH%252FM/6035955.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "9b70347dc32e4297be3a129d7c4c66a6",
+          "Designator": "L?",
+          "Footprint": "93698c6bd48c4267af68e36a0b1a2af3",
+          "3D Model": "8544412029e343698e43deaf1b773a72",
+          "3D Model Title": "IND-SMD_L8.0-W8.0-H4.2_ABG08A40",
+          "3D Model Transform": "314.96,314.96394,0,0,0,0,0,0,0",
+          "Value": "6.8uH",
+          "Tolerance": "±20%",
+          "Current Rating": "3.6A",
+          "Current - Saturation(Isat)": "4.55A",
+          "DC Resistance(DCR)": "24mΩ",
+          "Type": "磁胶屏蔽电感",
+          "Name": "={Value}",
+          "Description": "电感值:6.8uH;精度:±20%;额定电流:3.6A;饱和电流(Isat):4.55A;类型:磁胶屏蔽电感;"
+        },
+        "symbol": {
+          "name": "CKCS8040-6.8UH/M",
+          "uuid": "9b70347dc32e4297be3a129d7c4c66a6",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L8.0-W8.0_ABG08A40",
+          "uuid": "93698c6bd48c4267af68e36a0b1a2af3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L8.0-W8.0-H4.2_ABG08A40",
+          "uuid": "8544412029e343698e43deaf1b773a72",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "4.7uH 3A": [
+      {
+        "uuid": "7d785d14360443689fc9c3b16372add2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "KMNR4012",
+        "symbolName": "KMNR4012",
+        "symbolUuid": "bc965b8ed4dc45caa4e1c41af8695113",
+        "footprintName": "IND-SMD_L4.0-W4.0",
+        "footprintUuid": "f492d897c3844917a614085e79477e0a",
+        "model3DName": "IND-SMD_L4.0-W4.0-H1.9",
+        "model3DUuid": "45bc3737ecfd4f3bb122605ee525b018",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "KMNR4012",
+        "supplier": "LCSC",
+        "supplierId": "C9900026910",
+        "otherProperty": {
+          "LCSC Part Name": "KMNR4012",
+          "Supplier Part": "C9900026910",
+          "Manufacturer": "",
+          "Manufacturer Part": "KMNR4012",
+          "Supplier Footprint": "4.7uH-3A",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "bc965b8ed4dc45caa4e1c41af8695113",
+          "Designator": "L?",
+          "Footprint": "f492d897c3844917a614085e79477e0a",
+          "3D Model": "45bc3737ecfd4f3bb122605ee525b018",
+          "3D Model Title": "IND-SMD_L4.0-W4.0-H1.9",
+          "3D Model Transform": "157.48,157.484,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "KMNR4012",
+          "uuid": "bc965b8ed4dc45caa4e1c41af8695113",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L4.0-W4.0",
+          "uuid": "f492d897c3844917a614085e79477e0a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L4.0-W4.0-H1.9",
+          "uuid": "45bc3737ecfd4f3bb122605ee525b018",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "c35e244fb1184bc9a2c1693bec4c69d3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "4.7uH 3A",
+        "symbolName": "4.7UH 3A",
+        "symbolUuid": "9494f0bcd18d4a3cb63a2f8195668522",
+        "footprintName": "IND-SMD_L7.3-W7.3_GSDRH74P",
+        "footprintUuid": "a6d86d1e39c542e5b84f63629ad0362e",
+        "model3DName": "IND-SMD_L7.3-W7.3_GSDRH74P",
+        "model3DUuid": "5f1b06c9fa9948cfb6e3718f290f56a8",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "4.7uH 3A",
+        "supplier": "LCSC",
+        "supplierId": "C9900003590",
+        "otherProperty": {
+          "LCSC Part Name": "4.7uH 3A",
+          "Supplier Part": "C9900003590",
+          "Manufacturer": "",
+          "Manufacturer Part": "4.7uH 3A",
+          "Supplier Footprint": "4.7uH2A",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "9494f0bcd18d4a3cb63a2f8195668522",
+          "Designator": "U?",
+          "Footprint": "a6d86d1e39c542e5b84f63629ad0362e",
+          "3D Model": "5f1b06c9fa9948cfb6e3718f290f56a8",
+          "3D Model Title": "IND-SMD_L7.3-W7.3_GSDRH74P",
+          "3D Model Transform": "287.401,287.401,0,0,0,0,0,0.007,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "4.7UH 3A",
+          "uuid": "9494f0bcd18d4a3cb63a2f8195668522",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "IND-SMD_L7.3-W7.3_GSDRH74P",
+          "uuid": "a6d86d1e39c542e5b84f63629ad0362e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "IND-SMD_L7.3-W7.3_GSDRH74P",
+          "uuid": "5f1b06c9fa9948cfb6e3718f290f56a8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "8e51182ea2c74c55af2ab814b4639991",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "三极管/MOS管/晶体管",
+          "晶闸管(可控硅)/模块"
+        ],
+        "ordinal": 2,
+        "name": "RS1608E-CW",
+        "symbolName": "RS1608E-CW",
+        "symbolUuid": "9140b05c12084fd4868eed83046173df",
+        "footprintName": "TO-263AB_L10.0-W8.5-P2.54-LS15.9-BL",
+        "footprintUuid": "69df42a3f01b4096a9314bba4d289fe5",
+        "model3DName": "TO-263AB_L10.0-W9.2-H4.4-LS15.0-P2.54",
+        "model3DUuid": "d3b52d4bbf4043809d2848507f45c16f",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230105/32CF191FB363B55819B0ADB2E61F1296.jpg",
+        "description": "可控硅类型:1个双向可控硅;断态峰值电压(Vdrm):800V;门极触发电流(Igt):50mA;保持电流(Ih):60mA;",
+        "manufacturer": "RICKY",
+        "manufacturerId": "RS1608E-CW",
+        "supplier": "LCSC",
+        "supplierId": "C2931282",
+        "otherProperty": {
+          "LCSC Part Name": "1个双向可控硅 800V 60mA",
+          "Supplier Part": "C2931282",
+          "Manufacturer": "RICKY",
+          "Manufacturer Part": "RS1608E-CW",
+          "Supplier Footprint": "TO-263AB",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/RS1608E-CW/3271758.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "9140b05c12084fd4868eed83046173df",
+          "Designator": "Q?",
+          "Footprint": "69df42a3f01b4096a9314bba4d289fe5",
+          "3D Model": "d3b52d4bbf4043809d2848507f45c16f",
+          "3D Model Title": "TO-263AB_L10.0-W9.2-H4.4-LS15.0-P2.54",
+          "3D Model Transform": "401.574,590.48287,0,0,0,0,0,114.173,0",
+          "SCR Type": "1个双向可控硅",
+          "Peak off - state voltage(Vdrm)": "800V",
+          "Current - On State(It(RMS))": "16A",
+          "Current - Surge(Itsm@f)": "160A",
+          "Average Gate Power Dissipation (PG(AV))": "1W",
+          "Voltage - On State(Vtm)": "1.5V",
+          "Current - Gate Trigger(Igt)": "50mA",
+          "Gate Trigger   Voltage (Vgt)": "1.5V",
+          "Holding Current (Ih)": "60mA",
+          "Operating Temperature": "-40℃~+125℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "可控硅类型:1个双向可控硅;断态峰值电压(Vdrm):800V;门极触发电流(Igt):50mA;保持电流(Ih):60mA;"
+        },
+        "symbol": {
+          "name": "RS1608E-CW",
+          "uuid": "9140b05c12084fd4868eed83046173df",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "TO-263AB_L10.0-W8.5-P2.54-LS15.9-BL",
+          "uuid": "69df42a3f01b4096a9314bba4d289fe5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "TO-263AB_L10.0-W9.2-H4.4-LS15.0-P2.54",
+          "uuid": "d3b52d4bbf4043809d2848507f45c16f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "3ec3cb3abcda4f4cbd60418a43656efd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "二极管",
+          "开关二极管"
+        ],
+        "ordinal": 3,
+        "name": "BYM12-50-E3/96",
+        "symbolName": "BYM12-50-E3/96",
+        "symbolUuid": "288671359ada431ba092b3b3cddb708e",
+        "footprintName": "DO-213AB_L5.0-W2.5-RD",
+        "footprintUuid": "5192501def3d45d6b5c344a071fbfc69",
+        "model3DName": "LL-41_L5.0-W2.5",
+        "model3DUuid": "cc8013af1bac4599ab3ed974f184204d",
+        "description": "二极管配置:1个独立式;整流电流:1A;直流反向耐压(Vr):50V;正向压降(Vf):1V@1A;反向恢复时间(Trr):50ns;",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "BYM12-50-E3/96",
+        "supplier": "LCSC",
+        "supplierId": "C17594209",
+        "otherProperty": {
+          "LCSC Part Name": "BYM12-50-E3/96",
+          "Supplier Part": "C17594209",
+          "Manufacturer": "VISHAY(威世)",
+          "Manufacturer Part": "BYM12-50-E3/96",
+          "Supplier Footprint": "DO-213AB",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/BYM12-50-E3%252F96/18723445.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "288671359ada431ba092b3b3cddb708e",
+          "Designator": "D?",
+          "Footprint": "5192501def3d45d6b5c344a071fbfc69",
+          "3D Model": "cc8013af1bac4599ab3ed974f184204d",
+          "3D Model Title": "LL-41_L5.0-W2.5",
+          "3D Model Transform": "196.85,89.14,0,0,0,0,0,0,0",
+          "Diode Configuration": "1个独立式",
+          "Pd - Power Dissipation": "-",
+          "Current - Rectified": "1A",
+          "Voltage - DC Reverse(Vr)": "50V",
+          "Voltage - Forward(Vf@If)": "1V@1A",
+          "Non-Repetitive Peak Forward Surge Current": "-",
+          "Reverse Leakage Current (Ir)": "5uA@50V",
+          "Reverse Recovery Time (trr)": "50ns",
+          "Operating Junction Temperature Range": "-65℃~+175℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "二极管配置:1个独立式;整流电流:1A;直流反向耐压(Vr):50V;正向压降(Vf):1V@1A;反向恢复时间(Trr):50ns;"
+        },
+        "symbol": {
+          "name": "BYM12-50-E3/96",
+          "uuid": "288671359ada431ba092b3b3cddb708e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "DO-213AB_L5.0-W2.5-RD",
+          "uuid": "5192501def3d45d6b5c344a071fbfc69",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LL-41_L5.0-W2.5",
+          "uuid": "cc8013af1bac4599ab3ed974f184204d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "20c434a0434e42ac96650c22aac61aa6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "HX39603-3A",
+        "symbolName": "HX39603-3A",
+        "symbolUuid": "b33d4955519849d2805ac9fd93d14397",
+        "footprintName": "CONN-TH_HX39603-3A",
+        "footprintUuid": "80b6e5b92936424c98b5b5fd5348100b",
+        "model3DName": "CONN-TH_HX39603-3A",
+        "model3DUuid": "25920c8edf4f420b9cf3f9b4ff41673c",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "HX39603-3A",
+        "supplier": "LCSC",
+        "supplierId": "C9900012296",
+        "otherProperty": {
+          "LCSC Part Name": "HX39603-3A",
+          "Supplier Part": "C9900012296",
+          "Manufacturer": "",
+          "Manufacturer Part": "HX39603-3A",
+          "Supplier Footprint": "HX39603-3A",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b33d4955519849d2805ac9fd93d14397",
+          "Designator": "U?",
+          "Footprint": "80b6e5b92936424c98b5b5fd5348100b",
+          "3D Model": "25920c8edf4f420b9cf3f9b4ff41673c",
+          "3D Model Title": "CONN-TH_HX39603-3A",
+          "3D Model Transform": "472.44,413.385,0,0,0,0,0,-13.78,-137.795",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "HX39603-3A",
+          "uuid": "b33d4955519849d2805ac9fd93d14397",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "CONN-TH_HX39603-3A",
+          "uuid": "80b6e5b92936424c98b5b5fd5348100b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "CONN-TH_HX39603-3A",
+          "uuid": "25920c8edf4f420b9cf3f9b4ff41673c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "ce6327628bbd476fb717c31fe821166f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "三极管/MOS管/晶体管",
+          "IGBT管/模块"
+        ],
+        "ordinal": 5,
+        "name": "HGT1S12N60B3DS",
+        "symbolName": "HGT1S12N60B3DS",
+        "symbolUuid": "3b48b0a82de74b1093e170422961d5ef",
+        "footprintName": "TO-263AB_L10.2-W9.0-P5.08-LS15.2-BL",
+        "footprintUuid": "60b6fd03b28d48508f15560d83596646",
+        "model3DName": "TO-263AB_L10.2-W9.0-P5.08-LS15.2-BL",
+        "model3DUuid": "9a90709c25554d78aeae929fb686cc71",
+        "description": "IGBT类型:-;耗散功率(Pd):104W;集射极击穿电压(Vces):600V;集电极电流(Ic):27A;",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "HGT1S12N60B3DS",
+        "supplier": "LCSC",
+        "supplierId": "C3194028",
+        "otherProperty": {
+          "LCSC Part Name": "HGT1S12N60B3DS",
+          "Supplier Part": "C3194028",
+          "Manufacturer": "TI(德州仪器)",
+          "Manufacturer Part": "HGT1S12N60B3DS",
+          "Supplier Footprint": "TO-263AB",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HGT1S12N60B3DS/3755975.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "3b48b0a82de74b1093e170422961d5ef",
+          "Designator": "Q?",
+          "Footprint": "60b6fd03b28d48508f15560d83596646",
+          "3D Model": "9a90709c25554d78aeae929fb686cc71",
+          "3D Model Title": "TO-263AB_L10.2-W9.0-P5.08-LS15.2-BL",
+          "3D Model Transform": "399.999,599.9988,0,0,0,0,0,47.252,0",
+          "IGBT Type": "-",
+          "Pd - Power Dissipation": "104W",
+          "Collector-Emitter Breakdown Voltage (Vces)": "600V",
+          "Current - Collector(Ic)": "27A",
+          "Current - Collector Pulsed (Icm)": "110A",
+          "Collector Cut-Off Current (Ices)": "-",
+          "Vce Saturation(VCE(sat))": "1.6V",
+          "Gate-Emitter Threshold Voltage (Vge(th)@Ic)": "4.9V",
+          "Gate Charge(Qg)": "68nC@20V；51nC@15V",
+          "Input Capacitance(Cies)": "-",
+          "Output Capacitance(Coes)": "-",
+          "Reverse Transfer Capacitance (Cres)": "-",
+          "Td(on)": "26ns",
+          "Td(off)": "150ns",
+          "Turn-On Energy (Eon)": "304uJ",
+          "Switching Energy(Eoff)": "250uJ",
+          "Reverse Recovery Time(trr)": "23ns；32ns",
+          "Operating Temperature": "-55℃~+150℃@(Tj)",
+          "Name": "={Manufacturer Part}",
+          "Description": "IGBT类型:-;耗散功率(Pd):104W;集射极击穿电压(Vces):600V;集电极电流(Ic):27A;"
+        },
+        "symbol": {
+          "name": "HGT1S12N60B3DS",
+          "uuid": "3b48b0a82de74b1093e170422961d5ef",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "TO-263AB_L10.2-W9.0-P5.08-LS15.2-BL",
+          "uuid": "60b6fd03b28d48508f15560d83596646",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "TO-263AB_L10.2-W9.0-P5.08-LS15.2-BL",
+          "uuid": "9a90709c25554d78aeae929fb686cc71",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "c551b1eac34540ccb87f1488ef514140",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "二极管",
+          "稳压二极管"
+        ],
+        "ordinal": 6,
+        "name": "ZMY9V1-GS08",
+        "symbolName": "ZMY9V1-GS08",
+        "symbolUuid": "893c3015900540249e251ccf238c2a21",
+        "footprintName": "DO-213AB_L5.0-W2.5-RD",
+        "footprintUuid": "5192501def3d45d6b5c344a071fbfc69",
+        "model3DName": "LL-41_L5.0-W2.5",
+        "model3DUuid": "cc8013af1bac4599ab3ed974f184204d",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230327/88F40A44DA034F5901BF3B7EDB63ABF0.jpg",
+        "description": "稳压值(标称值):9.1V;功率(Pd):-;",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "ZMY9V1-GS08",
+        "supplier": "LCSC",
+        "supplierId": "C3740914",
+        "otherProperty": {
+          "LCSC Part Name": "ZMY9V1-GS08",
+          "Supplier Part": "C3740914",
+          "Manufacturer": "VISHAY(威世)",
+          "Manufacturer Part": "ZMY9V1-GS08",
+          "Supplier Footprint": "DO-213AB",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20231215/9EECAB667A931CB6658C7758B6BA1C27.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "893c3015900540249e251ccf238c2a21",
+          "Designator": "D?",
+          "Footprint": "5192501def3d45d6b5c344a071fbfc69",
+          "3D Model": "cc8013af1bac4599ab3ed974f184204d",
+          "3D Model Title": "LL-41_L5.0-W2.5",
+          "3D Model Transform": "196.85,89.14,0,0,0,0,0,0,0",
+          "Zener Voltage (Nom)": "9.1V",
+          "Reverse Leakage Current (Ir)": "500nA@7V",
+          "Power Dissipation": "-",
+          "Zener Impedance (Zzt)": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "稳压值(标称值):9.1V;功率(Pd):-;"
+        },
+        "symbol": {
+          "name": "ZMY9V1-GS08",
+          "uuid": "893c3015900540249e251ccf238c2a21",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "DO-213AB_L5.0-W2.5-RD",
+          "uuid": "5192501def3d45d6b5c344a071fbfc69",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "LL-41_L5.0-W2.5",
+          "uuid": "cc8013af1bac4599ab3ed974f184204d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "fbadb88134f54731a7ff503eed341ff3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 7,
+        "name": "144Pin_Socket_0.5-001",
+        "symbolName": "144PIN_SOCKET_0.5-001",
+        "symbolUuid": "ab57dfa5e319458d826c8ee981048551",
+        "footprintName": "CONN-TH_QFP144_C9900016108",
+        "footprintUuid": "ae1dc6a9312544ae9073b1ac3770424e",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "144Pin_Socket_0.5-001",
+        "supplier": "LCSC",
+        "supplierId": "C9900016108",
+        "otherProperty": {
+          "LCSC Part Name": "144Pin_Socket_0.5-001",
+          "Supplier Part": "C9900016108",
+          "Manufacturer": "",
+          "Manufacturer Part": "144Pin_Socket_0.5-001",
+          "Supplier Footprint": "KF23A156MQW",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ab57dfa5e319458d826c8ee981048551",
+          "Designator": "CN?",
+          "Footprint": "ae1dc6a9312544ae9073b1ac3770424e",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "144PIN_SOCKET_0.5-001",
+          "uuid": "ab57dfa5e319458d826c8ee981048551",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "CONN-TH_QFP144_C9900016108",
+          "uuid": "ae1dc6a9312544ae9073b1ac3770424e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "CAP_0805": [
+      {
+        "uuid": "4e5e3da8856d4725ae885d3846066ee6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "CAP_0805",
+        "symbolName": "Capacitance",
+        "symbolUuid": "9b22c8ce281e45e586f53e833f42da4a",
+        "footprintName": "C0805",
+        "footprintUuid": "ccb32feceadc4298b406326a506ce8e7",
+        "model3DName": "C0805_L2.0-W1.3-H1.3",
+        "model3DUuid": "1ba041120af144c991958decab20d241",
+        "imageUuid": "",
+        "description": "",
+        "otherProperty": {
+          "Convert to PCB": "yes",
+          "Add into BOM": "yes",
+          "Designator": "C?",
+          "Supplier Footprint": "0805",
+          "Symbol": "9b22c8ce281e45e586f53e833f42da4a",
+          "Footprint": "ccb32feceadc4298b406326a506ce8e7",
+          "3D Model": "1ba041120af144c991958decab20d241",
+          "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+          "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+          "Value": "100nF",
+          "Name": "={Value}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "Capacitance",
+          "uuid": "9b22c8ce281e45e586f53e833f42da4a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "C0805",
+          "uuid": "ccb32feceadc4298b406326a506ce8e7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "C0805_L2.0-W1.3-H1.3",
+          "uuid": "1ba041120af144c991958decab20d241",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "CAP_1206": [
+      {
+        "uuid": "b10dad4ba8764023bdbc5be396282bca",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "CAP_1206",
+        "symbolName": "Capacitance",
+        "symbolUuid": "9b22c8ce281e45e586f53e833f42da4a",
+        "footprintName": "C1206",
+        "footprintUuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "model3DName": "C1206_L3.2-W1.6-H1.3",
+        "model3DUuid": "e4be705b945545a48e666415e3682bd8",
+        "imageUuid": "",
+        "description": "",
+        "otherProperty": {
+          "Convert to PCB": "yes",
+          "Add into BOM": "yes",
+          "Designator": "C?",
+          "Supplier Footprint": "1206",
+          "Symbol": "9b22c8ce281e45e586f53e833f42da4a",
+          "Footprint": "f9883b5edc654f83a19cf28e812ef37d",
+          "3D Model": "e4be705b945545a48e666415e3682bd8",
+          "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+          "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Name": "={Value}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "Capacitance",
+          "uuid": "9b22c8ce281e45e586f53e833f42da4a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "C1206",
+          "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "C1206_L3.2-W1.6-H1.3",
+          "uuid": "e4be705b945545a48e666415e3682bd8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "04ca3eb1f673403a99bcddf86740cc8f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "传感器",
+          "触摸芯片"
+        ],
+        "ordinal": 1,
+        "name": "CAP1206-1-SL",
+        "symbolName": "CAP1206-1-SL",
+        "symbolUuid": "34863fdf7b614afc88de82f740f7fbab",
+        "footprintName": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+        "footprintUuid": "f1b3106e9d564687958e1016421ed2c5",
+        "model3DName": "SOIC-14_L8.6-W3.9-H1.8-LS6.0-P1.27",
+        "model3DUuid": "8dbf5b715d42428c85558507ae5a252b",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230110/BC4BAE5ED923AEA2C291F47940C0A8C7.jpg",
+        "description": "通道数:6;功能特性:电容式触摸；防水抗干扰触摸；自动灵敏度校准;是否自锁:-;",
+        "manufacturer": "MICROCHIP(美国微芯)",
+        "manufacturerId": "CAP1206-1-SL",
+        "supplier": "LCSC",
+        "supplierId": "C148030",
+        "otherProperty": {
+          "LCSC Part Name": "6通道电容式触摸传感器",
+          "Supplier Part": "C148030",
+          "Manufacturer": "MICROCHIP(美国微芯)",
+          "Manufacturer Part": "CAP1206-1-SL",
+          "Supplier Footprint": "SOIC-14",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CAP1206-1-SL/159363.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "34863fdf7b614afc88de82f740f7fbab",
+          "Designator": "U?",
+          "Footprint": "f1b3106e9d564687958e1016421ed2c5",
+          "3D Model": "8dbf5b715d42428c85558507ae5a252b",
+          "3D Model Title": "SOIC-14_L8.6-W3.9-H1.8-LS6.0-P1.27",
+          "3D Model Transform": "338.583,236.22,0,0,0,0,0,0.001,0",
+          "Number of Channels": "6",
+          "Features": "电容式触摸；防水抗干扰触摸；自动灵敏度校准",
+          "Whether the Lock": "-",
+          "Voltage - Supply": "3V~5.5V",
+          "Current - Supply": "750uA",
+          "Operating Temperature": "-40℃~+125℃",
+          "Standby Current": "5uA",
+          "ESD Protection Voltage": "8kV",
+          "Response Time (tr)": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "通道数:6;功能特性:电容式触摸；防水抗干扰触摸；自动灵敏度校准;是否自锁:-;"
+        },
+        "symbol": {
+          "name": "CAP1206-1-SL",
+          "uuid": "34863fdf7b614afc88de82f740f7fbab",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+          "uuid": "f1b3106e9d564687958e1016421ed2c5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SOIC-14_L8.6-W3.9-H1.8-LS6.0-P1.27",
+          "uuid": "8dbf5b715d42428c85558507ae5a252b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "e76c01943d044d04a439088504f35262",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "传感器",
+          "触摸芯片"
+        ],
+        "ordinal": 2,
+        "name": "CAP1206-1-AIA-TR_C2652049",
+        "symbolName": "CAP1206-1-AIA-TR",
+        "symbolUuid": "3d31603aa2184a10b5dc588895d5c87f",
+        "footprintName": "TDFN-10_L3.0-W3.0-P0.50-TL-EP2.3-1",
+        "footprintUuid": "6299ff90998741eb8ab996e6ec25d4b1",
+        "model3DName": "TDFN-10_L3.0-W3.0-P0.50-TL-EP2.3-1",
+        "model3DUuid": "79a6d4dfd4bc4dc79914ed514e0b5293",
+        "description": "通道数:6;功能特性:电容式触摸；防水抗干扰触摸；自动灵敏度校准;是否自锁:-;",
+        "manufacturer": "MICROCHIP(美国微芯)",
+        "manufacturerId": "CAP1206-1-AIA-TR",
+        "supplier": "LCSC",
+        "supplierId": "C2652049",
+        "otherProperty": {
+          "LCSC Part Name": "CAP1206 1 AIA TR",
+          "Supplier Part": "C2652049",
+          "Manufacturer": "MICROCHIP(美国微芯)",
+          "Manufacturer Part": "CAP1206-1-AIA-TR",
+          "Supplier Footprint": "DFN-10-EP(3x3)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CAP1206-1-AIA-TR/2743958.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "3d31603aa2184a10b5dc588895d5c87f",
+          "Designator": "U?",
+          "Footprint": "6299ff90998741eb8ab996e6ec25d4b1",
+          "3D Model": "79a6d4dfd4bc4dc79914ed514e0b5293",
+          "3D Model Title": "TDFN-10_L3.0-W3.0-P0.50-TL-EP2.3-1",
+          "3D Model Transform": "118.11,118.8974,0,270,0,0,0,0,0",
+          "Number of Channels": "6",
+          "Features": "电容式触摸；防水抗干扰触摸；自动灵敏度校准",
+          "Whether the Lock": "-",
+          "Voltage - Supply": "3V~5.5V",
+          "Current - Supply": "750uA",
+          "Operating Temperature": "-40℃~+125℃",
+          "Standby Current": "50uA",
+          "ESD Protection Voltage": "8kV",
+          "Response Time (tr)": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "通道数:6;功能特性:电容式触摸；防水抗干扰触摸；自动灵敏度校准;是否自锁:-;"
+        },
+        "symbol": {
+          "name": "CAP1206-1-AIA-TR",
+          "uuid": "3d31603aa2184a10b5dc588895d5c87f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "TDFN-10_L3.0-W3.0-P0.50-TL-EP2.3-1",
+          "uuid": "6299ff90998741eb8ab996e6ec25d4b1",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "TDFN-10_L3.0-W3.0-P0.50-TL-EP2.3-1",
+          "uuid": "79a6d4dfd4bc4dc79914ed514e0b5293",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "c7e61719105e41398dc97667eeb51d94",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "100uF/25V-CAP_1206",
+        "symbolName": "100UF/25V-CAP_1206",
+        "symbolUuid": "34be644108454d3fb212c88750a4b219",
+        "footprintName": "C1206",
+        "footprintUuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "model3DName": "C1206_L3.2-W1.6-H1.3",
+        "model3DUuid": "e4be705b945545a48e666415e3682bd8",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "100uF/25V-CAP_1206",
+        "supplier": "LCSC",
+        "supplierId": "C9900034346",
+        "otherProperty": {
+          "LCSC Part Name": "100uF/25V-CAP_1206",
+          "Supplier Part": "C9900034346",
+          "Manufacturer": "",
+          "Manufacturer Part": "100uF/25V-CAP_1206",
+          "Supplier Footprint": "C1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "34be644108454d3fb212c88750a4b219",
+          "Designator": "C?",
+          "Footprint": "f9883b5edc654f83a19cf28e812ef37d",
+          "3D Model": "e4be705b945545a48e666415e3682bd8",
+          "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+          "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "100UF/25V-CAP_1206",
+          "uuid": "34be644108454d3fb212c88750a4b219",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "C1206",
+          "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "C1206_L3.2-W1.6-H1.3",
+          "uuid": "e4be705b945545a48e666415e3682bd8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "e4506849a734498caf25e6f197cea803",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 4,
+        "name": "CAP1206-1-AIA-TR",
+        "symbolName": "CAP1206-1-AIA-TR_C611908",
+        "symbolUuid": "4d48bff52c0d4d82a6943e83c0455b5a",
+        "footprintName": "UDFN-10_L3.0-W3.0-P0.50-BL-EP",
+        "footprintUuid": "254d305a1d8b43ccb298b1055e7f1876",
+        "model3DName": "UDFN-10_L3.0-W3.0-P0.50-BL-EP",
+        "model3DUuid": "807810ffc27348dabc433b239b2fd5d3",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "CAP1206-1-AIA-TR",
+        "supplier": "LCSC",
+        "supplierId": "C611908",
+        "otherProperty": {
+          "LCSC Part Name": "CAP1206-1-AIA-TR",
+          "Supplier Part": "C611908",
+          "Manufacturer": "",
+          "Manufacturer Part": "CAP1206-1-AIA-TR",
+          "Supplier Footprint": "UDFN-10-EP(3x3)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "4d48bff52c0d4d82a6943e83c0455b5a",
+          "Designator": "U?",
+          "Footprint": "254d305a1d8b43ccb298b1055e7f1876",
+          "3D Model": "807810ffc27348dabc433b239b2fd5d3",
+          "3D Model Title": "UDFN-10_L3.0-W3.0-P0.50-BL-EP",
+          "3D Model Transform": "118.11,118.8974,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "CAP1206-1-AIA-TR_C611908",
+          "uuid": "4d48bff52c0d4d82a6943e83c0455b5a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "UDFN-10_L3.0-W3.0-P0.50-BL-EP",
+          "uuid": "254d305a1d8b43ccb298b1055e7f1876",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "UDFN-10_L3.0-W3.0-P0.50-BL-EP",
+          "uuid": "807810ffc27348dabc433b239b2fd5d3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "7b8ebfb3c72143479aecbfb6c61787c2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "传感器",
+          "触摸芯片"
+        ],
+        "ordinal": 5,
+        "name": "CAP1206-1-SL-TR",
+        "symbolName": "CAP1206-1-SL-TR",
+        "symbolUuid": "c656211674504feb89e2d29eabc6879c",
+        "footprintName": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+        "footprintUuid": "f1b3106e9d564687958e1016421ed2c5",
+        "model3DName": "SOIC-14_L8.6-W3.9-H1.8-LS6.0-P1.27",
+        "model3DUuid": "8dbf5b715d42428c85558507ae5a252b",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20250514/5A3B37C3AE0B1077F53EA169F1A22941.jpg",
+        "description": "通道数:6;功能特性:电容式触摸；自动灵敏度校准;是否自锁:-;",
+        "manufacturer": "MICROCHIP(美国微芯)",
+        "manufacturerId": "CAP1206-1-SL-TR",
+        "supplier": "LCSC",
+        "supplierId": "C2652106",
+        "otherProperty": {
+          "LCSC Part Name": "CAP1206 1 SL TR",
+          "Supplier Part": "C2652106",
+          "Manufacturer": "MICROCHIP(美国微芯)",
+          "Manufacturer Part": "CAP1206-1-SL-TR",
+          "Supplier Footprint": "SOIC-14",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CAP1206-1-SL-TR/2744015.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "c656211674504feb89e2d29eabc6879c",
+          "Designator": "U?",
+          "Footprint": "f1b3106e9d564687958e1016421ed2c5",
+          "3D Model": "8dbf5b715d42428c85558507ae5a252b",
+          "3D Model Title": "SOIC-14_L8.6-W3.9-H1.8-LS6.0-P1.27",
+          "3D Model Transform": "338.583,236.22,0,0,0,0,0,0.001,0",
+          "Number of Channels": "6",
+          "Features": "电容式触摸；自动灵敏度校准",
+          "Whether the Lock": "-",
+          "Voltage - Supply": "3V~5.5V",
+          "Current - Supply": "750uA",
+          "Operating Temperature": "-40℃~+125℃",
+          "Standby Current": "50uA",
+          "ESD Protection Voltage": "8kV",
+          "Response Time (tr)": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "通道数:6;功能特性:电容式触摸；自动灵敏度校准;是否自锁:-;"
+        },
+        "symbol": {
+          "name": "CAP1206-1-SL-TR",
+          "uuid": "c656211674504feb89e2d29eabc6879c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+          "uuid": "f1b3106e9d564687958e1016421ed2c5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SOIC-14_L8.6-W3.9-H1.8-LS6.0-P1.27",
+          "uuid": "8dbf5b715d42428c85558507ae5a252b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "SMAJ15A": [
+      {
+        "uuid": "1d61d8cc4f194b779905ea65b6dc22b1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 0,
+        "name": "SMAJ15A",
+        "symbolName": "SMAJ15A_C143119",
+        "symbolUuid": "702e4444216b4b0fbd9f0007bbf71b3e",
+        "footprintName": "SMA_L4.4-W2.6-LS5.0-RD",
+        "footprintUuid": "42b4bdb98f6a4c60a2cd002e6c0ea909",
+        "model3DName": "SMA_L4.4-W2.6-LS5.0-RD",
+        "model3DUuid": "a2d22152f8d5421c8e96dbd56af7c345",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230110/690CBC18AC3E335628D84C06A72E1C7A.jpg",
+        "description": "极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):18.5V;",
+        "manufacturer": "FMS(美丽微)",
+        "manufacturerId": "SMAJ15A",
+        "supplier": "LCSC",
+        "supplierId": "C143119",
+        "otherProperty": {
+          "LCSC Part Name": "TVS 15V截止 16.39A峰值脉冲",
+          "Supplier Part": "C143119",
+          "Manufacturer": "FMS(美丽微)",
+          "Manufacturer Part": "SMAJ15A",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMAJ15A/154450.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "702e4444216b4b0fbd9f0007bbf71b3e",
+          "Designator": "D?",
+          "Footprint": "42b4bdb98f6a4c60a2cd002e6c0ea909",
+          "3D Model": "a2d22152f8d5421c8e96dbd56af7c345",
+          "3D Model Title": "SMA_L4.4-W2.6-LS5.0-RD",
+          "3D Model Transform": "204.724,98.425,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "15V",
+          "Clamping Voltage": "24.4V",
+          "Peak Pulse Current (Ipp)": "16.4A@10/1000us",
+          "Peak Pulse Power Dissipation (Ppp)": "400W@10/1000us",
+          "Voltage - Breakdown": "18.5V",
+          "Reverse Leakage Current (Ir)": "5uA",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):18.5V;"
+        },
+        "symbol": {
+          "name": "SMAJ15A_C143119",
+          "uuid": "702e4444216b4b0fbd9f0007bbf71b3e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.4-W2.6-LS5.0-RD",
+          "uuid": "42b4bdb98f6a4c60a2cd002e6c0ea909",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.4-W2.6-LS5.0-RD",
+          "uuid": "a2d22152f8d5421c8e96dbd56af7c345",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "3b1fec1433d948e393eea8cb7690eb6e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "三极管/MOS管/晶体管",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 1,
+        "name": "SMAJ15AHR3G",
+        "symbolName": "SMAJ15AHR3G",
+        "symbolUuid": "7d3a519c2f68492caaf4980f45e63269",
+        "footprintName": "SMA_L4.3-W2.6-LS5.2-RD",
+        "footprintUuid": "ae5b4041eac34ae3a0a27232f2a98886",
+        "model3DName": "SMA_L4.3-W2.6-LS5.2-RD",
+        "model3DUuid": "e3551acb3c5a4975a5e9d36087fe1fa2",
+        "description": "反向截止电压(Vrwm):15V;最大钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A;峰值脉冲功率(Ppp):400W;击穿电压:16.7V;",
+        "manufacturer": "Taiwan Semiconductor(台湾半导体)",
+        "manufacturerId": "SMAJ15AHR3G",
+        "supplier": "LCSC",
+        "supplierId": "C2443495",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15AHR3G",
+          "Supplier Part": "C2443495",
+          "Manufacturer": "Taiwan Semiconductor(台湾半导体)",
+          "Manufacturer Part": "SMAJ15AHR3G",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200115/C484005_7F1EF5CB2ED3C5F25DA42AA76CE4D338.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "7d3a519c2f68492caaf4980f45e63269",
+          "Designator": "U?",
+          "Footprint": "ae5b4041eac34ae3a0a27232f2a98886",
+          "3D Model": "e3551acb3c5a4975a5e9d36087fe1fa2",
+          "3D Model Title": "SMA_L4.3-W2.6-LS5.2-RD",
+          "3D Model Transform": "185.039,102.362,0,0,0,0,0,0,0",
+          "Reverse Stand-Off Voltage (Vrwm)": "15V",
+          "Maximum Clamping Voltage": "24.4V",
+          "Peak Pulse Current (Ipp)": "16.4A",
+          "Peak Pulse Power Dissipation (Ppp)": "400W",
+          "Breakdown Voltage": "16.7V",
+          "Reverse Leakage Current (Ir)": "1uA",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "反向截止电压(Vrwm):15V;最大钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A;峰值脉冲功率(Ppp):400W;击穿电压:16.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15AHR3G",
+          "uuid": "7d3a519c2f68492caaf4980f45e63269",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.3-W2.6-LS5.2-RD",
+          "uuid": "ae5b4041eac34ae3a0a27232f2a98886",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.3-W2.6-LS5.2-RD",
+          "uuid": "e3551acb3c5a4975a5e9d36087fe1fa2",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "357214c6be98455f9b5ea3040002118d",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "三极管/MOS管/晶体管",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 2,
+        "name": "SMAJ15A M2G",
+        "symbolName": "SMAJ15A M2G",
+        "symbolUuid": "b9721e810c634d2fa6ee849e7c60ab41",
+        "footprintName": "SMA_L4.5-W2.6-LS5.2-RD",
+        "footprintUuid": "4c53d8a678f54f2484474361d0dd36cb",
+        "model3DName": "SMA_L4.5-W2.6-LS5.2-RD",
+        "model3DUuid": "3e92a28270e54b8e931ad8300d6c20fc",
+        "description": "反向截止电压(Vrwm):15V;最大钳位电压:24.4V;峰值脉冲电流(Ipp)@10/1000us:16.4A;峰值脉冲功率(Ppp)@10/1000us:400W;击穿电压:16.7V;",
+        "manufacturer": "Taiwan Semiconductor(台湾半导体)",
+        "manufacturerId": "SMAJ15A M2G",
+        "supplier": "LCSC",
+        "supplierId": "C2449711",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15A M2G",
+          "Supplier Part": "C2449711",
+          "Manufacturer": "Taiwan Semiconductor(台湾半导体)",
+          "Manufacturer Part": "SMAJ15A M2G",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200115/C484005_7F1EF5CB2ED3C5F25DA42AA76CE4D338.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b9721e810c634d2fa6ee849e7c60ab41",
+          "Designator": "D?",
+          "Footprint": "4c53d8a678f54f2484474361d0dd36cb",
+          "3D Model": "3e92a28270e54b8e931ad8300d6c20fc",
+          "3D Model Title": "SMA_L4.5-W2.6-LS5.2-RD",
+          "3D Model Transform": "200.787,102.362,0,0,0,0,0,0,0",
+          "Reverse Stand-Off Voltage (Vrwm)": "15V",
+          "Maximum Clamping Voltage": "24.4V",
+          "Peak Pulse Current (Ipp)@10/1000us": "16.4A",
+          "Peak Pulse Power Dissipation (Ppp)@10/1000us": "400W",
+          "Breakdown Voltage": "16.7V",
+          "Reverse Leakage Current (Ir)": "1uA",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "反向截止电压(Vrwm):15V;最大钳位电压:24.4V;峰值脉冲电流(Ipp)@10/1000us:16.4A;峰值脉冲功率(Ppp)@10/1000us:400W;击穿电压:16.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15A M2G",
+          "uuid": "b9721e810c634d2fa6ee849e7c60ab41",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.5-W2.6-LS5.2-RD",
+          "uuid": "4c53d8a678f54f2484474361d0dd36cb",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.5-W2.6-LS5.2-RD",
+          "uuid": "3e92a28270e54b8e931ad8300d6c20fc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "8dff49aff8594f2fa56334e026a659a7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "三极管/MOS管/晶体管",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 3,
+        "name": "SMAJ15AHM2G",
+        "symbolName": "SMAJ15AHM2G",
+        "symbolUuid": "f89445f07a6b44029f4a53db0c431f21",
+        "footprintName": "SMA_L4.5-W2.7-LS5.1-RD",
+        "footprintUuid": "052ff428930945cd99b4881f0eac3535",
+        "model3DName": "SMA_L4.5-W2.7-LS5.1-RD",
+        "model3DUuid": "2641c285412446ad8c36f01c9e74e5ab",
+        "description": "反向截止电压(Vrwm):15V;最大钳位电压:24.4V;峰值脉冲电流(Ipp)@10/1000us:16.4A;峰值脉冲功率(Ppp)@10/1000us:400W;击穿电压:16.7V;",
+        "manufacturer": "Taiwan Semiconductor(台湾半导体)",
+        "manufacturerId": "SMAJ15AHM2G",
+        "supplier": "LCSC",
+        "supplierId": "C2446099",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15AHM2G",
+          "Supplier Part": "C2446099",
+          "Manufacturer": "Taiwan Semiconductor(台湾半导体)",
+          "Manufacturer Part": "SMAJ15AHM2G",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200115/C484005_7F1EF5CB2ED3C5F25DA42AA76CE4D338.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f89445f07a6b44029f4a53db0c431f21",
+          "Designator": "U?",
+          "Footprint": "052ff428930945cd99b4881f0eac3535",
+          "3D Model": "2641c285412446ad8c36f01c9e74e5ab",
+          "3D Model Title": "SMA_L4.5-W2.7-LS5.1-RD",
+          "3D Model Transform": "200.787,106.299,0,0,0,0,0.001,-0.001,0",
+          "Reverse Stand-Off Voltage (Vrwm)": "15V",
+          "Maximum Clamping Voltage": "24.4V",
+          "Peak Pulse Current (Ipp)@10/1000us": "16.4A",
+          "Peak Pulse Power Dissipation (Ppp)@10/1000us": "400W",
+          "Breakdown Voltage": "16.7V",
+          "Reverse Leakage Current (Ir)": "1uA",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "反向截止电压(Vrwm):15V;最大钳位电压:24.4V;峰值脉冲电流(Ipp)@10/1000us:16.4A;峰值脉冲功率(Ppp)@10/1000us:400W;击穿电压:16.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15AHM2G",
+          "uuid": "f89445f07a6b44029f4a53db0c431f21",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.5-W2.7-LS5.1-RD",
+          "uuid": "052ff428930945cd99b4881f0eac3535",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.5-W2.7-LS5.1-RD",
+          "uuid": "2641c285412446ad8c36f01c9e74e5ab",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "f34923cd769e46d891709ce1be3b2c4b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 4,
+        "name": "SMAJ15AHM3_A/H",
+        "symbolName": "SMAJ15AHM3_A/H",
+        "symbolUuid": "ab174abb8cfc416d917d83f890b9813e",
+        "footprintName": "SMA_L4.3-W2.7-LS5.1-RD",
+        "footprintUuid": "fc6d6d207eec44abae77a0a6567e0ac3",
+        "model3DName": "SMA_L4.3-W2.7-LS5.1-RD",
+        "model3DUuid": "5b7d57c23c9f472788911caf890f0710",
+        "description": "极性:单向;反向截止电压(Vrwm):16V;钳位电压:26V;峰值脉冲电流(Ipp):15.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):19.7V;",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "SMAJ15AHM3_A/H",
+        "supplier": "LCSC",
+        "supplierId": "C1856715",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15AHM3_A/H",
+          "Supplier Part": "C1856715",
+          "Manufacturer": "VISHAY(威世)",
+          "Manufacturer Part": "SMAJ15AHM3_A/H",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMAJ15AHM3_A%252FH/1947528.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ab174abb8cfc416d917d83f890b9813e",
+          "Designator": "D?",
+          "Footprint": "fc6d6d207eec44abae77a0a6567e0ac3",
+          "3D Model": "5b7d57c23c9f472788911caf890f0710",
+          "3D Model Title": "SMA_L4.3-W2.7-LS5.1-RD",
+          "3D Model Transform": "198.4248,106.299,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "16V",
+          "Clamping Voltage": "26V",
+          "Peak Pulse Current (Ipp)": "15.4A@10/1000us",
+          "Peak Pulse Power Dissipation (Ppp)": "400W@10/1000us",
+          "Voltage - Breakdown": "19.7V",
+          "Reverse Leakage Current (Ir)": "1uA",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):16V;钳位电压:26V;峰值脉冲电流(Ipp):15.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):19.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15AHM3_A/H",
+          "uuid": "ab174abb8cfc416d917d83f890b9813e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.3-W2.7-LS5.1-RD",
+          "uuid": "fc6d6d207eec44abae77a0a6567e0ac3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.3-W2.7-LS5.1-RD",
+          "uuid": "5b7d57c23c9f472788911caf890f0710",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "e12563ff73934cdcabb5e19647a5dc15",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 5,
+        "name": "SMAJ15AHM3_A/I",
+        "symbolName": "SMAJ15AHM3_A/I",
+        "symbolUuid": "faabd32b3b44470cbb84434e512482ac",
+        "footprintName": "SMA_L4.3-W2.6-LS5.1-R-RD",
+        "footprintUuid": "6944f97b972148d789ad9eedd2f8a667",
+        "model3DName": "SMA_L4.3-W2.6-LS5.1-R-RD",
+        "model3DUuid": "6890bb9641474820a71fce2135ca3aaa",
+        "description": "极性:单向;反向截止电压(Vrwm):16V;钳位电压:26V;峰值脉冲电流(Ipp):15.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):19.7V;",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "SMAJ15AHM3_A/I",
+        "supplier": "LCSC",
+        "supplierId": "C1856720",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15AHM3_A/I",
+          "Supplier Part": "C1856720",
+          "Manufacturer": "VISHAY(威世)",
+          "Manufacturer Part": "SMAJ15AHM3_A/I",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMAJ15AHM3_A%252FI/1947533.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "faabd32b3b44470cbb84434e512482ac",
+          "Designator": "D?",
+          "Footprint": "6944f97b972148d789ad9eedd2f8a667",
+          "3D Model": "6890bb9641474820a71fce2135ca3aaa",
+          "3D Model Title": "SMA_L4.3-W2.6-LS5.1-R-RD",
+          "3D Model Transform": "194.8815,98.425,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "16V",
+          "Clamping Voltage": "26V",
+          "Peak Pulse Current (Ipp)": "15.4A@10/1000us",
+          "Peak Pulse Power Dissipation (Ppp)": "400W@10/1000us",
+          "Voltage - Breakdown": "19.7V",
+          "Reverse Leakage Current (Ir)": "1uA",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):16V;钳位电压:26V;峰值脉冲电流(Ipp):15.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):19.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15AHM3_A/I",
+          "uuid": "faabd32b3b44470cbb84434e512482ac",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.3-W2.6-LS5.1-R-RD",
+          "uuid": "6944f97b972148d789ad9eedd2f8a667",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.3-W2.6-LS5.1-R-RD",
+          "uuid": "6890bb9641474820a71fce2135ca3aaa",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "03b1c2438d5a4161b58199a7ea92e795",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 6,
+        "name": "SMAJ15AHE3_A/I",
+        "symbolName": "SMAJ15AHE3_A/I",
+        "symbolUuid": "41dd3fea93614a76bb059e169e4f4f4b",
+        "footprintName": "SMA_L4.3-W2.6-LS5.1-R-RD",
+        "footprintUuid": "6944f97b972148d789ad9eedd2f8a667",
+        "model3DName": "SMA_L4.3-W2.6-LS5.1-R-RD",
+        "model3DUuid": "6890bb9641474820a71fce2135ca3aaa",
+        "description": "极性:单向;反向截止电压(Vrwm):16V;钳位电压:26V;峰值脉冲电流(Ipp):15.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):19.7V;",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "SMAJ15AHE3_A/I",
+        "supplier": "LCSC",
+        "supplierId": "C1666018",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15AHE3_A/I",
+          "Supplier Part": "C1666018",
+          "Manufacturer": "VISHAY(威世)",
+          "Manufacturer Part": "SMAJ15AHE3_A/I",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMAJ15AHE3_A%252FI/1756867.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "41dd3fea93614a76bb059e169e4f4f4b",
+          "Designator": "D?",
+          "Footprint": "6944f97b972148d789ad9eedd2f8a667",
+          "3D Model": "6890bb9641474820a71fce2135ca3aaa",
+          "3D Model Title": "SMA_L4.3-W2.6-LS5.1-R-RD",
+          "3D Model Transform": "194.8815,98.425,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "16V",
+          "Clamping Voltage": "26V",
+          "Peak Pulse Current (Ipp)": "15.4A@10/1000us",
+          "Peak Pulse Power Dissipation (Ppp)": "400W@10/1000us",
+          "Voltage - Breakdown": "19.7V",
+          "Reverse Leakage Current (Ir)": "1uA",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):16V;钳位电压:26V;峰值脉冲电流(Ipp):15.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):19.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15AHE3_A/I",
+          "uuid": "41dd3fea93614a76bb059e169e4f4f4b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.3-W2.6-LS5.1-R-RD",
+          "uuid": "6944f97b972148d789ad9eedd2f8a667",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.3-W2.6-LS5.1-R-RD",
+          "uuid": "6890bb9641474820a71fce2135ca3aaa",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "356b95b75e2947b68f76cdb582478bf3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "静电和浪涌保护(TVS/ESD)"
+        ],
+        "ordinal": 7,
+        "name": "SMAJ15A-E3/5A",
+        "symbolName": "SMAJ15A-E3/5A",
+        "symbolUuid": "38caf1d8c4e24d128a06e8d788d53b23",
+        "footprintName": "SMA_L4.3-W2.7-LS5.1-RD",
+        "footprintUuid": "fc6d6d207eec44abae77a0a6567e0ac3",
+        "model3DName": "SMA_L4.3-W2.7-LS5.1-RD",
+        "model3DUuid": "5b7d57c23c9f472788911caf890f0710",
+        "description": "极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A;峰值脉冲功率(Ppp):400W;击穿电压(VBR):16.7V;",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "SMAJ15A-E3/5A",
+        "supplier": "LCSC",
+        "supplierId": "C1974844",
+        "otherProperty": {
+          "LCSC Part Name": "SMAJ15A-E3/5A",
+          "Supplier Part": "C1974844",
+          "Manufacturer": "VISHAY(威世)",
+          "Manufacturer Part": "SMAJ15A-E3/5A",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMAJ15A-E3%252F5A/2066382.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "38caf1d8c4e24d128a06e8d788d53b23",
+          "Designator": "D?",
+          "Footprint": "fc6d6d207eec44abae77a0a6567e0ac3",
+          "3D Model": "5b7d57c23c9f472788911caf890f0710",
+          "3D Model Title": "SMA_L4.3-W2.7-LS5.1-RD",
+          "3D Model Transform": "198.4248,106.299,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "15V",
+          "Clamping Voltage": "24.4V",
+          "Peak Pulse Current (Ipp)": "16.4A",
+          "Peak Pulse Power Dissipation (Ppp)": "400W",
+          "Voltage - Breakdown": "16.7V",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A;峰值脉冲功率(Ppp):400W;击穿电压(VBR):16.7V;"
+        },
+        "symbol": {
+          "name": "SMAJ15A-E3/5A",
+          "uuid": "38caf1d8c4e24d128a06e8d788d53b23",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "SMA_L4.3-W2.7-LS5.1-RD",
+          "uuid": "fc6d6d207eec44abae77a0a6567e0ac3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "SMA_L4.3-W2.7-LS5.1-RD",
+          "uuid": "5b7d57c23c9f472788911caf890f0710",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ],
+    "1206 3A 保险丝": [
+      {
+        "uuid": "a13c4a32d27041838c87459161f080bd",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 0,
+        "name": "120610A保险丝",
+        "symbolName": "120610A保险丝",
+        "symbolUuid": "c39285e64cd24e0792755a365488b14a",
+        "footprintName": "F1206",
+        "footprintUuid": "bceff88935294c458669a62ec8559940",
+        "model3DName": "F1206_L3.2-W1.7-H0.6",
+        "model3DUuid": "f1628daad26847a79b887277a2bc8541",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "120610A保险丝",
+        "supplier": "LCSC",
+        "supplierId": "C9900021141",
+        "otherProperty": {
+          "LCSC Part Name": "120610A保险丝",
+          "Supplier Part": "C9900021141",
+          "Manufacturer": "",
+          "Manufacturer Part": "120610A保险丝",
+          "Supplier Footprint": "F1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "c39285e64cd24e0792755a365488b14a",
+          "Designator": "F?",
+          "Footprint": "bceff88935294c458669a62ec8559940",
+          "3D Model": "f1628daad26847a79b887277a2bc8541",
+          "3D Model Title": "F1206_L3.2-W1.7-H0.6",
+          "3D Model Transform": "125.984,66.929,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "120610A保险丝",
+          "uuid": "c39285e64cd24e0792755a365488b14a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1206",
+          "uuid": "bceff88935294c458669a62ec8559940",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1206_L3.2-W1.7-H0.6",
+          "uuid": "f1628daad26847a79b887277a2bc8541",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "0a4a5e760b474e67b8bf8527f186907e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 1,
+        "name": "4A1206封装贴片保险丝",
+        "symbolName": "4A1206封装贴片保险丝",
+        "symbolUuid": "ce35f0690c904fb496f53569adf7c100",
+        "footprintName": "F1206",
+        "footprintUuid": "bceff88935294c458669a62ec8559940",
+        "model3DName": "F1206_L3.2-W1.7-H0.6",
+        "model3DUuid": "f1628daad26847a79b887277a2bc8541",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "4A1206封装贴片保险丝",
+        "supplier": "LCSC",
+        "supplierId": "C9900017010",
+        "otherProperty": {
+          "LCSC Part Name": "4A1206封装贴片保险丝",
+          "Supplier Part": "C9900017010",
+          "Manufacturer": "",
+          "Manufacturer Part": "4A1206封装贴片保险丝",
+          "Supplier Footprint": "F1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "ce35f0690c904fb496f53569adf7c100",
+          "Designator": "F?",
+          "Footprint": "bceff88935294c458669a62ec8559940",
+          "3D Model": "f1628daad26847a79b887277a2bc8541",
+          "3D Model Title": "F1206_L3.2-W1.7-H0.6",
+          "3D Model Transform": "125.984,66.929,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "4A1206封装贴片保险丝",
+          "uuid": "ce35f0690c904fb496f53569adf7c100",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1206",
+          "uuid": "bceff88935294c458669a62ec8559940",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1206_L3.2-W1.7-H0.6",
+          "uuid": "f1628daad26847a79b887277a2bc8541",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "e5a3025a5547466d97f96cd3ea06ebf7",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 2,
+        "name": "1.5A快恢复保险丝-1206",
+        "symbolName": "1.5A快恢复保险丝-1206",
+        "symbolUuid": "8973a10abf6446fc868a368b2017c438",
+        "footprintName": "F1206",
+        "footprintUuid": "bceff88935294c458669a62ec8559940",
+        "model3DName": "F1206_L3.2-W1.7-H0.6",
+        "model3DUuid": "f1628daad26847a79b887277a2bc8541",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "1.5A快恢复保险丝-1206",
+        "supplier": "LCSC",
+        "supplierId": "C9900012139",
+        "otherProperty": {
+          "LCSC Part Name": "1.5A快恢复保险丝-1206",
+          "Supplier Part": "C9900012139",
+          "Manufacturer": "",
+          "Manufacturer Part": "1.5A快恢复保险丝-1206",
+          "Supplier Footprint": "F1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "8973a10abf6446fc868a368b2017c438",
+          "Designator": "U?",
+          "Footprint": "bceff88935294c458669a62ec8559940",
+          "3D Model": "f1628daad26847a79b887277a2bc8541",
+          "3D Model Title": "F1206_L3.2-W1.7-H0.6",
+          "3D Model Transform": "125.984,66.929,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "1.5A快恢复保险丝-1206",
+          "uuid": "8973a10abf6446fc868a368b2017c438",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1206",
+          "uuid": "bceff88935294c458669a62ec8559940",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1206_L3.2-W1.7-H0.6",
+          "uuid": "f1628daad26847a79b887277a2bc8541",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "7331dd3f35884c55ac68eea4ad7bd6a4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 3,
+        "name": "ASMD1206-050-33V,33V/0.5A,贴片自恢复保险丝",
+        "symbolName": "ASMD1206-050-33V,33V/0.5A,贴片自恢复保险丝",
+        "symbolUuid": "a291aab66b2240658bd565fbafd80f03",
+        "footprintName": "F1206",
+        "footprintUuid": "bceff88935294c458669a62ec8559940",
+        "model3DName": "F1206_L3.2-W1.7-H0.6",
+        "model3DUuid": "f1628daad26847a79b887277a2bc8541",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "ASMD1206-050-33V,33V/0.5A,贴片自恢复保险丝",
+        "supplier": "LCSC",
+        "supplierId": "C9900013173",
+        "otherProperty": {
+          "LCSC Part Name": "ASMD1206-050-33V,33V/0.5A,贴片自恢复保险丝",
+          "Supplier Part": "C9900013173",
+          "Manufacturer": "",
+          "Manufacturer Part": "ASMD1206-050-33V,33V/0.5A,贴片自恢复保险丝",
+          "Supplier Footprint": "F1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "a291aab66b2240658bd565fbafd80f03",
+          "Designator": "U?",
+          "Footprint": "bceff88935294c458669a62ec8559940",
+          "3D Model": "f1628daad26847a79b887277a2bc8541",
+          "3D Model Title": "F1206_L3.2-W1.7-H0.6",
+          "3D Model Transform": "125.984,66.929,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "ASMD1206-050-33V,33V/0.5A,贴片自恢复保险丝",
+          "uuid": "a291aab66b2240658bd565fbafd80f03",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1206",
+          "uuid": "bceff88935294c458669a62ec8559940",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1206_L3.2-W1.7-H0.6",
+          "uuid": "f1628daad26847a79b887277a2bc8541",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "230843ce8eb140af9f102474ada53a51",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电容",
+          "贴片电容(MLCC)"
+        ],
+        "ordinal": 4,
+        "name": "12063A600FAT2A",
+        "symbolName": "12063A600FAT2A",
+        "symbolUuid": "8202ee4cc9194c50b7d8ee8002513ed0",
+        "footprintName": "C1206",
+        "footprintUuid": "f9883b5edc654f83a19cf28e812ef37d",
+        "model3DName": "C1206_L3.2-W1.6-H1.3",
+        "model3DUuid": "e4be705b945545a48e666415e3682bd8",
+        "description": "容值:60pF;精度:±1%;额定电压:25V;温度系数:C0G;",
+        "manufacturer": "Kyocera AVX",
+        "manufacturerId": "12063A600FAT2A",
+        "supplier": "LCSC",
+        "supplierId": "C2275792",
+        "otherProperty": {
+          "LCSC Part Name": "60pF ±1% 25V",
+          "Supplier Part": "C2275792",
+          "Manufacturer": "Kyocera AVX",
+          "Manufacturer Part": "12063A600FAT2A",
+          "Supplier Footprint": "1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "8202ee4cc9194c50b7d8ee8002513ed0",
+          "Designator": "C?",
+          "Footprint": "f9883b5edc654f83a19cf28e812ef37d",
+          "3D Model": "e4be705b945545a48e666415e3682bd8",
+          "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+          "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+          "Value": "60pF",
+          "Tolerance": "±1%",
+          "Voltage Rating": "25V",
+          "Temperature Coefficient": "C0G",
+          "Name": "={Value}",
+          "Description": "容值:60pF;精度:±1%;额定电压:25V;温度系数:C0G;"
+        },
+        "symbol": {
+          "name": "12063A600FAT2A",
+          "uuid": "8202ee4cc9194c50b7d8ee8002513ed0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "C1206",
+          "uuid": "f9883b5edc654f83a19cf28e812ef37d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "C1206_L3.2-W1.6-H1.3",
+          "uuid": "e4be705b945545a48e666415e3682bd8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "161201932d7b44d68207d7ff97b8e1ba",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "一次性保险丝"
+        ],
+        "ordinal": 5,
+        "name": "1206TD-3A",
+        "symbolName": "1206TD-3A",
+        "symbolUuid": "4486ea2b1e1046efb3de88c01daf3d11",
+        "footprintName": "F1206",
+        "footprintUuid": "bceff88935294c458669a62ec8559940",
+        "model3DName": "F1206_L3.2-W1.7-H0.6",
+        "model3DUuid": "f1628daad26847a79b887277a2bc8541",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230105/8425AC40BF46894BC95E2AA929EB73EA.jpg",
+        "description": "类型:贴片式保险丝;额定电流:3A;额定电压:72V;分断能力:50A@72VDC;",
+        "manufacturer": "prosemi(普罗森美)",
+        "manufacturerId": "1206TD-3A",
+        "supplier": "LCSC",
+        "supplierId": "C2838915",
+        "otherProperty": {
+          "LCSC Part Name": "3A 72V",
+          "Supplier Part": "C2838915",
+          "Manufacturer": "prosemi(普罗森美)",
+          "Manufacturer Part": "1206TD-3A",
+          "Supplier Footprint": "1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1206TD-3A/3014611.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "4486ea2b1e1046efb3de88c01daf3d11",
+          "Designator": "F?",
+          "Footprint": "bceff88935294c458669a62ec8559940",
+          "3D Model": "f1628daad26847a79b887277a2bc8541",
+          "3D Model Title": "F1206_L3.2-W1.7-H0.6",
+          "3D Model Transform": "125.984,66.929,0,0,0,0,0,0,0",
+          "Type": "贴片式保险丝",
+          "Current Rating": "3A",
+          "Voltage Rating (DC)": "72V",
+          "Operating Temperature": "-55℃~+150℃",
+          "Melting I2t": "1.5",
+          "Interrupt Rating": "50A@72VDC",
+          "Diameter (φD)": "-",
+          "Length": "3.2mm",
+          "Width": "1.6mm",
+          "Height": "0.6mm",
+          "Pitch": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "类型:贴片式保险丝;额定电流:3A;额定电压:72V;分断能力:50A@72VDC;"
+        },
+        "symbol": {
+          "name": "1206TD-3A",
+          "uuid": "4486ea2b1e1046efb3de88c01daf3d11",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1206",
+          "uuid": "bceff88935294c458669a62ec8559940",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1206_L3.2-W1.7-H0.6",
+          "uuid": "f1628daad26847a79b887277a2bc8541",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "9551662faa594af3ae52af2c904d07ea",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "TVS/保险丝/板级保护",
+          "一次性保险丝"
+        ],
+        "ordinal": 6,
+        "name": "1206HV-3A",
+        "symbolName": "1206HV-3A",
+        "symbolUuid": "388eb862a4374108ade3ef214ba908fe",
+        "footprintName": "F1206",
+        "footprintUuid": "bceff88935294c458669a62ec8559940",
+        "model3DName": "F1206_L3.2-W1.7-H0.6",
+        "model3DUuid": "f1628daad26847a79b887277a2bc8541",
+        "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20240415/9F6425411E5A559FD82027A6136215BF.jpg",
+        "description": "类型:贴片式保险丝;额定电流:3A;额定电压:125V;分断能力:50A@125Vdc;",
+        "manufacturer": "prosemi(普罗森美)",
+        "manufacturerId": "1206HV-3A",
+        "supplier": "LCSC",
+        "supplierId": "C21261120",
+        "otherProperty": {
+          "LCSC Part Name": "3A 125V",
+          "Supplier Part": "C21261120",
+          "Manufacturer": "prosemi(普罗森美)",
+          "Manufacturer Part": "1206HV-3A",
+          "Supplier Footprint": "1206",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1206HV-3A/22679777.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "388eb862a4374108ade3ef214ba908fe",
+          "Designator": "F?",
+          "Footprint": "bceff88935294c458669a62ec8559940",
+          "3D Model": "f1628daad26847a79b887277a2bc8541",
+          "3D Model Title": "F1206_L3.2-W1.7-H0.6",
+          "3D Model Transform": "125.984,66.929,0,0,0,0,0,0,0",
+          "Type": "贴片式保险丝",
+          "Current Rating": "3A",
+          "Voltage Rating (DC)": "125V",
+          "Operating Temperature": "-55℃~+150℃",
+          "Melting I2t": "0.065",
+          "Interrupt Rating": "50A@125Vdc",
+          "Diameter (φD)": "-",
+          "Length": "3.2mm",
+          "Width": "1.6mm",
+          "Height": "0.6mm",
+          "Pitch": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "类型:贴片式保险丝;额定电流:3A;额定电压:125V;分断能力:50A@125Vdc;"
+        },
+        "symbol": {
+          "name": "1206HV-3A",
+          "uuid": "388eb862a4374108ade3ef214ba908fe",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "F1206",
+          "uuid": "bceff88935294c458669a62ec8559940",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "F1206_L3.2-W1.7-H0.6",
+          "uuid": "f1628daad26847a79b887277a2bc8541",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      {
+        "uuid": "1e0ebf57eeb046db8ef2849a38d9b58b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [],
+        "ordinal": 7,
+        "name": "DSC1033AE1-024.0000_C611206",
+        "symbolName": "DSC1033AE1-024.0000",
+        "symbolUuid": "feab5dc69f1b4894afe8bcbddaa9017f",
+        "footprintName": "OSC-SMD_4P-L7.0-W5.0-BL-DSC1033AE1-024.0000",
+        "footprintUuid": "90e2a78b3de940c593deeed8182f1cab",
+        "model3DName": "OSC-SMD_4P-L7.0-W5.0-BL-DSC1033AE1-024.0000",
+        "model3DUuid": "1463af6b811242a48b076955833f53c9",
+        "description": "",
+        "manufacturer": "",
+        "manufacturerId": "DSC1033AE1-024.0000",
+        "supplier": "LCSC",
+        "supplierId": "C611206",
+        "otherProperty": {
+          "LCSC Part Name": "DSC1033AE1-024.0000",
+          "Supplier Part": "C611206",
+          "Manufacturer": "",
+          "Manufacturer Part": "DSC1033AE1-024.0000",
+          "Supplier Footprint": "5x7mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "feab5dc69f1b4894afe8bcbddaa9017f",
+          "Designator": "U?",
+          "Footprint": "90e2a78b3de940c593deeed8182f1cab",
+          "3D Model": "1463af6b811242a48b076955833f53c9",
+          "3D Model Title": "OSC-SMD_4P-L7.0-W5.0-BL-DSC1033AE1-024.0000",
+          "3D Model Transform": "275.59,196.85,0,0,0,0,0,0,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "name": "DSC1033AE1-024.0000",
+          "uuid": "feab5dc69f1b4894afe8bcbddaa9017f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "footprint": {
+          "name": "OSC-SMD_4P-L7.0-W5.0-BL-DSC1033AE1-024.0000",
+          "uuid": "90e2a78b3de940c593deeed8182f1cab",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "model3D": {
+          "name": "OSC-SMD_4P-L7.0-W5.0-BL-DSC1033AE1-024.0000",
+          "uuid": "1463af6b811242a48b076955833f53c9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    ]
+  },
+  "page": {
+    "titleBlockData": {
+      "Symbol": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "Drawing-Symbol_A4"
+      },
+      "Company": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "嘉立创EDA"
+      },
+      "Drawed": {
+        "showTitle": false,
+        "showValue": true,
+        "value": ""
+      },
+      "Reviewed": {
+        "showTitle": false,
+        "showValue": true,
+        "value": ""
+      },
+      "Part Number": {
+        "showTitle": false,
+        "showValue": true,
+        "value": ""
+      },
+      "Version": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "V1.0"
+      },
+      "Page Size": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "A4"
+      },
+      "@Project Name": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "三串锂电池充电板"
+      },
+      "@Update Date": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "2026-12-12"
+      },
+      "@Create Date": {
+        "showTitle": false,
+        "showValue": false,
+        "value": "2026-12-12"
+      },
+      "Device": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "Drawing-Symbol_A4"
+      },
+      "@Board Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "Handheld_Mainboard"
+      },
+      "@Page Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "P1"
+      },
+      "@Create Time": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "14:12:05"
+      },
+      "@Page Count": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 2
+      },
+      "@Page No": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 2
+      },
+      "@Schematic Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "SCH_Handheld_Mainboard"
+      },
+      "@Update Time": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "14:12:05"
+      },
+      "@Assembly Variant": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "Basic"
+      },
+      "Border": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "1"
+      },
+      "Title Block Position": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "3"
+      },
+      "Size": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "A4"
+      },
+      "Width": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 1170
+      },
+      "Height": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 825
+      },
+      "Region Start": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "1"
+      },
+      "X Region Count": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 6
+      },
+      "Y Region Count": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 4
+      },
+      "Blade Width": {
+        "showTitle": null,
+        "showValue": null,
+        "value": 10
+      },
+      "Color": {
+        "showTitle": null,
+        "showValue": null,
+        "value": ""
+      },
+      "Title Block": {
+        "showTitle": null,
+        "showValue": null,
+        "value": "1"
+      },
+      "Name": {
+        "showTitle": null,
+        "showValue": null,
+        "value": ""
+      },
+      "Description": {
+        "showTitle": null,
+        "showValue": null,
+        "value": ""
+      },
+      "ID": {}
+    },
+    "showTitleBlock": true,
+    "itemType": "Schematic Page",
+    "uuid": "c6d0621ca8032a81",
+    "name": "P1",
+    "parentSchematicUuid": "c59b414f8abbd8a4"
+  },
+  "parts": [
+    {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "47ec9570ba4e7022",
+      "componentType": "sheet",
+      "x": 0,
+      "y": 0,
+      "subPartName": "pid8a0e77bacb214e",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "ca83ea02f80ee331",
+        "name": "Drawing-Symbol_A4"
+      },
+      "symbol": {
+        "uuid": "bd4433f0ba79cff0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "Drawing-Symbol_A4"
+      },
+      "name": "",
+      "otherProperty": {
+        "Company": "嘉立创EDA",
+        "Drawed": "",
+        "Reviewed": "",
+        "Part Number": "",
+        "Version": "V1.0",
+        "Page Size": "A4",
+        "@Project Name": "三串锂电池充电板",
+        "@Update Date": "2026-12-12",
+        "@Create Date": "2026-12-12",
+        "@Board Name": "Handheld_Mainboard",
+        "@Page Name": "P1",
+        "@Create Time": "14:12:05",
+        "@Page Count": "2",
+        "@Page No": "2",
+        "@Schematic Name": "SCH_Handheld_Mainboard",
+        "@Update Time": "14:12:05",
+        "@Assembly Variant": "Basic",
+        "Border": "1",
+        "Title Block Position": "3",
+        "Size": "A4",
+        "Width": "1170",
+        "Height": "825",
+        "Region Start": "1",
+        "X Region Count": "6",
+        "Y Region Count": "4",
+        "Blade Width": "10",
+        "Color": "",
+        "Title Block": "1",
+        "Description": ""
+      }
+    }
+  ],
+  "saved": true
+}

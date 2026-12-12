@@ -1,0 +1,1596 @@
+{
+  "wireCount": 65,
+  "wires": [
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        470,
+        595,
+        445,
+        595,
+        470,
+        605,
+        470,
+        595,
+        445,
+        605,
+        470,
+        605,
+        470,
+        595,
+        480,
+        595,
+        470,
+        585,
+        470,
+        595,
+        492,
+        585,
+        470,
+        585,
+        492,
+        575,
+        492,
+        585,
+        470,
+        585,
+        445,
+        585
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "1e29e5e6d8da222f"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        540,
+        595,
+        520,
+        595,
+        540,
+        595,
+        540,
+        555,
+        540,
+        555,
+        524,
+        555,
+        540,
+        555,
+        540,
+        553,
+        580,
+        595,
+        540,
+        595
+      ],
+      "net": "VIN",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "9f12346ec4bc2edd"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        540,
+        655,
+        540,
+        635,
+        540,
+        655,
+        515,
+        655,
+        540,
+        675,
+        540,
+        655,
+        540,
+        675,
+        515,
+        675,
+        540,
+        695,
+        540,
+        675,
+        540,
+        695,
+        515,
+        695,
+        540,
+        695,
+        540,
+        705,
+        540,
+        635,
+        515,
+        635
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "d021af5543e5cb7f"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        469,
+        555,
+        445,
+        555,
+        445,
+        555,
+        445,
+        565,
+        469,
+        553,
+        469,
+        555,
+        484,
+        555,
+        469,
+        555
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "544f9acd6dc298ff"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        540,
+        511,
+        540,
+        513
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "3068582f4a7f4be0"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        445,
+        615,
+        495,
+        615
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "69b66bb6e0f3ac9a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        475,
+        625,
+        475,
+        635,
+        475,
+        625,
+        470,
+        625,
+        470,
+        635,
+        470,
+        625,
+        470,
+        635,
+        470,
+        655,
+        470,
+        655,
+        475,
+        655,
+        445,
+        635,
+        470,
+        635,
+        445,
+        625,
+        470,
+        625
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "82eacb39f3ee245a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        465,
+        675,
+        475,
+        675,
+        465,
+        645,
+        465,
+        675,
+        445,
+        645,
+        465,
+        645,
+        465,
+        675,
+        465,
+        695,
+        460,
+        695,
+        465,
+        695,
+        460,
+        655,
+        460,
+        695,
+        445,
+        655,
+        460,
+        655,
+        460,
+        695,
+        451,
+        695,
+        451,
+        695,
+        451,
+        722,
+        475,
+        695,
+        465,
+        695
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "6facd19255300abb"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        295,
+        585,
+        286,
+        585
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "5c1726636ecc65d1"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        246,
+        585,
+        239,
+        585,
+        239,
+        615,
+        239,
+        585,
+        247,
+        615,
+        239,
+        615,
+        239,
+        585,
+        188,
+        585,
+        188,
+        585,
+        188,
+        605,
+        188,
+        605,
+        197,
+        605,
+        185,
+        585,
+        188,
+        585
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b08f3a74eaf4c2ab"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        266,
+        567,
+        275,
+        567,
+        275,
+        567,
+        275,
+        575,
+        275,
+        575,
+        295,
+        575
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "2680041c0acd3076"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        226,
+        567,
+        216,
+        567
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "0675aa1f67883a3c"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        445,
+        575,
+        452,
+        575
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "e439d668f722c4f2"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        295,
+        625,
+        251,
+        625
+      ],
+      "net": "LED",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "991abd2b7499e463"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        211,
+        625,
+        206,
+        625
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "5516293ee73cfdd8"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        166,
+        625,
+        165,
+        625
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "2d8bd7159b306dec"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        287,
+        615,
+        295,
+        615
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b3ab197530df9bb3"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        237,
+        635,
+        295,
+        635
+      ],
+      "net": "BAT_STAT",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "34e43756e515c708"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        274,
+        669,
+        274,
+        645,
+        274,
+        645,
+        295,
+        645
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b6e184a83e3b1591"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        225,
+        669,
+        229,
+        669,
+        229,
+        669,
+        229,
+        696,
+        229,
+        696,
+        235,
+        696,
+        234,
+        669,
+        229,
+        669
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "2070bdcb2f9bc2c5"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        285,
+        549,
+        285,
+        565,
+        285,
+        565,
+        295,
+        565
+      ],
+      "net": "VIN",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "920f84891668c68a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        469,
+        513,
+        469,
+        513
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "f3b172b4b01a149f"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        370,
+        695,
+        370,
+        695
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b7193f413711266d"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        451,
+        737,
+        451,
+        737
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "9cb6b8b59559c36c"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        832,
+        656,
+        841,
+        656
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "bf0a75937eae018a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        895.0000000000001,
+        645.9999999999999,
+        892,
+        646,
+        888,
+        646,
+        892,
+        646
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b23ad415164a71d0"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        832,
+        646,
+        848,
+        646
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "8246739e2b68fa6e"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        892,
+        686,
+        892,
+        686
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "1b91cb5254eb28bc"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        678,
+        668,
+        675,
+        668,
+        678,
+        668,
+        680,
+        668
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "721509cc4e8ff099"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        762,
+        656,
+        720,
+        656,
+        720,
+        656,
+        720,
+        668
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "7523b1f05f9f0675"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        678,
+        708,
+        678,
+        708
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "badcf1fef1eaec6e"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        668,
+        646,
+        664,
+        646,
+        668,
+        646,
+        678,
+        646
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "8d630157aa78bfd8"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        718,
+        646,
+        762,
+        646
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "c04c7b990a8fe577"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        668,
+        606,
+        668,
+        606
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "a3ede1e8659655f4"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        738,
+        636,
+        762,
+        636,
+        738,
+        636,
+        708,
+        636,
+        708,
+        636,
+        708,
+        632
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "0f12d6dd84f1f06e"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        738,
+        596,
+        738,
+        591,
+        708,
+        591,
+        738,
+        591,
+        708,
+        592,
+        708,
+        591,
+        738,
+        587,
+        738,
+        591
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "1e4868c89e81dc5d"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        856,
+        623,
+        856,
+        636,
+        856,
+        636,
+        832,
+        636
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "c3d007235e3cf8b2"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        896,
+        623,
+        980,
+        623.0000000000001
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "21d8041e1e2dd544"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        974.0000000000001,
+        633.0000000000001,
+        980,
+        633.0000000000001,
+        974.0000000000001,
+        643.0000000000001,
+        974.0000000000001,
+        633.0000000000001,
+        974.0000000000001,
+        643.0000000000001,
+        980,
+        643.0000000000001,
+        974.0000000000001,
+        653.0000000000001,
+        974.0000000000001,
+        643.0000000000001,
+        974.0000000000001,
+        653.0000000000001,
+        980,
+        653.0000000000001,
+        974.0000000000001,
+        653.0000000000001,
+        974.0000000000001,
+        669
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "04a69e5e41c7221b"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1060,
+        623.0000000000001,
+        1040,
+        623.0000000000001,
+        1060,
+        633.0000000000001,
+        1060,
+        623.0000000000001,
+        1060,
+        633.0000000000001,
+        1040,
+        633.0000000000001,
+        1060,
+        643.0000000000001,
+        1060,
+        633.0000000000001,
+        1060,
+        643.0000000000001,
+        1040,
+        643.0000000000001,
+        1060,
+        653.0000000000001,
+        1060,
+        643.0000000000001,
+        1060,
+        653.0000000000001,
+        1040,
+        653.0000000000001,
+        1060,
+        653.0000000000001,
+        1060,
+        669
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "e70bfa563fd72730"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        846,
+        595,
+        846,
+        626,
+        846,
+        626,
+        832,
+        626
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "a1c32f43b783d4ca"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        886,
+        595,
+        893,
+        595
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "a1d25778ca9430c8"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        933,
+        595,
+        955.9999999999999,
+        595
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "ae1429ad3757c2ed"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        580,
+        427,
+        610,
+        427
+      ],
+      "net": "VIN",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "e8b15467407027a2"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        580,
+        417,
+        611,
+        417
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "5e962f5ead1767da"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        739,
+        421,
+        739,
+        421
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "9905fa5e4e157253"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        739,
+        451,
+        767,
+        451
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "098c9ab42bad0bfe"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        275,
+        696,
+        281,
+        696,
+        281,
+        696,
+        281,
+        655,
+        281,
+        655,
+        295,
+        655
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "e2f93692a0f8fafe"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        295,
+        605,
+        237,
+        605
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "c76745b81dd6137d"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        295,
+        595,
+        265,
+        595
+      ],
+      "net": "OVSET",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "697a5151518f0cdc"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        251,
+        530,
+        281,
+        530
+      ],
+      "net": "OVSET",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "fbc5d258fa05f772"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        211,
+        530,
+        211,
+        530
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "06da1aa691b35e88"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        739,
+        441.00000000000006,
+        932,
+        441
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "c5b1fc39ffb2ce10"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        952,
+        402,
+        952,
+        411,
+        952,
+        402,
+        961,
+        402,
+        952,
+        380,
+        952,
+        402
+      ],
+      "net": "LED",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "8d5d414a09883b40"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1012,
+        441,
+        972,
+        441,
+        1012,
+        402,
+        1012,
+        441,
+        1012,
+        402,
+        1001,
+        402,
+        1012,
+        402,
+        1012,
+        385
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "2f673efab9331f7a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        819,
+        415,
+        819,
+        431.00000000000006,
+        825,
+        415,
+        819,
+        415,
+        739,
+        431.00000000000006,
+        819,
+        431.00000000000006
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b900007be958c195"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        918,
+        415,
+        865,
+        415,
+        918,
+        415,
+        918,
+        380,
+        901,
+        380,
+        918,
+        380,
+        918,
+        367,
+        918,
+        380
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "2a3597d2d0768114"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        845,
+        380,
+        845,
+        330,
+        861,
+        380,
+        845,
+        380,
+        845,
+        385,
+        845,
+        380
+      ],
+      "net": "BAT_STAT",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "9ea5b80390a96a14"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        980,
+        230,
+        960,
+        230
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "5e257115ffe94e9e"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        980,
+        260,
+        960,
+        260
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "14613b51da4d6c5d"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        980,
+        220,
+        960,
+        220
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "3b951373dfdae188"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        980,
+        270,
+        960,
+        270
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "79853b1d1c20b7ee"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1080,
+        250,
+        1100,
+        250
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "6a08d6ad44ea7580"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        980,
+        250,
+        960,
+        250
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "0cb25213214518e3"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        980,
+        240,
+        960,
+        240
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "542525024193a136"
+    }
+  ],
+  "netflags": [
+    {
+      "primitiveId": "dd68e7b13caf8cc0",
+      "net": "GND",
+      "x": 540,
+      "y": 705,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "62476c68c1f4c114",
+      "net": "GND",
+      "x": 540,
+      "y": 511,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "06fb473f3ad37023",
+      "net": "GND",
+      "x": 469,
+      "y": 513,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "89165ca86d0f695a",
+      "net": "GND",
+      "x": 495,
+      "y": 615,
+      "rotation": 90,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "e78871e7068ea751",
+      "net": "GND",
+      "x": 185,
+      "y": 585,
+      "rotation": 270,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "bea33cde4960252f",
+      "net": "GND",
+      "x": 216,
+      "y": 567,
+      "rotation": 270,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "a71b95198a975162",
+      "net": "GND",
+      "x": 165,
+      "y": 625,
+      "rotation": 270,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "998109eca13ce869",
+      "net": "GND",
+      "x": 225,
+      "y": 669,
+      "rotation": 270,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "8c2706d6f7c1660c",
+      "net": "GND",
+      "x": 370,
+      "y": 695,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "f1e51614bc1f9d83",
+      "net": "GND",
+      "x": 451,
+      "y": 737,
+      "rotation": 90,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "ff06173345a876f9",
+      "net": "GND",
+      "x": 841,
+      "y": 656,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "bcc427f7671de3a4",
+      "net": "GND",
+      "x": 892,
+      "y": 686,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "4e7e857994b129e5",
+      "net": "GND",
+      "x": 678,
+      "y": 708,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "ac0a2b973a787ce0",
+      "net": "GND",
+      "x": 668,
+      "y": 606,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "b94c7649ddda98c0",
+      "net": "GND",
+      "x": 738,
+      "y": 587,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "83580bf89c185f2f",
+      "net": "GND",
+      "x": 974,
+      "y": 669,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "6ad2b3817296cd98",
+      "net": "MCU-GND",
+      "x": 1060,
+      "y": 669,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "e8b4b693751e6918",
+      "net": "GND",
+      "x": 956,
+      "y": 595,
+      "rotation": 90,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "d4bfd84f8f1c5d72",
+      "net": "MCU-GND",
+      "x": 611,
+      "y": 417,
+      "rotation": 90,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "8e73b7dd990654ad",
+      "net": "MCU-GND",
+      "x": 767,
+      "y": 451,
+      "rotation": 180,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "a5282dc2ff98a07e",
+      "net": "GND",
+      "x": 211,
+      "y": 530,
+      "rotation": 270,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "f4c7e83be5d520e7",
+      "net": "GND",
+      "x": 1012,
+      "y": 385,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "b7e03a58c91840c4",
+      "net": "GND",
+      "x": 918,
+      "y": 367,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "64a116e63e1a3a3f",
+      "net": "GND",
+      "x": 960,
+      "y": 220,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "4e10044cd00fa726",
+      "net": "GND",
+      "x": 960,
+      "y": 270,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "5357200ea2dce49e",
+      "net": "GND",
+      "x": 1100,
+      "y": 250,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "38d0d4879bfde94f",
+      "net": "VIN",
+      "x": 960,
+      "y": 230,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "a71d86951e68fec6",
+      "net": "VIN",
+      "x": 960,
+      "y": 260,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "723c550f505037fd",
+      "net": "USB_CC1",
+      "x": 960,
+      "y": 250,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    },
+    {
+      "primitiveId": "ed98d29ffbc82f9a",
+      "net": "USB_CC2",
+      "x": 960,
+      "y": 240,
+      "rotation": 0,
+      "componentType": "netflag",
+      "primitiveType": "Component"
+    }
+  ]
+}

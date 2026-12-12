@@ -1,0 +1,1478 @@
+{
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "a3b2037e2b08a67e",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "$3N14"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "d9c88e89b264936b",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "$3N2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "263ce4962b18bfab",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "$3N38"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "SHOWDANDLING",
+      "primitives": [
+        {
+          "primitiveId": "13444065bd0eb7f0",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "$3N26"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "788eef4da89bca50",
+          "sheet": "1643c4caa4ecc645",
+          "name": "I908"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "0c0f520fd9ef1cc2",
+          "sheet": "1643c4caa4ecc645",
+          "name": "U2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "c5ae5c32af7b51d2",
+          "sheet": "1643c4caa4ecc645",
+          "name": "Q1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "4efafcddc078f8d6",
+          "sheet": "1643c4caa4ecc645",
+          "name": "C1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "9712a21ba417753e",
+          "sheet": "1643c4caa4ecc645",
+          "name": "C2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "105fb343177b6415",
+          "sheet": "1643c4caa4ecc645",
+          "name": "C11"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e28c5cdf9d9edb1d",
+          "sheet": "1643c4caa4ecc645",
+          "name": "C9"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "77b10b73804437ff",
+          "sheet": "1643c4caa4ecc645",
+          "name": "C8"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "bd5931d53e6b7b5e",
+          "sheet": "1643c4caa4ecc645",
+          "name": "C10"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "34c4d34e73edda6c",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R9"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "9bd2d3874db30ab5",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R10"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "75fd564c4e3a9a7b",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R7"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "3851166bda5bd0ac",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R4"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "f153f3faed211b75",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R8"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "25bb6adc76ebc4d5",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "556d4591cf67e851",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R16"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "6a3c39529dd88943",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R12"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b42381bc82830200",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R11"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "96be3bdcd1364be8",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R15"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ca930c1016269a18",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R13"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "6dbe872973d4fe8a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R14"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "a3018f2d5cc4102a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R5"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "597c15864fa8f3ca",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R6"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "990576af2a4bae7a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "525a0656f6314fe9",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "a5ccd531cbf6467d",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R18"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "56ca0efadb8ee068",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R19"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "879345d963367add",
+          "sheet": "1643c4caa4ecc645",
+          "name": "LED1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "1e34860a39c5e547",
+          "sheet": "1643c4caa4ecc645",
+          "name": "R17"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "94b2afc9f8b1fe49",
+          "sheet": "1643c4caa4ecc645",
+          "name": "I781"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e89df63f632ba3b8",
+          "sheet": "1643c4caa4ecc645",
+          "name": "I782"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "540c02474938de11",
+          "sheet": "1643c4caa4ecc645",
+          "name": "U3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e2e752ee1a394f9a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "H1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "6386f938dc8001d3",
+          "sheet": "1643c4caa4ecc645",
+          "name": "Q2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "62476c68c1f4c114",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "06fb473f3ad37023",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "bea33cde4960252f",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "998109eca13ce869",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "f1e51614bc1f9d83",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ff06173345a876f9",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "bcc427f7671de3a4",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "4e7e857994b129e5",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ac0a2b973a787ce0",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b94c7649ddda98c0",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "83580bf89c185f2f",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "6ad2b3817296cd98",
+          "sheet": "1643c4caa4ecc645",
+          "name": "MCU-GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e8b4b693751e6918",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "d4bfd84f8f1c5d72",
+          "sheet": "1643c4caa4ecc645",
+          "name": "MCU-GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "8e73b7dd990654ad",
+          "sheet": "1643c4caa4ecc645",
+          "name": "MCU-GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "a5282dc2ff98a07e",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "f4c7e83be5d520e7",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b7e03a58c91840c4",
+          "sheet": "1643c4caa4ecc645",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "8375977c029f391d",
+          "sheet": "1643c4caa4ecc645",
+          "name": "BAT+"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "928cc08f9530a253",
+          "sheet": "1643c4caa4ecc645",
+          "name": "BAT-"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "4c96135d2486dce0",
+          "sheet": "1643c4caa4ecc645",
+          "name": "BAT+"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ec841fa89f3088c8",
+          "sheet": "1643c4caa4ecc645",
+          "name": "B1+"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "6895f6d24a825f43",
+          "sheet": "1643c4caa4ecc645",
+          "name": "BAT+"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "1e2e9f7b7caaac8d",
+          "sheet": "1643c4caa4ecc645",
+          "name": "B2+"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "1e29e5e6d8da222f",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "9f12346ec4bc2edd",
+          "sheet": "1643c4caa4ecc645",
+          "name": "VIN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "544f9acd6dc298ff",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N5"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "3068582f4a7f4be0",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N7"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "6facd19255300abb",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N12"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "5c1726636ecc65d1",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N16"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b08f3a74eaf4c2ab",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N17"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "2680041c0acd3076",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N18"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "0675aa1f67883a3c",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N19"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e439d668f722c4f2",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N20"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "991abd2b7499e463",
+          "sheet": "1643c4caa4ecc645",
+          "name": "LED"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "5516293ee73cfdd8",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N22"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "2d8bd7159b306dec",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N23"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b3ab197530df9bb3",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N24"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "34e43756e515c708",
+          "sheet": "1643c4caa4ecc645",
+          "name": "BAT_STAT"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b6e184a83e3b1591",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N26"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "2070bdcb2f9bc2c5",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N27"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "920f84891668c68a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "VIN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "f3b172b4b01a149f",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N29"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "9cb6b8b59559c36c",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N31"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "bf0a75937eae018a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N36"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b23ad415164a71d0",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N37"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "8246739e2b68fa6e",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N38"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "1b91cb5254eb28bc",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N39"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "721509cc4e8ff099",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N42"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "7523b1f05f9f0675",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N43"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "badcf1fef1eaec6e",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N44"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "8d630157aa78bfd8",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N45"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "c04c7b990a8fe577",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N46"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "a3ede1e8659655f4",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N47"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "0f12d6dd84f1f06e",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N48"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "1e4868c89e81dc5d",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N49"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "c3d007235e3cf8b2",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N50"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "21d8041e1e2dd544",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N51"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "04a69e5e41c7221b",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N53"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e70bfa563fd72730",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N54"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "a1c32f43b783d4ca",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N55"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "a1d25778ca9430c8",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N56"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ae1429ad3757c2ed",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N57"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e8b15467407027a2",
+          "sheet": "1643c4caa4ecc645",
+          "name": "VIN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "5e962f5ead1767da",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N59"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "9905fa5e4e157253",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N60"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "098c9ab42bad0bfe",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N61"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "e2f93692a0f8fafe",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N70"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "c76745b81dd6137d",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N71"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "fbc5d258fa05f772",
+          "sheet": "1643c4caa4ecc645",
+          "name": "OVSET"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "06da1aa691b35e88",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N74"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "c5b1fc39ffb2ce10",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N75"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "8d5d414a09883b40",
+          "sheet": "1643c4caa4ecc645",
+          "name": "LED"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "2f673efab9331f7a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N79"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "b900007be958c195",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N81"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "2a3597d2d0768114",
+          "sheet": "1643c4caa4ecc645",
+          "name": "$1N83"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "9ea5b80390a96a14",
+          "sheet": "1643c4caa4ecc645",
+          "name": "BAT_STAT"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e2e752ee1a394f9a",
+          "sheet": "1643c4caa4ecc645",
+          "name": "H1($1I70)"
+        },
+        {
+          "primitiveId": "6386f938dc8001d3",
+          "sheet": "1643c4caa4ecc645",
+          "name": "Q2,Q3($1I86)"
+        },
+        {
+          "primitiveId": "877fee63ad68b5e7",
+          "sheet": "1643c4caa4ecc645",
+          "name": "Q2,Q3($1I89)"
+        },
+        {
+          "primitiveId": "ff2e9ae9da8aad12",
+          "sheet": "c6d0621ca8032a81",
+          "name": "L2($2I5)"
+        },
+        {
+          "primitiveId": "669182ec55986cd2",
+          "sheet": "c6d0621ca8032a81",
+          "name": "L3($2I17)"
+        },
+        {
+          "primitiveId": "583059fef9a4fd4b",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "Q4,Q6,Q8,Q10($3I2)"
+        },
+        {
+          "primitiveId": "e5d462f081bb0d50",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "Q4,Q6,Q8,Q10($3I7)"
+        },
+        {
+          "primitiveId": "ad3ea04be678c135",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "Q4,Q6,Q8,Q10($3I12)"
+        },
+        {
+          "primitiveId": "23318afc01e5d534",
+          "sheet": "855a05dd6ee8baa9",
+          "name": "Q4,Q6,Q8,Q10($3I17)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "40e472205c3cc8f7-e12",
+          "sheet": "1643c4caa4ecc645",
+          "designator": "USB1",
+          "name": "B8"
+        },
+        {
+          "primitiveId": "40e472205c3cc8f7-e36",
+          "sheet": "1643c4caa4ecc645",
+          "designator": "USB1",
+          "name": "A8"
+        },
+        {
+          "primitiveId": "e357a5c61c1fa643-e5",
+          "sheet": "c6d0621ca8032a81",
+          "designator": "U4",
+          "name": "1"
+        },
+        {
+          "primitiveId": "4b50928338b28926-e5",
+          "sheet": "c6d0621ca8032a81",
+          "designator": "U5",
+          "name": "1"
+        },
+        {
+          "primitiveId": "74c25a65d48f1337-e17",
+          "sheet": "c6d0621ca8032a81",
+          "designator": "U6",
+          "name": "4"
+        },
+        {
+          "primitiveId": "583059fef9a4fd4b-e4",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q4",
+          "name": "7"
+        },
+        {
+          "primitiveId": "583059fef9a4fd4b-e8",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q4",
+          "name": "6"
+        },
+        {
+          "primitiveId": "583059fef9a4fd4b-e12",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q4",
+          "name": "5"
+        },
+        {
+          "primitiveId": "583059fef9a4fd4b-e24",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q4",
+          "name": "2"
+        },
+        {
+          "primitiveId": "583059fef9a4fd4b-e28",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q4",
+          "name": "1"
+        },
+        {
+          "primitiveId": "e5d462f081bb0d50-e4",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q6",
+          "name": "7"
+        },
+        {
+          "primitiveId": "e5d462f081bb0d50-e8",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q6",
+          "name": "6"
+        },
+        {
+          "primitiveId": "e5d462f081bb0d50-e12",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q6",
+          "name": "5"
+        },
+        {
+          "primitiveId": "e5d462f081bb0d50-e24",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q6",
+          "name": "2"
+        },
+        {
+          "primitiveId": "e5d462f081bb0d50-e28",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q6",
+          "name": "1"
+        },
+        {
+          "primitiveId": "ad3ea04be678c135-e4",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q8",
+          "name": "7"
+        },
+        {
+          "primitiveId": "ad3ea04be678c135-e8",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q8",
+          "name": "6"
+        },
+        {
+          "primitiveId": "ad3ea04be678c135-e12",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q8",
+          "name": "5"
+        },
+        {
+          "primitiveId": "ad3ea04be678c135-e24",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q8",
+          "name": "2"
+        },
+        {
+          "primitiveId": "ad3ea04be678c135-e28",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q8",
+          "name": "1"
+        },
+        {
+          "primitiveId": "23318afc01e5d534-e4",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q10",
+          "name": "7"
+        },
+        {
+          "primitiveId": "23318afc01e5d534-e8",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q10",
+          "name": "6"
+        },
+        {
+          "primitiveId": "23318afc01e5d534-e12",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q10",
+          "name": "5"
+        },
+        {
+          "primitiveId": "23318afc01e5d534-e24",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q10",
+          "name": "2"
+        },
+        {
+          "primitiveId": "23318afc01e5d534-e28",
+          "sheet": "855a05dd6ee8baa9",
+          "designator": "Q10",
+          "name": "1"
+        }
+      ]
+    }
+  ],
+  "netlist": "PROTEL NETLIST 2.0\r\n[\r\nDESIGNATOR\r\nU1\r\nFOOTPRINT\r\nVQFN-24_L4.0-W4.0-P0.50-BL-EP2.5\r\nPARTTYPE\r\nIP2326\r\nDESCRIPTION\r\n工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nIP2326\r\nPCB Layer\r\nDefault\r\nSymbol\r\nIP2326\r\nDesignator\r\nU1\r\nUnique ID\r\ngge1\r\nName\r\nIP2326\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\n支持15W快充的2节/3节串联锂电池升压充电IC\r\nSupplier Part\r\nC2832094\r\nManufacturer\r\nINJOINIC(英集芯)\r\nManufacturer Part\r\nIP2326\r\nSupplier Footprint\r\nVQFN-24-EP(4x4)\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/IP2326/2988389.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nVQFN-24_L4.0-W4.0-H1.0-P0.50-BL-EP2.5\r\nThe Chip Type\r\n充电芯片；均衡芯片\r\nVoltage - Supply\r\n4.5V~9.5V\r\nCharge Current - Max\r\n1.5A\r\nCharging Saturation Voltage\r\n8.4V\r\nType of Battery\r\n锂离子/聚合物\r\nNumber of Cells\r\n2~3\r\nOperating Temperature\r\n-40℃~+150℃\r\nBattery Temperature Detection\r\n支持\r\nSupply Current (Iq)\r\n700nA\r\nDescription\r\n工作电压:4.5V~9.5V;最大充电电流:1.5A;电池类型:锂离子/聚合物;电池节数:2~3;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nU2\r\nFOOTPRINT\r\nSOP-8_L5.0-W3.9-P1.27-LS6.0-BL\r\nPARTTYPE\r\nCW1035ALAP\r\nDESCRIPTION\r\n工作电压:4V~13.5V;电池类型:锂离子/聚合物;电池节数:2~3;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCW1035ALAP\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCW1035ALAP\r\nDesignator\r\nU2\r\nUnique ID\r\ngge2\r\nName\r\nCW1035ALAP\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\nCW1035ALAP\r\nSupplier Part\r\nC2688808\r\nManufacturer\r\nCellwise(赛微)\r\nManufacturer Part\r\nCW1035ALAP\r\nSupplier Footprint\r\nSOP-8\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CW1035ALAP/2794784.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOP-8_L5.0-W3.9-P1.27-LS6.0-BL\r\nThe Chip Type\r\n-\r\nVoltage - Supply\r\n4V~13.5V\r\nCharging Saturation Voltage\r\n4.225V\r\nEnd-Off Voltage\r\n2.7V\r\nType of Battery\r\n锂离子/聚合物\r\nNumber of Cells\r\n2~3\r\nOperating Temperature\r\n-30℃~+85℃\r\nDescription\r\n工作电压:4V~13.5V;电池类型:锂离子/聚合物;电池节数:2~3;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ1\r\nFOOTPRINT\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL\r\nPARTTYPE\r\nFS4468\r\nDESCRIPTION\r\n数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):10A;导通电阻(RDS(on)):-;耗散功率(Pd):2.8W;阈值电压(Vgs(th)):2V;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nFS4468\r\nPCB Layer\r\nDefault\r\nSymbol\r\nFS4468\r\nDesignator\r\nQ1\r\nUnique ID\r\ngge3\r\nName\r\nFS4468\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\n1个N沟道 耐压:30V 电流:10A\r\nSupplier Part\r\nC5441148\r\nManufacturer\r\nFOSAN(富捷/富信)\r\nManufacturer Part\r\nFS4468\r\nSupplier Footprint\r\nSOP-8\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/FS4468/6326896.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1\r\nNumber\r\n1个N沟道\r\nDrain to Source Voltage\r\n30V\r\nCurrent - Continuous Drain(Id)\r\n10A\r\nRDS(on)\r\n-\r\nPd - Power Dissipation\r\n2.8W\r\nGate Threshold Voltage (Vgs(th))\r\n2V\r\nGate Charge(Qg)\r\n11.6nC@10V\r\nInput Capacitance(Ciss)\r\n770pF@25V\r\nReverse Transfer Capacitance (Crss@Vds)\r\n90pF@25V\r\nOperating Temperature\r\n-55℃~+150℃\r\nConfiguration\r\n-\r\nDescription\r\n数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):10A;导通电阻(RDS(on)):-;耗散功率(Pd):2.8W;阈值电压(Vgs(th)):2V;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL1\r\nFOOTPRINT\r\nIND-SMD_L4.4-W4.2\r\nPARTTYPE\r\nFXL0420-2R2-M\r\nDESCRIPTION\r\n电感值:2.2uH;精度:±20%;额定电流:4.5A;饱和电流(Isat):5A;类型:一体成型电感;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nFXL0420-2R2-M\r\nPCB Layer\r\nDefault\r\nSymbol\r\nFXL0420-2R2-M\r\nDesignator\r\nL1\r\nUnique ID\r\ngge4\r\nName\r\n2.2uH\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\n2.2uH ±20% 5A\r\nSupplier Part\r\nC167206\r\nManufacturer\r\ncjiang(长江微电)\r\nManufacturer Part\r\nFXL0420-2R2-M\r\nSupplier Footprint\r\nSMD,4.4x4.2mm\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/FXL0420-2R2-M/178589.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nIND-SMD_L4.2-W4.4-H2.0\r\nValue\r\n2.2uH\r\nTolerance\r\n±20%\r\nCurrent Rating\r\n4.5A\r\nCurrent - Saturation(Isat)\r\n5A\r\nDC Resistance(DCR)\r\n58mΩ\r\nType\r\n一体成型电感\r\nDescription\r\n电感值:2.2uH;精度:±20%;额定电流:4.5A;饱和电流(Isat):5A;类型:一体成型电感;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC7\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC7\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge5\r\nValue\r\n10uF\r\nName\r\n10uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC1\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC1\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge6\r\nValue\r\n10uF\r\nName\r\n10uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR9\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR9\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge7\r\nName\r\n0.5R\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n0.5R\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR10\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR10\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge8\r\nName\r\n5K1\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n5K1\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC3\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC3\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge9\r\nValue\r\n22uF\r\nName\r\n22uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC4\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC4\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge10\r\nValue\r\n22uF\r\nName\r\n22uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC5\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC5\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge11\r\nValue\r\n10uF\r\nName\r\n10uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC6\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC6\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge12\r\nValue\r\n10uF\r\nName\r\n10uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR7\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR7\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge13\r\nValue\r\n1K\r\nName\r\n1K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR4\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nDesignator\r\nR4\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge14\r\nValue\r\n90.9K\r\nName\r\n90.9K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nConvert to PCB\r\nyes\r\nAdd into BOM\r\nyes\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC2\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC2\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge15\r\nValue\r\n0.1uF\r\nName\r\n0.1uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR8\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR8\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge16\r\nValue\r\n120K\r\nName\r\n120K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR3\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nno\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR3\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge17\r\nValue\r\nNC\r\nName\r\nNC\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nLED1\r\nFOOTPRINT\r\nLED0603-R-RD_WHITE\r\nPARTTYPE\r\nKT-0603W\r\nDESCRIPTION\r\n发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;二极管配置:独立二极管;透镜颜色:黄色透镜;发光强度:360mcd;发光角度:120°;载带方式:正贴;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nno\r\nConvert to PCB\r\nyes\r\nDevice\r\nKT-0603W\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0603White light_C2290\r\nDesignator\r\nLED1\r\nUnique ID\r\ngge18\r\nName\r\nNC\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nManufacturer Part\r\nNC\r\nLCSC Part Name\r\n0603 白灯 高亮\r\nSupplier Part\r\nC2290\r\nManufacturer\r\nKENTO\r\nSupplier Footprint\r\n0603\r\nJLCPCB Part Class\r\nBasic Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/KT-0603W/2663.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nLED0603-R-RD_WHITE\r\nIllumination Color\r\n白色\r\nVoltage - Forward(Vf)\r\n2.6V~3.1V\r\nPower(Watts)\r\n100mW\r\nForward Current\r\n5mA\r\nDiode Configuration\r\n独立二极管\r\nLens Color\r\n黄色透镜\r\nLuminous Intensity\r\n360mcd\r\nViewing Angle\r\n120°\r\nMounting Style\r\n正贴\r\nDescription\r\n发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;二极管配置:独立二极管;透镜颜色:黄色透镜;发光强度:360mcd;发光角度:120°;载带方式:正贴;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR16\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR16\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge20\r\nName\r\n1K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n1K\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC11\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC11\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge21\r\nName\r\n100nF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nValue\r\n100nF\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR12\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR12\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge22\r\nValue\r\n1K\r\nName\r\n1K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC9\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC9\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge23\r\nName\r\n1uF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n1uF\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR11\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR11\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge24\r\nValue\r\n1K\r\nName\r\n1K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC8\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC8\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge25\r\nName\r\n100nF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nValue\r\n100nF\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC10\r\nFOOTPRINT\r\nC0603\r\nPARTTYPE\r\nCAP_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC10\r\nDevice\r\nCAP_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge26\r\nName\r\n1nF\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n1nF\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nC0603_L1.6-W0.8-H0.8\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR15\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR15\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge27\r\nValue\r\n1K\r\nName\r\n1K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR13\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR13\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge28\r\nValue\r\n100K\r\nName\r\n100K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR17\r\nFOOTPRINT\r\nRES-TH_BD2.5-P2.00_HNTC-103F3470FB\r\nPARTTYPE\r\nHNTC-103F3435FA\r\nDESCRIPTION\r\n阻值:10kΩ;B值(25℃/50℃):-;电阻精度:±1%;功率:3.5mW;B值精度:±1%;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHNTC-103F3435FA\r\nPCB Layer\r\nDefault\r\nSymbol\r\nHNTC-103F3435FA\r\nDesignator\r\nR17\r\nUnique ID\r\ngge29\r\nName\r\nHNTC-103F3435FA\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\nHNTC-103F3435FA\r\nSupplier Part\r\nC52204610\r\nManufacturer\r\nR+O(宏嘉诚)\r\nManufacturer Part\r\nHNTC-103F3435FA\r\nSupplier Footprint\r\n插件,P=2mm\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/HNTC-103F3435FA/55044717.html\r\nSupplier\r\nLCSC\r\nResistance @ 25℃\r\n10kΩ\r\nB Constant (25℃/50℃)\r\n-\r\nResistance Tolerance\r\n±1%\r\nB Constant (25℃/85℃)\r\n3435K\r\nPower(Watts)\r\n3.5mW\r\nB Constant Tolerance\r\n±1%\r\nOperating Temperature\r\n-30℃~125℃\r\nDissipation Factor\r\n2mW/℃\r\nThermal Time Constant\r\n15s\r\nDescription\r\n阻值:10kΩ;B值(25℃/50℃):-;电阻精度:±1%;功率:3.5mW;B值精度:±1%;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR14\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR14\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge30\r\nValue\r\n1K\r\nName\r\n1K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR5\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR5\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge31\r\nValue\r\n51K\r\nName\r\n51K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nU3\r\nFOOTPRINT\r\nCONN-TH_2P-P2.00_XUNPU_WAFER-PH2.0-2PLB\r\nPARTTYPE\r\nWAFER-PH2.0-2PLB\r\nDESCRIPTION\r\n插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nWAFER-PH2.0-2PLB\r\nPCB Layer\r\nDefault\r\nSymbol\r\nWAFER-PH2.0-2PLB\r\nDesignator\r\nU3\r\nUnique ID\r\ngge32\r\nName\r\nWAFER-PH2.0-2PLB\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\n1x2P 间距:2mm 立贴 系列:PH\r\nSupplier Part\r\nC3029431\r\nManufacturer\r\nXUNPU(讯普)\r\nManufacturer Part\r\nWAFER-PH2.0-2PLB\r\nSupplier Footprint\r\nSMD,P=2mm\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/WAFER-PH2.0-2PLB/3561443.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nCONN-TH_2P-P2.00_XUNPU_WAFER-PH2.0-2PLB\r\nPins Structure\r\n1x2P\r\nPitch\r\n2mm\r\nMounting Type\r\n立贴\r\nReference Series\r\nPH\r\nNumber of Pins\r\n2P\r\nNumber of Rows\r\n1\r\nNumber of PINs Per Row\r\n2\r\nRow Spacing\r\n-\r\nCurrent Rating\r\n2A\r\nContact Material\r\n黄铜\r\nContact Plating\r\n锡\r\nOperating Temperature\r\n-25℃~+85℃\r\nVoltage Rating\r\n250V\r\nPlastic Material\r\nLCP\r\nFlame Retardant Rating\r\n-\r\nSupplementary Features\r\n辅助焊脚\r\nColor\r\n米色\r\nZ-Height of the Board\r\n6.2mm\r\nX-Length of Bottom Edge on Board (Spacing Line)\r\n8mm\r\nY-Width of Bottom Edge on Board\r\n5.45mm\r\nDescription\r\n插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nH1\r\nFOOTPRINT\r\nHDR-TH_4P-P2.54-V-F\r\nPARTTYPE\r\nHDR-F_2.54_1x4P\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHDR-F_2.54_1x4P\r\nPCB Layer\r\nDefault\r\nSymbol\r\n2.54-1*4P母\r\nDesignator\r\nH1\r\nUnique ID\r\ngge33\r\nName\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Part\r\nC2718488\r\nSupplier Footprint\r\n插件\r\n3D Model Title\r\nHDR-TH_4P-P2.54-V-F\r\nDescription\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR6\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nDesignator\r\nR6\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge37\r\nValue\r\nNC\r\nName\r\nNC\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nConvert to PCB\r\nyes\r\nAdd into BOM\r\nyes\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR1\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR1\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge38\r\nValue\r\n120K\r\nName\r\n120K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR2\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR2\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge39\r\nValue\r\n68K\r\nName\r\n68K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ2\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR_1\r\nPARTTYPE\r\nSI2300_C5224175\r\nDESCRIPTION\r\n类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nSI2300_C5224175\r\nPCB Layer\r\nDefault\r\nSymbol\r\nSI2300_C5224175\r\nDesignator\r\nQ2\r\nUnique ID\r\ngge20_1\r\nName\r\nSI2300\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\nN沟道 耐压:20V 电流:6A\r\nSupplier Part\r\nC5224175\r\nManufacturer\r\nElecSuper(静芯微)\r\nManufacturer Part\r\nSI2300\r\nSupplier Footprint\r\nSOT-23\r\nJLCPCB Part Class\r\n\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20221027/B0EA53FCE9CBA311112362F254E29257.pdf\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\nType\r\nN沟道\r\nDrain Source Voltage (Vdss)\r\n20V\r\nContinuous Drain Current (Id)\r\n6A\r\nPower Dissipation (Pd)\r\n350mW\r\nDrain Source On Resistance (RDS(on)@Vgs,Id)\r\n22mΩ@10V,6.0A\r\nGate Threshold Voltage (Vgs(th)@Id)\r\n1V@250uA\r\nTotal Gate Charge (Qg@Vgs)\r\n4.1nC\r\nInput Capacitance (Ciss@Vds)\r\n311pF\r\nReverse Transfer Capacitance (Crss@Vds)\r\n88pF\r\nDescription\r\n类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR18\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR18\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge24_1\r\nValue\r\n10K\r\nName\r\n10K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ3\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR_1\r\nPARTTYPE\r\nSI2300_C5224175\r\nDESCRIPTION\r\n类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nSI2300_C5224175\r\nPCB Layer\r\nDefault\r\nSymbol\r\nSI2300_C5224175\r\nDesignator\r\nQ3\r\nUnique ID\r\ngge20_2\r\nName\r\nSI2300\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nLCSC Part Name\r\nN沟道 耐压:20V 电流:6A\r\nSupplier Part\r\nC5224175\r\nManufacturer\r\nElecSuper(静芯微)\r\nManufacturer Part\r\nSI2300\r\nSupplier Footprint\r\nSOT-23\r\nJLCPCB Part Class\r\n\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20221027/B0EA53FCE9CBA311112362F254E29257.pdf\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\nType\r\nN沟道\r\nDrain Source Voltage (Vdss)\r\n20V\r\nContinuous Drain Current (Id)\r\n6A\r\nPower Dissipation (Pd)\r\n350mW\r\nDrain Source On Resistance (RDS(on)@Vgs,Id)\r\n22mΩ@10V,6.0A\r\nGate Threshold Voltage (Vgs(th)@Id)\r\n1V@250uA\r\nTotal Gate Charge (Qg@Vgs)\r\n4.1nC\r\nInput Capacitance (Ciss@Vds)\r\n311pF\r\nReverse Transfer Capacitance (Crss@Vds)\r\n88pF\r\nDescription\r\n类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):6A;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):22mΩ@10V,6.0A;阈值电压(Vgs(th)@Id):1V@250uA;\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR19\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR19\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge24_2\r\nValue\r\n10K\r\nName\r\n10K\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nDescription\r\n\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nUSB1\r\nFOOTPRINT\r\nUSB-C_SMD-TYPE-C-31-M-12_1\r\nPARTTYPE\r\nTYPE-C-31-M-12\r\nDESCRIPTION\r\n连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nTYPE-C-31-M-12\r\nPCB Layer\r\nDefault\r\nSymbol\r\nTYPE-C-31-M-12\r\nDesignator\r\nUSB1\r\nUnique ID\r\ngge40\r\nLCSC Part Name\r\nType-C 母 卧贴\r\nSupplier Part\r\nC165948\r\nManufacturer\r\n韩国韩荣\r\nManufacturer Part\r\nTYPE-C-31-M-12\r\nSupplier Footprint\r\nSMD\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nUSB-C_SMD-TYPE-C-31-M-12_1\r\nConnector Type\r\nType-C\r\nProtocol Standard\r\n-\r\nGender\r\n母\r\nMounting Type\r\n卧贴\r\nNumber of Contacts\r\n16P\r\nNumber of Ports\r\n1\r\nCurrent Rating-Power\r\n5A\r\nVoltage Rating\r\n20V\r\nConnect-Disconnect Life\r\n1万次\r\nLength\r\n7.35mm\r\nOperating Temperature\r\n-30℃~+80℃\r\nName\r\nTYPE-C-31-M-12\r\nDescription\r\n连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR20\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR20\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge41\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n5.1K\r\nName\r\n5.1K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR21\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR21\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge42\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n5.1K\r\nName\r\n5.1K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nF1\r\nFOOTPRINT\r\nF1206\r\nPARTTYPE\r\n1206TD-3A\r\nDESCRIPTION\r\n类型:贴片式保险丝;额定电流:3A;额定电压:72V;分断能力:50A@72VDC;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n1206TD-3A\r\nPCB Layer\r\nDefault\r\nName\r\n1206TD-3A\r\nDesignator\r\nF1\r\nSymbol\r\n1206TD-3A\r\nUnique ID\r\ngge43\r\nLCSC Part Name\r\n3A 72V\r\nSupplier Part\r\nC2838915\r\nManufacturer\r\nprosemi(普罗森美)\r\nManufacturer Part\r\n1206TD-3A\r\nSupplier Footprint\r\n1206\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/1206TD-3A/3014611.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nF1206_L3.2-W1.7-H0.6\r\nType\r\n贴片式保险丝\r\nCurrent Rating\r\n3A\r\nVoltage Rating (DC)\r\n72V\r\nOperating Temperature\r\n-55℃~+150℃\r\nMelting I2t\r\n1.5\r\nInterrupt Rating\r\n50A@72VDC\r\nDiameter (φD)\r\n-\r\nLength\r\n3.2mm\r\nWidth\r\n1.6mm\r\nHeight\r\n0.6mm\r\nPitch\r\n-\r\nDescription\r\n类型:贴片式保险丝;额定电流:3A;额定电压:72V;分断能力:50A@72VDC;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n3A/72V\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nD1\r\nFOOTPRINT\r\nSMA_L4.4-W2.6-LS5.0-RD\r\nPARTTYPE\r\nSMAJ15A\r\nDESCRIPTION\r\n极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):18.5V;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nSMAJ15A\r\nPCB Layer\r\nDefault\r\nSymbol\r\nSMAJ15A_C143119\r\nDesignator\r\nD1\r\nUnique ID\r\ngge44\r\nLCSC Part Name\r\nTVS 15V截止 16.39A峰值脉冲\r\nSupplier Part\r\nC143119\r\nManufacturer\r\nFMS(美丽微)\r\nManufacturer Part\r\nSMAJ15A\r\nSupplier Footprint\r\nSMA(DO-214AC)\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/SMAJ15A/154450.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSMA_L4.4-W2.6-LS5.0-RD\r\nPolarity\r\n单向\r\nReverse Stand-Off Voltage (Vrwm)\r\n15V\r\nClamping Voltage\r\n24.4V\r\nPeak Pulse Current (Ipp)\r\n16.4A@10/1000us\r\nPeak Pulse Power Dissipation (Ppp)\r\n400W@10/1000us\r\nVoltage - Breakdown\r\n18.5V\r\nReverse Leakage Current (Ir)\r\n5uA\r\nNumber of Channels\r\n单路\r\nOperating Temperature\r\n-55℃~+150℃\r\nType\r\nTVS\r\nName\r\nSMAJ15A\r\nDescription\r\n极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):16.4A@10/1000us;峰值脉冲功率(Ppp):400W@10/1000us;击穿电压(VBR):18.5V;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nValue\r\n15V TVS\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nU4\r\nFOOTPRINT\r\nSOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR\r\nPARTTYPE\r\nTPS62933FDRLR\r\nDESCRIPTION\r\n功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nTPS62933FDRLR\r\nPCB Layer\r\nDefault\r\nSymbol\r\nTPS62933FDRLR\r\nDesignator\r\nU4\r\nUnique ID\r\ngge45\r\nLCSC Part Name\r\n降压型 3A 3.8V~30V\r\nSupplier Part\r\nC5219272\r\nManufacturer\r\nTI(德州仪器)\r\nManufacturer Part\r\nTPS62933FDRLR\r\nSupplier Footprint\r\nSOT-583\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://www.ti.com/cn/lit/ds/symlink/tps62933f.pdf\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR\r\nFunction\r\n降压型\r\nVoltage - Supply\r\n3.8V~30V\r\nOutput Voltage\r\n800mV~22V\r\nOutput Current\r\n3A\r\nFrequency - Switching\r\n2.2MHz\r\nOperating Temperature\r\n-40℃~+150℃@(TJ)\r\nSynchronous Rectifier\r\n是\r\nNumber of Outputs\r\n1\r\nTopology\r\n降压式\r\nQuiescent Current\r\n125uA\r\nSwitch tube (built-in/external)\r\n内置\r\nOutput Type\r\n可调\r\nFeatures\r\n轻载高效模式；逐波限流；可调软启动；过流保护；EMI优化(抖频模式)\r\nName\r\nTPS62933FDRLR\r\nDescription\r\n功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL2\r\nFOOTPRINT\r\nIND-SMD_L8.0-W8.0_ABG08A40\r\nPARTTYPE\r\nCKCS8040-6.8uH/M\r\nDESCRIPTION\r\n电感值:6.8uH;精度:±20%;额定电流:3.6A;饱和电流(Isat):4.55A;类型:磁胶屏蔽电感;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nCKCS8040-6.8uH/M\r\nPCB Layer\r\nDefault\r\nName\r\nCKCS8040-6.8UH/M\r\nDesignator\r\nL2\r\nSymbol\r\nCKCS8040-6.8UH/M\r\nUnique ID\r\ngge46\r\nLCSC Part Name\r\n6.8uH ±20% 4.55A\r\nSupplier Part\r\nC5291896\r\nManufacturer\r\nCENKER(岑科)\r\nManufacturer Part\r\nCKCS8040-6.8uH/M\r\nSupplier Footprint\r\nSMD,8x8mm\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/CKCS8040-6.8uH%252FM/6035955.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nIND-SMD_L8.0-W8.0-H4.2_ABG08A40\r\nValue\r\n6.8uH 3.6A\r\nTolerance\r\n±20%\r\nCurrent Rating\r\n3.6A\r\nCurrent - Saturation(Isat)\r\n4.55A\r\nDC Resistance(DCR)\r\n24mΩ\r\nType\r\n磁胶屏蔽电感\r\nDescription\r\n电感值:6.8uH;精度:±20%;额定电流:3.6A;饱和电流(Isat):4.55A;类型:磁胶屏蔽电感;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC12\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC12\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge47\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n10uF/25V X7R\r\nName\r\n10uF/25V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC13\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC13\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge48\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n10uF/25V X7R\r\nName\r\n10uF/25V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC14\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC14\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge49\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC15\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC15\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge50\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n22uF/25V X7R\r\nName\r\n22uF/25V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC16\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC16\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge51\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n22uF/25V X7R\r\nName\r\n22uF/25V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC17\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC17\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge52\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC18\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC18\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge53\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC19\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC19\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge54\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n33nF/50V\r\nName\r\n33nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR22\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR22\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge55\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n80.0K 1%\r\nName\r\n80.0K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR23\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR23\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge56\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n10.0K 1%\r\nName\r\n10.0K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nU5\r\nFOOTPRINT\r\nSOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR\r\nPARTTYPE\r\nTPS62933FDRLR\r\nDESCRIPTION\r\n功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nTPS62933FDRLR\r\nPCB Layer\r\nDefault\r\nSymbol\r\nTPS62933FDRLR\r\nDesignator\r\nU5\r\nUnique ID\r\ngge57\r\nLCSC Part Name\r\n降压型 3A 3.8V~30V\r\nSupplier Part\r\nC5219272\r\nManufacturer\r\nTI(德州仪器)\r\nManufacturer Part\r\nTPS62933FDRLR\r\nSupplier Footprint\r\nSOT-583\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://www.ti.com/cn/lit/ds/symlink/tps62933f.pdf\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR\r\nFunction\r\n降压型\r\nVoltage - Supply\r\n3.8V~30V\r\nOutput Voltage\r\n800mV~22V\r\nOutput Current\r\n3A\r\nFrequency - Switching\r\n2.2MHz\r\nOperating Temperature\r\n-40℃~+150℃@(TJ)\r\nSynchronous Rectifier\r\n是\r\nNumber of Outputs\r\n1\r\nTopology\r\n降压式\r\nQuiescent Current\r\n125uA\r\nSwitch tube (built-in/external)\r\n内置\r\nOutput Type\r\n可调\r\nFeatures\r\n轻载高效模式；逐波限流；可调软启动；过流保护；EMI优化(抖频模式)\r\nName\r\nTPS62933FDRLR\r\nDescription\r\n功能类型:降压型;工作电压:3.8V~30V;输出电压:800mV~22V;输出电流:3A;输出类型:可调;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nL3\r\nFOOTPRINT\r\nIND-SMD_L5.0-W5.0\r\nPARTTYPE\r\nAPSWPA5040S4R7MTF\r\nDESCRIPTION\r\n电感值:4.7uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.5A;类型:磁胶屏蔽绕线电感;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nAPSWPA5040S4R7MTF\r\nPCB Layer\r\nDefault\r\nSymbol\r\nAPSWPA5040S4R7MTF\r\nDesignator\r\nL3\r\nUnique ID\r\ngge58\r\nLCSC Part Name\r\n4.7uH ±20% 3.5A\r\nSupplier Part\r\nC5363753\r\nManufacturer\r\nAPV(爱普微)\r\nManufacturer Part\r\nAPSWPA5040S4R7MTF\r\nSupplier Footprint\r\nSMD,5x5mm\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://atta.szlcsc.com/upload/public/pdf/source/20230530/A928E36C9C0D5568E2FD40B807FF4643.pdf\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nIND-SMD_L5.0-W5.0-H2.1\r\nValue\r\n4.7uH 3A\r\nTolerance\r\n±20%\r\nRated Current\r\n3A\r\nSaturation Current (Isat)\r\n3.5A\r\nDC Resistance (DCR)\r\n41mΩ\r\nType\r\n磁胶屏蔽绕线电感\r\nRatings\r\n-\r\nName\r\n4.7uH 3A\r\nDescription\r\n电感值:4.7uH;精度:±20%;额定电流:3A;饱和电流(Isat):3.5A;类型:磁胶屏蔽绕线电感;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC20\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC20\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge59\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n10uF/25V X7R\r\nName\r\n10uF/25V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC21\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC21\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge60\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n10uF/25V X7R\r\nName\r\n10uF/25V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC22\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC22\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge61\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC23\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC23\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge62\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n22uF/16V X7R\r\nName\r\n22uF/16V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC24\r\nFOOTPRINT\r\nC1206\r\nPARTTYPE\r\nCAP_1206\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC24\r\nDevice\r\nCAP_1206\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge63\r\nSupplier Footprint\r\n1206\r\n3D Model Title\r\nC1206_L3.2-W1.6-H1.3\r\nValue\r\n22uF/16V X7R\r\nName\r\n22uF/16V X7R\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC25\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC25\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge64\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC26\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC26\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge65\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC27\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC27\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge66\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n33nF/50V\r\nName\r\n33nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR24\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR24\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge67\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n35.0K 1%\r\nName\r\n35.0K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR25\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR25\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge68\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n10.0K 1%\r\nName\r\n10.0K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nU6\r\nFOOTPRINT\r\nSOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR\r\nPARTTYPE\r\nTLV75533PDBVR\r\nDESCRIPTION\r\n输出极性:正极;工作电压:5.5V;输出电压:3.3V;输出电流:500mA;电源纹波抑制比(PSRR):46dB@(100kHz);输出类型:固定;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nTLV75533PDBVR\r\nPCB Layer\r\nDefault\r\nSymbol\r\nTLV75533PDBVR\r\nDesignator\r\nU6\r\nUnique ID\r\ngge69\r\nLCSC Part Name\r\n3.3V 500mA 5.5V\r\nSupplier Part\r\nC404027\r\nManufacturer\r\nTI(德州仪器)\r\nManufacturer Part\r\nTLV75533PDBVR\r\nSupplier Footprint\r\nSOT-23-5\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://www.ti.com/cn/lit/ds/symlink/tlv755p.pdf\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95\r\nOutput Configuration\r\n正极\r\nVoltage - Supply\r\n5.5V\r\nOutput Voltage\r\n3.3V\r\nOutput Current\r\n500mA\r\nPower Supply Rejection Ratio (PSRR)\r\n46dB@(100kHz)\r\nVoltage Dropout\r\n238mV@(500mA)\r\nstandby current\r\n25uA\r\nNoise\r\n71.5uVrms\r\nFeatures\r\n使能控制；输出放电；内置软启动；短路保护；过流保护；热关断；输入欠压保护\r\nOperating Temperature\r\n-40℃~+125℃@(Tj)\r\nOutput Type\r\n固定\r\nNumber of Outputs\r\n1\r\nName\r\nTLV75533PDBVR\r\nDescription\r\n输出极性:正极;工作电压:5.5V;输出电压:3.3V;输出电流:500mA;电源纹波抑制比(PSRR):46dB@(100kHz);输出类型:固定;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC28\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC28\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge70\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n1uF/10V\r\nName\r\n1uF/10V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC29\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC29\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge71\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n1uF/10V\r\nName\r\n1uF/10V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC30\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC30\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge72\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC31\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC31\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge73\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF/50V\r\nName\r\n100nF/50V\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ4\r\nFOOTPRINT\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL\r\nPARTTYPE\r\nAO4407A\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nAO4407A\r\nPCB Layer\r\nDefault\r\nName\r\nAO4407A_C3019374\r\nDesignator\r\nQ4\r\nSymbol\r\nAO4407A_C3019374\r\nUnique ID\r\ngge74\r\nLCSC Part Name\r\nAO4407A\r\nSupplier Part\r\nC3019374\r\nManufacturer\r\n\r\nManufacturer Part\r\nAO4407A\r\nSupplier Footprint\r\nSOP-8\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\n\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ5\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR\r\nPARTTYPE\r\nS8050\r\nDESCRIPTION\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nS8050\r\nPCB Layer\r\nDefault\r\nSymbol\r\nS8050_C2931719\r\nDesignator\r\nQ5\r\nUnique ID\r\ngge75\r\nLCSC Part Name\r\nNPN 电流:500mA 电压:25V\r\nSupplier Part\r\nC2931719\r\nManufacturer\r\nDoeshare(德芯)\r\nManufacturer Part\r\nS8050\r\nSupplier Footprint\r\nSOT-23\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/S8050/3273402.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\ntype\r\nNPN\r\nCurrent - Collector(Ic)\r\n500mA\r\nCollector - Emitter Voltage VCEO\r\n25V\r\nPd - Power Dissipation\r\n300mW\r\nDC Current Gain\r\n400\r\nTransition frequency(fT)\r\n150MHz\r\nCurrent - Collector Cutoff\r\n100nA\r\nVce Saturation(VCE(sat))\r\n600mV\r\nOperating Temperature\r\n-\r\nEmitter-Base Voltage(Vebo)\r\n5V\r\nNumber\r\n1个NPN\r\nConfiguration\r\n独立式\r\nName\r\nS8050\r\nDescription\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR30\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR30\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge76\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR34\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR34\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge77\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n10K\r\nName\r\n10K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR38\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR38\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge78\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ6\r\nFOOTPRINT\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL\r\nPARTTYPE\r\nAO4407A\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nAO4407A\r\nPCB Layer\r\nDefault\r\nName\r\nAO4407A_C3019374\r\nDesignator\r\nQ6\r\nSymbol\r\nAO4407A_C3019374\r\nUnique ID\r\ngge79\r\nLCSC Part Name\r\nAO4407A\r\nSupplier Part\r\nC3019374\r\nManufacturer\r\n\r\nManufacturer Part\r\nAO4407A\r\nSupplier Footprint\r\nSOP-8\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\n\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ7\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR\r\nPARTTYPE\r\nS8050\r\nDESCRIPTION\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nS8050\r\nPCB Layer\r\nDefault\r\nSymbol\r\nS8050_C2931719\r\nDesignator\r\nQ7\r\nUnique ID\r\ngge80\r\nLCSC Part Name\r\nNPN 电流:500mA 电压:25V\r\nSupplier Part\r\nC2931719\r\nManufacturer\r\nDoeshare(德芯)\r\nManufacturer Part\r\nS8050\r\nSupplier Footprint\r\nSOT-23\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/S8050/3273402.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\ntype\r\nNPN\r\nCurrent - Collector(Ic)\r\n500mA\r\nCollector - Emitter Voltage VCEO\r\n25V\r\nPd - Power Dissipation\r\n300mW\r\nDC Current Gain\r\n400\r\nTransition frequency(fT)\r\n150MHz\r\nCurrent - Collector Cutoff\r\n100nA\r\nVce Saturation(VCE(sat))\r\n600mV\r\nOperating Temperature\r\n-\r\nEmitter-Base Voltage(Vebo)\r\n5V\r\nNumber\r\n1个NPN\r\nConfiguration\r\n独立式\r\nName\r\nS8050\r\nDescription\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR31\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR31\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge81\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR35\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR35\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge82\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n10K\r\nName\r\n10K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR39\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR39\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge83\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ8\r\nFOOTPRINT\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL\r\nPARTTYPE\r\nAO4407A\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nAO4407A\r\nPCB Layer\r\nDefault\r\nName\r\nAO4407A_C3019374\r\nDesignator\r\nQ8\r\nSymbol\r\nAO4407A_C3019374\r\nUnique ID\r\ngge84\r\nLCSC Part Name\r\nAO4407A\r\nSupplier Part\r\nC3019374\r\nManufacturer\r\n\r\nManufacturer Part\r\nAO4407A\r\nSupplier Footprint\r\nSOP-8\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\n\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ9\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR\r\nPARTTYPE\r\nS8050\r\nDESCRIPTION\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nS8050\r\nPCB Layer\r\nDefault\r\nSymbol\r\nS8050_C2931719\r\nDesignator\r\nQ9\r\nUnique ID\r\ngge85\r\nLCSC Part Name\r\nNPN 电流:500mA 电压:25V\r\nSupplier Part\r\nC2931719\r\nManufacturer\r\nDoeshare(德芯)\r\nManufacturer Part\r\nS8050\r\nSupplier Footprint\r\nSOT-23\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/S8050/3273402.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\ntype\r\nNPN\r\nCurrent - Collector(Ic)\r\n500mA\r\nCollector - Emitter Voltage VCEO\r\n25V\r\nPd - Power Dissipation\r\n300mW\r\nDC Current Gain\r\n400\r\nTransition frequency(fT)\r\n150MHz\r\nCurrent - Collector Cutoff\r\n100nA\r\nVce Saturation(VCE(sat))\r\n600mV\r\nOperating Temperature\r\n-\r\nEmitter-Base Voltage(Vebo)\r\n5V\r\nNumber\r\n1个NPN\r\nConfiguration\r\n独立式\r\nName\r\nS8050\r\nDescription\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR32\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR32\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge86\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR36\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR36\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge87\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n10K\r\nName\r\n10K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR40\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR40\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge88\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ10\r\nFOOTPRINT\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL\r\nPARTTYPE\r\nAO4407A\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nAO4407A\r\nPCB Layer\r\nDefault\r\nName\r\nAO4407A_C3019374\r\nDesignator\r\nQ10\r\nSymbol\r\nAO4407A_C3019374\r\nUnique ID\r\ngge89\r\nLCSC Part Name\r\nAO4407A\r\nSupplier Part\r\nC3019374\r\nManufacturer\r\n\r\nManufacturer Part\r\nAO4407A\r\nSupplier Footprint\r\nSOP-8\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\n\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nQ11\r\nFOOTPRINT\r\nSOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR\r\nPARTTYPE\r\nS8050\r\nDESCRIPTION\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nS8050\r\nPCB Layer\r\nDefault\r\nSymbol\r\nS8050_C2931719\r\nDesignator\r\nQ11\r\nUnique ID\r\ngge90\r\nLCSC Part Name\r\nNPN 电流:500mA 电压:25V\r\nSupplier Part\r\nC2931719\r\nManufacturer\r\nDoeshare(德芯)\r\nManufacturer Part\r\nS8050\r\nSupplier Footprint\r\nSOT-23\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/S8050/3273402.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nSOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95\r\ntype\r\nNPN\r\nCurrent - Collector(Ic)\r\n500mA\r\nCollector - Emitter Voltage VCEO\r\n25V\r\nPd - Power Dissipation\r\n300mW\r\nDC Current Gain\r\n400\r\nTransition frequency(fT)\r\n150MHz\r\nCurrent - Collector Cutoff\r\n100nA\r\nVce Saturation(VCE(sat))\r\n600mV\r\nOperating Temperature\r\n-\r\nEmitter-Base Voltage(Vebo)\r\n5V\r\nNumber\r\n1个NPN\r\nConfiguration\r\n独立式\r\nName\r\nS8050\r\nDescription\r\n晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):400;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR33\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR33\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge91\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR37\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR37\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge92\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n10K\r\nName\r\n10K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR26\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR26\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge94\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K 1%\r\nName\r\n100K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR27\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR27\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge95\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n22K 1%\r\nName\r\n22K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC32\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC32\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge96\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF\r\nName\r\n100nF\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR28\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR28\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge97\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K 1%\r\nName\r\n100K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR29\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR29\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge98\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n33K 1%\r\nName\r\n33K 1%\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nC33\r\nFOOTPRINT\r\nC0805\r\nPARTTYPE\r\nCAP_0805\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nC33\r\nDevice\r\nCAP_0805\r\nPCB Layer\r\nDefault\r\nSymbol\r\nCapacitance\r\nUnique ID\r\ngge99\r\nSupplier Footprint\r\n0805\r\n3D Model Title\r\nC0805_L2.0-W1.3-H1.3\r\nValue\r\n100nF\r\nName\r\n100nF\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR41\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\nRes_0603\r\nDESCRIPTION\r\n\r\nComponent Kind\r\nStandard\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDesignator\r\nR41\r\nDevice\r\nRes_0603\r\nPCB Layer\r\nDefault\r\nSymbol\r\n电阻\r\nUnique ID\r\ngge100\r\nSupplier Footprint\r\n0603\r\n3D Model Title\r\nR0603\r\nValue\r\n100K\r\nName\r\n100K\r\nSim Model\r\n\r\nSim Model Title\r\n\r\nSim Model Path\r\n\r\nNGSpice Model\r\n\r\nNGSpice Model Title\r\n\r\nNGspice Model Path\r\n\r\nDescription\r\n\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n(\r\nUSB_DM \r\nU1-1 IP2326-DM Passive \r\nUSB1-B7 TYPE-C-31-M-12-DN2 Passive \r\nUSB1-A7 TYPE-C-31-M-12-DN1 Passive \r\n)\r\n(\r\nUSB_DP \r\nU1-2 IP2326-DP Passive \r\nUSB1-A6 TYPE-C-31-M-12-DP1 Passive \r\nUSB1-B6 TYPE-C-31-M-12-DP2 Passive \r\n)\r\n(\r\n$1N70 \r\nU1-3 IP2326-VSET Passive \r\nR6-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N26 \r\nU1-4 IP2326-NTC Passive \r\nR5-2 Res_0603-2 Input   \r\n)\r\n(\r\nBAT_STAT \r\nU1-5 IP2326-BAT_STAT Passive \r\nQ3-1 SI2300_C5224175-G Passive \r\nR19-1 Res_0603-1 Input   \r\n)\r\n(\r\nLED \r\nU1-6 IP2326-LED Passive \r\nR3-2 Res_0603-2 Input   \r\nQ2-1 SI2300_C5224175-G Passive \r\nR18-1 Res_0603-1 Input   \r\n)\r\n(\r\n$1N24 \r\nU1-7 IP2326-TIME_SET Passive \r\nR8-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N71 \r\nU1-8 IP2326-VIN_UVSET Passive \r\nR1-2 Res_0603-2 Input   \r\n)\r\n(\r\nOVSET \r\nU1-9 IP2326-VIN_OVSET Passive \r\nR2-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N16 \r\nU1-10 IP2326-CON_SEL Passive \r\nR7-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N18 \r\nU1-11 IP2326-ISET Passive \r\nR4-2 Res_0603-2 Input   \r\n)\r\n(\r\nVIN \r\nU1-12 IP2326-EN Passive \r\nL1-2 FXL0420-2R2-M-2 Passive \r\nC7-1 CAP_0603-1 Input   \r\nR9-2 Res_0603-2 Input   \r\nR10-2 Res_0603-2 Input   \r\nU3-2 WAFER-PH2.0-2PLB-2 Passive \r\nUSB1-A4B9 TYPE-C-31-M-12-VBUS Passive \r\nUSB1-B4A9 TYPE-C-31-M-12-VBUS Passive \r\nR28-1 Res_0603-1 Input   \r\n)\r\n(\r\n$1N5 \r\nU1-13 IP2326-VIN Passive \r\nC1-2 CAP_0603-2 Input   \r\nR9-1 Res_0603-1 Input   \r\n)\r\n(\r\n$1N20 \r\nU1-14 IP2326-BST Passive \r\nC2-2 CAP_0603-2 Input   \r\n)\r\n(\r\n$1N1 \r\nU1-15 IP2326-LX Passive \r\nU1-16 IP2326-LX Passive \r\nU1-17 IP2326-LX Passive \r\nL1-1 FXL0420-2R2-M-1 Passive \r\nC2-1 CAP_0603-1 Input   \r\n)\r\n(\r\nGND \r\nU1-18 IP2326-PGND Passive \r\nU1-25 IP2326-EP Passive \r\nU2-8 CW1035ALAP-VSS Passive \r\nQ1-3 FS4468-S Passive \r\nQ1-2 FS4468-S Passive \r\nQ1-1 FS4468-S Passive \r\nC7-2 CAP_0603-2 Input   \r\nC1-1 CAP_0603-1 Input   \r\nR10-1 Res_0603-1 Input   \r\nC3-1 CAP_0603-1 Input   \r\nC4-1 CAP_0603-1 Input   \r\nC5-1 CAP_0603-1 Input   \r\nC6-1 CAP_0603-1 Input   \r\nR7-1 Res_0603-1 Input   \r\nR4-1 Res_0603-1 Input   \r\nR8-1 Res_0603-1 Input   \r\nLED1-2 KT-0603W-K Passive \r\nC11-2 CAP_0603-2 Input   \r\nC9-2 CAP_0603-2 Input   \r\nC8-1 CAP_0603-1 Input   \r\nC10-1 CAP_0603-1 Input   \r\nR13-1 Res_0603-1 Input   \r\nR17-2 HNTC-103F3435FA-2 Passive \r\nR5-1 Res_0603-1 Input   \r\nR6-1 Res_0603-1 Input   \r\nR1-1 Res_0603-1 Input   \r\nR2-1 Res_0603-1 Input   \r\nQ2-2 SI2300_C5224175-S Passive \r\nR18-2 Res_0603-2 Input   \r\nQ3-2 SI2300_C5224175-S Passive \r\nR19-2 Res_0603-2 Input   \r\nUSB1-A1B12 TYPE-C-31-M-12-GND Passive \r\nUSB1-B1A12 TYPE-C-31-M-12-GND Passive \r\nUSB1-4 TYPE-C-31-M-12-EH Passive \r\nUSB1-3 TYPE-C-31-M-12-EH Passive \r\nUSB1-2 TYPE-C-31-M-12-EH Passive \r\nUSB1-1 TYPE-C-31-M-12-EH Passive \r\nR20-2 Res_0603-2 Input   \r\nR21-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N10 \r\nU1-19 IP2326-VSYS Passive \r\nU1-20 IP2326-VSYS Passive \r\nC3-2 CAP_0603-2 Input   \r\nC4-2 CAP_0603-2 Input   \r\n)\r\n(\r\nBAT+ \r\nU1-21 IP2326-VOUT Passive \r\nU1-22 IP2326-VOUT Passive \r\nC5-2 CAP_0603-2 Input   \r\nC6-2 CAP_0603-2 Input   \r\nR12-1 Res_0603-1 Input   \r\nC9-1 CAP_0603-1 Input   \r\nH1-1 HDR-F_2.54_1x4P-1 Passive \r\nF1-1 1206TD-3A-1 Passive \r\nD1-1 SMAJ15A-K Passive \r\n)\r\n(\r\n$1N43 \r\nU2-1 CW1035ALAP-VDD Passive \r\nR12-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N46 \r\nU2-2 CW1035ALAP-VC2 Passive \r\nR11-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N48 \r\nU2-3 CW1035ALAP-VM Passive \r\nC10-2 CAP_0603-2 Input   \r\nR13-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N55 \r\nU2-5 CW1035ALAP-OT Passive \r\nR14-1 Res_0603-1 Input   \r\n)\r\n(\r\n$1N50 \r\nU2-6 CW1035ALAP-DO Passive \r\nR15-1 Res_0603-1 Input   \r\n)\r\n(\r\n$1N38 \r\nU2-7 CW1035ALAP-VC1 Passive \r\nR16-1 Res_0603-1 Input   \r\n)\r\n(\r\nMCU-GND \r\nQ1-8 FS4468-D Passive \r\nQ1-7 FS4468-D Passive \r\nQ1-6 FS4468-D Passive \r\nQ1-5 FS4468-D Passive \r\nU3-1 WAFER-PH2.0-2PLB-1 Passive \r\nH1-4 HDR-F_2.54_1x4P-4 Passive \r\nD1-2 SMAJ15A-A Passive \r\nU4-4 TPS62933FDRLR-GND Passive \r\nC12-2 CAP_1206-2 Input   \r\nC13-2 CAP_1206-2 Input   \r\nC14-2 CAP_0805-2 Input   \r\nC15-2 CAP_1206-2 Input   \r\nC16-2 CAP_1206-2 Input   \r\nC17-2 CAP_0805-2 Input   \r\nC19-2 CAP_0805-2 Input   \r\nR23-2 Res_0603-2 Input   \r\nU5-4 TPS62933FDRLR-GND Passive \r\nC20-2 CAP_1206-2 Input   \r\nC21-2 CAP_1206-2 Input   \r\nC22-2 CAP_0805-2 Input   \r\nC23-2 CAP_1206-2 Input   \r\nC24-2 CAP_1206-2 Input   \r\nC25-2 CAP_0805-2 Input   \r\nC27-2 CAP_0805-2 Input   \r\nR25-2 Res_0603-2 Input   \r\nU6-2 TLV75533PDBVR-GND Passive \r\nC28-2 CAP_0805-2 Input   \r\nC29-2 CAP_0805-2 Input   \r\nC30-2 CAP_0805-2 Input   \r\nC31-2 CAP_0805-2 Input   \r\nQ5-2 S8050-E Input   \r\nR38-2 Res_0603-2 Input   \r\nQ7-2 S8050-E Input   \r\nR39-2 Res_0603-2 Input   \r\nQ9-2 S8050-E Input   \r\nR40-2 Res_0603-2 Input   \r\nQ11-2 S8050-E Input   \r\nR27-2 Res_0603-2 Input   \r\nC32-2 CAP_0805-2 Input   \r\nR29-2 Res_0603-2 Input   \r\nC33-2 CAP_0805-2 Input   \r\nR41-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N51 \r\nQ1-4 FS4468-G Passive \r\nR15-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N22 \r\nR3-1 Res_0603-1 Input   \r\nLED1-1 KT-0603W-A Passive \r\n)\r\n(\r\nB1+ \r\nR16-2 Res_0603-2 Input   \r\nC11-1 CAP_0603-1 Input   \r\n)\r\n(\r\nB2+ \r\nR11-1 Res_0603-1 Input   \r\nC8-2 CAP_0603-2 Input   \r\n)\r\n(\r\n$1N56 \r\nR17-1 HNTC-103F3435FA-1 Passive \r\nR14-2 Res_0603-2 Input   \r\n)\r\n(\r\n$1N81 \r\nH1-2 HDR-F_2.54_1x4P-2 Passive \r\nQ3-3 SI2300_C5224175-D Passive \r\n)\r\n(\r\n$1N75 \r\nH1-3 HDR-F_2.54_1x4P-3 Passive \r\nQ2-3 SI2300_C5224175-D Passive \r\n)\r\n(\r\nUSB_CC1 \r\nUSB1-A5 TYPE-C-31-M-12-CC1 Passive \r\nR20-1 Res_0603-1 Input   \r\n)\r\n(\r\nUSB_CC2 \r\nUSB1-B5 TYPE-C-31-M-12-CC2 Passive \r\nR21-1 Res_0603-1 Input   \r\n)\r\n(\r\nBAT_SYS \r\nF1-2 1206TD-3A-2 Passive \r\nU4-2 TPS62933FDRLR-EN Passive \r\nU4-3 TPS62933FDRLR-VIN Passive \r\nC12-1 CAP_1206-1 Input   \r\nC13-1 CAP_1206-1 Input   \r\nC14-1 CAP_0805-1 Input   \r\nU5-2 TPS62933FDRLR-EN Passive \r\nU5-3 TPS62933FDRLR-VIN Passive \r\nC20-1 CAP_1206-1 Input   \r\nC21-1 CAP_1206-1 Input   \r\nC22-1 CAP_0805-1 Input   \r\nR26-1 Res_0603-1 Input   \r\n)\r\n(\r\nSW_7V2 \r\nU4-5 TPS62933FDRLR-SW Passive \r\nL2-1 CKCS8040-6.8uH/M-1 Passive \r\nC18-2 CAP_0805-2 Input   \r\n)\r\n(\r\nBST_7V2 \r\nU4-6 TPS62933FDRLR-BST Passive \r\nC18-1 CAP_0805-1 Input   \r\n)\r\n(\r\nSS_7V2 \r\nU4-7 TPS62933FDRLR-SS Passive \r\nC19-1 CAP_0805-1 Input   \r\n)\r\n(\r\nFB_7V2 \r\nU4-8 TPS62933FDRLR-FB Passive \r\nR22-2 Res_0603-2 Input   \r\nR23-1 Res_0603-1 Input   \r\n)\r\n(\r\n7V2 \r\nL2-2 CKCS8040-6.8uH/M-2 Passive \r\nC15-1 CAP_1206-1 Input   \r\nC16-1 CAP_1206-1 Input   \r\nC17-1 CAP_0805-1 Input   \r\nR22-1 Res_0603-1 Input   \r\nQ4-3 AO4407A-S Passive \r\nR30-1 Res_0603-1 Input   \r\nQ8-3 AO4407A-S Passive \r\nR32-1 Res_0603-1 Input   \r\n)\r\n(\r\nSW_3V6 \r\nU5-5 TPS62933FDRLR-SW Passive \r\nL3-1 APSWPA5040S4R7MTF-1 Passive \r\nC26-2 CAP_0805-2 Input   \r\n)\r\n(\r\nBST_3V6 \r\nU5-6 TPS62933FDRLR-BST Passive \r\nC26-1 CAP_0805-1 Input   \r\n)\r\n(\r\nSS_3V6 \r\nU5-7 TPS62933FDRLR-SS Passive \r\nC27-1 CAP_0805-1 Input   \r\n)\r\n(\r\nFB_3V6 \r\nU5-8 TPS62933FDRLR-FB Passive \r\nR24-2 Res_0603-2 Input   \r\nR25-1 Res_0603-1 Input   \r\n)\r\n(\r\n3V6 \r\nL3-2 APSWPA5040S4R7MTF-2 Passive \r\nC23-1 CAP_1206-1 Input   \r\nC24-1 CAP_1206-1 Input   \r\nC25-1 CAP_0805-1 Input   \r\nR24-1 Res_0603-1 Input   \r\nU6-1 TLV75533PDBVR-IN Passive \r\nU6-3 TLV75533PDBVR-EN Passive \r\nC28-1 CAP_0805-1 Input   \r\nC30-1 CAP_0805-1 Input   \r\nQ6-3 AO4407A-S Passive \r\nR31-1 Res_0603-1 Input   \r\nQ10-3 AO4407A-S Passive \r\nR33-1 Res_0603-1 Input   \r\n)\r\n(\r\nP3V3 \r\nU6-5 TLV75533PDBVR-OUT Passive \r\nC29-1 CAP_0805-1 Input   \r\nC31-1 CAP_0805-1 Input   \r\n)\r\n(\r\nMOD_L_7V2 \r\nQ4-8 AO4407A-D Passive \r\n)\r\n(\r\nG_L_7V2 \r\nQ4-4 AO4407A-G Passive \r\nQ5-3 S8050-C Input   \r\nR30-2 Res_0603-2 Input   \r\n)\r\n(\r\nB_L_7V2 \r\nQ5-1 S8050-B Input   \r\nR34-2 Res_0603-2 Input   \r\nR38-1 Res_0603-1 Input   \r\n)\r\n(\r\nMOD_L_PWR_EN \r\nR34-1 Res_0603-1 Input   \r\nR35-1 Res_0603-1 Input   \r\n)\r\n(\r\nMOD_L_3V6 \r\nQ6-8 AO4407A-D Passive \r\n)\r\n(\r\nG_L_3V6 \r\nQ6-4 AO4407A-G Passive \r\nQ7-3 S8050-C Input   \r\nR31-2 Res_0603-2 Input   \r\n)\r\n(\r\nB_L_3V6 \r\nQ7-1 S8050-B Input   \r\nR35-2 Res_0603-2 Input   \r\nR39-1 Res_0603-1 Input   \r\n)\r\n(\r\nMOD_R_7V2 \r\nQ8-8 AO4407A-D Passive \r\n)\r\n(\r\nG_R_7V2 \r\nQ8-4 AO4407A-G Passive \r\nQ9-3 S8050-C Input   \r\nR32-2 Res_0603-2 Input   \r\n)\r\n(\r\nB_R_7V2 \r\nQ9-1 S8050-B Input   \r\nR36-2 Res_0603-2 Input   \r\nR40-1 Res_0603-1 Input   \r\n)\r\n(\r\nMOD_R_PWR_EN \r\nR36-1 Res_0603-1 Input   \r\nR37-1 Res_0603-1 Input   \r\n)\r\n(\r\nMOD_R_3V6 \r\nQ10-8 AO4407A-D Passive \r\n)\r\n(\r\nG_R_3V6 \r\nQ10-4 AO4407A-G Passive \r\nQ11-3 S8050-C Input   \r\nR33-2 Res_0603-2 Input   \r\n)\r\n(\r\nB_R_3V6 \r\nQ11-1 S8050-B Input   \r\nR37-2 Res_0603-2 Input   \r\nR41-1 Res_0603-1 Input   \r\n)\r\n(\r\nBAT_ADC \r\nR26-2 Res_0603-2 Input   \r\nR27-1 Res_0603-1 Input   \r\nC32-1 CAP_0805-1 Input   \r\n)\r\n(\r\nVBUS_SENSE \r\nR28-2 Res_0603-2 Input   \r\nR29-1 Res_0603-1 Input   \r\nC33-1 CAP_0805-1 Input   \r\n)\r\n",
+  "saved": true
+}

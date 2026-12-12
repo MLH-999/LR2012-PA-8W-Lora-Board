@@ -1,0 +1,1407 @@
+{
+  "1x2P 2.0mm 贴片": [
+    {
+      "name": "ULO-FH414G-56P",
+      "supplierId": "C9900012947",
+      "manufacturerId": "ULO-FH414G-56P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_56P-P2.00-V-F-R2-C28-LS6.5-1",
+      "symbolName": "ULO-FH414G-56P",
+      "description": ""
+    },
+    {
+      "name": "ULO-FH414G-70P",
+      "supplierId": "C9900012946",
+      "manufacturerId": "ULO-FH414G-70P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_70P-P2.00-V-F-R2-C35-LS6.5-1",
+      "symbolName": "ULO-FH414G-70P",
+      "description": ""
+    },
+    {
+      "name": "SMT-90-2.0mm-2X5P",
+      "supplierId": "C9900095177",
+      "manufacturerId": "SMT-90-2.0mm-2X5P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_SMT-90-2.0MM-2X5P",
+      "symbolName": "SMT-90-2.0MM-2X5P",
+      "description": ""
+    },
+    {
+      "name": "功率电感(贴片),CKST0502-10uH/M,10uH,±20%,3A,封装5.7mm*5.1mm*2.0mm,岑科,RoHS",
+      "supplierId": "C9900015114",
+      "manufacturerId": "功率电感(贴片),CKST0502-10uH/M,10uH,±20%,3A,封装5.7mm*5.1mm*2.0mm,岑科,RoHS",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L5.7-W5.1",
+      "symbolName": "功率电感(贴片),CKST0502-10UH/M,10UH,±20%,3A,封装5.7MM*5.1MM*2.0MM,岑科,ROHS",
+      "description": ""
+    },
+    {
+      "name": "5600200220",
+      "supplierId": "C114092",
+      "manufacturerId": "5600200220",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_SMD-1X2P-2.0MM-10.9X7.8",
+      "symbolName": "5600200220",
+      "description": "插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:DuraClik(MX 2.0);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:3A;触头材质:铜合金;触头镀层:锡;"
+    },
+    {
+      "name": "贴片双排针2*15P-2.0MM间距",
+      "supplierId": "C9900025479",
+      "manufacturerId": "贴片双排针2*15P-2.0MM间距",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_30P-P2.00-V-M-R2-C15",
+      "symbolName": "贴片双排针2*15P-2.0MM间距",
+      "description": ""
+    },
+    {
+      "name": "2.0mm卧式贴片排母8P",
+      "supplierId": "C9900000326",
+      "manufacturerId": "2.0mm卧式贴片排母8P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_HDR-SMD_8P-P2.00",
+      "symbolName": "2.0MM8P",
+      "description": ""
+    },
+    {
+      "name": "2.0MM 2*5P 贴片排针",
+      "supplierId": "C9900004192",
+      "manufacturerId": "2.0MM 2*5P 贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_10P-P2.00-V-M-R2-C5-S6.50_C9900004192",
+      "symbolName": "2.0MM 2*5P 贴片排针",
+      "description": ""
+    },
+    {
+      "name": "2.0mm 2*2P卧式贴片排针",
+      "supplierId": "C9900002303",
+      "manufacturerId": "2.0mm 2*2P卧式贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_4P-P2.00-H-R2-C2-S2.00",
+      "symbolName": "2.0MM 2*2P卧式贴片排针",
+      "description": ""
+    },
+    {
+      "name": "连接器,FPC座-0.5mm贴片,高度2.0mm-掀盖式下接触,FPC_0R50p_H2R0mm-50pin",
+      "supplierId": "C9900005184",
+      "manufacturerId": "连接器,FPC座-0.5mm贴片,高度2.0mm-掀盖式下接触,FPC_0R50p_H2R0mm-50pin",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_FPC_0R50P_H2R0MM-50PIN",
+      "symbolName": ",FPC_0R50P_H2R0MM-50PIN",
+      "description": ""
+    },
+    {
+      "name": "2.0mm间距,2x14P,2.2mm塑高,贴片排母",
+      "supplierId": "C9900017446",
+      "manufacturerId": "2.0mm间距,2x14P,2.2mm塑高,贴片排母",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_28P-P2.00-V-F-R2-C14-LS6.2-1",
+      "symbolName": "2.0MM间距,2X14P,2.2MM塑高,贴片排母",
+      "description": ""
+    },
+    {
+      "name": "贴片双排母2mm 2x17p 塑高2.0mm",
+      "supplierId": "C9900033669",
+      "manufacturerId": "贴片双排母2mm 2x17p 塑高2.0mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_34P-P2.00-V-F-R2-C17-LS6.2",
+      "symbolName": "贴片双排母2MM 2X17P 塑高2.0MM",
+      "description": ""
+    }
+  ],
+  "1x2P 2mm 贴片": [
+    {
+      "name": "CS-1193SDIG-2X2SMT(H4.3)_C9900099850",
+      "supplierId": "C9900099850",
+      "manufacturerId": "CS-1193SDIG-2X2SMT(H4.3)",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_4P-P2.00-V-F-R2-C2-LS6.4",
+      "symbolName": "CS-1193SDIG-2X2SMT(H4.3)_C9900099850",
+      "description": ""
+    },
+    {
+      "name": "SNR4018X-1R0M,1",
+      "supplierId": "C9900023601",
+      "manufacturerId": "SNR4018X-1R0M,1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L4.0-W4.0_PRS4018",
+      "symbolName": "SNR4018X-1R0M,1",
+      "description": ""
+    },
+    {
+      "name": "贴片 顶针母 弹簧针母 高2MM 贴片直径2mm",
+      "supplierId": "C9900001938",
+      "manufacturerId": "贴片 顶针母 弹簧针母 高2MM 贴片直径2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SMD_BD2.0-L2.0-D1.5",
+      "symbolName": "贴片 顶针母 弹簧针母 高2MM 贴片直径2MM",
+      "description": ""
+    },
+    {
+      "name": "贴片 顶针 弹簧针 高3.5MM 贴片直径2mm",
+      "supplierId": "C9900001905",
+      "manufacturerId": "贴片 顶针 弹簧针 高3.5MM 贴片直径2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SMD_BD2.0-L2.0-W2.0_C9900001905",
+      "description": ""
+    },
+    {
+      "name": "2mm 2x7 贴片排针",
+      "supplierId": "C9900000871",
+      "manufacturerId": "2mm 2x7 贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_14P-P2.00-V-M-R2-C7-S2.0",
+      "symbolName": "2MM 2X7 贴片排针",
+      "description": ""
+    },
+    {
+      "name": "贴片铜条,尺寸:20X5mm,厚度2mm",
+      "supplierId": "C9900022854",
+      "manufacturerId": "贴片铜条,尺寸:20X5mm,厚度2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "TESTPOINT-SMD_L20.0-W5.0",
+      "symbolName": "贴片铜条,尺寸:20X5MM,厚度2MM",
+      "description": ""
+    },
+    {
+      "name": "2.0mm间距,2x14P,2.2mm塑高,贴片排母",
+      "supplierId": "C9900017446",
+      "manufacturerId": "2.0mm间距,2x14P,2.2mm塑高,贴片排母",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_28P-P2.00-V-F-R2-C14-LS6.2-1",
+      "symbolName": "2.0MM间距,2X14P,2.2MM塑高,贴片排母",
+      "description": ""
+    },
+    {
+      "name": "贴片双排母2mm 2x17p 塑高2.0mm",
+      "supplierId": "C9900033669",
+      "manufacturerId": "贴片双排母2mm 2x17p 塑高2.0mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_34P-P2.00-V-F-R2-C17-LS6.2",
+      "symbolName": "贴片双排母2MM 2X17P 塑高2.0MM",
+      "description": ""
+    },
+    {
+      "name": "1.27MM 2*2 排母 贴片 塑高2mm",
+      "supplierId": "C9900020002",
+      "manufacturerId": "1.27MM 2*2 排母 贴片 塑高2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_4P-P1.27-V-F-R2-C2-LS4.5",
+      "symbolName": "1.27MM 2*2 排母 贴片 塑高2MM",
+      "description": ""
+    }
+  ],
+  "2.0-1*2P": [
+    {
+      "name": "2.0-1*2P母",
+      "supplierId": "C66509",
+      "manufacturerId": "2.0-1*2P母",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-F-1",
+      "symbolName": "Female header1*2P",
+      "description": "插孔结构:1x2P;间距:2mm;行距:-;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:2P;额定电流:3A;插孔方向:顶部;塑高:4.3mm;触头材质:黄铜;触头镀层:金;工作温度:-55℃~+105℃;"
+    }
+  ],
+  "2.0mm 1*2P 排针": [
+    {
+      "name": "DF3DZ-2P-2V",
+      "supplierId": "C9900095932",
+      "manufacturerId": "DF3DZ-2P-2V",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00_DF3DZ-2P-2V",
+      "symbolName": "DF3DZ-2P-2V",
+      "description": ""
+    },
+    {
+      "name": "SMT-90-2.0mm-2X5P",
+      "supplierId": "C9900095177",
+      "manufacturerId": "SMT-90-2.0mm-2X5P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_SMT-90-2.0MM-2X5P",
+      "symbolName": "SMT-90-2.0MM-2X5P",
+      "description": ""
+    },
+    {
+      "name": "1*2P卧式排针",
+      "supplierId": "C9900024210",
+      "manufacturerId": "1*2P卧式排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_2P-P2.54-V-M_C9900024210",
+      "symbolName": "1*2P卧式排针",
+      "description": ""
+    },
+    {
+      "name": "2.0mm弯排针",
+      "supplierId": "C35204",
+      "manufacturerId": "2.0mm弯排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_40P-P2.00-H-M-W7.0",
+      "symbolName": "2.0mm bend Headers Pins",
+      "description": "圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;"
+    },
+    {
+      "name": "贴片双排针2*15P-2.0MM间距",
+      "supplierId": "C9900025479",
+      "manufacturerId": "贴片双排针2*15P-2.0MM间距",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_30P-P2.00-V-M-R2-C15",
+      "symbolName": "贴片双排针2*15P-2.0MM间距",
+      "description": ""
+    },
+    {
+      "name": "DIP2*4P双排弯脚排针PA=6.0间距2.0mm塑高4.0ROHS散装",
+      "supplierId": "C9900016119",
+      "manufacturerId": "DIP2*4P双排弯脚排针PA=6.0间距2.0mm塑高4.0ROHS散装",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_8P-P2.00_C9900016119",
+      "symbolName": "DIP2*4P双排弯脚排针PA=6.0间距2.0MM塑高4.0ROHS散装",
+      "description": ""
+    },
+    {
+      "name": "2.0mm2×25双排针",
+      "supplierId": "C24327",
+      "manufacturerId": "2.0mm2×25双排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_50P-P2.00-V-M-R2-C25-S2.00",
+      "symbolName": "2.0mm2×25Double Rows",
+      "description": "圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;"
+    },
+    {
+      "name": "2.0双塑排针1*2p 总针长11mm两边3+4",
+      "supplierId": "C2935771",
+      "manufacturerId": "2.0双塑排针1*2p 总针长11mm两边3+4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M-3",
+      "symbolName": "2.0双塑排针1*2P 总针长11MM两边3+4",
+      "description": ""
+    },
+    {
+      "name": "2.0mm 2*2P卧式贴片排针",
+      "supplierId": "C9900002303",
+      "manufacturerId": "2.0mm 2*2P卧式贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_4P-P2.00-H-R2-C2-S2.00",
+      "symbolName": "2.0MM 2*2P卧式贴片排针",
+      "description": ""
+    },
+    {
+      "name": "2.0MM 2*5P 贴片排针",
+      "supplierId": "C9900004192",
+      "manufacturerId": "2.0MM 2*5P 贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_10P-P2.00-V-M-R2-C5-S6.50_C9900004192",
+      "symbolName": "2.0MM 2*5P 贴片排针",
+      "description": ""
+    },
+    {
+      "name": "2.0MM排针,2P",
+      "supplierId": "C9900021157",
+      "manufacturerId": "2.0MM排针,2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M",
+      "symbolName": "2.0MM排针,2P",
+      "description": ""
+    },
+    {
+      "name": "X4612WVS-10I-C40D44R2",
+      "supplierId": "C2883143",
+      "manufacturerId": "X4612WVS-10I-C40D44R2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_10P-P2.00-V-M-LS4.4_R2-2",
+      "symbolName": "X4612WVS-10I-C40D44R2",
+      "description": "2.0mm 排针,单排双塑无柱,立贴,塑高2.0mm,塑宽2.0mm,下针D4.4mm,上针C4.0mm,塑胶同向L=14.95,6T料,Au足1u＂,TYPE 2,10P"
+    }
+  ],
+  "2mm 单排针 2P": [
+    {
+      "name": "MT7688_DIP",
+      "supplierId": "C9900020711",
+      "manufacturerId": "MT7688_DIP",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_24P-P2.00-V-F-LS6.2-EH",
+      "symbolName": "MT7688_DIP",
+      "description": ""
+    },
+    {
+      "name": "S12E01BA",
+      "supplierId": "C46628475",
+      "manufacturerId": "S12E01BA",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "XFMR-SMD_12P-L33.6-W21.2-P2.54-LS36.9-BL",
+      "symbolName": "S12E01BA",
+      "description": "车规级，12P脚，网络变压器"
+    },
+    {
+      "name": "SHP-06",
+      "supplierId": "C360674",
+      "manufacturerId": "SHP-06",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SW-SMD_SHP-06",
+      "symbolName": "SHP-06",
+      "description": "类型:平拨,凹槽式;电路结构:单刀单掷;开关位数:6位;额定电流:25mA;额定电压:24V;使用寿命:1千次;颜色:黑色;"
+    },
+    {
+      "name": "VP1-0190-R",
+      "supplierId": "C2909516",
+      "manufacturerId": "VP1-0190-R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "XFMR-SMD_VP1-0190-R",
+      "symbolName": "VP1-0190-R",
+      "description": ""
+    },
+    {
+      "name": "HM2112ZNLT_C6053083",
+      "supplierId": "C6053083",
+      "manufacturerId": "HM2112ZNLT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SMD-12_L14.7-W12.2-P2.00-LS15.4-BL_HM2112ZNL",
+      "symbolName": "HM2112ZNLT_C6053083",
+      "description": "线匝比:1:1;"
+    },
+    {
+      "name": "DSIC06LS-P",
+      "supplierId": "C746210",
+      "manufacturerId": "DSIC06LS-P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SW-SMD_DSIC06LS-P",
+      "symbolName": "DSIC06LS-P_C746210",
+      "description": "类型:平拨,凸起式;电路结构:单刀单掷;开关位数:6位;额定电流:25mA;额定电压:24V;使用寿命:3千次;颜色:黑色;"
+    },
+    {
+      "name": "WTB30-AB112HB1-001",
+      "supplierId": "C19779174",
+      "manufacturerId": "WTB30-AB112HB1-001",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_12P-P1.00_WTB30-B112H1-001",
+      "symbolName": "WTB30-AB112HB1-001",
+      "description": ""
+    },
+    {
+      "name": "XRNR252012-22uH/M",
+      "supplierId": "C5289277",
+      "manufacturerId": "XRNR252012-22uH/M",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.5-W2.0",
+      "symbolName": "XRNR252012-22UH/M",
+      "description": "电感值:22uH;精度:±20%;额定电流:380mA;饱和电流(Isat):530mA;类型:磁胶电感;"
+    },
+    {
+      "name": "XRNR252010-4.7uH/M",
+      "supplierId": "C5289265",
+      "manufacturerId": "XRNR252010-4.7uH/M",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L2.5-W2.0",
+      "symbolName": "XRNR252010-4.7UH/M",
+      "description": "电感值:4.7uH;精度:±20%;额定电流:700mA;饱和电流(Isat):950mA;类型:磁胶电感;"
+    },
+    {
+      "name": "HB7620-2P",
+      "supplierId": "C9900052392",
+      "manufacturerId": "HB7620-2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_2P-P7.62_C9900052392",
+      "symbolName": "HB7620-2P",
+      "description": ""
+    },
+    {
+      "name": "749196108",
+      "supplierId": "C17460708",
+      "manufacturerId": "749196108",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "XFMR-SMD_12P-L12.9-W9.2-P2.00-LS13.0-BL",
+      "symbolName": "749196108",
+      "description": "匝数比:1:1:1:1:1:1;"
+    },
+    {
+      "name": "VP2-0216-R",
+      "supplierId": "C17444378",
+      "manufacturerId": "VP2-0216-R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "XFMR-SMD_12P-L16.3-W12.0-P2.50-LS16.8-BL",
+      "symbolName": "VP2-0216-R",
+      "description": "输出电流:1.26A;"
+    },
+    {
+      "name": "EFD-021SG T",
+      "supplierId": "C50159070",
+      "manufacturerId": "EFD-021SG T",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "XFMR-SMD_MNC_EFD-021SG",
+      "symbolName": "EFD-021SG T",
+      "description": "匝数比:1:0.33:0.33;初级电压:36~72V;次级电压:12V;"
+    },
+    {
+      "name": "TMF8806-1AM",
+      "supplierId": "C42429585",
+      "manufacturerId": "TMF8806-1AM",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "DFN-12_L3.6-W2.2-P0.60-BL",
+      "symbolName": "TMF8806-1AM",
+      "description": "传感器类型:光学传感器;接口类型:I2C;"
+    },
+    {
+      "name": "ICH12012A007V-007-R",
+      "supplierId": "C5656537",
+      "manufacturerId": "ICH12012A007V-007-R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "COMM-SMD_ICH12012A007V-007-R",
+      "symbolName": "ICH12012A007V-007-R",
+      "description": "iCH系列非隔离式负载点（POL）转换器可实现从5V或12V总线进行本地电压转换。这款紧凑型、可表面贴装的DC-DC模块具有较宽的输入和输出电压调节范围，输出功率高达85W，是满足各种板载电源需求的通用解决方案。"
+    },
+    {
+      "name": "DMR-06-V-T/R",
+      "supplierId": "C225010",
+      "manufacturerId": "DMR-06-V-T/R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SW-SMD_DMR-06-V-T-R",
+      "symbolName": "DMR-06-V-T/R",
+      "description": "类型:平拨,凹槽式;电路结构:单刀单掷;开关位数:6位;工作寿命:-;颜色:黑色;"
+    },
+    {
+      "name": "5793302-TJ101S-R",
+      "supplierId": "C9900109134",
+      "manufacturerId": "5793302-TJ101S-R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00_A2001LF-02A",
+      "symbolName": "5793302-TJ101S-R",
+      "description": ""
+    },
+    {
+      "name": "SDA06H1SBD",
+      "supplierId": "C221957",
+      "manufacturerId": "SDA06H1SBD",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SW-SMD_12P-P2.54_SDA06H1SBD",
+      "symbolName": "SDA06H1SBD",
+      "description": "类型:平拨,凸起式;电路结构:单刀单掷;开关位数:6位;额定电流:25mA;额定电压:24V;工作寿命:-;颜色:黑色;"
+    },
+    {
+      "name": "KF1027B-06P-G00-ON-01B",
+      "supplierId": "C976368",
+      "manufacturerId": "KF1027B-06P-G00-ON-01B",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SW-SMD_12P-L16.2-W6.2-P2.54-LS9.8",
+      "symbolName": "KF1027B-06P-G00-ON-01B",
+      "description": "类型:平拨,凸起式;电路结构:单刀单掷;开关位数:6位;"
+    },
+    {
+      "name": "VPH1-0190-R",
+      "supplierId": "C17364397",
+      "manufacturerId": "VPH1-0190-R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "XFMR-SMD_L12.9-W9.2-P2.00-LS13.0-BL",
+      "symbolName": "VPH1-0190-R",
+      "description": ""
+    }
+  ],
+  "2.0mm 2P 排针": [
+    {
+      "name": "SMT-90-2.0mm-2X5P",
+      "supplierId": "C9900095177",
+      "manufacturerId": "SMT-90-2.0mm-2X5P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_SMT-90-2.0MM-2X5P",
+      "symbolName": "SMT-90-2.0MM-2X5P",
+      "description": ""
+    },
+    {
+      "name": "DF3DZ-2P-2V",
+      "supplierId": "C9900095932",
+      "manufacturerId": "DF3DZ-2P-2V",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00_DF3DZ-2P-2V",
+      "symbolName": "DF3DZ-2P-2V",
+      "description": ""
+    },
+    {
+      "name": "2pin/2.0mm_SMD卧式",
+      "supplierId": "C9900014603",
+      "manufacturerId": "2pin/2.0mm_SMD卧式",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00",
+      "symbolName": "2PIN/2.0MM_SMD卧式",
+      "description": ""
+    },
+    {
+      "name": "832-10-012-10-005000",
+      "supplierId": "C7545083",
+      "manufacturerId": "832-10-012-10-005000",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_12P-P2.00-V-M-R2-C6-S2.00_832-10-012-10-005000",
+      "symbolName": "832-10-012-10-005000",
+      "description": ""
+    },
+    {
+      "name": "2.0mm 2*2P卧式贴片排针",
+      "supplierId": "C9900002303",
+      "manufacturerId": "2.0mm 2*2P卧式贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_4P-P2.00-H-R2-C2-S2.00",
+      "symbolName": "2.0MM 2*2P卧式贴片排针",
+      "description": ""
+    },
+    {
+      "name": "D123",
+      "supplierId": "C9900287530",
+      "manufacturerId": "D123",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_D123",
+      "symbolName": "D123",
+      "description": ""
+    },
+    {
+      "name": "2.0MM排针,2P",
+      "supplierId": "C9900021157",
+      "manufacturerId": "2.0MM排针,2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M",
+      "symbolName": "2.0MM排针,2P",
+      "description": ""
+    },
+    {
+      "name": "2.0mm弯排针",
+      "supplierId": "C35204",
+      "manufacturerId": "2.0mm弯排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_40P-P2.00-H-M-W7.0",
+      "symbolName": "2.0mm bend Headers Pins",
+      "description": "圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;"
+    },
+    {
+      "name": "DIP2*4P双排弯脚排针PA=6.0间距2.0mm塑高4.0ROHS散装",
+      "supplierId": "C9900016119",
+      "manufacturerId": "DIP2*4P双排弯脚排针PA=6.0间距2.0mm塑高4.0ROHS散装",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_8P-P2.00_C9900016119",
+      "symbolName": "DIP2*4P双排弯脚排针PA=6.0间距2.0MM塑高4.0ROHS散装",
+      "description": ""
+    },
+    {
+      "name": "贴片双排针2*15P-2.0MM间距",
+      "supplierId": "C9900025479",
+      "manufacturerId": "贴片双排针2*15P-2.0MM间距",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_30P-P2.00-V-M-R2-C15",
+      "symbolName": "贴片双排针2*15P-2.0MM间距",
+      "description": ""
+    },
+    {
+      "name": "2.0mm2×25双排针",
+      "supplierId": "C24327",
+      "manufacturerId": "2.0mm2×25双排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_50P-P2.00-V-M-R2-C25-S2.00",
+      "symbolName": "2.0mm2×25Double Rows",
+      "description": "圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;"
+    },
+    {
+      "name": "2.0MM 2*5P 贴片排针",
+      "supplierId": "C9900004192",
+      "manufacturerId": "2.0MM 2*5P 贴片排针",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_10P-P2.00-V-M-R2-C5-S6.50_C9900004192",
+      "symbolName": "2.0MM 2*5P 贴片排针",
+      "description": ""
+    },
+    {
+      "name": "2.0mm-12P WZ-MS",
+      "supplierId": "C5368774",
+      "manufacturerId": "2.0mm-12P WZ-MS",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_2.0MM-12P-WZ-MS",
+      "symbolName": "2.0MM-12P WZ-MS",
+      "description": "插针结构:1x12P;间距:2mm;安装方式:弯插;参考系列:PH;总PIN数:12P;排数:1;每排PIN数:12;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "HX 2.0mm-12P ZZ-MS",
+      "supplierId": "C7543416",
+      "manufacturerId": "HX 2.0mm-12P ZZ-MS",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_HX-2.0MM-12P-ZZ",
+      "symbolName": "HX 2.0MM-12P ZZ-MS",
+      "description": "插针结构:1x12P;间距:2mm;安装方式:直插;参考系列:PH;总PIN数:12P;排数:1;每排PIN数:12;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "HX 2.0mm-12P WT",
+      "supplierId": "C19189050",
+      "manufacturerId": "HX 2.0mm-12P WT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_12P-P2.00_SHOU-HAN_2.0MM-12P-WT",
+      "symbolName": "HX 2.0MM-12P WT",
+      "description": "插针结构:1x12P;间距:2mm;安装方式:卧贴;参考系列:PH;总PIN数:12P;排数:1;每排PIN数:12;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "HX 2.0mm-2P ZZ-MS",
+      "supplierId": "C7543406",
+      "manufacturerId": "HX 2.0mm-2P ZZ-MS",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_2P-P2.00_HX-2.0MM-2P-ZZ",
+      "symbolName": "HX 2.0MM-2P ZZ-MS",
+      "description": "插针结构:1x2P;间距:2mm;安装方式:直插;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "2.0mm-12P WZ",
+      "supplierId": "C17701662",
+      "manufacturerId": "2.0mm-12P WZ",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_2.0MM-12P-WZ-MS",
+      "symbolName": "2.0MM-12P WZ",
+      "description": "插针结构:1x12P;间距:2mm;安装方式:弯插;参考系列:PH;总PIN数:12P;排数:1;每排PIN数:12;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "ESWF-PHB0X-L-12-C-B",
+      "supplierId": "C55272124",
+      "manufacturerId": "ESWF-PHB0X-L-12-C-B",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_HX-2.0MM-12P-ZZ",
+      "symbolName": "ESWF-PHB0X-L-12-C-B",
+      "description": "插针结构:1x12P;间距:2mm;安装方式:直插;参考系列:PHB;总PIN数:12P;排数:1;每排PIN数:12;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "HX 2.0mm-12P WZ",
+      "supplierId": "C19189060",
+      "manufacturerId": "HX 2.0mm-12P WZ",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_HX-2.0MM-12P-WZ-MS",
+      "symbolName": "HX 2.0MM-12P WZ",
+      "description": "插针结构:1x12P;间距:2mm;安装方式:弯插;参考系列:PH;总PIN数:12P;排数:1;每排PIN数:12;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "2.0mm-2P WZ",
+      "supplierId": "C5368738",
+      "manufacturerId": "2.0mm-2P WZ",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_2P-P2.00_HX-2.0MM-2P-WZ",
+      "symbolName": "2.0MM-2P WZ",
+      "description": "插针结构:1x2P;间距:2mm;安装方式:弯插;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:2A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;"
+    }
+  ],
+  "2.0 2P 直针": [
+    {
+      "name": "间距5.08MM",
+      "supplierId": "C9900021608",
+      "manufacturerId": "间距5.08MM",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_WJ2EDGVC-5.08-2P",
+      "symbolName": "间距5.08MM",
+      "description": ""
+    },
+    {
+      "name": "PH2.0-2P",
+      "supplierId": "C9900095162",
+      "manufacturerId": "PH2.0-2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_2P-P2.00_BOSSIE_BX-PH2.0-2PZZ",
+      "symbolName": "PH2.0-2P_C9900095162",
+      "description": ""
+    },
+    {
+      "name": "FX11B-100S-SV",
+      "supplierId": "C9900000488",
+      "manufacturerId": "FX11B-100S-SV",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_FX11B-100S-SV",
+      "symbolName": "FX11B-100S-SV",
+      "description": ""
+    },
+    {
+      "name": "12P2.0A",
+      "supplierId": "C9900014105",
+      "manufacturerId": "12P2.0A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_C9900014105",
+      "symbolName": "12P2.0A",
+      "description": ""
+    },
+    {
+      "name": "GH1.25-2-V",
+      "supplierId": "C9900016540",
+      "manufacturerId": "GH1.25-2-V",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2.0-2PLT",
+      "symbolName": "GH1.25-2-V",
+      "description": ""
+    },
+    {
+      "name": "C33701",
+      "supplierId": "C9900127308",
+      "manufacturerId": "C33701",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_22P-P2.00_C33701",
+      "symbolName": "C33701",
+      "description": ""
+    },
+    {
+      "name": "BL-HGN35A-AV-TRB",
+      "supplierId": "C9900178580",
+      "manufacturerId": "BL-HGN35A-AV-TRB",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LED0805-RD",
+      "symbolName": "BL-HGN35A-AV-TRB",
+      "description": ""
+    },
+    {
+      "name": "TP-黄色测试点",
+      "supplierId": "C9900007422",
+      "manufacturerId": "TP-黄色测试点",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "TESTPOINT-TH_BD3.2",
+      "symbolName": "TP-黄色测试点",
+      "description": ""
+    },
+    {
+      "name": "CON2P1.5MM-AWT",
+      "supplierId": "C9900012523",
+      "manufacturerId": "CON2P1.5MM-AWT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_CON2P1.5MM-AWT",
+      "symbolName": "CON2P1.5MM-AWT",
+      "description": ""
+    },
+    {
+      "name": "YWPH200VA3-2P",
+      "supplierId": "C9900020372",
+      "manufacturerId": "YWPH200VA3-2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_PH-2A_C2908623",
+      "symbolName": "YWPH200VA3-2P",
+      "description": ""
+    },
+    {
+      "name": "LZ-PH20001LT-02A",
+      "supplierId": "C9900106031",
+      "manufacturerId": "LZ-PH20001LT-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00_LZ-PH20001LT-02A",
+      "symbolName": "LZ-PH20001LT-02A",
+      "description": ""
+    },
+    {
+      "name": "2.0_2P_17mm",
+      "supplierId": "C9900157486",
+      "manufacturerId": "2.0_2P_17mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M",
+      "symbolName": "2.0_2P_17MM",
+      "description": ""
+    },
+    {
+      "name": "2.0单排双塑排针 针长15 2P",
+      "supplierId": "C9900020044",
+      "manufacturerId": "2.0单排双塑排针 针长15 2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M-A",
+      "symbolName": "2.0单排双塑排针 针长15 2P",
+      "description": ""
+    },
+    {
+      "name": "CSFC111-02XXB001D1AX",
+      "supplierId": "C9900102348",
+      "manufacturerId": "CSFC111-02XXB001D1AX",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_2P-P2.00-V-F_CSFC111-02XXB001D1AX",
+      "symbolName": "CSFC111-02XXB001D1AX",
+      "description": ""
+    },
+    {
+      "name": "TP-橘色测试点",
+      "supplierId": "C9900007421",
+      "manufacturerId": "TP-橘色测试点",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "TESTPOINT-TH_BD3.2",
+      "symbolName": "TP",
+      "description": ""
+    },
+    {
+      "name": "A2001LF-02A_C2858623",
+      "supplierId": "C2858623",
+      "manufacturerId": "A2001LF-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_A2001LF-02A",
+      "symbolName": "A2001LF-02A",
+      "description": ""
+    },
+    {
+      "name": "6X2X2.0-4.6带定位母座",
+      "supplierId": "C9900006663",
+      "manufacturerId": "6X2X2.0-4.6带定位母座",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_12P-P2.00-V-R2-C6-S6.5",
+      "symbolName": "6X2X2.0-4.6带定位母座",
+      "description": ""
+    },
+    {
+      "name": "RM08K_52pin",
+      "supplierId": "C9900020217",
+      "manufacturerId": "RM08K_52pin",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_52P-P2.00-V-F",
+      "symbolName": "RM08K_52PIN",
+      "description": ""
+    },
+    {
+      "name": "A2001LF-02A",
+      "supplierId": "C9900020047",
+      "manufacturerId": "A2001LF-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "A2001LF-02A_C9900020047",
+      "description": ""
+    },
+    {
+      "name": "Battery",
+      "supplierId": "C9900011133",
+      "manufacturerId": "Battery",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2.0-2PWT",
+      "symbolName": "BATTERY",
+      "description": ""
+    }
+  ],
+  "2.0 2P 贴片排针": [
+    {
+      "name": "PH2.0-2P",
+      "supplierId": "C9900095162",
+      "manufacturerId": "PH2.0-2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_2P-P2.00_BOSSIE_BX-PH2.0-2PZZ",
+      "symbolName": "PH2.0-2P_C9900095162",
+      "description": ""
+    },
+    {
+      "name": "FX11B-100S-SV",
+      "supplierId": "C9900000488",
+      "manufacturerId": "FX11B-100S-SV",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_FX11B-100S-SV",
+      "symbolName": "FX11B-100S-SV",
+      "description": ""
+    },
+    {
+      "name": "12P2.0A",
+      "supplierId": "C9900014105",
+      "manufacturerId": "12P2.0A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_12P-P2.00_C9900014105",
+      "symbolName": "12P2.0A",
+      "description": ""
+    },
+    {
+      "name": "GH1.25-2-V",
+      "supplierId": "C9900016540",
+      "manufacturerId": "GH1.25-2-V",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2.0-2PLT",
+      "symbolName": "GH1.25-2-V",
+      "description": ""
+    },
+    {
+      "name": "C33701",
+      "supplierId": "C9900127308",
+      "manufacturerId": "C33701",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_22P-P2.00_C33701",
+      "symbolName": "C33701",
+      "description": ""
+    },
+    {
+      "name": "BL-HGN35A-AV-TRB",
+      "supplierId": "C9900178580",
+      "manufacturerId": "BL-HGN35A-AV-TRB",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LED0805-RD",
+      "symbolName": "BL-HGN35A-AV-TRB",
+      "description": ""
+    },
+    {
+      "name": "TP-黄色测试点",
+      "supplierId": "C9900007422",
+      "manufacturerId": "TP-黄色测试点",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "TESTPOINT-TH_BD3.2",
+      "symbolName": "TP-黄色测试点",
+      "description": ""
+    },
+    {
+      "name": "6X2X2.0-4.6带定位母座",
+      "supplierId": "C9900006663",
+      "manufacturerId": "6X2X2.0-4.6带定位母座",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_12P-P2.00-V-R2-C6-S6.5",
+      "symbolName": "6X2X2.0-4.6带定位母座",
+      "description": ""
+    },
+    {
+      "name": "A2001LF-02A_C2858623",
+      "supplierId": "C2858623",
+      "manufacturerId": "A2001LF-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_A2001LF-02A",
+      "symbolName": "A2001LF-02A",
+      "description": ""
+    },
+    {
+      "name": "RM08K_52pin",
+      "supplierId": "C9900020217",
+      "manufacturerId": "RM08K_52pin",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_52P-P2.00-V-F",
+      "symbolName": "RM08K_52PIN",
+      "description": ""
+    },
+    {
+      "name": "A2001LF-02A",
+      "supplierId": "C9900020047",
+      "manufacturerId": "A2001LF-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "A2001LF-02A_C9900020047",
+      "description": ""
+    },
+    {
+      "name": "CON2P1.5MM-AWT",
+      "supplierId": "C9900012523",
+      "manufacturerId": "CON2P1.5MM-AWT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_CON2P1.5MM-AWT",
+      "symbolName": "CON2P1.5MM-AWT",
+      "description": ""
+    },
+    {
+      "name": "YWPH200VA3-2P",
+      "supplierId": "C9900020372",
+      "manufacturerId": "YWPH200VA3-2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_PH-2A_C2908623",
+      "symbolName": "YWPH200VA3-2P",
+      "description": ""
+    },
+    {
+      "name": "LZ-PH20001LT-02A",
+      "supplierId": "C9900106031",
+      "manufacturerId": "LZ-PH20001LT-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00_LZ-PH20001LT-02A",
+      "symbolName": "LZ-PH20001LT-02A",
+      "description": ""
+    },
+    {
+      "name": "2.0_2P_17mm",
+      "supplierId": "C9900157486",
+      "manufacturerId": "2.0_2P_17mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M",
+      "symbolName": "2.0_2P_17MM",
+      "description": ""
+    },
+    {
+      "name": "2.0单排双塑排针 针长15 2P",
+      "supplierId": "C9900020044",
+      "manufacturerId": "2.0单排双塑排针 针长15 2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_2P-P2.00-V-M-A",
+      "symbolName": "2.0单排双塑排针 针长15 2P",
+      "description": ""
+    },
+    {
+      "name": "CSFC111-02XXB001D1AX",
+      "supplierId": "C9900102348",
+      "manufacturerId": "CSFC111-02XXB001D1AX",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_2P-P2.00-V-F_CSFC111-02XXB001D1AX",
+      "symbolName": "CSFC111-02XXB001D1AX",
+      "description": ""
+    },
+    {
+      "name": "TP-橘色测试点",
+      "supplierId": "C9900007421",
+      "manufacturerId": "TP-橘色测试点",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "TESTPOINT-TH_BD3.2",
+      "symbolName": "TP",
+      "description": ""
+    },
+    {
+      "name": "PH200202D0140",
+      "supplierId": "C9900301067",
+      "manufacturerId": "PH200202D0140",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_PH200202D0180",
+      "symbolName": "PH200202D0140",
+      "description": ""
+    },
+    {
+      "name": "2pin/2.0mm_SMD卧式",
+      "supplierId": "C9900014603",
+      "manufacturerId": "2pin/2.0mm_SMD卧式",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_2P-P2.00",
+      "symbolName": "2PIN/2.0MM_SMD卧式",
+      "description": ""
+    }
+  ],
+  "P=2mm 1x2P": [
+    {
+      "name": "A2001LF-02A",
+      "supplierId": "C9900020047",
+      "manufacturerId": "A2001LF-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "A2001LF-02A_C9900020047",
+      "description": ""
+    },
+    {
+      "name": "2-1971798-3",
+      "supplierId": "C9900011099",
+      "manufacturerId": "2-1971798-3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_2-1971798-3",
+      "symbolName": "2-1971798-3",
+      "description": ""
+    },
+    {
+      "name": "2x2P 间距P=2mm",
+      "supplierId": "C9900009995",
+      "manufacturerId": "2x2P 间距P=2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_4P-P2.00_C9900009995",
+      "symbolName": "2X2P 间距P=2MM",
+      "description": ""
+    },
+    {
+      "name": "5557WR-1X2P(HDGC4201WR-1X2P)",
+      "supplierId": "C54557115",
+      "manufacturerId": "5557WR-1X2P(HDGC4201WR-1X2P)",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_5557WR-1X2P-HDGC4201WR-1X2P",
+      "symbolName": "5557WR-1X2P(HDGC4201WR-1X2P)",
+      "description": "插针结构:1x2P;间距:4.2mm;安装方式:弯插;参考系列:-;总PIN数:2P;排数:1;每排PIN数:2;额定电流:9A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;"
+    },
+    {
+      "name": "HC-PZ127-7.2L-1x2PZ",
+      "supplierId": "C42162997",
+      "manufacturerId": "HC-PZ127-7.2L-1x2PZ",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_HC-PZ127-7.2L-1X2PZ",
+      "symbolName": "HC-PZ127-7.2L-1X2PZ",
+      "description": "插针结构:1x2P;间距:1.27mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:1A;额定电压:-;配合针长度:3.9mm;塑高:1mm;端接针长度:2.3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;"
+    },
+    {
+      "name": "1.0T-2P立贴",
+      "supplierId": "C145959",
+      "manufacturerId": "1.0T-2P立贴",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_SMD-1X2PW-1MM-4X5.35",
+      "symbolName": "1.0T-2P",
+      "description": "插针结构:1x2P;间距:1mm;安装方式:立贴;参考系列:SH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:-;触头材质:-;触头镀层:-;工作温度:-;"
+    },
+    {
+      "name": "CS-1110-1X2(L10.8)PA6T",
+      "supplierId": "C18213725",
+      "manufacturerId": "CS-1110-1X2(L10.8)PA6T",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_CS-1110-1X2-PA6T",
+      "symbolName": "CS-1110-1X2(L10.8)PA6T",
+      "description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:弯插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:3.5mm;塑高:2.54mm;端接针长度:-;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;"
+    },
+    {
+      "name": "XDWF-C3030WV-1*2P",
+      "supplierId": "C50399523",
+      "manufacturerId": "XDWF-C3030WV-1*2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_XDWF-C3030WV-1X2P",
+      "symbolName": "XDWF-C3030WV-1*2P",
+      "description": "插针结构:1x2P;间距:3mm;安装方式:直插;总PIN数:2P;排数:1;每排PIN数:2;额定电流:5A;触头材质:铜;触头镀层:锡;工作温度:-45℃~+105℃;"
+    },
+    {
+      "name": "PM2.54-1x2PWZ-H8.5",
+      "supplierId": "C54876731",
+      "manufacturerId": "PM2.54-1x2PWZ-H8.5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_PM2.54-1X2PWZ-H8.5",
+      "symbolName": "PM2.54-1X2PWZ-H8.5",
+      "description": "插孔结构:1x2P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:弯插;排数:单排;总孔位数:2P;额定电流:3A;额定电压:250V;插孔方向:侧面;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;"
+    },
+    {
+      "name": "2.0T-1-LT-2A",
+      "supplierId": "C9900017824",
+      "manufacturerId": "2.0T-1-LT-2A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "2.0T-1-LT-2A",
+      "description": ""
+    },
+    {
+      "name": "2.0-2P90度贴片端子",
+      "supplierId": "C9900015084",
+      "manufacturerId": "2.0-2P90度贴片端子",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "2.0-2P90度贴片端子",
+      "description": ""
+    },
+    {
+      "name": "EST3001WV-1*2PX-2",
+      "supplierId": "C9900181905",
+      "manufacturerId": "EST3001WV-1*2PX-2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_EST3001WV-1X2PX-2",
+      "symbolName": "EST3001WV-1*2PX-2",
+      "description": ""
+    },
+    {
+      "name": "HX PZ-127WV-1x2P",
+      "supplierId": "C42391502",
+      "manufacturerId": "HX PZ-127WV-1x2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-TH_HX-PZ-127WV-1X2P",
+      "symbolName": "HX PZ-127WV-1X2P",
+      "description": "插针结构:1x2P;间距:1.27mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:1A;额定电压:500V;配合针长度:3.9mm;塑高:1mm;端接针长度:2.3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;"
+    },
+    {
+      "name": "PH2.0-2P-LT",
+      "supplierId": "C722761",
+      "manufacturerId": "PH2.0-2P-LT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "PH2.0-2P-LT",
+      "description": "插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:-;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:-;触头材质:黄铜;触头镀层:锡;工作温度:-;"
+    },
+    {
+      "name": "PH-2P立贴",
+      "supplierId": "C64658",
+      "manufacturerId": "PH-2P立贴",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_PH2.0-1X2PW",
+      "symbolName": "PH2.0-2P",
+      "description": "插针结构:1x2P;间距:2mm;安装方式:立贴;参考系列:PH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:-;触头材质:黄铜;触头镀层:锡;工作温度:-;"
+    },
+    {
+      "name": "HX PZ1.27-1x2P TP-YQ",
+      "supplierId": "C41375972",
+      "manufacturerId": "HX PZ1.27-1x2P TP-YQ",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_HX-PZ1.27-1X2P-TP-YQ",
+      "symbolName": "HX PZ1.27-1X2P TP-YQ",
+      "description": "插针结构:1x2P;间距:1.27mm;行距:-;圆针/方针:方针;安装方式:立贴;排数:单排;总PIN位数:2P;额定电流:1A;额定电压:500V;配合针长度:4mm;塑高:1mm;端接针长度:-;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;"
+    },
+    {
+      "name": "436500225",
+      "supplierId": "C122425",
+      "manufacturerId": "436500225",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_SMD-1X2P-3MM",
+      "symbolName": "0436500225",
+      "description": "插针结构:1x2P;间距:3mm;安装方式:立贴;参考系列:Micro-Fit(MX 3.0);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:8.5A;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;"
+    },
+    {
+      "name": "HC-PM254-8.5H-1x2PZ-02A",
+      "supplierId": "C22373888",
+      "manufacturerId": "HC-PM254-8.5H-1x2PZ-02A",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_HC-PM254-8.5H-1X2PZ",
+      "symbolName": "HC-PM254-8.5H-1X2PZ",
+      "description": "插孔结构:1x2P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:2P;额定电流:3A;额定电压:-;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;"
+    },
+    {
+      "name": "HC-PZ254-11.5L-1x2PZ",
+      "supplierId": "C27985187",
+      "manufacturerId": "HC-PZ254-11.5L-1x2PZ",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_HC-PZ254-11.5L-1X2PZ",
+      "symbolName": "HC-PZ254-11.5L-1X2PZ",
+      "description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;"
+    },
+    {
+      "name": "HX PZ1.27-1x2P WT",
+      "supplierId": "C46061652",
+      "manufacturerId": "HX PZ1.27-1x2P WT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_HX-PZ1.27-1X2PWT",
+      "symbolName": "HX PZ1.27-1X2P WT",
+      "description": "插针结构:1x2P;间距:1.27mm;行距:-;圆针/方针:方针;安装方式:卧贴;排数:单排;总PIN位数:2P;额定电流:1A;额定电压:500V;配合针长度:4mm;塑高:1.5mm;端接针长度:-;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;"
+    }
+  ],
+  "1x02P 2mm": [
+    {
+      "name": "VH_1x02_P3.96mm_Vertical",
+      "supplierId": "C9900002138",
+      "manufacturerId": "VH_1x02_P3.96mm_Vertical",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-TH_VH_1X02_P3.96MM_VERTICAL",
+      "symbolName": "VH_1X02_P3.96MM_VERTICAL",
+      "description": ""
+    },
+    {
+      "name": "贴片 顶针母 弹簧针母 高2MM 贴片直径2mm",
+      "supplierId": "C9900001938",
+      "manufacturerId": "贴片 顶针母 弹簧针母 高2MM 贴片直径2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "SMD_BD2.0-L2.0-D1.5",
+      "symbolName": "贴片 顶针母 弹簧针母 高2MM 贴片直径2MM",
+      "description": ""
+    },
+    {
+      "name": "φ2mm红光奶头灯 引脚长度7mm,弯脚2mm",
+      "supplierId": "C9900026732",
+      "manufacturerId": "φ2mm红光奶头灯 引脚长度7mm,弯脚2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LED-TH_BD2.0-H-P2.30",
+      "symbolName": "φ2MM红光奶头灯 引脚长度7MM,弯脚2MM",
+      "description": ""
+    },
+    {
+      "name": "CX-WH-C34,轻触带灯开关,12mm*12mm,直插6脚,按钮直径10.5mm,高度13.8mm",
+      "supplierId": "C9900031656",
+      "manufacturerId": "CX-WH-C34,轻触带灯开关,12mm*12mm,直插6脚,按钮直径10.5mm,高度13.8mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "KEY-TH_6P-L12.0-W12.0-P12.5-FD",
+      "symbolName": "CX-WH-C34,轻触带灯开关,12MM*12MM,直插6脚,按钮直径10.5MM,高度13.8MM",
+      "description": ""
+    },
+    {
+      "name": "CMLE051E-2R2MS",
+      "supplierId": "C9900019485",
+      "manufacturerId": "CMLE051E-2R2MS",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L5.4-W5.2",
+      "symbolName": "CMLE051E-2R2MS",
+      "description": ""
+    },
+    {
+      "name": "L-NLEDB37-G5NN4",
+      "supplierId": "C9900272720",
+      "manufacturerId": "L-NLEDB37-G5NN4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "WIFIM-SMD_44P-L12.0-W12.0-P0.90_L-NLEDB35-G5NN4-E1",
+      "symbolName": "L-NLEDB37-G5NN4",
+      "description": ""
+    },
+    {
+      "name": "NT250-3.5-3P中空正脚灰",
+      "supplierId": "C9900011279",
+      "manufacturerId": "NT250-3.5-3P中空正脚灰",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_NT250-3.5-3P",
+      "symbolName": "NT250-3.5-3P中空正脚灰",
+      "description": ""
+    },
+    {
+      "name": "小屏蔽罩",
+      "supplierId": "C9900020165",
+      "manufacturerId": "小屏蔽罩",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CONN-SMD_C9900020165",
+      "symbolName": "小屏蔽罩",
+      "description": ""
+    },
+    {
+      "name": "STC8H4K64TLCD-45I",
+      "supplierId": "C9900045314",
+      "manufacturerId": "STC8H4K64TLCD-45I",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL",
+      "symbolName": "STC8H4K64TLCD-45I",
+      "description": ""
+    },
+    {
+      "name": "LED-GREN",
+      "supplierId": "C9900091836",
+      "manufacturerId": "LED-GREN",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "LED-SMD_3P-L2.0-W2.0_TX-2020B3VSA1-NG4DA-01",
+      "symbolName": "LED-GREN",
+      "description": ""
+    },
+    {
+      "name": "SER1052-102MLC",
+      "supplierId": "C40958652",
+      "manufacturerId": "SER1052-102MLC",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "FILTER-SMD_3P-L10.9-W10.2_SER1052-322MLC",
+      "symbolName": "SER1052-102MLC",
+      "description": ""
+    },
+    {
+      "name": "CA51F152N0",
+      "supplierId": "C9900336942",
+      "manufacturerId": "CA51F152N0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "DFN-8_L2.0-W2.0-P0.50-BL-EP1.6_1",
+      "symbolName": "CA51F152N0",
+      "description": ""
+    },
+    {
+      "name": "E3WSDC12-32.768K",
+      "supplierId": "C27770980",
+      "manufacturerId": "E3WSDC12-32.768K",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "CRYSTAL-SMD_2P-L2.0-W1.2",
+      "symbolName": "E3WSDC12-32.768K",
+      "description": ""
+    },
+    {
+      "name": "SKI.WB800DCS.2_800DL",
+      "supplierId": "C9900251227",
+      "manufacturerId": "SKI.WB800DCS.2_800DL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "WIFIM-SMD_44P-L12.0-W12.0-P0.90-BL_SKI.WB800DCS2",
+      "symbolName": "SKI.WB800DCS.2_800DL",
+      "description": ""
+    },
+    {
+      "name": "RF2374TR7",
+      "supplierId": "C9900201393",
+      "manufacturerId": "RF2374TR7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "QFN-8_L2.2-W2.2-P0.65-BL-EP1.1",
+      "symbolName": "RF2374TR7",
+      "description": ""
+    },
+    {
+      "name": "LTPM2x3P1p27H2mm",
+      "supplierId": "C9900205108",
+      "manufacturerId": "LTPM2x3P1p27H2mm",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "HDR-SMD_LTPM2X3P1P27H2MM",
+      "symbolName": "LTPM2X3P1P27H2MM",
+      "description": ""
+    },
+    {
+      "name": "LMV832MME/NOPB",
+      "supplierId": "C2876470",
+      "manufacturerId": "LMV832MME/NOPB",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "VSSOP-8_L3.0-W3.0-P0.65-LS4.9-BL",
+      "symbolName": "LMV832MME/NOPB",
+      "description": "放大器数:2;轨到轨:轨到轨输出;增益带宽积(GBW):-;输入失调电压(Vos):1mV;压摆率(SR):2V/us;输入偏置电流(Ib):500pA;"
+    },
+    {
+      "name": "PIC32MM0256GPM028T-I/ML",
+      "supplierId": "C630401",
+      "manufacturerId": "PIC32MM0256GPM028T-I/ML",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "QFN-28_L6.0-W6.0-P0.65-BL-EP3.7",
+      "symbolName": "PIC32MM0256GPM028T-I/ML",
+      "description": "CPU内核:其他系列;CPU最大主频:25MHz;应用领域:-;"
+    },
+    {
+      "name": "LQH3NPN2R2MME",
+      "supplierId": "C465517",
+      "manufacturerId": "LQH3NPN2R2MME",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "IND-SMD_L3.0-W3.0-1",
+      "symbolName": "LQH3NPN2R2MME",
+      "description": "电感值:2.2uH;精度:±20%;额定电流:1.8A;饱和电流(Isat):-;直流电阻(DCR):78mΩ;"
+    },
+    {
+      "name": "NB7V32MMNTXG",
+      "supplierId": "C891916",
+      "manufacturerId": "NB7V32MMNTXG",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprintName": "QFN-16_L3.0-W3.0-P0.50-TL-EP1.8",
+      "symbolName": "NB7V32MMNTXG",
+      "description": "接口类型:-;最大输出频率:10GHz;输出通道数:2;"
+    }
+  ]
+}

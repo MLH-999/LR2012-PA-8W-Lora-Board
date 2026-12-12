@@ -1,0 +1,223 @@
+{
+  "boards": [
+    {
+      "name": "充电板V1.0",
+      "schematic": "099ecd2544095f58",
+      "pages": [
+        {
+          "name": "P1",
+          "uuid": "0f3800107aff71e0"
+        }
+      ]
+    },
+    {
+      "name": "充电板V1.1",
+      "schematic": "04e50dec2f115485",
+      "pages": [
+        {
+          "name": "P1",
+          "uuid": "3bf0ac22d5774511"
+        }
+      ]
+    },
+    {
+      "name": "Type-C充电板",
+      "schematic": "54ff637c08cabdbe",
+      "pages": [
+        {
+          "name": "P1",
+          "uuid": "f37e58769102dfcd"
+        }
+      ]
+    },
+    {
+      "name": "Handheld_Mainboard",
+      "schematic": "c59b414f8abbd8a4",
+      "pages": [
+        {
+          "name": "P1_CHARGER",
+          "uuid": "1643c4caa4ecc645"
+        }
+      ]
+    }
+  ],
+  "schematic": {
+    "itemType": "Schematic",
+    "uuid": "c59b414f8abbd8a4",
+    "page": [
+      {
+        "titleBlockData": {
+          "Symbol": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "Drawing-Symbol_A4"
+          },
+          "Company": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "嘉立创EDA"
+          },
+          "Drawed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Reviewed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Part Number": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Version": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "V1.0"
+          },
+          "Page Size": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "A4"
+          },
+          "@Project Name": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "三串锂电池充电板"
+          },
+          "@Update Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-12-12"
+          },
+          "@Create Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-07-07"
+          },
+          "Device": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Drawing-Symbol_A4"
+          },
+          "@Board Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Handheld_Mainboard"
+          },
+          "@Page Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "P1_CHARGER"
+          },
+          "@Create Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "18:39:25"
+          },
+          "@Page Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1
+          },
+          "@Page No": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1
+          },
+          "@Schematic Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "SCH_Handheld_Mainboard"
+          },
+          "@Update Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "13:55:39"
+          },
+          "@Assembly Variant": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Basic"
+          },
+          "Border": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Title Block Position": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "3"
+          },
+          "Size": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "A4"
+          },
+          "Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1170
+          },
+          "Height": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 825
+          },
+          "Region Start": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "X Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 6
+          },
+          "Y Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 4
+          },
+          "Blade Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "Color": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Title Block": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Description": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "ID": {}
+        },
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "1643c4caa4ecc645",
+        "name": "P1_CHARGER",
+        "parentSchematicUuid": "c59b414f8abbd8a4"
+      }
+    ],
+    "parentProjectUuid": "5da3c7180c2b4eb09df36a0045f82e65",
+    "parentBoardName": "Handheld_Mainboard",
+    "name": "SCH_Handheld_Mainboard"
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "itemType": "Schematic",
+  "uuid": "c59b414f8abbd8a4",
+  "page": [
+    {
+      "titleBlockData": {
+        "Symbol": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Drawing-Symbol_A4"
+        },
+        "Company": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "嘉立创EDA"
+        },
+        "Drawed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Reviewed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Part Number": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Version": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "V1.0"
+        },
+        "Page Size": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "A4"
+        },
+        "@Project Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "三串锂电池充电板"
+        },
+        "@Update Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-12"
+        },
+        "@Create Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-07-07"
+        },
+        "Device": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Drawing-Symbol_A4"
+        },
+        "@Board Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Handheld_Mainboard"
+        },
+        "@Page Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "P1_CHARGER"
+        },
+        "@Create Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "18:39:25"
+        },
+        "@Page Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 3
+        },
+        "@Page No": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1
+        },
+        "@Schematic Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "SCH_Handheld_Mainboard"
+        },
+        "@Update Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:09:40"
+        },
+        "@Assembly Variant": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Basic"
+        },
+        "Border": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Title Block Position": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "3"
+        },
+        "Size": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "A4"
+        },
+        "Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1170
+        },
+        "Height": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 825
+        },
+        "Region Start": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "X Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 6
+        },
+        "Y Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "Blade Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 10
+        },
+        "Color": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Title Block": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Description": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "ID": {}
+      },
+      "showTitleBlock": true,
+      "itemType": "Schematic Page",
+      "uuid": "1643c4caa4ecc645",
+      "name": "P1_CHARGER",
+      "parentSchematicUuid": "c59b414f8abbd8a4"
+    },
+    {
+      "titleBlockData": {
+        "Symbol": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Drawing-Symbol_A4"
+        },
+        "Company": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "嘉立创EDA"
+        },
+        "Drawed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Reviewed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Part Number": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Version": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "V1.0"
+        },
+        "Page Size": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "A4"
+        },
+        "@Project Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "三串锂电池充电板"
+        },
+        "@Update Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-12"
+        },
+        "@Create Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-12"
+        },
+        "Device": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Drawing-Symbol_A4"
+        },
+        "@Board Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Handheld_Mainboard"
+        },
+        "@Page Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "P2_POWER"
+        },
+        "@Create Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:12:05"
+        },
+        "@Page Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 3
+        },
+        "@Page No": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 2
+        },
+        "@Schematic Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "SCH_Handheld_Mainboard"
+        },
+        "@Update Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:14:11"
+        },
+        "@Assembly Variant": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Basic"
+        },
+        "Border": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Title Block Position": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "3"
+        },
+        "Size": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "A4"
+        },
+        "Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1170
+        },
+        "Height": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 825
+        },
+        "Region Start": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "X Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 6
+        },
+        "Y Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "Blade Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 10
+        },
+        "Color": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Title Block": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Description": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "ID": {}
+      },
+      "showTitleBlock": true,
+      "itemType": "Schematic Page",
+      "uuid": "c6d0621ca8032a81",
+      "name": "P2_POWER",
+      "parentSchematicUuid": "c59b414f8abbd8a4"
+    },
+    {
+      "titleBlockData": {
+        "Symbol": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Drawing-Symbol_A4"
+        },
+        "Company": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "嘉立创EDA"
+        },
+        "Drawed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Reviewed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Part Number": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Version": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "V1.0"
+        },
+        "Page Size": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "A4"
+        },
+        "@Project Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "三串锂电池充电板"
+        },
+        "@Update Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-12"
+        },
+        "@Create Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-12"
+        },
+        "Device": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Drawing-Symbol_A4"
+        },
+        "@Board Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Handheld_Mainboard"
+        },
+        "@Page Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "P1"
+        },
+        "@Create Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:16:47"
+        },
+        "@Page Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 3
+        },
+        "@Page No": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 3
+        },
+        "@Schematic Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "SCH_Handheld_Mainboard"
+        },
+        "@Update Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:16:48"
+        },
+        "@Assembly Variant": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Basic"
+        },
+        "Border": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Title Block Position": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "3"
+        },
+        "Size": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "A4"
+        },
+        "Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1170
+        },
+        "Height": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 825
+        },
+        "Region Start": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "X Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 6
+        },
+        "Y Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "Blade Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 10
+        },
+        "Color": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Title Block": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Description": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "ID": {}
+      },
+      "showTitleBlock": true,
+      "itemType": "Schematic Page",
+      "uuid": "855a05dd6ee8baa9",
+      "name": "P1",
+      "parentSchematicUuid": "c59b414f8abbd8a4"
+    }
+  ],
+  "parentProjectUuid": "5da3c7180c2b4eb09df36a0045f82e65",
+  "parentBoardName": "Handheld_Mainboard",
+  "name": "SCH_Handheld_Mainboard"
+}

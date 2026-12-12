@@ -1,0 +1,661 @@
+{
+  "parts": [
+    {
+      "designator": "U1",
+      "primitiveId": "832e02f5691ae448",
+      "x": 370,
+      "y": 620
+    },
+    {
+      "designator": "U2",
+      "primitiveId": "0c0f520fd9ef1cc2",
+      "x": 797,
+      "y": 641
+    },
+    {
+      "designator": "Q1",
+      "primitiveId": "c5ae5c32af7b51d2",
+      "x": 1010,
+      "y": 633
+    },
+    {
+      "designator": "L1",
+      "primitiveId": "d3bc58f746557fad",
+      "x": 500,
+      "y": 595
+    },
+    {
+      "designator": "C7",
+      "primitiveId": "6103a3a539f385d4",
+      "x": 540,
+      "y": 615
+    },
+    {
+      "designator": "C1",
+      "primitiveId": "4efafcddc078f8d6",
+      "x": 469,
+      "y": 533
+    },
+    {
+      "designator": "C3",
+      "primitiveId": "ffc00fc5ee6f145c",
+      "x": 495,
+      "y": 635
+    },
+    {
+      "designator": "C4",
+      "primitiveId": "e4dcb6d894d40e33",
+      "x": 495,
+      "y": 655
+    },
+    {
+      "designator": "C5",
+      "primitiveId": "ce946060725183ae",
+      "x": 495,
+      "y": 675
+    },
+    {
+      "designator": "C6",
+      "primitiveId": "b0c67f70ad42acc2",
+      "x": 495,
+      "y": 695
+    },
+    {
+      "designator": "C2",
+      "primitiveId": "9712a21ba417753e",
+      "x": 472,
+      "y": 575
+    },
+    {
+      "designator": "C11",
+      "primitiveId": "105fb343177b6415",
+      "x": 892,
+      "y": 666
+    },
+    {
+      "designator": "C9",
+      "primitiveId": "e28c5cdf9d9edb1d",
+      "x": 678,
+      "y": 688
+    },
+    {
+      "designator": "C8",
+      "primitiveId": "77b10b73804437ff",
+      "x": 668,
+      "y": 626
+    },
+    {
+      "designator": "C10",
+      "primitiveId": "bd5931d53e6b7b5e",
+      "x": 738,
+      "y": 616
+    },
+    {
+      "designator": "R9",
+      "primitiveId": "34c4d34e73edda6c",
+      "x": 504,
+      "y": 555
+    },
+    {
+      "designator": "R10",
+      "primitiveId": "9bd2d3874db30ab5",
+      "x": 540,
+      "y": 533
+    },
+    {
+      "designator": "R7",
+      "primitiveId": "75fd564c4e3a9a7b",
+      "x": 266,
+      "y": 585
+    },
+    {
+      "designator": "R4",
+      "primitiveId": "3851166bda5bd0ac",
+      "x": 246,
+      "y": 567
+    },
+    {
+      "designator": "R8",
+      "primitiveId": "f153f3faed211b75",
+      "x": 267,
+      "y": 615
+    },
+    {
+      "designator": "R3",
+      "primitiveId": "25bb6adc76ebc4d5",
+      "x": 231,
+      "y": 625
+    },
+    {
+      "designator": "R16",
+      "primitiveId": "556d4591cf67e851",
+      "x": 868,
+      "y": 646
+    },
+    {
+      "designator": "R12",
+      "primitiveId": "6a3c39529dd88943",
+      "x": 700,
+      "y": 668
+    },
+    {
+      "designator": "R11",
+      "primitiveId": "b42381bc82830200",
+      "x": 698,
+      "y": 646
+    },
+    {
+      "designator": "R15",
+      "primitiveId": "96be3bdcd1364be8",
+      "x": 876,
+      "y": 623
+    },
+    {
+      "designator": "R13",
+      "primitiveId": "ca930c1016269a18",
+      "x": 708,
+      "y": 612
+    },
+    {
+      "designator": "R14",
+      "primitiveId": "6dbe872973d4fe8a",
+      "x": 866,
+      "y": 595
+    },
+    {
+      "designator": "R5",
+      "primitiveId": "a3018f2d5cc4102a",
+      "x": 254,
+      "y": 669
+    },
+    {
+      "designator": "R6",
+      "primitiveId": "597c15864fa8f3ca",
+      "x": 255,
+      "y": 696
+    },
+    {
+      "designator": "R1",
+      "primitiveId": "990576af2a4bae7a",
+      "x": 217,
+      "y": 605
+    },
+    {
+      "designator": "R2",
+      "primitiveId": "525a0656f6314fe9",
+      "x": 231,
+      "y": 530
+    },
+    {
+      "designator": "R18",
+      "primitiveId": "a5ccd531cbf6467d",
+      "x": 981,
+      "y": 402
+    },
+    {
+      "designator": "R19",
+      "primitiveId": "56ca0efadb8ee068",
+      "x": 881,
+      "y": 380
+    },
+    {
+      "designator": "LED1",
+      "primitiveId": "879345d963367add",
+      "x": 186,
+      "y": 630
+    },
+    {
+      "designator": "R17",
+      "primitiveId": "1e34860a39c5e547",
+      "x": 913,
+      "y": 595
+    },
+    {
+      "designator": "U3",
+      "primitiveId": "540c02474938de11",
+      "x": 560,
+      "y": 422
+    },
+    {
+      "designator": "H1",
+      "primitiveId": "e2e752ee1a394f9a",
+      "x": 719,
+      "y": 436
+    },
+    {
+      "designator": "Q2",
+      "primitiveId": "6386f938dc8001d3",
+      "x": 952,
+      "y": 441
+    },
+    {
+      "designator": "Q3",
+      "primitiveId": "877fee63ad68b5e7",
+      "x": 845,
+      "y": 415
+    },
+    {
+      "designator": "R20",
+      "primitiveId": "33cce78abf73a47f",
+      "x": 820,
+      "y": 190
+    },
+    {
+      "designator": "R21",
+      "primitiveId": "011d386b0a768a2e",
+      "x": 820,
+      "y": 310
+    },
+    {
+      "designator": "USB1",
+      "primitiveId": "010935105dddd7c5",
+      "x": 1030,
+      "y": 250
+    }
+  ],
+  "usbWires": [
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        845,
+        380,
+        845,
+        330,
+        861,
+        380,
+        845,
+        380,
+        845,
+        385,
+        845,
+        380
+      ],
+      "net": "BAT_STAT",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "9ea5b80390a96a14"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        305,
+        975,
+        305
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "1882f6e3ec45dc16"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        295,
+        975,
+        295
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "6b76491bd70a59bd"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        275,
+        975,
+        275
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "cfd899f1c600993a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        265,
+        975,
+        265
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b396b5f020a94f7a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        255,
+        975,
+        255
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "be8ea535f4e68d73"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        245,
+        975,
+        245
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "bda5c6df7ef00f8b"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        235,
+        975,
+        235
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "c517f0d8d4c229ef"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        215,
+        975,
+        215
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b2eab4888ae5d712"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        205,
+        975,
+        205
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "751518ce7bfa3c78"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        995,
+        195,
+        975,
+        195
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "c40de46697070b2a"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1065,
+        225,
+        1085,
+        225
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "fb6ba0c838da6f83"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1065,
+        215,
+        1085,
+        215
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "1807401350076eb6"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1065,
+        205,
+        1085,
+        205
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "ea5c901c95ea00a4"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        1065,
+        195,
+        1085,
+        195
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "7adfe79c3f06f514"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        800,
+        190,
+        780,
+        190
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "235d925983db8aa8"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        840,
+        190,
+        860,
+        190
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "39e804e4999be2db"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        800,
+        310,
+        780,
+        310
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "b86e8c9ab51c4c08"
+    },
+    {
+      "async": true,
+      "primitiveType": "Wire",
+      "line": [
+        840,
+        310,
+        860,
+        310
+      ],
+      "net": "",
+      "color": null,
+      "lineWidth": null,
+      "lineType": null,
+      "primitiveId": "4d12bc5ef4ef8d43"
+    }
+  ],
+  "flags": [
+    {
+      "primitiveId": "9005bda64d659b13",
+      "net": "GND",
+      "x": 975,
+      "y": 305
+    },
+    {
+      "primitiveId": "7a033cc2f576585e",
+      "net": "GND",
+      "x": 975,
+      "y": 195
+    },
+    {
+      "primitiveId": "6c7b42507e7001e4",
+      "net": "GND",
+      "x": 1085,
+      "y": 225
+    },
+    {
+      "primitiveId": "ca8487be5c5884cf",
+      "net": "GND",
+      "x": 1085,
+      "y": 215
+    },
+    {
+      "primitiveId": "c68732b703fb591d",
+      "net": "GND",
+      "x": 1085,
+      "y": 205
+    },
+    {
+      "primitiveId": "da0b49f8eca7446e",
+      "net": "GND",
+      "x": 1085,
+      "y": 195
+    },
+    {
+      "primitiveId": "ae8b677391e7f57b",
+      "net": "GND",
+      "x": 860,
+      "y": 190
+    },
+    {
+      "primitiveId": "a058d4e75bb5e590",
+      "net": "GND",
+      "x": 860,
+      "y": 310
+    },
+    {
+      "primitiveId": "f494558493063dce",
+      "net": "VIN",
+      "x": 975,
+      "y": 295
+    },
+    {
+      "primitiveId": "7a07b9bb89d03617",
+      "net": "USB_CC1",
+      "x": 975,
+      "y": 275
+    },
+    {
+      "primitiveId": "19f72bc8a84238d2",
+      "net": "USB_DM",
+      "x": 975,
+      "y": 265
+    },
+    {
+      "primitiveId": "8d0db521f9e5cf60",
+      "net": "USB_DP",
+      "x": 975,
+      "y": 255
+    },
+    {
+      "primitiveId": "d51b2ba8c69c2056",
+      "net": "USB_DM",
+      "x": 975,
+      "y": 245
+    },
+    {
+      "primitiveId": "d5249d4f421b5de7",
+      "net": "USB_DP",
+      "x": 975,
+      "y": 235
+    },
+    {
+      "primitiveId": "9f0eac53bfea615c",
+      "net": "USB_CC2",
+      "x": 975,
+      "y": 215
+    },
+    {
+      "primitiveId": "a30be3e9a82ac87a",
+      "net": "VIN",
+      "x": 975,
+      "y": 205
+    },
+    {
+      "primitiveId": "08a37c2d2ca4db8f",
+      "net": "USB_CC1",
+      "x": 780,
+      "y": 190
+    },
+    {
+      "primitiveId": "1c453b2a946a832d",
+      "net": "USB_CC2",
+      "x": 780,
+      "y": 310
+    }
+  ]
+}

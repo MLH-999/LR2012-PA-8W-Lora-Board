@@ -1,0 +1,740 @@
+{
+  "mode": "READ_ONLY",
+  "pages": {
+    "充电板V1.0": [
+      {
+        "primitiveId": "832e02f5691ae448",
+        "designator": "U1",
+        "name": "={Manufacturer Part}",
+        "x": 370,
+        "y": 620,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "0c0f520fd9ef1cc2",
+        "designator": "U2",
+        "name": "={Manufacturer Part}",
+        "x": 797,
+        "y": 641,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "c5ae5c32af7b51d2",
+        "designator": "Q1",
+        "name": "={Manufacturer Part}",
+        "x": 1010,
+        "y": 633,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "d3bc58f746557fad",
+        "designator": "L1",
+        "name": "={Value}",
+        "x": 500,
+        "y": 595,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "6103a3a539f385d4",
+        "designator": "C7",
+        "name": "={Value}",
+        "x": 540,
+        "y": 615,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "4efafcddc078f8d6",
+        "designator": "C1",
+        "name": "={Value}",
+        "x": 469,
+        "y": 533,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "ffc00fc5ee6f145c",
+        "designator": "C3",
+        "name": "={Value}",
+        "x": 495,
+        "y": 635,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "e4dcb6d894d40e33",
+        "designator": "C4",
+        "name": "={Value}",
+        "x": 495,
+        "y": 655,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "ce946060725183ae",
+        "designator": "C5",
+        "name": "={Value}",
+        "x": 495,
+        "y": 675,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "b0c67f70ad42acc2",
+        "designator": "C6",
+        "name": "={Value}",
+        "x": 495,
+        "y": 695,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "9712a21ba417753e",
+        "designator": "C2",
+        "name": "={Value}",
+        "x": 472,
+        "y": 575,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "105fb343177b6415",
+        "designator": "C11",
+        "name": "={Value}",
+        "x": 892,
+        "y": 666,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "e28c5cdf9d9edb1d",
+        "designator": "C9",
+        "name": "={Value}",
+        "x": 678,
+        "y": 688,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "77b10b73804437ff",
+        "designator": "C8",
+        "name": "={Value}",
+        "x": 668,
+        "y": 626,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "bd5931d53e6b7b5e",
+        "designator": "C10",
+        "name": "={Value}",
+        "x": 738,
+        "y": 616,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "34c4d34e73edda6c",
+        "designator": "R9",
+        "name": "={Value}",
+        "x": 504,
+        "y": 555,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "9bd2d3874db30ab5",
+        "designator": "R10",
+        "name": "={Value}",
+        "x": 540,
+        "y": 533,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "75fd564c4e3a9a7b",
+        "designator": "R7",
+        "name": "={Value}",
+        "x": 266,
+        "y": 585,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "3851166bda5bd0ac",
+        "designator": "R4",
+        "name": "={Value}",
+        "x": 246,
+        "y": 567,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "f153f3faed211b75",
+        "designator": "R8",
+        "name": "={Value}",
+        "x": 267,
+        "y": 615,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "25bb6adc76ebc4d5",
+        "designator": "R3",
+        "name": "={Value}",
+        "x": 231,
+        "y": 625,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "556d4591cf67e851",
+        "designator": "R16",
+        "name": "={Value}",
+        "x": 868,
+        "y": 646,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "6a3c39529dd88943",
+        "designator": "R12",
+        "name": "={Value}",
+        "x": 700,
+        "y": 668,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "b42381bc82830200",
+        "designator": "R11",
+        "name": "={Value}",
+        "x": 698,
+        "y": 646,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "96be3bdcd1364be8",
+        "designator": "R15",
+        "name": "={Value}",
+        "x": 876,
+        "y": 623,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "ca930c1016269a18",
+        "designator": "R13",
+        "name": "={Value}",
+        "x": 708,
+        "y": 612,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "6dbe872973d4fe8a",
+        "designator": "R14",
+        "name": "={Value}",
+        "x": 866,
+        "y": 595,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "a3018f2d5cc4102a",
+        "designator": "R5",
+        "name": "={Value}",
+        "x": 254,
+        "y": 669,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "5942131d4f475564",
+        "designator": "R18",
+        "name": "={Value}",
+        "x": 885,
+        "y": 404,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "597c15864fa8f3ca",
+        "designator": "R6",
+        "name": "={Value}",
+        "x": 255,
+        "y": 696,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "990576af2a4bae7a",
+        "designator": "R1",
+        "name": "={Value}",
+        "x": 217,
+        "y": 605,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "525a0656f6314fe9",
+        "designator": "R2",
+        "name": "={Value}",
+        "x": 231,
+        "y": 530,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "879345d963367add",
+        "designator": "LED1",
+        "name": "={Manufacturer Part}",
+        "x": 186,
+        "y": 630,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "03664f964181678a",
+        "designator": "BAT_STAT1",
+        "name": "",
+        "x": 244,
+        "y": 635,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "1e34860a39c5e547",
+        "designator": "R17",
+        "name": "={Manufacturer Part}",
+        "x": 913,
+        "y": 595,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "540c02474938de11",
+        "designator": "U3",
+        "name": "={Manufacturer Part}",
+        "x": 560,
+        "y": 422,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "e2e752ee1a394f9a",
+        "designator": "H1",
+        "name": "",
+        "x": 692,
+        "y": 441,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "3ab2a4aaef2737d4",
+        "designator": "Q3",
+        "name": "={Manufacturer Part}",
+        "x": 858,
+        "y": 459,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "07410cc7baf3b0dd",
+        "designator": "Q2",
+        "name": "={Manufacturer Part}",
+        "x": 824,
+        "y": 436,
+        "rotation": 90,
+        "properties": null
+      }
+    ],
+    "充电板V1.1": [
+      {
+        "primitiveId": "832e02f5691ae448",
+        "designator": "U1",
+        "name": "={Manufacturer Part}",
+        "x": 370,
+        "y": 620,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "0c0f520fd9ef1cc2",
+        "designator": "U2",
+        "name": "={Manufacturer Part}",
+        "x": 797,
+        "y": 641,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "c5ae5c32af7b51d2",
+        "designator": "Q1",
+        "name": "={Manufacturer Part}",
+        "x": 1010,
+        "y": 633,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "d3bc58f746557fad",
+        "designator": "L1",
+        "name": "={Value}",
+        "x": 500,
+        "y": 595,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "6103a3a539f385d4",
+        "designator": "C7",
+        "name": "={Value}",
+        "x": 540,
+        "y": 615,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "4efafcddc078f8d6",
+        "designator": "C1",
+        "name": "={Value}",
+        "x": 469,
+        "y": 533,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "ffc00fc5ee6f145c",
+        "designator": "C3",
+        "name": "={Value}",
+        "x": 495,
+        "y": 635,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "e4dcb6d894d40e33",
+        "designator": "C4",
+        "name": "={Value}",
+        "x": 495,
+        "y": 655,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "ce946060725183ae",
+        "designator": "C5",
+        "name": "={Value}",
+        "x": 495,
+        "y": 675,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "b0c67f70ad42acc2",
+        "designator": "C6",
+        "name": "={Value}",
+        "x": 495,
+        "y": 695,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "9712a21ba417753e",
+        "designator": "C2",
+        "name": "={Value}",
+        "x": 472,
+        "y": 575,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "105fb343177b6415",
+        "designator": "C11",
+        "name": "={Value}",
+        "x": 892,
+        "y": 666,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "e28c5cdf9d9edb1d",
+        "designator": "C9",
+        "name": "={Value}",
+        "x": 678,
+        "y": 688,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "77b10b73804437ff",
+        "designator": "C8",
+        "name": "={Value}",
+        "x": 668,
+        "y": 626,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "bd5931d53e6b7b5e",
+        "designator": "C10",
+        "name": "={Value}",
+        "x": 738,
+        "y": 616,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "34c4d34e73edda6c",
+        "designator": "R9",
+        "name": "={Value}",
+        "x": 504,
+        "y": 555,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "9bd2d3874db30ab5",
+        "designator": "R10",
+        "name": "={Value}",
+        "x": 540,
+        "y": 533,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "75fd564c4e3a9a7b",
+        "designator": "R7",
+        "name": "={Value}",
+        "x": 266,
+        "y": 585,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "3851166bda5bd0ac",
+        "designator": "R4",
+        "name": "={Value}",
+        "x": 246,
+        "y": 567,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "f153f3faed211b75",
+        "designator": "R8",
+        "name": "={Value}",
+        "x": 267,
+        "y": 615,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "25bb6adc76ebc4d5",
+        "designator": "R3",
+        "name": "={Value}",
+        "x": 231,
+        "y": 625,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "556d4591cf67e851",
+        "designator": "R16",
+        "name": "={Value}",
+        "x": 868,
+        "y": 646,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "6a3c39529dd88943",
+        "designator": "R12",
+        "name": "={Value}",
+        "x": 700,
+        "y": 668,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "b42381bc82830200",
+        "designator": "R11",
+        "name": "={Value}",
+        "x": 698,
+        "y": 646,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "96be3bdcd1364be8",
+        "designator": "R15",
+        "name": "={Value}",
+        "x": 876,
+        "y": 623,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "ca930c1016269a18",
+        "designator": "R13",
+        "name": "={Value}",
+        "x": 708,
+        "y": 612,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "6dbe872973d4fe8a",
+        "designator": "R14",
+        "name": "={Value}",
+        "x": 866,
+        "y": 595,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "a3018f2d5cc4102a",
+        "designator": "R5",
+        "name": "={Value}",
+        "x": 254,
+        "y": 669,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "597c15864fa8f3ca",
+        "designator": "R6",
+        "name": "={Value}",
+        "x": 255,
+        "y": 696,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "990576af2a4bae7a",
+        "designator": "R1",
+        "name": "={Value}",
+        "x": 217,
+        "y": 605,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "525a0656f6314fe9",
+        "designator": "R2",
+        "name": "={Value}",
+        "x": 231,
+        "y": 530,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "a5ccd531cbf6467d",
+        "designator": "R18",
+        "name": "={Value}",
+        "x": 981,
+        "y": 402,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "56ca0efadb8ee068",
+        "designator": "R19",
+        "name": "={Value}",
+        "x": 881,
+        "y": 380,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "879345d963367add",
+        "designator": "LED1",
+        "name": "={Manufacturer Part}",
+        "x": 186,
+        "y": 630,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "1e34860a39c5e547",
+        "designator": "R17",
+        "name": "={Manufacturer Part}",
+        "x": 913,
+        "y": 595,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "540c02474938de11",
+        "designator": "U3",
+        "name": "={Manufacturer Part}",
+        "x": 560,
+        "y": 422,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "e2e752ee1a394f9a",
+        "designator": "H1",
+        "name": "",
+        "x": 719,
+        "y": 436,
+        "rotation": 180,
+        "properties": null
+      },
+      {
+        "primitiveId": "6386f938dc8001d3",
+        "designator": "Q2",
+        "name": "={Manufacturer Part}",
+        "x": 952,
+        "y": 441,
+        "rotation": 90,
+        "properties": null
+      },
+      {
+        "primitiveId": "877fee63ad68b5e7",
+        "designator": "Q3",
+        "name": "={Manufacturer Part}",
+        "x": 845,
+        "y": 415,
+        "rotation": 90,
+        "properties": null
+      }
+    ],
+    "Type-C充电板": [
+      {
+        "primitiveId": "075a1ff5d179abd3",
+        "designator": "USB1",
+        "name": "={Manufacturer Part}",
+        "x": 590,
+        "y": 650,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "fd8ddf6ddfe2c79d",
+        "designator": "R1",
+        "name": "={Value}",
+        "x": 505,
+        "y": 650,
+        "rotation": 0,
+        "properties": null
+      },
+      {
+        "primitiveId": "c1b7c888c3f71573",
+        "designator": "R2",
+        "name": "={Value}",
+        "x": 465,
+        "y": 640,
+        "rotation": 0,
+        "properties": null
+      }
+    ]
+  }
+}
