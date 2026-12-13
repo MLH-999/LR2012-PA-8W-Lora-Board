@@ -1,0 +1,77 @@
+{
+ "P1_CHARGER": {
+  "page": "P1_CHARGER",
+  "added": 63,
+  "skipped": [],
+  "failed": [],
+  "failCount": 0
+ },
+ "P2_POWER": {
+  "page": "P2_POWER",
+  "added": 71,
+  "skipped": [],
+  "failed": [
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 53e84295739b956d（网络名 \\\"BAT_SYS\\\"，NET 图元 1ddfb57"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 0be17dc898734b3c（网络名 \\\"BAT_SYS\\\"，NET 图元 e77555a"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 05142c21e9733d01（网络名 \\\"7V2\\\"，NET 图元 069a7a2ddf5"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 4c9673cc6eb3714a（网络名 \\\"7V2\\\"，NET 图元 5fdc194f938"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 5c55ce7f885108f5（网络名 \\\"BAT_SYS\\\"，NET 图元 725df2f"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 853254c2e829b7c6（网络名 \\\"BAT_SYS\\\"，NET 图元 515ec31"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 0df598267877532d（网络名 \\\"3V6\\\"，NET 图元 9107de719d3"
+   },
+   {
+    "net": "MCU-GND",
+    "err": "{\"code\":\"PARAM_INVALID\",\"message\":\"网络名冲突：目标名称 \\\"MCU-GND\\\" 与已连接导线组不一致：导线组 02d7b2e93322571e（网络名 \\\"3V6\\\"，NET 图元 11f00a1bcff"
+   }
+  ],
+  "failCount": 8
+ },
+ "P3_MODPOWER": {
+  "page": "P3_MODPOWER",
+  "added": 60,
+  "skipped": [],
+  "failed": [],
+  "failCount": 0
+ },
+ "P4_MCU_HMI": {
+  "page": "P4_MCU_HMI",
+  "added": 114,
+  "skipped": [
+   {
+    "net": "PTT",
+    "x": null,
+    "y": 0,
+    "d": 351.1
+   }
+  ],
+  "failed": [],
+  "failCount": 0
+ },
+ "P5_MODULES": {
+  "page": "P5_MODULES",
+  "added": 111,
+  "skipped": [],
+  "failed": [],
+  "failCount": 0
+ }
+}
