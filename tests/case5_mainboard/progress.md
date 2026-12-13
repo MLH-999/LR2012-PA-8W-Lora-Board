@@ -208,3 +208,44 @@ r76_replay.js/py、r76_targets.json、r76_summary.json、r77a_pins.js、r78_fix.
 **新增证据**：case7_r77a_pins.js/json、case7_r78_fix.js/py、case7_r79_relabel.js、
 case7_r79_after.net、case7_r80_stubs.js、case7_r80_after.net、case7_r80b_after.net、
 case7_r80_p2.png、case7_verify_net.py。
+
+## R82-R86 标签排版重整（2026-12-13 下午）——按用户"像参考图一样"要求
+
+**病灶确诊**（全页导出线+标签坐标导出分析）：
+- 所有 IC 引脚命名桩（U4/U5/USB1/U1 等）的网络标签锚在**引脚端**（桩起点），
+  文字以锚点为中心横排 → 10mil 节距的行标签互相压叠、盖住符号引脚名。
+- 桩线末端的小⊥形"旗标"实为无位号 1 脚符号，**不携带网名**（R83 试点删标签后立即
+  断网实证：SW_7V2 等 4 网碎成 $2N59/62/136/137）——网名只认导线标签属性。
+- 标签排版规则实测：文字**以锚点为中心**渲染（像素级比对 BST_3V6 确认），
+  10mil 字号字形高约 7mil → 10mil 节距行不叠，问题全在"锚在引脚端"。
+
+**修复配方**（不动导线/器件/旗标，零连通风险）：
+删旧标签属性（sch_PrimitiveObject.delete 按父级导线定位）→ 同导线远端
+addNetLabel 重贴（R78 成熟 API）。远端=非器件引脚的端点；两端都是引脚则贴中点。
+- R84：U4/U5 两侧 14 标签重建到桩远端 + 删 CANARY_SRC/SRCTEST 测试线 2 根。
+- R85：P2 其余 60 桩标签移到远端。
+- R86：P1（USB1 左 10 右 4、CC1/CC2 上下拉、U1/U2 短桩）27 个 + P3 60 + P4 111
+  + P5 86。
+- 每页/批后 waitForAllDocsConsistent + 全量网表语义对比 case6_r19_full.net。
+
+**验收**：R84/R85/R86 三轮网表对比均 107/107 零差异（长度 114513 不变）。
+截图证据：case7_crop_r84_u45.png（U4 前后对比）、r84/r85/r86_after.net。
+注意：API 改动不落云，用户需 GUI Ctrl+S。
+
+**新增证据**：case7_r82_probe*.js、case7_r82_p1/p2_full.json、case7_r82_P3/P4/P5.json、
+case7_r83_pilot.js（反向实证）、case7_r84_labels.js、case7_r85_gen.js+targets、
+case7_r86_*_targets.json、r84/r85/r86_after.net、case7_r84_p2.png。
+
+### R86 收尾状态（交接 Gemini 必读）
+- 全 5 页标签移动完成（P1:27 P2:74 P3:60 P4:111 P5:86），三轮网表对比均 107/107 零差异，
+  ERC 0 error，基线 case6_r19_full.net，最终证据 case7_r86b_after.net。
+- **已改善**：U4/U5 两侧标签不再压引脚名；Type-C 左列标签移到桩末端；测试线已删。
+- **遗留未净**（截图 case7_crop_r86_typec.png / case7_crop_r86_p2.png 可见）：
+  1. Type-C 标签锚在桩末端(1035,y)但文字宽约42mil居中→仍轻微压连接器右侧引脚名文字
+     （如 GND/A1B12、USB_DM/DN2）。彻底解决需把桩加长到40-60mil或标签改8mil字号，
+     涉及移动桩末⊥符号（位号空白的1脚comp，setState_Position未验证），未动。
+  2. C12-C14/C20-C22 电容链容值文本"10uF/25V X7R"在50mil节距下互相压（值属性getState_X
+     读回恒0，相对父级坐标系，未验证移动API）。BAT_SYS标签在桩顶仍与邻桩MCU-GND近距。
+  3. U4左侧BAT_SYS×2标签(368,625/635)与符号框边缘轻微相触。
+  4. P2顶部 C17 SS_7V2 与 MCU-GND 标签横向相触（"MCU-GND7V2"）。
+- 所有改动仅画布层（API不落云），用户须 GUI Ctrl+S 后才在云/PCB同步。
