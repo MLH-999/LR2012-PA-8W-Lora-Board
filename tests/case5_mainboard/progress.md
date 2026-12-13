@@ -169,3 +169,83 @@
   焊盘 48→572，saved=true。器件自动排在板外 x≈379mm 长条区（导入默认行为）。
 - DRC：527×Connection Error（零布线，纯鼠线，预期内）；无 Clearance/板框类错误。
 - 存证：`case7_r69_import.pdf`。
+
+## R70-R78 重叠/红点清理与标签重建（2026-12-13 下午）
+
+- R70 审计：ERC 0 error；红点/重叠三成因——P2 75 处完全重叠复制导线（含 5 根悬空微短线
+  $2N78-82）；5 页存在真堆叠网络标签（同名同坐标两份）；P2=32/P4=10 处端点压中点假接点。
+- R71：删 P2 重叠导线 75 根（sch_PrimitiveWire.delete，留一份），网表语义复验 107/107 零差异。
+- R72（事故）：按"同值同坐标"删堆叠标签 4231 个 → 网表碎成 404 网。根因：getAll 重复列图元
+  + 标签对里两份都是功能件，删除API返回false实为假失败/真删混合。**教训：清理重叠不再用
+  删除，后续用移动错开；任何批量删除前必须单个探测+网表双重复验。**
+- R73-R75 恢复：用户不保存重开 → 云端无标签（API画的不落云），重放脚本仅恢复导线。
+  验证 addNetLabel 生效条件：锚点 x/y 必须压导线（悬空返回 ok:true 但不生效，静默失败）。
+- R76：按删前快照重放 428 标签，419 成、P2 8 个 MCU-GND 冲突失败、P4 PTT 跳过。
+  网表 404→148，但 66 个网名引脚集不一致——最近线锚定 heuristic 把标签贴错相邻引脚
+  （系统性 off-by-one，如 PTT 贴到 U7-1 而非 U7-2）。
+- R78：两阶段——A: 删全部父级为导线的 Name 属性（旗标属性保留，靠
+  getState_ParentPrimitiveId 区分）；B: 按基线 net→pins 反查，用 getAllPins 引脚坐标
+  锚定（端点压引脚找导线组，组内离引脚最近点为锚，同组只加一次），从根上消除贴错。
+- 用户新增要求（PCB阶段适用）：布线按 docs/lceda-layout-skill（已克隆），电容内部不穿线、
+  T型走线、横平竖直、45°仅转角、禁最小化斜线、美观优先。
+
+**新增证据**：case7_r70a/b/c 审计、r71_dedup_wires.js、r72_dedup_attrs.js、
+r76_replay.js/py、r76_targets.json、r76_summary.json、r77a_pins.js、r78_fix.js/py。
+
+## R79-R80 收尾修复（2026-12-13 下午）——验收 PASS
+
+- R79 定向重贴 17 引脚：16 成（锚点取导线中点，避开引脚压点/no-connect标志），
+  R48-2 一例真短路：其桩 (980→1000,590) 端点压邻桩 (1010→990,590) 身 → 缩短为 (980→985)
+  命名线 RED_A 修复。
+- **根因终定**：电容链（C12-C17/C20-C25/C34-C38）水平桩两两互压——网表连通按端点对端点
+  （不受影响），但 EDA 分组/贴标签按任意接触算 → 标签贴进互压组后整组串网。
+  处置：R80 全部改**垂直 15mil 命名桩**（方向垂直于原桩且背离另一引脚），26+9+1 个
+  桩重建，标签随命名线自带，物理上不可能再互压。
+- **最终验收：网表语义对比 case6_r19_full.net = 107/107 零差异，ERC 0 error**
+  （case7_r80b_after.net，长度 114513 与原始基线一致）。截图 case7_r80_p2.png。
+- 注意：本轮所有改动仅在画布（API 保存不落云），**用户需在 GUI 手动 Ctrl+S 保存**。
+
+**新增证据**：case7_r77a_pins.js/json、case7_r78_fix.js/py、case7_r79_relabel.js、
+case7_r79_after.net、case7_r80_stubs.js、case7_r80_after.net、case7_r80b_after.net、
+case7_r80_p2.png、case7_verify_net.py。
+
+## R82-R86 标签排版重整（2026-12-13 下午）——按用户"像参考图一样"要求
+
+**病灶确诊**（全页导出线+标签坐标导出分析）：
+- 所有 IC 引脚命名桩（U4/U5/USB1/U1 等）的网络标签锚在**引脚端**（桩起点），
+  文字以锚点为中心横排 → 10mil 节距的行标签互相压叠、盖住符号引脚名。
+- 桩线末端的小⊥形"旗标"实为无位号 1 脚符号，**不携带网名**（R83 试点删标签后立即
+  断网实证：SW_7V2 等 4 网碎成 $2N59/62/136/137）——网名只认导线标签属性。
+- 标签排版规则实测：文字**以锚点为中心**渲染（像素级比对 BST_3V6 确认），
+  10mil 字号字形高约 7mil → 10mil 节距行不叠，问题全在"锚在引脚端"。
+
+**修复配方**（不动导线/器件/旗标，零连通风险）：
+删旧标签属性（sch_PrimitiveObject.delete 按父级导线定位）→ 同导线远端
+addNetLabel 重贴（R78 成熟 API）。远端=非器件引脚的端点；两端都是引脚则贴中点。
+- R84：U4/U5 两侧 14 标签重建到桩远端 + 删 CANARY_SRC/SRCTEST 测试线 2 根。
+- R85：P2 其余 60 桩标签移到远端。
+- R86：P1（USB1 左 10 右 4、CC1/CC2 上下拉、U1/U2 短桩）27 个 + P3 60 + P4 111
+  + P5 86。
+- 每页/批后 waitForAllDocsConsistent + 全量网表语义对比 case6_r19_full.net。
+
+**验收**：R84/R85/R86 三轮网表对比均 107/107 零差异（长度 114513 不变）。
+截图证据：case7_crop_r84_u45.png（U4 前后对比）、r84/r85/r86_after.net。
+注意：API 改动不落云，用户需 GUI Ctrl+S。
+
+**新增证据**：case7_r82_probe*.js、case7_r82_p1/p2_full.json、case7_r82_P3/P4/P5.json、
+case7_r83_pilot.js（反向实证）、case7_r84_labels.js、case7_r85_gen.js+targets、
+case7_r86_*_targets.json、r84/r85/r86_after.net、case7_r84_p2.png。
+
+### R86 收尾状态（交接 Gemini 必读）
+- 全 5 页标签移动完成（P1:27 P2:74 P3:60 P4:111 P5:86），三轮网表对比均 107/107 零差异，
+  ERC 0 error，基线 case6_r19_full.net，最终证据 case7_r86b_after.net。
+- **已改善**：U4/U5 两侧标签不再压引脚名；Type-C 左列标签移到桩末端；测试线已删。
+- **遗留未净**（截图 case7_crop_r86_typec.png / case7_crop_r86_p2.png 可见）：
+  1. Type-C 标签锚在桩末端(1035,y)但文字宽约42mil居中→仍轻微压连接器右侧引脚名文字
+     （如 GND/A1B12、USB_DM/DN2）。彻底解决需把桩加长到40-60mil或标签改8mil字号，
+     涉及移动桩末⊥符号（位号空白的1脚comp，setState_Position未验证），未动。
+  2. C12-C14/C20-C22 电容链容值文本"10uF/25V X7R"在50mil节距下互相压（值属性getState_X
+     读回恒0，相对父级坐标系，未验证移动API）。BAT_SYS标签在桩顶仍与邻桩MCU-GND近距。
+  3. U4左侧BAT_SYS×2标签(368,625/635)与符号框边缘轻微相触。
+  4. P2顶部 C17 SS_7V2 与 MCU-GND 标签横向相触（"MCU-GND7V2"）。
+- 所有改动仅画布层（API不落云），用户须 GUI Ctrl+S 后才在云/PCB同步。
