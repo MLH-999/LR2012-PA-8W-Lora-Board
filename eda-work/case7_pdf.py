@@ -3,7 +3,8 @@ import sys, json, base64, zipfile, io, os
 sys.path.insert(0, 'eda-work')
 import eda_local
 
-eda_local.SID = '0e413137-75e5-4454-b6e5-02172c1bd242'
+import os
+eda_local.SID = os.environ.get('EDA_SID', '0e413137-75e5-4454-b6e5-02172c1bd242')
 out = sys.argv[1]
 args = {"off": 0, "len": 300000, "name": os.path.basename(out).rsplit('.', 1)[0]}
 v = eda_local.run(code_file='eda-work/k7_pdf.js', args=args, timeout="180000")

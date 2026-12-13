@@ -158,3 +158,14 @@
   5ba8e82ccfbe7d07）。注意导入前需处理占位焊盘编号与 J1/J2/J8/J9 器件封装的对应关系。
 
 **新增证据文件**：`case7_r68_netexport.js`、`case7_r68_now.net`。
+
+## R69 原理图恢复+PCB器件导入（2026-12-13 13:30，用户在线）
+
+- P3-P5 空线根因：CLI 画的线经 API save 不落云，重开工程即丢（R47-49 已知）。
+- 恢复：新会话 de30ac61 重跑 case6_r44_restore_wires.js（P1 80/P2 151/P3 60/P4 110/P5 78 线）
+  + case6_r44_namedwire.js。验收：网表语义对比 case6_r19_full.net **107/107 网零差异**，
+  ERC err=0。恢复后网表存证 `case7_r69_restored.net`。
+- 闸门通过后执行 importChanges：`case7_r69_import.js` → 156 器件导入 PCB3（含 J 接插件），
+  焊盘 48→572，saved=true。器件自动排在板外 x≈379mm 长条区（导入默认行为）。
+- DRC：527×Connection Error（零布线，纯鼠线，预期内）；无 Clearance/板框类错误。
+- 存证：`case7_r69_import.pdf`。
