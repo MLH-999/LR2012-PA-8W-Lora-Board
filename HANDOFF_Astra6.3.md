@@ -8,6 +8,10 @@
 
 ---
 
+> **任何 AI 画/改原理图前必读**：`docs/schematic-style/SKILL.md`（原理图布线/网络标签
+> 排版规范，含 3 张用户认可的正确示例图 assets/）。该文件同时是 Kimi Work 的常驻技能
+> `lceda-schematic-style`，Kimi 画原理图时会强制加载。
+
 ## 1. 项目背景与目标
 
 - 用途：AI 硬件设计比赛（规则：在 AI 帮助下画出一款板子，不限题目）。
