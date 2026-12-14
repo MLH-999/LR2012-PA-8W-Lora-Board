@@ -26,7 +26,7 @@
 | 8 | getPngFile 偶发 null：Source 读回+网表兜底，截图放最后，别当唯一验证 |
 | 9 | Source 写后必须 `sch_Document.waitForAllDocsConsistent` 再读网表/DRC |
 | 10 | `sch_PrimitiveWire.getAll()` **无参**，读当前打开页（先 openDocument）；删线参数是单数 primitiveId |
-| 11 | 网表用 `f.text()` 自取（行尾 `\r\r\n`，Python 里变双 `\n`，按非空行切段）；saveFile 第二参是文件名不是路径 |
+| 11 | 网表用 `f.text()` 自取（**注意：现版本 'Protel'/'Protel2' 均返回 JSON 文本**，`components[].pinInfoMap[引脚号].net` 是逐脚网络权威真相；旧版"行尾 `\r\r\n` 文本格式"已过时）；saveFile 第二参是文件名不是路径 |
 | 12 | `lib_Symbol.create` 后组件关联的是**符号副本**，改源要同步两个 uuid |
 
 ## 三、RF PA 设计约束（8W 项目）
@@ -97,3 +97,38 @@ progress.md 末尾固定一段：
 ### 5.6 用户侧用法
 
 你（用户）随时可以用一句话审计它：**"读 progress.md，汇报当前位置和证据，继续下一轮"**——它答不上来或答错的，就是状态管理失效，按 5.4 开新窗口。
+
+
+---
+
+## 六、实战踩坑增补（2026-12-14，case8 主板 DCDC，与姊妹篇第 13 章同源）
+
+### 6.1 会话与保存（最高优先级）
+
+1. 动手前 `session list` 找到用户当前在线窗口会话（origin=user，标题含工程名），**所有 Source 写入和 save 都在该会话执行**。
+2. CLI 拉起的后台 headless 会话是独立渲染进程：save() 返回 true 只落本地，`waitForPersistReady` 返回 `notApplicable`，云端永不更新——用户 GUI 全在线也看不到。全局 ONLINE 状态在多进程间互不相通，不能当依据。
+3. 客户端重启后旧会话 ID 失效（SESSION_NOT_FOUND），每次动手前重取，不复用缓存 ID。
+4. "保存成功"的唯一判据：用户肉眼在 GUI 中确认可见。
+
+### 6.2 导线与符号连通性
+
+1. Source 添加的导线线段之间不导通（端点重合也不行）；只有"引脚/旗标 ↔ 导线端点或折点"导通。每个网络画一条多顶点折线干线，引脚压端点/折点；够不到的支线单独画并挂网络标签，靠同网名合并成网（跨页亦成立）。
+2. **网名合并会掩盖物理断连**（真案例：U5.EN 只靠支线标签与干线"同名成网"，删标签后引脚立刻漂成自动网名）——验收必须确认每个引脚物理压在导线端点/折点上，不能只靠网表同名判连通。
+2. **接地符号必须顶点对顶点**：导线端点精确落在接地符号的连接顶点（符号图形尖端），符号完整悬在线端外侧。**旗标原点=图形尖端，rotation 0 图形向上延伸（线从下方来）；线从上方来必须 rotation 180 让图形向下悬挂**，否则图形翻回去压器件（真案例：P24 输入电容 GND 压电容头顶）。改方向=remove+addNetFlag 重放，禁止 update。
+3. 导线禁止任何重叠（哪怕部分共线）：EDA 会融合成"巨线"可能穿器件引脚造成短路假象。移动器件后旧支线删净再补新线。
+4. 新导线端点落在既有导线端点/折点约 10 单位内会被并入对方网络组（引脚贴端点则正常）。与其他网络端点保持 ≥15 单位间距；标签报"网络名冲突"先查这根线被并进了哪个组。
+
+### 6.3 原子脚本纪律
+
+对同一页反复增量手术（多次删改增标签）会导致导线组索引错乱（同名网络冲突、标签张冠李戴、引脚网名随机丢失）。**一个区域一个原子脚本：全删（线+旗标+标签）→ 按最终坐标全量重建 → waitForAllDocsConsistent → 同脚本内导网表自检**。同一操作连续失败 2 次停下报告。
+
+### 6.4 API 勘误
+
+1. 画布 `sch_PrimitiveWire/Attribute/Text/Component.getAll()` 返回 Promise，**必须 await**，否则拿到空对象/Promise 本体，误判"图上没有东西"。
+2. `sch_Document.getCurrent()` 不存在（TypeError）；用 `dmt_EditorControl.openDocument(pageUuid)` 切页。
+3. 折线 line 字段是逐段展开点列（相邻段端点重复），按坐标匹配前先去重。
+4. 删网络标签用 `sch_SourcePrimitiveAttribute.removeNetLabel({primitiveId})`。
+5. 箭头函数简写体内不能用 await（报错位置极具误导）；异步辅助一律 `async function`。
+6. addNetLabel 渲染：文字右对齐、位于锚点上方，anchor 必须在导线上；短支线上的标签会盖住引脚编号，改用竖直支线。
+7. ERC：`await eda.sch_Drc.check(false,false,true)`，返回数组含 type/rule/primitives[]。
+8. `getPngFile(name,{width,height})` 返回 ZIP（多页 PNG），需解包取页。
