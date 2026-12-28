@@ -17,3 +17,8 @@ desktop.ini
 # 编辑器
 .vscode/
 .idea/
+
+# Python 环境与离线回放输出
+.venv/
+__pycache__/
+*.pyc

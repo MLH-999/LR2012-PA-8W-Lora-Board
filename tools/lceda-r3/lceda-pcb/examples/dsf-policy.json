@@ -1,0 +1,80 @@
+{
+ "order": [
+  "SW",
+  "BST",
+  "EN",
+  "SS",
+  "VIN_12V",
+  "GND",
+  "FB",
+  "VOUT_5V"
+ ],
+ "rules": {
+  "step": 0.05,
+  "minWidth": 0.2,
+  "width": 0.2,
+  "widths": {
+   "SW": 0.24,
+   "VIN_12V": 0.22,
+   "VOUT_5V": 0.55
+  },
+  "noVia": [
+   "SW",
+   "BST"
+  ],
+  "gap": 0.2,
+  "via": 0.62,
+  "drill": 0.32,
+  "annular": 0.13,
+  "bodyGap": 0.2,
+  "edge": 3,
+  "viaPad": 0.07,
+  "viaCost": 12,
+  "preferred": {
+   "VIN_12V": [
+    0.3,
+    0.55,
+    0.85
+   ],
+   "VOUT_5V": [
+    0.7,
+    0.85
+   ],
+   "SW": [
+    0.32,
+    0.55
+   ],
+   "GND": [
+    0.3,
+    0.5
+   ]
+  }
+ },
+ "keepouts": [],
+ "weights": {
+  "SW": 4,
+  "BST": 3,
+  "FB": 2
+ },
+ "spread": {
+  "anchor": "U1",
+  "movable": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8",
+   "L1",
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "factors": [
+   1.2
+  ]
+ }
+}

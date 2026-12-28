@@ -1,0 +1,43 @@
+{
+ "schema": "frame-fixture/1",
+ "id": "TEST_FRAME_A4_V1",
+ "evidenceLevel": "TEST_FIXTURE",
+ "provenance": {
+  "note": "SYNTHETIC TEST FIXTURE — NOT a claim about any real EDA page / A4 template.",
+  "outer": [
+   0,
+   0,
+   1655,
+   1170
+  ],
+  "basis": "outer size 1655x1170 recorded from a read-only probe of a real page sheet symbol; the border margin (12) and the title-block rectangle are DOCUMENTED FIXTURE VALUES chosen for tests/examples only.",
+  "verifiedOnRealPage": false
+ },
+ "outer": [
+  0,
+  0,
+  1655,
+  1170
+ ],
+ "pageBounds": [
+  12,
+  12,
+  1643,
+  1158
+ ],
+ "keepouts": [
+  {
+   "id": "TITLE_BLOCK",
+   "rect": [
+    1243,
+    1008,
+    1643,
+    1158
+   ],
+   "reason": "右下角标题栏禁放（TEST_FIXTURE，非真实页测量值）"
+  }
+ ],
+ "frameVerified": true,
+ "extraKeepoutsChecked": true,
+ "fixtureFile": "frame-A4-test.json"
+}

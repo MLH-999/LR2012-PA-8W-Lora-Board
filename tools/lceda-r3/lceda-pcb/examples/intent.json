@@ -1,0 +1,284 @@
+{
+ "schema": "pcb-intent/1",
+ "board": "gpt-tps",
+ "title": "TPS63020DSJR   /   3.3 V",
+ "projectUuid": "00000000-0000-0000-0000-000000000000",
+ "pageUuid": "00000000-0000-0000-0000-000000000001",
+ "sourcePlanHash": "04d46d4e85c005c4197ae698a54cc71cf1f14280b2bc38226547e7f48ae26ef6",
+ "generatedAt": "2026-12-20T02:18:28",
+ "groups": [
+  {
+   "block": "MAIN",
+   "refs": [
+    "U1",
+    "L1",
+    "J1",
+    "J2",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "purpose": "MAIN",
+   "role": "MAIN",
+   "placement": "",
+   "priority": "medium",
+   "notes": ""
+  }
+ ],
+ "parts": [
+  {
+   "ref": "U1",
+   "lcsc": "C15483",
+   "value": "TPS63020DSJR",
+   "x": 585,
+   "y": 500,
+   "rot": 0,
+   "block": "MAIN",
+   "nets": {
+    "1": "VIN",
+    "2": "GND",
+    "3": "FB",
+    "4": "VOUT",
+    "5": "VOUT",
+    "6": "SW2",
+    "7": "SW2",
+    "8": "SW1",
+    "9": "SW1",
+    "10": "VIN",
+    "11": "VIN",
+    "12": "VIN",
+    "13": "GND",
+    "14": "PG",
+    "15": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "L1",
+   "lcsc": "C3033018",
+   "value": "1.5uH",
+   "x": 585,
+   "y": 320,
+   "rot": 0,
+   "block": "MAIN",
+   "nets": {
+    "1": "SW2",
+    "2": "SW1"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "J1",
+   "lcsc": "C124375",
+   "value": "2P",
+   "x": 1010,
+   "y": 500,
+   "rot": 0,
+   "block": "MAIN",
+   "nets": {
+    "1": "VIN",
+    "2": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "J2",
+   "lcsc": "C124375",
+   "value": "2P",
+   "x": 160,
+   "y": 500,
+   "rot": 180,
+   "block": "MAIN",
+   "nets": {
+    "1": "VOUT",
+    "2": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "C1",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "x": 755,
+   "y": 410,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "2": "GND",
+    "1": "VIN"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "C2",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "x": 840,
+   "y": 410,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "2": "GND",
+    "1": "VIN"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "C3",
+   "lcsc": "C45783",
+   "value": "22uF",
+   "x": 415,
+   "y": 410,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "1": "VOUT",
+    "2": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "C4",
+   "lcsc": "C45783",
+   "value": "22uF",
+   "x": 330,
+   "y": 410,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "1": "VOUT",
+    "2": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "C5",
+   "lcsc": "C45783",
+   "value": "22uF",
+   "x": 245,
+   "y": 410,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "1": "VOUT",
+    "2": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "C6",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "x": 415,
+   "y": 590,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "1": "VIN",
+    "2": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "R1",
+   "lcsc": "C23203",
+   "value": "560kΩ",
+   "x": 330,
+   "y": 590,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "2": "VOUT",
+    "1": "FB"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "R2",
+   "lcsc": "C25803",
+   "value": "100kΩ",
+   "x": 330,
+   "y": 680,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "2": "FB",
+    "1": "GND"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "ref": "R3",
+   "lcsc": "C25803",
+   "value": "100kΩ",
+   "x": 755,
+   "y": 590,
+   "rot": 270,
+   "block": "MAIN",
+   "nets": {
+    "2": "PG",
+    "1": "VOUT"
+   },
+   "layout": {
+    "near": [],
+    "priority": "medium",
+    "notes": ""
+   }
+  }
+ ],
+ "constraints": []
+}

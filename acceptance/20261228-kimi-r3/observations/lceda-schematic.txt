@@ -1,0 +1,39 @@
+test_canvas_tree_roundtrip (test_canvas_r1.Canvas.test_canvas_tree_roundtrip) ... ok
+test_refuse_other_modes (test_canvas_r1.Canvas.test_refuse_other_modes) ... ok
+test_frame_and_replay (test_rc281_fit.Dense.test_frame_and_replay) ... ok
+test_invalid_or_tiny (test_rc281_fit.Dense.test_invalid_or_tiny) ... ok
+test_no_silent_move (test_rc281_fit.Dense.test_no_silent_move) ... ok
+test_obstacle (test_rc281_fit.Dense.test_obstacle) ... ok
+test_reserved (test_rc281_fit.Dense.test_reserved) ... ok
+test_cli (test_rc282_review.Review.test_cli) ... ok
+test_fake_comp_endpoint (test_rc282_review.Review.test_fake_comp_endpoint) ... ok
+test_missing (test_rc282_review.Review.test_missing) ... ok
+test_missing_pin_names (test_rc282_review.Review.test_missing_pin_names) ... ok
+test_optional_sense (test_rc282_review.Review.test_optional_sense) ... ok
+test_output_consistency (test_rc282_review.Review.test_output_consistency) ... ok
+test_rollup (test_rc282_review.Review.test_rollup) ... ok
+test_same_net (test_rc282_review.Review.test_same_net) ... ok
+test_unknown_chip_and_test_point (test_rc282_review.Review.test_unknown_chip_and_test_point) ... ok
+test_bad_inputs (test_rc28_clean.Draft.test_bad_inputs) ... ok
+test_closed_on_audit_failure (test_rc28_clean.Draft.test_closed_on_audit_failure) ... ok
+test_coordinate_roundtrip (test_rc28_clean.Draft.test_coordinate_roundtrip) ... ok
+test_dcdc (test_rc28_clean.Draft.test_dcdc) ... ok
+test_deterministic (test_rc28_clean.Draft.test_deterministic) ... ok
+test_editor_js (test_rc28_clean.Draft.test_editor_js) ... ok
+test_fake_run (test_rc28_clean.Draft.test_fake_run) ... ok
+test_fork_and_duplicate (test_rc28_clean.Draft.test_fork_and_duplicate) ... ok
+test_library_directions (test_rc28_clean.Draft.test_library_directions) ... ok
+test_main_entry (test_rc28_clean.Draft.test_main_entry) ... ok
+test_no_diagonal (test_rc28_clean.Draft.test_no_diagonal) ... ok
+test_no_stale_text (test_rc28_clean.Draft.test_no_stale_text) ... ok
+test_readback_gap (test_rc28_clean.Draft.test_readback_gap) ... ok
+test_real_rejects_fixture (test_rc28_clean.Draft.test_real_rejects_fixture) ... ok
+test_result (test_rc28_clean.Draft.test_result) ... ok
+test_spacing_search (test_rc28_clean.Draft.test_spacing_search) ... ok
+test_x_crossing (test_rc28_clean.Draft.test_x_crossing) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 16.429s
+
+OK
+DCDC {'crossings': 62, 'corners': 107, 'length': 6264.0, 'shortSegments': 17, 'junctions': 15, 'trees': 24, 'pinLabels': 0, 'segments': 146} {'crossings': 5, 'corners': 57, 'length': 4270.0, 'shortSegments': 0, 'junctions': 10, 'trees': 21, 'pinLabels': 0, 'segments': 98}

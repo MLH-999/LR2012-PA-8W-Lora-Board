@@ -1,0 +1,103 @@
+{
+  "trials": [
+    {
+      "index": 0,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN": 120,
+          "GND": 95,
+          "VOUT1": 120,
+          "VOUT2": 120
+        }
+      },
+      "metrics": {
+        "crossings": 12,
+        "corners": 54,
+        "length": 7060.0,
+        "shortSegments": 0,
+        "junctions": 26,
+        "trees": 34,
+        "pinLabels": 0,
+        "segments": 140
+      },
+      "error": "CROSSING_BUDGET",
+      "reason": {
+        "actual": 12,
+        "limit": 10
+      },
+      "pitch": [
+        90,
+        85
+      ],
+      "fitted": false
+    },
+    {
+      "index": 1,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN": 190,
+          "GND": 95,
+          "VOUT1": 190,
+          "VOUT2": 190
+        }
+      },
+      "metrics": {
+        "crossings": 10,
+        "corners": 50,
+        "length": 7485.0,
+        "shortSegments": 0,
+        "junctions": 32,
+        "trees": 31,
+        "pinLabels": 0,
+        "segments": 145
+      },
+      "cost": 12005.0,
+      "pitch": [
+        90,
+        85
+      ],
+      "fitted": false
+    }
+  ],
+  "status": "OFFLINE_OK",
+  "selected": 1,
+  "metrics": {
+    "crossings": 10,
+    "corners": 50,
+    "length": 7485.0,
+    "shortSegments": 0,
+    "junctions": 32,
+    "trees": 31,
+    "pinLabels": 0,
+    "segments": 145
+  },
+  "planHash": "133f4b1fead647087a442c50c8c15c84c890817ed8a0a46478591bf893cfbcd2",
+  "pitch": [
+    90,
+    85
+  ],
+  "designReview": {
+    "status": "NO_PROFILE",
+    "profiles": [],
+    "findings": [],
+    "blockedIds": [],
+    "notes": [],
+    "scope": "Partial topology checks only. Values, stability and safety not verified."
+  },
+  "frame": "FIXTURE",
+  "blocked": [],
+  "unverified": [],
+  "netWarnings": []
+}

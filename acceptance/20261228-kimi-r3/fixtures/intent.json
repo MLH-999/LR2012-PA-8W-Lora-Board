@@ -1,0 +1,344 @@
+{
+  "schema": "pcb-intent/1",
+  "board": "TPS-DC-RC30_2",
+  "title": "TPS-DC-RC30_2",
+  "projectUuid": "00000000000000000000000000000001",
+  "pageUuid": "0000000000000002",
+  "sourcePlanHash": "51e28e29210854013d01fc1949e5238913f88fdfe360580063e504c9a1b7b4aa",
+  "generatedAt": "2026-12-28T10:47:41",
+  "groups": [
+    {
+      "block": "input",
+      "refs": [
+        "J1",
+        "C1",
+        "C2"
+      ],
+      "purpose": "input",
+      "role": "input",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    },
+    {
+      "block": "ctrl",
+      "refs": [
+        "C6"
+      ],
+      "purpose": "ctrl",
+      "role": "ctrl",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    },
+    {
+      "block": "ic",
+      "refs": [
+        "U1"
+      ],
+      "purpose": "ic",
+      "role": "ic",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    },
+    {
+      "block": "sw",
+      "refs": [
+        "L1"
+      ],
+      "purpose": "sw",
+      "role": "sw",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    },
+    {
+      "block": "output",
+      "refs": [
+        "C3",
+        "C4",
+        "C5",
+        "J2"
+      ],
+      "purpose": "output",
+      "role": "output",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    },
+    {
+      "block": "fb",
+      "refs": [
+        "R1",
+        "R2"
+      ],
+      "purpose": "fb",
+      "role": "fb",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    },
+    {
+      "block": "pg",
+      "refs": [
+        "R3"
+      ],
+      "purpose": "pg",
+      "role": "pg",
+      "placement": "",
+      "priority": "medium",
+      "notes": ""
+    }
+  ],
+  "parts": [
+    {
+      "ref": "J1",
+      "lcsc": "C124375",
+      "value": "2P_2.54mm",
+      "x": 945,
+      "y": 455,
+      "rot": 0,
+      "block": "input",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "C1",
+      "lcsc": "C19702",
+      "value": "10uF",
+      "x": 785,
+      "y": 455,
+      "rot": 270,
+      "block": "input",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "C2",
+      "lcsc": "C19702",
+      "value": "10uF",
+      "x": 865,
+      "y": 455,
+      "rot": 270,
+      "block": "input",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "C6",
+      "lcsc": "C14663",
+      "value": "100nF",
+      "x": 545,
+      "y": 635,
+      "rot": 180,
+      "block": "ctrl",
+      "nets": {
+        "1": "VINA",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "U1",
+      "lcsc": "C15483",
+      "value": "TPS63020DSJR",
+      "x": 625,
+      "y": 455,
+      "rot": 0,
+      "block": "ic",
+      "nets": {
+        "1": "VINA",
+        "2": "GND",
+        "3": "FB",
+        "4": "VOUT",
+        "5": "VOUT",
+        "6": "L2",
+        "7": "L2",
+        "8": "L1",
+        "9": "L1",
+        "10": "VIN",
+        "11": "VIN",
+        "12": "VIN",
+        "13": "VIN",
+        "14": "PG",
+        "15": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "L1",
+      "lcsc": "C3033018",
+      "value": "1.5uH",
+      "x": 625,
+      "y": 365,
+      "rot": 180,
+      "block": "sw",
+      "nets": {
+        "1": "L1",
+        "2": "L2"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "C3",
+      "lcsc": "C45783",
+      "value": "22uF",
+      "x": 465,
+      "y": 455,
+      "rot": 270,
+      "block": "output",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "C4",
+      "lcsc": "C45783",
+      "value": "22uF",
+      "x": 385,
+      "y": 455,
+      "rot": 270,
+      "block": "output",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "C5",
+      "lcsc": "C45783",
+      "value": "22uF",
+      "x": 305,
+      "y": 455,
+      "rot": 270,
+      "block": "output",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "R1",
+      "lcsc": "C22935",
+      "value": "1M",
+      "x": 545,
+      "y": 545,
+      "rot": 90,
+      "block": "fb",
+      "nets": {
+        "2": "FB",
+        "1": "VOUT"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "R2",
+      "lcsc": "C22827",
+      "value": "180k",
+      "x": 465,
+      "y": 545,
+      "rot": 180,
+      "block": "fb",
+      "nets": {
+        "2": "GND",
+        "1": "FB"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "R3",
+      "lcsc": "C25803",
+      "value": "100k",
+      "x": 705,
+      "y": 635,
+      "rot": 180,
+      "block": "pg",
+      "nets": {
+        "2": "PG",
+        "1": "VOUT"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "ref": "J2",
+      "lcsc": "C124375",
+      "value": "2P_2.54mm",
+      "x": 225,
+      "y": 455,
+      "rot": 180,
+      "block": "output",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      },
+      "layout": {
+        "near": [],
+        "priority": "medium",
+        "notes": ""
+      }
+    }
+  ],
+  "constraints": []
+}

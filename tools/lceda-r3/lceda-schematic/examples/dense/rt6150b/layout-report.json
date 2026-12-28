@@ -1,0 +1,291 @@
+{
+  "trials": [
+    {
+      "index": 0,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.5": 0,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U1.1": 1,
+          "U2.3": 2,
+          "C6.1": 2,
+          "U1.6": 3,
+          "U1.8": 3
+        },
+        "routeIslandLimits": {
+          "VIN": 120,
+          "VOUT": 120,
+          "V3V3": 120,
+          "GND": 95
+        }
+      },
+      "error": "NET_TEXT_NO_SPACE GND [860.0, 675.0, 880.0, 675.0]",
+      "pitch": [
+        75,
+        110
+      ],
+      "fitted": false
+    },
+    {
+      "index": 1,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.5": 0,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U1.1": 1,
+          "U2.3": 2,
+          "C6.1": 2,
+          "U1.6": 3,
+          "U1.8": 3
+        },
+        "routeIslandLimits": {
+          "VIN": 190,
+          "VOUT": 190,
+          "V3V3": 190,
+          "GND": 95
+        }
+      },
+      "error": "NET_TEXT_NO_SPACE GND [860.0, 675.0, 880.0, 675.0]",
+      "pitch": [
+        75,
+        110
+      ],
+      "fitted": false
+    },
+    {
+      "index": 2,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.5": 0,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U1.1": 1,
+          "U2.3": 2,
+          "C6.1": 2,
+          "U1.6": 3,
+          "U1.8": 3
+        },
+        "routeIslandLimits": {
+          "VIN": 100,
+          "VOUT": 100,
+          "V3V3": 100,
+          "GND": 95
+        }
+      },
+      "error": "LAYOUT_SPREAD",
+      "reason": {
+        "codes": [
+          "MAX_BLOCK_GAP",
+          "MAX_LAYOUT_SPREAD"
+        ],
+        "gap": [
+          [
+            "LDO",
+            "FEEDBACK"
+          ],
+          135.5,
+          120.0
+        ]
+      },
+      "pitch": [
+        75,
+        110
+      ],
+      "fitted": false
+    },
+    {
+      "index": 3,
+      "policy": {
+        "routeCrossPenalty": 14,
+        "routeTurnPenalty": 5,
+        "routeCentral": true,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.5": 0,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U1.1": 1,
+          "U2.3": 2,
+          "C6.1": 2,
+          "U1.6": 3,
+          "U1.8": 3
+        },
+        "routeIslandLimits": {}
+      },
+      "metrics": {
+        "crossings": 7,
+        "corners": 38,
+        "length": 4040.0,
+        "shortSegments": 2,
+        "junctions": 17,
+        "trees": 10,
+        "pinLabels": 0,
+        "segments": 82
+      },
+      "cost": 6454.0,
+      "pitch": [
+        75,
+        110
+      ],
+      "fitted": false
+    },
+    {
+      "index": 4,
+      "policy": {
+        "routeCrossPenalty": 40,
+        "routeTurnPenalty": 9,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.5": 0,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U1.1": 1,
+          "U2.3": 2,
+          "C6.1": 2,
+          "U1.6": 3,
+          "U1.8": 3
+        },
+        "routeIslandLimits": {
+          "VIN": 150,
+          "VOUT": 150,
+          "V3V3": 150,
+          "GND": 95
+        }
+      },
+      "error": "LAYOUT_SPREAD",
+      "reason": {
+        "codes": [
+          "MAX_BLOCK_GAP",
+          "MAX_LAYOUT_SPREAD"
+        ],
+        "gap": [
+          [
+            "LDO",
+            "FEEDBACK"
+          ],
+          135.5,
+          120.0
+        ]
+      },
+      "pitch": [
+        75,
+        110
+      ],
+      "fitted": false
+    },
+    {
+      "index": 5,
+      "policy": {
+        "routeCrossPenalty": 0,
+        "routeTurnPenalty": 2,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.5": 0,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U1.1": 1,
+          "U2.3": 2,
+          "C6.1": 2,
+          "U1.6": 3,
+          "U1.8": 3
+        },
+        "routeIslandLimits": {}
+      },
+      "metrics": {
+        "crossings": 14,
+        "corners": 38,
+        "length": 4040.0,
+        "shortSegments": 3,
+        "junctions": 17,
+        "trees": 10,
+        "pinLabels": 0,
+        "segments": 82
+      },
+      "error": "CROSSING_BUDGET",
+      "reason": {
+        "actual": 14,
+        "limit": 7
+      },
+      "pitch": [
+        75,
+        110
+      ],
+      "fitted": false
+    }
+  ],
+  "status": "OFFLINE_OK",
+  "selected": 3,
+  "metrics": {
+    "crossings": 7,
+    "corners": 38,
+    "length": 4040.0,
+    "shortSegments": 2,
+    "junctions": 17,
+    "trees": 10,
+    "pinLabels": 0,
+    "segments": 82
+  },
+  "planHash": "aae524b968724175cad8031957087f7f120f2b9f52eaa0319ee68635b58f9501",
+  "pitch": [
+    75,
+    110
+  ],
+  "designReview": {
+    "status": "NO_PROFILE",
+    "profiles": [],
+    "findings": [],
+    "blockedIds": [],
+    "notes": [],
+    "scope": "Partial topology checks only. Values, stability and safety not verified."
+  },
+  "frame": "FIXTURE",
+  "blocked": [],
+  "unverified": [],
+  "netWarnings": []
+}

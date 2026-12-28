@@ -1,0 +1,398 @@
+{
+  "trials": [
+    {
+      "index": 0,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {
+          "C3.1": 0,
+          "C4.1": 0,
+          "C5.1": 0,
+          "Q3.2": 0,
+          "R1.2": 1,
+          "U1.12": 1,
+          "U1.2": 2,
+          "R3.1": 2,
+          "C1.1": 2,
+          "C2.1": 2
+        },
+        "routeIslandLimits": {
+          "VIN": 120,
+          "VCC": 120,
+          "VOUT": 120,
+          "GND": 95
+        }
+      },
+      "error": "NET_TEXT_NO_SPACE GND [335.0, 470.0, 355.0, 470.0]",
+      "pitch": [
+        80,
+        80
+      ],
+      "fitted": false
+    },
+    {
+      "index": 1,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {
+          "C3.1": 0,
+          "C4.1": 0,
+          "C5.1": 0,
+          "Q3.2": 0,
+          "R1.2": 1,
+          "U1.12": 1,
+          "U1.2": 2,
+          "R3.1": 2,
+          "C1.1": 2,
+          "C2.1": 2
+        },
+        "routeIslandLimits": {
+          "VIN": 190,
+          "VCC": 190,
+          "VOUT": 190,
+          "GND": 95
+        }
+      },
+      "error": "NET_TEXT_NO_SPACE GND [335.0, 470.0, 355.0, 470.0]",
+      "pitch": [
+        80,
+        80
+      ],
+      "fitted": false
+    },
+    {
+      "index": 2,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "C3.1": 0,
+          "C4.1": 0,
+          "C5.1": 0,
+          "Q3.2": 0,
+          "R1.2": 1,
+          "U1.12": 1,
+          "U1.2": 2,
+          "R3.1": 2,
+          "C1.1": 2,
+          "C2.1": 2
+        },
+        "routeIslandLimits": {
+          "VIN": 100,
+          "VCC": 100,
+          "VOUT": 100,
+          "GND": 95
+        }
+      },
+      "error": "NET_TEXT_NO_SPACE GND [340.0, 470.0, 355.0, 470.0]",
+      "pitch": [
+        80,
+        80
+      ],
+      "fitted": false
+    },
+    {
+      "index": 3,
+      "policy": {
+        "routeCrossPenalty": 14,
+        "routeTurnPenalty": 5,
+        "routeCentral": true,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "C3.1": 0,
+          "C4.1": 0,
+          "C5.1": 0,
+          "Q3.2": 0,
+          "R1.2": 1,
+          "U1.12": 1,
+          "U1.2": 2,
+          "R3.1": 2,
+          "C1.1": 2,
+          "C2.1": 2
+        },
+        "routeIslandLimits": {}
+      },
+      "metrics": {
+        "crossings": 25,
+        "corners": 68,
+        "length": 8740.0,
+        "shortSegments": 10,
+        "junctions": 28,
+        "trees": 19,
+        "pinLabels": 4,
+        "segments": 144
+      },
+      "cost": 15066.0,
+      "pitch": [
+        80,
+        80
+      ],
+      "fitted": false
+    },
+    {
+      "index": 4,
+      "policy": {
+        "routeCrossPenalty": 40,
+        "routeTurnPenalty": 9,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "C3.1": 0,
+          "C4.1": 0,
+          "C5.1": 0,
+          "Q3.2": 0,
+          "R1.2": 1,
+          "U1.12": 1,
+          "U1.2": 2,
+          "R3.1": 2,
+          "C1.1": 2,
+          "C2.1": 2
+        },
+        "routeIslandLimits": {
+          "VIN": 150,
+          "VCC": 150,
+          "VOUT": 150,
+          "GND": 95
+        }
+      },
+      "error": "NET_TEXT_NO_SPACE GND [340.0, 470.0, 355.0, 470.0]",
+      "pitch": [
+        80,
+        80
+      ],
+      "fitted": false
+    },
+    {
+      "index": 5,
+      "policy": {
+        "routeCrossPenalty": 0,
+        "routeTurnPenalty": 2,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {
+          "C3.1": 0,
+          "C4.1": 0,
+          "C5.1": 0,
+          "Q3.2": 0,
+          "R1.2": 1,
+          "U1.12": 1,
+          "U1.2": 2,
+          "R3.1": 2,
+          "C1.1": 2,
+          "C2.1": 2
+        },
+        "routeIslandLimits": {}
+      },
+      "metrics": {
+        "crossings": 33,
+        "corners": 69,
+        "length": 8625.0,
+        "shortSegments": 11,
+        "junctions": 29,
+        "trees": 19,
+        "pinLabels": 4,
+        "segments": 146
+      },
+      "error": "CROSSING_BUDGET",
+      "reason": {
+        "actual": 33,
+        "limit": 25
+      },
+      "pitch": [
+        80,
+        80
+      ],
+      "fitted": false
+    }
+  ],
+  "status": "OFFLINE_OK",
+  "selected": 3,
+  "metrics": {
+    "crossings": 25,
+    "corners": 68,
+    "length": 8740.0,
+    "shortSegments": 10,
+    "junctions": 28,
+    "trees": 19,
+    "pinLabels": 4,
+    "segments": 144
+  },
+  "planHash": "7151bcdd55c1052e200612fcfb0dc2b22ddc8be2345bc9741feee96843555211",
+  "pitch": [
+    80,
+    80
+  ],
+  "designReview": {
+    "status": "BLOCKED",
+    "profiles": [
+      {
+        "ref": "U1",
+        "profile": "LM5175-PWP",
+        "source": "https://www.ti.com/lit/ds/symlink/lm5175.pdf#page=4"
+      }
+    ],
+    "findings": [
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "FUNCTION_SINGLETON",
+        "pin": "U1.3",
+        "pinName": "VISNS",
+        "net": "VISNS",
+        "message": "VISNS 只有一个端点，缺少实际连接。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "REQUIRED_NC",
+        "pin": "U1.4",
+        "pinName": "MODE",
+        "net": "",
+        "message": "MODE 未连接。核对该引脚的配置和允许的禁用方式。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "REQUIRED_NC",
+        "pin": "U1.5",
+        "pinName": "DITH",
+        "net": "",
+        "message": "DITH 未连接。核对该引脚的配置和允许的禁用方式。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "REQUIRED_NC",
+        "pin": "U1.6",
+        "pinName": "RT",
+        "net": "",
+        "message": "RT/SYNC 未连接。核对该引脚的配置和允许的禁用方式。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "REQUIRED_NC",
+        "pin": "U1.7",
+        "pinName": "SLOPE",
+        "net": "",
+        "message": "SLOPE 未连接。核对该引脚的配置和允许的禁用方式。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "FUNCTION_SINGLETON",
+        "pin": "U1.9",
+        "pinName": "COMP",
+        "net": "COMP",
+        "message": "COMP 只有一个端点，缺少实际连接。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "FUNCTION_SINGLETON",
+        "pin": "U1.13",
+        "pinName": "ISNS(-)",
+        "net": "ISNSN",
+        "message": "ISNS(-) 只有一个端点，缺少实际连接。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "FUNCTION_SINGLETON",
+        "pin": "U1.14",
+        "pinName": "ISNS(+)",
+        "net": "ISNSP",
+        "message": "ISNS(+) 只有一个端点，缺少实际连接。",
+        "related": []
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "PWM_SENSE_SHORT",
+        "pin": "U1.16",
+        "pinName": "CS",
+        "net": "GND",
+        "message": "PWM 电流检测 CS 与 CSG 同网，无法取得采样压差。",
+        "related": [
+          "U1.15"
+        ]
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "BRIDGE_DS_REVIEW",
+        "pin": "U1.19",
+        "pinName": "HDRV2",
+        "net": "HDRV2",
+        "message": "Q3 的 D/S 方向与典型四开关桥不符，核对体二极管方向。",
+        "related": [
+          "Q3",
+          "U1.18"
+        ]
+      },
+      {
+        "code": "ELEC_INCOMPLETE",
+        "rule": "BRIDGE_DS_REVIEW",
+        "pin": "U1.21",
+        "pinName": "LDRV2",
+        "net": "LDRV2",
+        "message": "Q4 的 D/S 方向与典型四开关桥不符，核对体二极管方向。",
+        "related": [
+          "Q4",
+          "U1.18"
+        ]
+      }
+    ],
+    "blockedIds": [
+      "ELEC_INCOMPLETE:U1.3:FUNCTION_SINGLETON",
+      "ELEC_INCOMPLETE:U1.4:REQUIRED_NC",
+      "ELEC_INCOMPLETE:U1.5:REQUIRED_NC",
+      "ELEC_INCOMPLETE:U1.6:REQUIRED_NC",
+      "ELEC_INCOMPLETE:U1.7:REQUIRED_NC",
+      "ELEC_INCOMPLETE:U1.9:FUNCTION_SINGLETON",
+      "ELEC_INCOMPLETE:U1.13:FUNCTION_SINGLETON",
+      "ELEC_INCOMPLETE:U1.14:FUNCTION_SINGLETON",
+      "ELEC_INCOMPLETE:U1.16:PWM_SENSE_SHORT",
+      "ELEC_INCOMPLETE:U1.19:BRIDGE_DS_REVIEW",
+      "ELEC_INCOMPLETE:U1.21:BRIDGE_DS_REVIEW"
+    ],
+    "notes": [],
+    "scope": "Partial topology checks only. Values, stability and safety not verified."
+  },
+  "frame": "FIXTURE",
+  "blocked": [],
+  "unverified": [],
+  "netWarnings": [
+    {
+      "code": "NETNAME_SINGLETON",
+      "net": "VISNS",
+      "message": "net 'VISNS' is used by exactly ONE pin (U1.3) in this board -> likely a typo or a stray custom name"
+    },
+    {
+      "code": "NETNAME_SINGLETON",
+      "net": "COMP",
+      "message": "net 'COMP' is used by exactly ONE pin (U1.9) in this board -> likely a typo or a stray custom name"
+    },
+    {
+      "code": "NETNAME_SINGLETON",
+      "net": "ISNSN",
+      "message": "net 'ISNSN' is used by exactly ONE pin (U1.13) in this board -> likely a typo or a stray custom name"
+    },
+    {
+      "code": "NETNAME_SINGLETON",
+      "net": "ISNSP",
+      "message": "net 'ISNSP' is used by exactly ONE pin (U1.14) in this board -> likely a typo or a stray custom name"
+    }
+  ]
+}

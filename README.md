@@ -1,71 +1,81 @@
-# LR2012 + PA(8W) Sub-GHz 大功率 LoRa 数传板
+# 面向 LR2012 + 8W PA 数传板的嘉立创 EDA 设计与复验工具
 
-**嘉立创EDA AI生态热身赛参赛作品** · AI Agent 赛道
+**工具生态赛道** · [嘉立创 EDA AI 驱动硬件开发工具生态热身赛](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) · `#嘉立创EDA AI生态热身赛`
 
-`#嘉立创EDA AI生态热身赛`
+面向远距离无线数传与应急通信开发者。Sub-GHz 射频板改版需要同时顾及器件选型、匹配网络、接收保护、供电、散热和已有布局。一个引脚丢网、一列电容朝向不当，或者一次保存后连接关系变化，都可能让原先的验证结果失效。
 
-## 项目简介
+本项目把这些问题拆成可重复检查的步骤。模型提出设计或修改建议，CLI 和 Python 脚本核对器件、逐脚连接、固定位置和几何规则，再把成功与失败都保存下来。**这个仓库是参赛入口**，所需源码、样例和验收说明都在本仓库内。通用工具同步维护在 [lceda-ai-schematic-kit](https://github.com/MLH-999/lceda-ai-schematic-kit)。
 
-本项目使用 AI Agent 结合嘉立创EDA CLI，从一句产品构想出发，端到端完成基于 **Semtech LR2012**（第四代 LoRa，sub-GHz 专用收发芯片，150–960MHz，片上 PA 最高 +22dBm）与 **外置 8W（+39dBm）功率放大链路** 的大功率 LoRa 数传板设计：
+[中文目标验收表](docs/验收表.md) · [LR2012 历史布局记录](tests/case4_pcb_layout/progress.md) · [原理图可读性检查扩展](tools/eda-overlap-ext/README.md) · [PCB 工具](tools/lceda-r3/README.md)
 
-- 自动拆解功能指标、器件选型、成本与结构约束
-- 端到端生成可编辑的原理图、PCB、BOM 与全套制造文件（`.eprj3` 工程）
-- 需求变更时在原工程上增量改版，完整保留已锁定的设计约束
-- 闭环复验电气规则（ERC）、可制造性（DFM）及关键射频指标
+## 先用参赛板跑一次检查
 
-## 立项目标
+需要 Python 3.10 或更高版本，只用标准库。在仓库根目录执行以下命令。
 
-| # | 目标 | 验收方式 | 状态 |
-|---|------|----------|------|
-| 1 | 由 AI Agent 从需求文本端到端生成原理图/PCB/BOM | `tests/case1_end_to_end/` 运行命令 + 预期结果 | ⬜ 待完成 |
-| 2 | 需求增量改版且已锁定约束不丢失 | `tests/case2_incremental/` 运行命令 + 改版前后 diff | ⬜ 待完成 |
-| 3 | ERC/DRC/DFM 闭环复验与关键指标回归 | `tests/case3_drc_dfm/` 运行命令 + 检查报告 | ⬜ 待完成 |
-| 4 | LR2012 驱动固件（SPI 命令层 + LoRa 收发 demo） | `firmware/` 编译与串口收发实测 | ⬜ 待完成 |
-| 5 | 实板打样与传导功率/灵敏度测试（假负载 + 频谱仪） | 演示视频 + 测试记录 | ⬜ 待完成 |
+~~~sh
+python tests/verify_lr2012.py
+~~~
 
-详见 [docs/验收表.md](docs/验收表.md)。
+脚本读取仓库中的 [保存网表](eda-work/repair_final_p22_p23.net) 和 [复开网表](eda-work/repair_final_online_reopen.net)，比较型号、封装与引脚归属，重算 P22、P23 的 42 项检查，并在内存副本中断开一处连接，验证检测器会拒绝它。
 
-## 系统架构
+| 历史输入 | 预期结果 |
+|---|---|
+| LR2012 原理图保存与复开 | 92 个器件、52 个网络、228 条引脚归属一致，42 项检查通过，模拟断连被拦截 |
+| 当次 ERC 记录 | 10 条警告，见 [复开记录](eda-work/repair_final_online_reopen.json) |
+| R22 四层 PCB 布线前的独立快照 | 40 条间距、238 条连接、1 条网表错误，见 [原始 DRC](eda-work/case4_r22_drc_four_layers.json) |
 
-```
-ANT ── RF1  SKY13330-397LF (SPDT)  RF2 ── LPF ── 末级 HTL7G06S009P@7.4V (8W) ── 驱动级@3.6V ── LR2012 RFO_LF
-                                  RF3 ── 0Ω（限幅器预留位） ── LR2012 RFI_LF
-```
+预期输出为 `replay = MATCH` 和 `release = BLOCKED`。检查通过表示脚本能重现当时的状态、识别异常。R22 是历史快照，不能据此判断更新版 PCB 的状态。**目前没有用本次测试证明 LR2012 板已完成布线、全板 DRC、射频性能或实物验收。**
 
-- **发射链**：LR2012 片内 PA 设为 11.5dBm 直驱驱动级（取消级间 π 衰减器，焊盘保留作调谐余量），末级输出 8W，经 ≥5 阶 LPF 送 SPDT。
-- **接收链**：同一根天线经 SPDT 切至 RFI；SKY13330 在 433/490MHz 隔离 **min 40dB**，39dBm 发射时泄漏 ≤ −1dBm，低于 LR2012 约 +10dBm 耐受，故移除 CLA4607/CLA4601 两级限幅器；限幅器位置保留 0402/0603 焊盘（默认贴 0Ω）。
-- **控制与互锁**：MCU 3.3V GPIO 经分压至 1.65–2.70V 驱动 CTRL/ENABLE；时序为「先关 PA → 切开关 → ≥10µs → 开 PA」，并做硬件互锁 `PA_EN = MCU_TX_EN AND SWITCH_TX_STATE`。
+## 立项目标与本次实现
 
-> 详细链路预算、隔离度计算、热设计与坑点清单见 [docs/射频链路设计.md](docs/射频链路设计.md)。
-> 器件：Holto HTL7G06S009P（8W LDMOS，SOT-89-3L，VSWR 20:1 全相位耐受）、Skyworks SKY13330-397LF（SOI SPDT，0.1–6GHz）；datasheet 见 `docs/`。
+目标是围绕 Semtech LR2012 和外置 8W PA，支持从产品需求、选型、可编辑设计到增量改版与复验。软件功率分档、默认低功率、接收保护与合规性都需要独立验证。8W 是项目设计目标，未在此次工作中测得。
 
-## ⚠️ 法规与测试安全声明
+本次提交增加了 LR2012 原理图回归入口，以及可本地运行的 RC30.2-R3 工具和小板样例。下面 4 项测试用一块 TPS63020 电源板隔离验证算法，在同一规则下比较原案与辅助改版。它们覆盖 PCB 生成、调整和部分制造几何规则。基于一句话完整生成 LR2012 的 `.eprj3`、BOM、制造文件、固件与完整 DFM，仍需按[验收表](docs/验收表.md)逐项交付。
 
-- 中国 470–510MHz 微功率设备限值为 **50mW（17dBm）e.r.p.**（工信部 2019 年第 52 号公告），433MHz 通用微功率限值更低。
-- 本板 8W（+39dBm）档位**仅用于假负载 / 衰减器 / 屏蔽环境下的实验室测试**。
-- 固件**默认锁定合规功率档**，8W 档需编译开关 `PA_HIGH_POWER_ENABLE=1` 使能。
-- **未接 50Ω 负载或天线时禁止开启 8W 档**；调试必须先接假负载 + 频谱仪，逐步升功率。
-- 任何空口发射须遵守《中华人民共和国无线电管理条例》，未持证不得以大功率发射。
+## 在 TPS63020 样板上运行 4 个工具案例
 
-## 目录结构
+在仓库根目录执行。推荐 Python 3.12 和独立虚拟环境。离线案例使用已公开的输入，不需要模型密钥，也不会改写正在编辑的工程。安装依赖后可断网运行。
 
-```
-├── eda/            # 嘉立创EDA .eprj3 工程（AI Agent 通过 CLI 生成/改版）
-├── firmware/       # LR2012 驱动 + LoRa 收发示例
-├── agent/          # AI 工作流记录：prompt 序列、增量改版日志
-├── tests/          # 可运行测试案例（≥3 个）
-├── docs/           # 验收表、设计笔记
-└── README.md
-```
+~~~sh
+python -m venv .venv
+~~~
 
-## 快速开始（安装与运行）
+Windows PowerShell 运行 `.\.venv\Scripts\Activate.ps1`，macOS 或 Linux 运行 `source .venv/bin/activate`。随后执行以下命令。
 
-> 待补充：嘉立创EDA CLI 安装步骤、各测试案例运行命令与预期结果（随开发进度更新）。
+~~~sh
+python -m pip install -r tools/lceda-r3/requirements.txt
+python tools/lceda-r3/verify.py generate --out output/gen-01
+python tools/lceda-r3/verify.py revise --out output/edit-01
+python tools/lceda-r3/verify.py regression --out output/check-01
+python tools/lceda-r3/verify.py recover --out output/recover-01
+~~~
+
+| 案例 | 操作 | 预期结果 |
+|---|---|---|
+| generate | 从原理图计划、器件约束、空板和第二轮模型坐标生成 PCB，写出并重读 `routed.epcb2` | 9 次寻路，1/3 套通过，95.726 mm、7 个过孔 |
+| revise | 比较局部微调前后，复查 J1、J2、U1 和每轴 ≤ 3 mm 限制 | 未转向 0/4，允许整列转向 2/4。优选 100.025 mm、6 个过孔 |
+| regression | 比对两次真实编辑器回读，在副本注入移位、线宽、过孔、DRC、飞线、错网和空铺铜故障 | 两份快照匹配，7 种故障均被检出 |
+| recover | 先评估模型原案，全部失败后才尝试按组重排 | 第一轮选择 assisted，第二轮保留 raw |
+
+也可一次运行 `python tools/lceda-r3/verify.py all --out output/all-01`。重跑时换用新目录。成功会写出 `report.json` 并打印 `REPLAY_OK`，失败返回非零。若 PATH 中有嘉立创 EDA 专业版 CLI，生成案例还会执行文件格式检查。无 CLI 时该子项标为 BLOCKED，仍可运行离线验证。真实编辑器检查与实板测量须另行完成。
+
+**模型与证据**　Kimi 桌面应用 Work 模式，K3.2 Flash 进阶。第一轮 3 套原案均因封装冲突未通过预检。第二轮补充实测冲突、封装外形、位号空间及长度预算后，3 套都通过预检，1 套通过试布。原案由模型提供坐标，工具完成寻路和审计。此处使用相同的模型输出复跑，未重新请求模型。
+
+[两轮题面、原始回答及实测记录](acceptance/20261228-kimi-r3/README.md) · [工具源码和单元测试](tools/lceda-r3/README.md) · [保存与复开汇总](acceptance/20261228-kimi-r3/observations/editor.json)
+
+![TPS63020 第二轮第 3 套原始摆位的立创 EDA 复开画面](acceptance/20261228-kimi-r3/reopened.png)
+
+*图为工具验证用 TPS63020 双层电源板。PCB 在保存与独立复开时均为 DRC 0、飞线 0。J2 仍有一条原理图属性警告，两个文档段缺少画布记录，R2 和 U1 位号偏远。整体验收保持 BLOCKED。*
 
 ## 开发记录
 
-本仓库自项目立项起保留真实、连续的开发记录。主要里程碑：
+本仓库自项目立项起保留真实、连续的开发记录。下列里程碑按实际记录整理。
 
 - 2026-12-04 项目立项，仓库创建，README 与验收表首版
 - 2026-12-04 修订：取消级间 π 衰减器，LR2012 降功率直驱
 - 2026-12-04 修订：取消双天线与 CLA4607 限幅器，改用 SKY13330-397LF 单天线 T/R 开关 + 时序互锁
+
+- 2026-12-14 保存 LR2012 原理图与布局阶段记录，补充图面检查工具。
+- 2026-12-28 按报名信息校正为工具生态赛道，引入 R3 公开源码、模型原始坐标、LR2012 回归脚本和可运行的小板案例。
+
+[初版设计方案与历史说明](https://github.com/MLH-999/LR2012-PA-8W-Lora-Board/blob/1239c626300b7823dca7d5627c58b75fa0606be7/README.md)用于追溯。当前状态以本页及验收表为准。

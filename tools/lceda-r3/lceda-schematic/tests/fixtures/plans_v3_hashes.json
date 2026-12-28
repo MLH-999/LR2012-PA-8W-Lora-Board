@@ -1,0 +1,16 @@
+{
+ "f407": {
+  "rc1_sha256": "649f577b2de357c90edf74bd50961cf64b62ecd64733ad2c202ad7717aa26e2c",
+  "planhash": "671fbc739b852bbb7b50c1d05927dbc55224ad074936c526b5f34758f9bc7ea4",
+  "rc3_sha256": "66d0ed69d74769658834a3867307e8ed1b64d09a68d014bdf5ad8f4f90be949b",
+  "rc3_planhash": "99c054d6e26eb78d6efe5b1623185b1f587a2e6ee0e0078a8704518722362abc"
+ },
+ "tps": {
+  "rc1_sha256": "3afb6676791511cde9ea35fc484f5662374b53aa5287450b1f268f7826db2baa",
+  "planhash": "274fec6860e9c93f68cf648dfcf115145db1e5c2c854c65596ba40b1d5262242",
+  "rc3_sha256": "7d8a606f0ed2c3c9cfc1eadbcd7afe1d3a24075d9b13b502e22d86b9bb5f7d48",
+  "rc3_planhash": "a8c3dc85f4007bf03b58bd9c7d1a0bb66660ca3a65a31fc9a1c38a972ce2ce80"
+ },
+ "_note": "rc3 adds the mandatory frame contract (pageBounds/keepouts/frameVerified/frameEvidence from the TEST fixture); rc1_sha256/planhash are the pre-frame values kept for an electrical-content comparison. planHash changes because pageBounds/keepouts/frameVerified/frameEvidence are part of the hashed plan.",
+ "_note_rc273": "rc27.3: geometry clearance fix moved f407 wire12 (NRST) y=390->396 and tps flag6/wire25 x=870->880 to remove pre-existing text/flag collisions; planhash/rc3 hashes updated. No netlist change."
+}

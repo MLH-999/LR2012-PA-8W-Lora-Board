@@ -1,0 +1,125 @@
+{
+ "schema": "compact-layout-report/1",
+ "ok": true,
+ "status": "COMPACTED",
+ "constraints": {
+  "part_gap": 20.0,
+  "block_gap": 30.0,
+  "grid": 10.0,
+  "max_occupancy": 0.6
+ },
+ "before": {
+  "occupancy": {
+   "envelope": [
+    100,
+    90,
+    560,
+    480
+   ],
+   "envelopeArea": 179400,
+   "pageArea": 1869126,
+   "occupancy": 0.09598,
+   "spanX": 460,
+   "spanY": 390
+  },
+  "minBodyGap": 80.0
+ },
+ "blockShifts": {
+  "POWER": {
+   "dx": 0.0,
+   "dy": 0.0,
+   "before": [
+    60.0,
+    90,
+    260,
+    169.0
+   ],
+   "after": [
+    60.0,
+    90,
+    260,
+    169.0
+   ]
+  },
+  "SIG": {
+   "dx": -190.0,
+   "dy": -330.0,
+   "before": [
+    480.0,
+    440,
+    560,
+    480
+   ],
+   "after": [
+    290.0,
+    110.0,
+    370.0,
+    150.0
+   ]
+  }
+ },
+ "note": "compacted by rigid block translations only (anchor block fixed); constraints satisfied; validate clean",
+ "anchorBlock": "POWER",
+ "after": {
+  "occupancy": {
+   "envelope": [
+    100,
+    90,
+    370.0,
+    150.0
+   ],
+   "envelopeArea": 16200.0,
+   "pageArea": 1869126,
+   "occupancy": 0.00867,
+   "spanX": 270.0,
+   "spanY": 60.0
+  },
+  "minBodyGap": 70.0,
+  "minBodyGapPair": [
+   "C1",
+   "R1"
+  ],
+  "validationIssues": 0,
+  "codes": []
+ },
+ "planHashBefore": "a0c0d1fdc2af1de70039ac0bd5ca5104172bbedc2651599f0a16adf949a72a60",
+ "planHashAfter": "ec8062e0bf1a69d17762ab8775156adb2deead607bbab77b6355d4c1f6bd153f",
+ "planHashRecomputed": true,
+ "wireTotalLengthBefore": 100.0,
+ "wireTotalLengthAfter": 100.0,
+ "netlistUnchanged": true,
+ "blockAttribution": {
+  "POWER": {
+   "parts": [
+    "J1",
+    "C1"
+   ],
+   "wires": [
+    0,
+    1
+   ],
+   "flags": [
+    0,
+    1
+   ],
+   "labels": [
+    0,
+    1
+   ]
+  },
+  "SIG": {
+   "parts": [
+    "R1"
+   ],
+   "wires": [],
+   "flags": [],
+   "labels": [
+    2,
+    3
+   ]
+  }
+ },
+ "preview": {
+  "note": "see preview-compact-before.png / preview-compact-after.png in this folder"
+ }
+}

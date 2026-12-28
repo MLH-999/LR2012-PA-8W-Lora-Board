@@ -1,0 +1,470 @@
+{
+  "trials": [
+    {
+      "index": 0,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 120,
+          "GND": 95,
+          "VOUT": 120,
+          "VBUS": 120
+        }
+      },
+      "metrics": {
+        "crossings": 9,
+        "corners": 63,
+        "length": 4980.0,
+        "shortSegments": 1,
+        "junctions": 13,
+        "trees": 18,
+        "pinLabels": 0,
+        "segments": 108
+      },
+      "cost": 8670.0,
+      "pitch": [
+        95,
+        100
+      ]
+    },
+    {
+      "index": 1,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 190,
+          "GND": 95,
+          "VOUT": 190,
+          "VBUS": 190
+        }
+      },
+      "metrics": {
+        "crossings": 9,
+        "corners": 63,
+        "length": 4980.0,
+        "shortSegments": 1,
+        "junctions": 13,
+        "trees": 18,
+        "pinLabels": 0,
+        "segments": 108
+      },
+      "cost": 8670.0,
+      "pitch": [
+        95,
+        100
+      ]
+    },
+    {
+      "index": 2,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 100,
+          "GND": 95,
+          "VOUT": 100,
+          "VBUS": 100
+        }
+      },
+      "metrics": {
+        "crossings": 5,
+        "corners": 57,
+        "length": 4270.0,
+        "shortSegments": 0,
+        "junctions": 10,
+        "trees": 21,
+        "pinLabels": 0,
+        "segments": 98
+      },
+      "cost": 7459.0,
+      "pitch": [
+        95,
+        100
+      ]
+    },
+    {
+      "index": 3,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 120,
+          "GND": 95,
+          "VOUT": 120,
+          "VBUS": 120
+        }
+      },
+      "metrics": {
+        "crossings": 10,
+        "corners": 62,
+        "length": 5030.0,
+        "shortSegments": 1,
+        "junctions": 14,
+        "trees": 18,
+        "pinLabels": 0,
+        "segments": 108
+      },
+      "cost": 8853.0,
+      "pitch": [
+        95,
+        110
+      ]
+    },
+    {
+      "index": 4,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 190,
+          "GND": 95,
+          "VOUT": 190,
+          "VBUS": 190
+        }
+      },
+      "metrics": {
+        "crossings": 10,
+        "corners": 62,
+        "length": 5030.0,
+        "shortSegments": 1,
+        "junctions": 14,
+        "trees": 18,
+        "pinLabels": 0,
+        "segments": 108
+      },
+      "cost": 8853.0,
+      "pitch": [
+        95,
+        110
+      ]
+    },
+    {
+      "index": 5,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 100,
+          "GND": 95,
+          "VOUT": 100,
+          "VBUS": 100
+        }
+      },
+      "metrics": {
+        "crossings": 4,
+        "corners": 51,
+        "length": 3945.0,
+        "shortSegments": 0,
+        "junctions": 7,
+        "trees": 24,
+        "pinLabels": 0,
+        "segments": 89
+      },
+      "cost": 7092.0,
+      "pitch": [
+        95,
+        110
+      ]
+    },
+    {
+      "index": 6,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 120,
+          "GND": 95,
+          "VOUT": 120,
+          "VBUS": 120
+        }
+      },
+      "metrics": {
+        "crossings": 9,
+        "corners": 50,
+        "length": 4290.0,
+        "shortSegments": 0,
+        "junctions": 9,
+        "trees": 25,
+        "pinLabels": 0,
+        "segments": 93
+      },
+      "cost": 8240.0,
+      "pitch": [
+        105,
+        100
+      ]
+    },
+    {
+      "index": 7,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 190,
+          "GND": 95,
+          "VOUT": 190,
+          "VBUS": 190
+        }
+      },
+      "metrics": {
+        "crossings": 10,
+        "corners": 49,
+        "length": 4620.0,
+        "shortSegments": 0,
+        "junctions": 12,
+        "trees": 23,
+        "pinLabels": 0,
+        "segments": 96
+      },
+      "cost": 8563.0,
+      "pitch": [
+        105,
+        100
+      ]
+    },
+    {
+      "index": 8,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 100,
+          "GND": 95,
+          "VOUT": 100,
+          "VBUS": 100
+        }
+      },
+      "metrics": {
+        "crossings": 5,
+        "corners": 48,
+        "length": 3645.0,
+        "shortSegments": 0,
+        "junctions": 5,
+        "trees": 29,
+        "pinLabels": 0,
+        "segments": 87
+      },
+      "cost": 7241.0,
+      "pitch": [
+        105,
+        100
+      ]
+    },
+    {
+      "index": 9,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 120,
+          "GND": 95,
+          "VOUT": 120,
+          "VBUS": 120
+        }
+      },
+      "error": "ROUTE_VALIDATION_FAILED",
+      "reason": "ROUTE_VALIDATION_FAILED: ['PIN_OUT_OF_BOUNDS']",
+      "pin": null,
+      "pitch": [
+        110,
+        115
+      ]
+    },
+    {
+      "index": 10,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 190,
+          "GND": 95,
+          "VOUT": 190,
+          "VBUS": 190
+        }
+      },
+      "error": "ROUTE_VALIDATION_FAILED",
+      "reason": "ROUTE_VALIDATION_FAILED: ['PIN_OUT_OF_BOUNDS']",
+      "pin": null,
+      "pitch": [
+        110,
+        115
+      ]
+    },
+    {
+      "index": 11,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 100,
+          "GND": 95,
+          "VOUT": 100,
+          "VBUS": 100
+        }
+      },
+      "error": "ROUTE_VALIDATION_FAILED",
+      "reason": "ROUTE_VALIDATION_FAILED: ['PIN_OUT_OF_BOUNDS']",
+      "pin": null,
+      "pitch": [
+        110,
+        115
+      ]
+    },
+    {
+      "index": 12,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 120,
+          "GND": 95,
+          "VOUT": 120,
+          "VBUS": 120
+        }
+      },
+      "error": "ROUTE_FAILED",
+      "reason": "ROUTE_FAILED: A* exhausted (111392 expansions) reaching pin U1.2 of net GND",
+      "pin": "U1.2",
+      "pitch": [
+        85,
+        90
+      ]
+    },
+    {
+      "index": 13,
+      "policy": {
+        "routeCrossPenalty": 10,
+        "routeTurnPenalty": 4,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 190,
+          "GND": 95,
+          "VOUT": 190,
+          "VBUS": 190
+        }
+      },
+      "error": "ROUTE_FAILED",
+      "reason": "ROUTE_FAILED: A* exhausted (111273 expansions) reaching pin U1.2 of net GND",
+      "pin": "U1.2",
+      "pitch": [
+        85,
+        90
+      ]
+    },
+    {
+      "index": 14,
+      "policy": {
+        "routeCrossPenalty": 28,
+        "routeTurnPenalty": 8,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 15,
+        "routeGroups": {},
+        "routeIslandLimits": {
+          "VIN_5V": 100,
+          "GND": 95,
+          "VOUT": 100,
+          "VBUS": 100
+        }
+      },
+      "metrics": {
+        "crossings": 7,
+        "corners": 58,
+        "length": 4415.0,
+        "shortSegments": 1,
+        "junctions": 16,
+        "trees": 17,
+        "pinLabels": 0,
+        "segments": 108
+      },
+      "cost": 7650.0,
+      "pitch": [
+        85,
+        90
+      ]
+    }
+  ],
+  "status": "OFFLINE_OK",
+  "selected": 5,
+  "metrics": {
+    "crossings": 4,
+    "corners": 51,
+    "length": 3945.0,
+    "shortSegments": 0,
+    "junctions": 7,
+    "trees": 24,
+    "pinLabels": 0,
+    "segments": 89
+  },
+  "planHash": "ad6b6eeaf3de2d16cd3384941ff0ccb5cbbe96fc6eb8ab1841af311ce6cd35a0",
+  "pitch": [
+    95,
+    110
+  ],
+  "frame": "FIXTURE",
+  "blocked": [
+    {
+      "id": "FIXTURE_ONLY",
+      "reason": "Synthetic device data for layout tests. Never use for ordering or production."
+    }
+  ],
+  "unverified": [],
+  "netWarnings": []
+}

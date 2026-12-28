@@ -1,0 +1,36 @@
+{
+ "projectUuid": "00000000-0000-0000-0000-000000000000",
+ "pageUuid": "aa1eae6eb5aa4ff7",
+ "boardName": "tps63020_revB",
+ "schematicName": "Schematic1",
+ "pageName": "P1",
+ "frameEvidence": {
+  "projectUuid": "00000000-0000-0000-0000-000000000000",
+  "pageUuid": "aa1eae6eb5aa4ff7",
+  "fixtureId": "RC30_DSJR_TEST",
+  "source": "fixture:gpt-tps/frame.json",
+  "evidenceLevel": "TEST_FIXTURE",
+  "inspectedAt": "",
+  "extraKeepoutsChecked": true,
+  "verifiedOnRealPage": false
+ },
+ "frameVerified": true,
+ "pageBounds": [
+  20,
+  20,
+  1150,
+  805
+ ],
+ "keepouts": [
+  {
+   "id": "TITLE_BLOCK",
+   "rect": [
+    460,
+    0,
+    1170,
+    190
+   ],
+   "reason": "Offline example only"
+  }
+ ]
+}

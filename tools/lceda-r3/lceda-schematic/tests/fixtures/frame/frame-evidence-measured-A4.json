@@ -1,0 +1,227 @@
+{
+ "schema": "frame-evidence/1",
+ "generatedAt": "2026-12-18T11:46:32.553Z",
+ "source": "frame_tool.inspect + v3.6 REAL page PNG measurement",
+ "readOnly": true,
+ "writes": 0,
+ "identity": {
+  "projectUuid": "5fb6b56095c7462e83b761a714d44ff7",
+  "projectName": "USB5V_TO_12V_BOOST_RC9_TEST",
+  "pageUuid": "8fc3edd38040ee91",
+  "pageName": "P1",
+  "parentSchematicUuid": "d639cb2132221857"
+ },
+ "observed": {
+  "sheetCount": 1,
+  "sheetSymbol": {
+   "uuid": "e58e36c21dc38700",
+   "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+   "name": "Drawing-Symbol_A4"
+  },
+  "sheetBBox": {
+   "minX": 0,
+   "maxX": 1170,
+   "minY": 0,
+   "maxY": 825
+  },
+  "titleBlockConfig": {
+   "Size": "A4",
+   "Width": 1170,
+   "Height": 825,
+   "Border": "1",
+   "Blade Width": 10,
+   "Title Block Position": "3",
+   "Title Block": "1",
+   "Page Size": "A4"
+  },
+  "showTitleBlock": true,
+  "rectPrimitiveCount": 0
+ },
+ "rawProbeFileHint": "save the probe output as raw evidence and pass it to `frame_tool.py derive` for reproduction",
+ "problems": [],
+ "status": "FRAME_GEOMETRY_VERIFIED",
+ "blocked": false,
+ "planFieldsProduced": {
+  "pageBounds": [
+   20.0,
+   20.0,
+   1150.0,
+   805.0
+  ],
+  "keepouts": [
+   {
+    "id": "TITLE_BLOCK",
+    "rect": [
+     459.8,
+     0.0,
+     1170.0,
+     190.4
+    ],
+    "reason": "本页实测标题栏（PNG 像素 → EDA API y-up；y = sheet_y1 - y_png）"
+   }
+  ],
+  "frameVerified": true,
+  "frameEvidence": {
+   "projectUuid": "5fb6b56095c7462e83b761a714d44ff7",
+   "pageUuid": "8fc3edd38040ee91",
+   "evidenceLevel": "REAL_PAGE_PNG_MEASUREMENT",
+   "verifiedOnRealPage": true,
+   "extraKeepoutsChecked": true,
+   "measurement": {
+    "exportPixelSize": [
+     2200,
+     1569
+    ],
+    "outerFramePixel": {
+     "x": [
+      18,
+      2181
+     ],
+     "y": [
+      21,
+      1546
+     ]
+    },
+    "titleBlockOutlinePixel": {
+     "x": [
+      868,
+      2181
+     ],
+     "y": [
+      1194,
+      1546
+     ]
+    },
+    "sheetBBoxOfficial": [
+     0,
+     0,
+     1170,
+     825
+    ],
+    "titleBlockRectLogical": [
+     459.8,
+     0.0,
+     1170.0,
+     190.4
+    ],
+    "pageBoundsLogical": [
+     20.0,
+     20.0,
+     1150.0,
+     805.0
+    ],
+    "method": "red-outline pixel measurement of the page PNG export, mapped linearly to the official sheetBBox; y-axis FLIPPED (EDA API y-up, origin bottom-left); pageBounds = sheetBBox shrunk by 20",
+    "map": "x_api = sx0 + (px-ox0)*(sx1-sx0)/(ox1-ox0) ; y_api = sy1 - (py-oy0)*(sy1-sy0)/(oy1-oy0)",
+    "exportPng": "page-blank.png",
+    "verifiedOnRealPage": true,
+    "extraKeepoutsChecked": true,
+    "yAxis": "EDA API y grows UP; PNG pixel y grows down"
+   },
+   "source": "frame_tool.inspect v3.15 (READ-ONLY probe + real page PNG pixel measurement, y-up)"
+  }
+ },
+ "probeSeconds": 1.56,
+ "evidenceLevel": "REAL_PAGE_PNG_MEASUREMENT",
+ "verifiedOnRealPage": true,
+ "measurement": {
+  "exportPixelSize": [
+   2200,
+   1569
+  ],
+  "outerFramePixel": {
+   "x": [
+    18,
+    2181
+   ],
+   "y": [
+    21,
+    1546
+   ]
+  },
+  "titleBlockOutlinePixel": {
+   "x": [
+    868,
+    2181
+   ],
+   "y": [
+    1194,
+    1546
+   ]
+  },
+  "sheetBBoxOfficial": [
+   0,
+   0,
+   1170,
+   825
+  ],
+  "titleBlockRectLogical": [
+   459.8,
+   0.0,
+   1170.0,
+   190.4
+  ],
+  "pageBoundsLogical": [
+   20.0,
+   20.0,
+   1150.0,
+   805.0
+  ],
+  "method": "red-outline pixel measurement of the page PNG export, mapped linearly to the official sheetBBox; y-axis FLIPPED (EDA API y-up, origin bottom-left); pageBounds = sheetBBox shrunk by 20",
+  "map": "x_api = sx0 + (px-ox0)*(sx1-sx0)/(ox1-ox0) ; y_api = sy1 - (py-oy0)*(sy1-sy0)/(oy1-oy0)",
+  "exportPng": "page-blank.png",
+  "verifiedOnRealPage": true,
+  "extraKeepoutsChecked": true,
+  "yAxis": "EDA API y grows UP; PNG pixel y grows down"
+ },
+ "measurementPng": "page-blank.png",
+ "rawProbe": "frame-raw-probe.json",
+ "measurementAttempt": {
+  "exportPixelSize": [
+   2200,
+   1569
+  ],
+  "outerFramePixel": {
+   "x": [
+    18,
+    2181
+   ],
+   "y": [
+    21,
+    1546
+   ]
+  },
+  "titleBlockOutlinePixel": {
+   "x": [
+    868,
+    2181
+   ],
+   "y": [
+    1194,
+    1546
+   ]
+  },
+  "sheetBBoxOfficial": [
+   0.0,
+   0.0,
+   1170.0,
+   825.0
+  ],
+  "titleBlockRectLogical": [
+   459.8,
+   634.6,
+   1170.0,
+   825.0
+  ],
+  "pageBoundsLogical": [
+   20.0,
+   20.0,
+   1150.0,
+   805.0
+  ],
+  "method": "red-outline pixel measurement of the page PNG export, linearly mapped to the official sheetBBox; pageBounds = sheetBBox shrunk by 20",
+  "map": "logical = sheetMin + (px - outerFrameMin) / (outerFrameMax - outerFrameMin) * (sheetMax - sheetMin)",
+  "exportPng": "page-blank.png",
+  "verifiedOnRealPage": true,
+  "extraKeepoutsChecked": true
+ }
+}

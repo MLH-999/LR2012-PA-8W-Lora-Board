@@ -1,0 +1,79 @@
+{
+  "model": "Kimi Work · K3.2 Flash 进阶",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "shapely": "2.2.0"
+  },
+  "editor": "4.1.128",
+  "date": "2026-12-28",
+  "durationsSeconds": [
+    319,
+    841
+  ],
+  "release": "BLOCKED",
+  "blockingReasons": [
+    "REAL_SCH_DRC_NONZERO"
+  ],
+  "sessionsDistinct": true,
+  "sameProject": true,
+  "persistence": "SNAPSHOTS_MATCH",
+  "sessions": {
+    "saved": {
+      "parts": 13,
+      "pins": 39,
+      "groups": 16,
+      "segments": 73,
+      "schGate": "PASS_WITH_WARNINGS",
+      "drawing": true,
+      "schDRC": 1,
+      "lint": 0,
+      "pcbDRC": 0,
+      "ratlines": 0,
+      "pcbMatch": "READBACK_MATCH",
+      "archive": "ARCHIVE_MATCH",
+      "editorHash": "dea533ec5bd95c8e022a1ae8066fbfb118dc25617385bf5d9f146994c712c002",
+      "schemaWarnings": [
+        "SCH_PAGE 文档段缺少 CANVAS",
+        "PANEL 文档段缺少 CANVAS"
+      ],
+      "schematic": [
+        {
+          "rule": "ATTRMATCHCODE",
+          "type": "warn",
+          "refs": [
+            "J2($1I11)"
+          ]
+        }
+      ]
+    },
+    "reopened": {
+      "parts": 13,
+      "pins": 39,
+      "groups": 16,
+      "segments": 73,
+      "schGate": "PASS_WITH_WARNINGS",
+      "drawing": true,
+      "schDRC": 1,
+      "lint": 0,
+      "pcbDRC": 0,
+      "ratlines": 0,
+      "pcbMatch": "READBACK_MATCH",
+      "archive": "ARCHIVE_MATCH",
+      "editorHash": "a13a790b0a41a8efa6e460dfadd9cdb4a513a5c0244783a6650fef15731750fa",
+      "schemaWarnings": [
+        "SCH_PAGE 文档段缺少 CANVAS",
+        "PANEL 文档段缺少 CANVAS"
+      ],
+      "schematic": [
+        {
+          "rule": "ATTRMATCHCODE",
+          "type": "warn",
+          "refs": [
+            "J2($1I11)"
+          ]
+        }
+      ]
+    }
+  }
+}

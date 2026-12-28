@@ -1,0 +1,30 @@
+{
+ "narrowLength": {
+  "VIN": 5.056,
+  "VOUT": 7.574,
+  "L1": 0.5,
+  "L2": 2.5,
+  "GND": 15.579,
+  "VINA": 0,
+  "FB": 0,
+  "PG": 0
+ },
+ "status": "PASS",
+ "errors": [],
+ "tracks": 67,
+ "vias": 7,
+ "pads": 39,
+ "nets": 8,
+ "length": 95.726,
+ "lengthByNet": {
+  "VINA": 2.38,
+  "FB": 3.307,
+  "L1": 3.0,
+  "L2": 3.207,
+  "VOUT": 22.117,
+  "VIN": 15.018,
+  "PG": 2.466,
+  "GND": 44.232
+ },
+ "minGap": 0.1552
+}

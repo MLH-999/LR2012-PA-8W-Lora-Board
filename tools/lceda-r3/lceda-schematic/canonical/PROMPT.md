@@ -1,0 +1,1 @@
+用 [lceda-schematic](../SKILL.md) 生成当前电路的原理图。先核实每个料号的实际符号和引脚网络。模型只提供器件、逐脚网表和行列草图。先运行 clean.py check --recipe recipe.json --inspect symbols.json。ELEC_INCOMPLETE 要回查数据手册并修正，NO_PROFILE 需要另行复核。用 clean.py draw --tune 生成候选，检查连接、交叉、位号和数值。给出 SVG 和未通过项。保留现有工程。

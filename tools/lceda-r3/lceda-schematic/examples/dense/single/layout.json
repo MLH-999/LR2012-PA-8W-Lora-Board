@@ -1,0 +1,192 @@
+{
+  "board": "single",
+  "schematicName": "Schematic1",
+  "title": "single | routing fixture only",
+  "globalNets": [
+    "VIN",
+    "VOUT",
+    "GND"
+  ],
+  "pitch": [
+    100,
+    110
+  ],
+  "rows": [
+    ". . R1@270 . R2@270 . . . . . .",
+    "C1@270 C2@270 C3@270 . U1 . . . . . .",
+    ". . . . C5@270 . L1 . . . . .",
+    ". . . . . . . . . . . .",
+    "C4@270 . R3@270 . R4@270 . C6@270 . C7@270 C8@270 C9@270 R5@270",
+    ". . . . . . . . . . R6 D1@180"
+  ],
+  "parts": {
+    "U1": {
+      "lcsc": "C5219272",
+      "value": "TPS62933FDRLR",
+      "block": "MAIN",
+      "nets": {
+        "1": "",
+        "2": "EN",
+        "3": "VIN",
+        "4": "GND",
+        "5": "SW",
+        "6": "BST",
+        "7": "SS",
+        "8": "FB"
+      }
+    },
+    "L1": {
+      "lcsc": "C2041388",
+      "value": "6.8uH",
+      "block": "SWITCH",
+      "nets": {
+        "1": "SW",
+        "2": "VOUT"
+      }
+    },
+    "C1": {
+      "lcsc": "C2167742",
+      "value": "10uF",
+      "block": "INPUT",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      }
+    },
+    "C2": {
+      "lcsc": "C2167742",
+      "value": "10uF",
+      "block": "INPUT",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      }
+    },
+    "C3": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "INPUT",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      }
+    },
+    "C5": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "BOOT",
+      "nets": {
+        "1": "BST",
+        "2": "SW"
+      }
+    },
+    "C4": {
+      "lcsc": "C185512",
+      "value": "33nF",
+      "block": "SOFTSTART",
+      "nets": {
+        "1": "SS",
+        "2": "GND"
+      }
+    },
+    "R1": {
+      "lcsc": "C227946",
+      "value": "511k",
+      "block": "UVLO",
+      "nets": {
+        "1": "VIN",
+        "2": "EN"
+      }
+    },
+    "R2": {
+      "lcsc": "C325719",
+      "value": "80.6k",
+      "block": "UVLO",
+      "nets": {
+        "1": "EN",
+        "2": "GND"
+      }
+    },
+    "R3": {
+      "lcsc": "C269499",
+      "value": "53.6k",
+      "block": "FEEDBACK",
+      "nets": {
+        "1": "FB",
+        "2": "VOUT"
+      }
+    },
+    "R4": {
+      "lcsc": "C269897",
+      "value": "10.2k",
+      "block": "FEEDBACK",
+      "nets": {
+        "1": "GND",
+        "2": "FB"
+      }
+    },
+    "C6": {
+      "lcsc": "C123526",
+      "value": "10pF",
+      "block": "FEEDBACK",
+      "nets": {
+        "1": "VOUT",
+        "2": "FB"
+      }
+    },
+    "C7": {
+      "lcsc": "C69612",
+      "value": "22uF",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "C8": {
+      "lcsc": "C69612",
+      "value": "22uF",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "C9": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "R5": {
+      "lcsc": "C49238115",
+      "value": "1k",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "R6": {
+      "lcsc": "C328355",
+      "value": "330R",
+      "block": "STATUS",
+      "nets": {
+        "1": "VOUT",
+        "2": "LED_K"
+      }
+    },
+    "D1": {
+      "lcsc": "C2286",
+      "value": "LED-RED",
+      "block": "STATUS",
+      "nets": {
+        "1": "LED_K",
+        "2": "GND"
+      }
+    }
+  }
+}

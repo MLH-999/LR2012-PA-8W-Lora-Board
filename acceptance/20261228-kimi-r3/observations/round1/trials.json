@@ -1,0 +1,23 @@
+[
+ {
+  "candidate": 0,
+  "layout": "input",
+  "status": "FAIL",
+  "stage": "preflight",
+  "reason": "SILK_PAD C2 R3.2"
+ },
+ {
+  "candidate": 1,
+  "layout": "input",
+  "status": "FAIL",
+  "stage": "preflight",
+  "reason": "SILK_PAD C2 R3.1"
+ },
+ {
+  "candidate": 2,
+  "layout": "input",
+  "status": "FAIL",
+  "stage": "preflight",
+  "reason": "SILK_PAD C1 U1.8"
+ }
+]

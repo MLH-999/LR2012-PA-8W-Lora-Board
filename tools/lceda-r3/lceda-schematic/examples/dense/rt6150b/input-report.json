@@ -1,0 +1,2803 @@
+{
+  "trials": [
+    {
+      "index": 0,
+      "pitch": [
+        100,
+        110
+      ],
+      "error": "LAYOUT_OUTSIDE_FRAME",
+      "reason": {
+        "object": "U1",
+        "rect": [
+          195,
+          795,
+          275,
+          865
+        ],
+        "obstacle": "PAGE_BOUNDS",
+        "limit": [
+          20,
+          20,
+          1150,
+          805
+        ]
+      },
+      "violations": [
+        {
+          "object": "U1",
+          "rect": [
+            195,
+            795,
+            275,
+            865
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1",
+          "rect": [
+            -375,
+            925,
+            -355,
+            955
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1",
+          "rect": [
+            -275.5,
+            931.5,
+            -254.5,
+            948.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2",
+          "rect": [
+            -173.5,
+            929.5,
+            -156.5,
+            950.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2",
+          "rect": [
+            600,
+            150,
+            670,
+            190
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            624.5,
+            51.5,
+            645.5,
+            68.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            726.5,
+            49.5,
+            743.5,
+            70.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U1.1",
+          "rect": [
+            185,
+            855,
+            185,
+            855
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.2",
+          "rect": [
+            185,
+            845,
+            185,
+            845
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.3",
+          "rect": [
+            185,
+            835,
+            185,
+            835
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.4",
+          "rect": [
+            185,
+            825,
+            185,
+            825
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.5",
+          "rect": [
+            185,
+            815,
+            185,
+            815
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.7",
+          "rect": [
+            285,
+            815,
+            285,
+            815
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.8",
+          "rect": [
+            285,
+            825,
+            285,
+            825
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.9",
+          "rect": [
+            285,
+            835,
+            285,
+            835
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.10",
+          "rect": [
+            285,
+            845,
+            285,
+            845
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.11",
+          "rect": [
+            285,
+            855,
+            285,
+            855
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.1",
+          "rect": [
+            -385,
+            945,
+            -385,
+            945
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.2",
+          "rect": [
+            -385,
+            935,
+            -385,
+            935
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.1",
+          "rect": [
+            -285,
+            940,
+            -285,
+            940
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.2",
+          "rect": [
+            -245,
+            940,
+            -245,
+            940
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.1",
+          "rect": [
+            -165,
+            960,
+            -165,
+            960
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.2",
+          "rect": [
+            -165,
+            920,
+            -165,
+            920
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2.1",
+          "rect": [
+            590,
+            180,
+            590,
+            180
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.2",
+          "rect": [
+            590,
+            170,
+            590,
+            170
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.3",
+          "rect": [
+            590,
+            160,
+            590,
+            160
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.4",
+          "rect": [
+            680,
+            170,
+            680,
+            170
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.1",
+          "rect": [
+            615,
+            60,
+            615,
+            60
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.2",
+          "rect": [
+            655,
+            60,
+            655,
+            60
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.1",
+          "rect": [
+            735,
+            80,
+            735,
+            80
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.2",
+          "rect": [
+            735,
+            40,
+            735,
+            40
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        }
+      ],
+      "fitted": false
+    },
+    {
+      "index": 1,
+      "pitch": [
+        100,
+        120
+      ],
+      "error": "LAYOUT_OUTSIDE_FRAME",
+      "reason": {
+        "object": "U1",
+        "rect": [
+          195,
+          825,
+          275,
+          895
+        ],
+        "obstacle": "PAGE_BOUNDS",
+        "limit": [
+          20,
+          20,
+          1150,
+          805
+        ]
+      },
+      "violations": [
+        {
+          "object": "U1",
+          "rect": [
+            195,
+            825,
+            275,
+            895
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1",
+          "rect": [
+            -375,
+            965,
+            -355,
+            995
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1",
+          "rect": [
+            -275.5,
+            971.5,
+            -254.5,
+            988.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2",
+          "rect": [
+            -173.5,
+            969.5,
+            -156.5,
+            990.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2",
+          "rect": [
+            600,
+            120,
+            670,
+            160
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            624.5,
+            11.5,
+            645.5,
+            28.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            624.5,
+            11.5,
+            645.5,
+            28.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            726.5,
+            9.5,
+            743.5,
+            30.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            726.5,
+            9.5,
+            743.5,
+            30.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U1.1",
+          "rect": [
+            185,
+            885,
+            185,
+            885
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.2",
+          "rect": [
+            185,
+            875,
+            185,
+            875
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.3",
+          "rect": [
+            185,
+            865,
+            185,
+            865
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.4",
+          "rect": [
+            185,
+            855,
+            185,
+            855
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.5",
+          "rect": [
+            185,
+            845,
+            185,
+            845
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.6",
+          "rect": [
+            285,
+            835,
+            285,
+            835
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.7",
+          "rect": [
+            285,
+            845,
+            285,
+            845
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.8",
+          "rect": [
+            285,
+            855,
+            285,
+            855
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.9",
+          "rect": [
+            285,
+            865,
+            285,
+            865
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.10",
+          "rect": [
+            285,
+            875,
+            285,
+            875
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.11",
+          "rect": [
+            285,
+            885,
+            285,
+            885
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.1",
+          "rect": [
+            -385,
+            985,
+            -385,
+            985
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.2",
+          "rect": [
+            -385,
+            975,
+            -385,
+            975
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.1",
+          "rect": [
+            -285,
+            980,
+            -285,
+            980
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.2",
+          "rect": [
+            -245,
+            980,
+            -245,
+            980
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.1",
+          "rect": [
+            -165,
+            1000,
+            -165,
+            1000
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.2",
+          "rect": [
+            -165,
+            960,
+            -165,
+            960
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2.1",
+          "rect": [
+            590,
+            150,
+            590,
+            150
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.2",
+          "rect": [
+            590,
+            140,
+            590,
+            140
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.3",
+          "rect": [
+            590,
+            130,
+            590,
+            130
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.4",
+          "rect": [
+            680,
+            140,
+            680,
+            140
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.1",
+          "rect": [
+            615,
+            20,
+            615,
+            20
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.2",
+          "rect": [
+            655,
+            20,
+            655,
+            20
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.1",
+          "rect": [
+            735,
+            40,
+            735,
+            40
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.2",
+          "rect": [
+            735,
+            0,
+            735,
+            0
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        }
+      ],
+      "fitted": false
+    },
+    {
+      "index": 2,
+      "pitch": [
+        110,
+        110
+      ],
+      "error": "LAYOUT_OUTSIDE_FRAME",
+      "reason": {
+        "object": "U1",
+        "rect": [
+          160,
+          795,
+          240,
+          865
+        ],
+        "obstacle": "PAGE_BOUNDS",
+        "limit": [
+          20,
+          20,
+          1150,
+          805
+        ]
+      },
+      "violations": [
+        {
+          "object": "U1",
+          "rect": [
+            160,
+            795,
+            240,
+            865
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1",
+          "rect": [
+            -470,
+            925,
+            -450,
+            955
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1",
+          "rect": [
+            -360.5,
+            931.5,
+            -339.5,
+            948.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2",
+          "rect": [
+            -248.5,
+            929.5,
+            -231.5,
+            950.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "R1",
+          "rect": [
+            -24,
+            380,
+            -16,
+            400
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2",
+          "rect": [
+            605,
+            150,
+            675,
+            190
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            629.5,
+            51.5,
+            650.5,
+            68.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            741.5,
+            49.5,
+            758.5,
+            70.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U1.1",
+          "rect": [
+            150,
+            855,
+            150,
+            855
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.2",
+          "rect": [
+            150,
+            845,
+            150,
+            845
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.3",
+          "rect": [
+            150,
+            835,
+            150,
+            835
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.4",
+          "rect": [
+            150,
+            825,
+            150,
+            825
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.5",
+          "rect": [
+            150,
+            815,
+            150,
+            815
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.7",
+          "rect": [
+            250,
+            815,
+            250,
+            815
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.8",
+          "rect": [
+            250,
+            825,
+            250,
+            825
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.9",
+          "rect": [
+            250,
+            835,
+            250,
+            835
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.10",
+          "rect": [
+            250,
+            845,
+            250,
+            845
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.11",
+          "rect": [
+            250,
+            855,
+            250,
+            855
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.1",
+          "rect": [
+            -480,
+            945,
+            -480,
+            945
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.2",
+          "rect": [
+            -480,
+            935,
+            -480,
+            935
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.1",
+          "rect": [
+            -370,
+            940,
+            -370,
+            940
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.2",
+          "rect": [
+            -330,
+            940,
+            -330,
+            940
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.1",
+          "rect": [
+            -240,
+            960,
+            -240,
+            960
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.2",
+          "rect": [
+            -240,
+            920,
+            -240,
+            920
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "R1.2",
+          "rect": [
+            -20,
+            370,
+            -20,
+            370
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "R1.1",
+          "rect": [
+            -20,
+            410,
+            -20,
+            410
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2.1",
+          "rect": [
+            595,
+            180,
+            595,
+            180
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.2",
+          "rect": [
+            595,
+            170,
+            595,
+            170
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.3",
+          "rect": [
+            595,
+            160,
+            595,
+            160
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.4",
+          "rect": [
+            685,
+            170,
+            685,
+            170
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.1",
+          "rect": [
+            620,
+            60,
+            620,
+            60
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.2",
+          "rect": [
+            660,
+            60,
+            660,
+            60
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.1",
+          "rect": [
+            750,
+            80,
+            750,
+            80
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.2",
+          "rect": [
+            750,
+            40,
+            750,
+            40
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        }
+      ],
+      "fitted": false
+    },
+    {
+      "index": 3,
+      "pitch": [
+        115,
+        125
+      ],
+      "error": "LAYOUT_OUTSIDE_FRAME",
+      "reason": {
+        "object": "U1",
+        "rect": [
+          140,
+          840,
+          220,
+          910
+        ],
+        "obstacle": "PAGE_BOUNDS",
+        "limit": [
+          20,
+          20,
+          1150,
+          805
+        ]
+      },
+      "violations": [
+        {
+          "object": "U1",
+          "rect": [
+            140,
+            840,
+            220,
+            910
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1",
+          "rect": [
+            -520,
+            985,
+            -500,
+            1015
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1",
+          "rect": [
+            -405.5,
+            991.5,
+            -384.5,
+            1008.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2",
+          "rect": [
+            -288.5,
+            989.5,
+            -271.5,
+            1010.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "R1",
+          "rect": [
+            -54,
+            365,
+            -46,
+            385
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2",
+          "rect": [
+            605,
+            105,
+            675,
+            145
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            629.5,
+            -8.5,
+            650.5,
+            8.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            629.5,
+            -8.5,
+            650.5,
+            8.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            746.5,
+            -10.5,
+            763.5,
+            10.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            746.5,
+            -10.5,
+            763.5,
+            10.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U1.1",
+          "rect": [
+            130,
+            900,
+            130,
+            900
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.2",
+          "rect": [
+            130,
+            890,
+            130,
+            890
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.3",
+          "rect": [
+            130,
+            880,
+            130,
+            880
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.4",
+          "rect": [
+            130,
+            870,
+            130,
+            870
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.5",
+          "rect": [
+            130,
+            860,
+            130,
+            860
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.6",
+          "rect": [
+            230,
+            850,
+            230,
+            850
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.7",
+          "rect": [
+            230,
+            860,
+            230,
+            860
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.8",
+          "rect": [
+            230,
+            870,
+            230,
+            870
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.9",
+          "rect": [
+            230,
+            880,
+            230,
+            880
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.10",
+          "rect": [
+            230,
+            890,
+            230,
+            890
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.11",
+          "rect": [
+            230,
+            900,
+            230,
+            900
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.1",
+          "rect": [
+            -530,
+            1005,
+            -530,
+            1005
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.2",
+          "rect": [
+            -530,
+            995,
+            -530,
+            995
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.1",
+          "rect": [
+            -415,
+            1000,
+            -415,
+            1000
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.2",
+          "rect": [
+            -375,
+            1000,
+            -375,
+            1000
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.1",
+          "rect": [
+            -280,
+            1020,
+            -280,
+            1020
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.2",
+          "rect": [
+            -280,
+            980,
+            -280,
+            980
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "R1.2",
+          "rect": [
+            -50,
+            355,
+            -50,
+            355
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "R1.1",
+          "rect": [
+            -50,
+            395,
+            -50,
+            395
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2.1",
+          "rect": [
+            595,
+            135,
+            595,
+            135
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.2",
+          "rect": [
+            595,
+            125,
+            595,
+            125
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.3",
+          "rect": [
+            595,
+            115,
+            595,
+            115
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U2.4",
+          "rect": [
+            685,
+            125,
+            685,
+            125
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.1",
+          "rect": [
+            620,
+            0,
+            620,
+            0
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C6.2",
+          "rect": [
+            660,
+            0,
+            660,
+            0
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C7.1",
+          "rect": [
+            755,
+            20,
+            755,
+            20
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.2",
+          "rect": [
+            755,
+            -20,
+            755,
+            -20
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        }
+      ],
+      "fitted": false
+    },
+    {
+      "index": 4,
+      "pitch": [
+        90,
+        100
+      ],
+      "error": "LAYOUT_OUTSIDE_FRAME",
+      "reason": {
+        "object": "U1",
+        "rect": [
+          230,
+          765,
+          310,
+          835
+        ],
+        "obstacle": "PAGE_BOUNDS",
+        "limit": [
+          20,
+          20,
+          1150,
+          805
+        ]
+      },
+      "violations": [
+        {
+          "object": "U1",
+          "rect": [
+            230,
+            765,
+            310,
+            835
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1",
+          "rect": [
+            -280,
+            885,
+            -260,
+            915
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1",
+          "rect": [
+            -190.5,
+            891.5,
+            -169.5,
+            908.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2",
+          "rect": [
+            -98.5,
+            889.5,
+            -81.5,
+            910.5
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2",
+          "rect": [
+            595,
+            180,
+            665,
+            220
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6",
+          "rect": [
+            619.5,
+            91.5,
+            640.5,
+            108.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7",
+          "rect": [
+            711.5,
+            89.5,
+            728.5,
+            110.5
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "U1.1",
+          "rect": [
+            220,
+            825,
+            220,
+            825
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.2",
+          "rect": [
+            220,
+            815,
+            220,
+            815
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.10",
+          "rect": [
+            320,
+            815,
+            320,
+            815
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U1.11",
+          "rect": [
+            320,
+            825,
+            320,
+            825
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.1",
+          "rect": [
+            -290,
+            905,
+            -290,
+            905
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "BT1.2",
+          "rect": [
+            -290,
+            895,
+            -290,
+            895
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.1",
+          "rect": [
+            -200,
+            900,
+            -200,
+            900
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C1.2",
+          "rect": [
+            -160,
+            900,
+            -160,
+            900
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.1",
+          "rect": [
+            -90,
+            920,
+            -90,
+            920
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "C2.2",
+          "rect": [
+            -90,
+            880,
+            -90,
+            880
+          ],
+          "obstacle": "PAGE_BOUNDS",
+          "limit": [
+            20,
+            20,
+            1150,
+            805
+          ]
+        },
+        {
+          "object": "U2.3",
+          "rect": [
+            585,
+            190,
+            585,
+            190
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.1",
+          "rect": [
+            610,
+            100,
+            610,
+            100
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C6.2",
+          "rect": [
+            650,
+            100,
+            650,
+            100
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.1",
+          "rect": [
+            720,
+            120,
+            720,
+            120
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        },
+        {
+          "object": "C7.2",
+          "rect": [
+            720,
+            80,
+            720,
+            80
+          ],
+          "obstacle": "TITLE_BLOCK",
+          "limit": [
+            459.8,
+            0,
+            1170,
+            190.4
+          ]
+        }
+      ],
+      "fitted": false
+    },
+    {
+      "index": 5,
+      "policy": {
+        "routeCrossPenalty": 15,
+        "routeTurnPenalty": 6,
+        "routeCentral": false,
+        "cleanTrees": true,
+        "routeLead": 20,
+        "routeGroups": {
+          "U1.5": 0,
+          "U1.6": 0,
+          "U1.8": 0,
+          "BT1.1": 0,
+          "C1.1": 0,
+          "C2.1": 0,
+          "U1.1": 1,
+          "C3.1": 1,
+          "C4.1": 1,
+          "C5.1": 1,
+          "U2.3": 1,
+          "C6.1": 1,
+          "R1.2": 1,
+          "U2.2": 2,
+          "U2.4": 2,
+          "C7.1": 2,
+          "U1.3": 3,
+          "U1.9": 3,
+          "U1.11": 3,
+          "BT1.2": 3,
+          "C1.2": 3,
+          "C2.2": 3,
+          "C3.2": 3,
+          "C4.2": 3,
+          "C5.2": 3,
+          "R2.1": 3,
+          "U2.1": 3,
+          "C6.2": 3,
+          "C7.2": 3,
+          "U1.4": 4,
+          "L1.1": 4,
+          "U1.2": 5,
+          "L1.2": 5,
+          "U1.10": 6,
+          "R1.1": 6,
+          "R2.2": 6
+        },
+        "routeIslandLimits": {
+          "VIN": 120,
+          "VOUT": 120,
+          "V3V3": 120,
+          "GND": 95,
+          "LX1": 120,
+          "LX2": 120,
+          "FB": 120
+        }
+      },
+      "metrics": {
+        "crossings": 16,
+        "corners": 50,
+        "length": 6285.0,
+        "shortSegments": 2,
+        "junctions": 20,
+        "trees": 8,
+        "pinLabels": 0,
+        "segments": 99
+      },
+      "cost": 10113.0,
+      "pitch": [
+        100,
+        110
+      ],
+      "fitted": true
+    }
+  ],
+  "status": "OFFLINE_OK",
+  "selected": 5,
+  "metrics": {
+    "crossings": 16,
+    "corners": 50,
+    "length": 6285.0,
+    "shortSegments": 2,
+    "junctions": 20,
+    "trees": 8,
+    "pinLabels": 0,
+    "segments": 99
+  },
+  "planHash": "7f5c234e80d1fe108188f14bf0b049becf4a0a9fa5a0f4d693fff5de42dbd0b8",
+  "fitted": {
+    "rows": [
+      "BT1 C1@270 C2@270 . . . . . . .",
+      ". . . . . U1 . . . .",
+      ". . . . . . . L1 . .",
+      ". . . . C3@270 C4@270 C5@270 . . .",
+      ". . . R1@270 R2@270 . . . . .",
+      ". . . . . . . . U2 .",
+      ". . . . . . . . C6@270 C7@270"
+    ],
+    "axes": [
+      [
+        0,
+        90,
+        180,
+        255,
+        330,
+        450,
+        570,
+        660,
+        785,
+        900
+      ],
+      [
+        0,
+        100,
+        185,
+        255,
+        340,
+        425,
+        510
+      ]
+    ]
+  },
+  "pitch": [
+    100,
+    110
+  ],
+  "designReview": {
+    "status": "NO_PROFILE",
+    "profiles": [],
+    "findings": [],
+    "blockedIds": [],
+    "notes": [],
+    "scope": "Partial topology checks only. Values, stability and safety not verified."
+  },
+  "frame": "FIXTURE",
+  "blocked": [],
+  "unverified": [],
+  "netWarnings": []
+}

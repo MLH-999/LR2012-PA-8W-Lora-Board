@@ -1,0 +1,2 @@
+-r lceda-pcb/requirements.txt
+-r lceda-schematic/canonical/requirements.txt

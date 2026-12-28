@@ -1,0 +1,264 @@
+{
+  "board": "lm5175",
+  "schematicName": "Schematic1",
+  "title": "lm5175 | routing fixture only",
+  "globalNets": [
+    "VIN",
+    "VCC",
+    "VOUT",
+    "GND"
+  ],
+  "pitch": [
+    80,
+    80
+  ],
+  "railGroups": [
+    [
+      "C3.1",
+      "C4.1",
+      "C5.1",
+      "Q3.2"
+    ],
+    [
+      "R1.2",
+      "U1.12"
+    ],
+    [
+      "U1.2",
+      "R3.1",
+      "C1.1",
+      "C2.1"
+    ]
+  ],
+  "rows": [
+    ". C1@180 C2@270 . . . . . Q1",
+    "R3@270 R4@270 . . . . . C6 . . .",
+    ". . . . . . . . Q2 . .",
+    ". . . . U1 . C8@180 . . L1@270 .",
+    ". C9@270 . . . . . . Q4@180",
+    ". R2@270 R1@270 . . . . C7 .",
+    ". . . . R8 D1@180 . . Q3 . C3@180 C4@270 C5@270"
+  ],
+  "parts": {
+    "U1": {
+      "lcsc": "C181517",
+      "value": "LM5175PWPT",
+      "block": "MAIN",
+      "nets": {
+        "1": "EN",
+        "2": "VIN",
+        "3": "VISNS",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "SS",
+        "9": "COMP",
+        "10": "GND",
+        "11": "FB",
+        "12": "VOUT",
+        "13": "ISNSN",
+        "14": "ISNSP",
+        "15": "GND",
+        "16": "GND",
+        "17": "PGOOD",
+        "18": "SW2",
+        "19": "HDRV2",
+        "20": "BOOT2",
+        "21": "LDRV2",
+        "22": "GND",
+        "23": "VCC",
+        "24": "VCC",
+        "25": "LDRV1",
+        "26": "BOOT1",
+        "27": "HDRV1",
+        "28": "SW1",
+        "29": "GND"
+      }
+    },
+    "Q1": {
+      "lcsc": "C20917",
+      "value": "AO3400A",
+      "block": "SWITCH",
+      "nets": {
+        "3": "VIN",
+        "1": "HDRV1",
+        "2": "SW1"
+      }
+    },
+    "Q2": {
+      "lcsc": "C20917",
+      "value": "AO3400A",
+      "block": "SWITCH",
+      "nets": {
+        "3": "SW1",
+        "1": "LDRV1",
+        "2": "GND"
+      }
+    },
+    "Q3": {
+      "lcsc": "C20917",
+      "value": "AO3400A",
+      "block": "SWITCH",
+      "nets": {
+        "3": "SW2",
+        "1": "HDRV2",
+        "2": "VOUT"
+      }
+    },
+    "Q4": {
+      "lcsc": "C20917",
+      "value": "AO3400A",
+      "block": "SWITCH",
+      "nets": {
+        "3": "GND",
+        "1": "LDRV2",
+        "2": "SW2"
+      }
+    },
+    "L1": {
+      "lcsc": "C3033018",
+      "value": "4.7uH",
+      "block": "SWITCH",
+      "nets": {
+        "1": "SW1",
+        "2": "SW2"
+      }
+    },
+    "C1": {
+      "lcsc": "C2167742",
+      "value": "10uF",
+      "block": "INPUT",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      }
+    },
+    "C2": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "INPUT",
+      "nets": {
+        "1": "VIN",
+        "2": "GND"
+      }
+    },
+    "C3": {
+      "lcsc": "C2167742",
+      "value": "10uF",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "C4": {
+      "lcsc": "C69612",
+      "value": "22uF",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "C5": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "OUTPUT",
+      "nets": {
+        "1": "VOUT",
+        "2": "GND"
+      }
+    },
+    "C6": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "BOOT",
+      "nets": {
+        "1": "BOOT1",
+        "2": "SW1"
+      }
+    },
+    "C7": {
+      "lcsc": "C56174830",
+      "value": "100nF",
+      "block": "BOOT",
+      "nets": {
+        "1": "BOOT2",
+        "2": "SW2"
+      }
+    },
+    "C8": {
+      "lcsc": "C14663",
+      "value": "100nF",
+      "block": "VCC",
+      "nets": {
+        "1": "VCC",
+        "2": "GND"
+      }
+    },
+    "C9": {
+      "lcsc": "C185512",
+      "value": "33nF",
+      "block": "SOFTSTART",
+      "nets": {
+        "1": "SS",
+        "2": "GND"
+      }
+    },
+    "R1": {
+      "lcsc": "C269499",
+      "value": "53.6k",
+      "block": "FEEDBACK",
+      "nets": {
+        "1": "FB",
+        "2": "VOUT"
+      }
+    },
+    "R2": {
+      "lcsc": "C269897",
+      "value": "10.2k",
+      "block": "FEEDBACK",
+      "nets": {
+        "1": "GND",
+        "2": "FB"
+      }
+    },
+    "R3": {
+      "lcsc": "C227946",
+      "value": "511k",
+      "block": "UVLO",
+      "nets": {
+        "1": "VIN",
+        "2": "EN"
+      }
+    },
+    "R4": {
+      "lcsc": "C325719",
+      "value": "80.6k",
+      "block": "UVLO",
+      "nets": {
+        "1": "EN",
+        "2": "GND"
+      }
+    },
+    "R8": {
+      "lcsc": "C269716",
+      "value": "5.1k",
+      "block": "PGOOD",
+      "nets": {
+        "1": "VOUT",
+        "2": "PGOOD"
+      }
+    },
+    "D1": {
+      "lcsc": "C2286",
+      "value": "LED-RED",
+      "block": "PGOOD",
+      "nets": {
+        "1": "PGOOD",
+        "2": "GND"
+      }
+    }
+  }
+}

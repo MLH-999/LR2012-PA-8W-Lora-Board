@@ -1,0 +1,72 @@
+{
+ "what": "rc9 plan validated against corrected y-up frame",
+ "issueCount": 28,
+ "codes": [
+  "BODY_KEEPOUT",
+  "LABEL_KEEPOUT",
+  "PIN_KEEPOUT",
+  "TEXT_KEEPOUT"
+ ],
+ "sample": [
+  {
+   "code": "BODY_KEEPOUT",
+   "path": "bodies.F1",
+   "message": "F1 rect [509.5, 36.0, 530.5, 44.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "BODY_KEEPOUT",
+   "path": "bodies.D_TVS_IN",
+   "message": "D_TVS_IN rect [645.5, 35.5, 660.5, 54.5] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "BODY_KEEPOUT",
+   "path": "bodies.C_IN1",
+   "message": "C_IN1 rect [779.5, 36.5, 800.5, 53.5] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "BODY_KEEPOUT",
+   "path": "bodies.C_IN2",
+   "message": "C_IN2 rect [914.5, 36.5, 935.5, 53.5] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.F1.2",
+   "message": "F1.2 rect [504.0, 34.0, 546.0, 46.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.F1.1",
+   "message": "F1.1 rect [494.0, 34.0, 536.0, 46.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.D_TVS_IN.2",
+   "message": "D_TVS_IN.2 rect [639.0, 39.0, 681.0, 51.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.D_TVS_IN.1",
+   "message": "D_TVS_IN.1 rect [629.0, 39.0, 671.0, 51.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.C_IN1.1",
+   "message": "C_IN1.1 rect [764.0, 39.0, 806.0, 51.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.C_IN1.2",
+   "message": "C_IN1.2 rect [774.0, 39.0, 816.0, 51.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.C_IN2.1",
+   "message": "C_IN2.1 rect [899.0, 39.0, 941.0, 51.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  },
+  {
+   "code": "PIN_KEEPOUT",
+   "path": "pins.C_IN2.2",
+   "message": "C_IN2.2 rect [909.0, 39.0, 951.0, 51.0] overlaps keepout TITLE_BLOCK [459.8, 0.0, 1170.0, 190.4]"
+  }
+ ]
+}

@@ -1,0 +1,740 @@
+[
+ {
+  "candidate": 0,
+  "attempt": 0,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 12.863,
+   "VOUT": 16.425,
+   "L1": 4.024,
+   "L2": 4.024,
+   "GND": 10.253,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "FAIL",
+  "errors": [],
+  "tracks": 69,
+  "vias": 6,
+  "pads": 39,
+  "nets": 8,
+  "length": 105.65,
+  "lengthByNet": {
+   "VINA": 2.841,
+   "FB": 3.783,
+   "L1": 4.024,
+   "L2": 4.024,
+   "VOUT": 25.244,
+   "VIN": 14.353,
+   "PG": 6.101,
+   "GND": 45.279
+  },
+  "minGap": 0.16,
+  "quality": {
+   "status": "FAIL",
+   "errors": [
+    [
+     "LENGTH_BUDGET",
+     "VOUT",
+     25.0
+    ],
+    [
+     "LENGTH_BUDGET",
+     "GND",
+     45.0
+    ]
+   ],
+   "distances": {
+    "U1.10 / C1.1": 1.7441,
+    "U1.4 / C3.1": 2.4545,
+    "U1.1 / C6.1": 2.7999,
+    "U1.3 / R1.2": 1.9568,
+    "U1.3 / R2.1": 2.7554
+   },
+   "narrowMm": {
+    "VIN": 2.9,
+    "VOUT": 5.4,
+    "GND": 4.238
+   }
+  },
+  "reason": "QUALITY [['LENGTH_BUDGET', 'VOUT', 25.0], ['LENGTH_BUDGET', 'GND', 45.0]]",
+  "overruns": [
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "VOUT",
+    "actualMm": 25.244,
+    "limitMm": 25.0,
+    "overMm": 0.244
+   },
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "GND",
+    "actualMm": 45.279,
+    "limitMm": 45.0,
+    "overMm": 0.279
+   }
+  ]
+ },
+ {
+  "candidate": 0,
+  "attempt": 1,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [
+   "GND",
+   "VOUT"
+  ],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 12.863,
+   "VOUT": 13.221,
+   "L1": 4.024,
+   "L2": 4.024,
+   "GND": 10.17,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "PASS",
+  "errors": [],
+  "tracks": 68,
+  "vias": 6,
+  "pads": 39,
+  "nets": 8,
+  "length": 101.519,
+  "lengthByNet": {
+   "VINA": 2.841,
+   "FB": 3.783,
+   "L1": 4.024,
+   "L2": 4.024,
+   "VOUT": 23.178,
+   "VIN": 14.353,
+   "PG": 6.101,
+   "GND": 43.214
+  },
+  "minGap": 0.1599,
+  "quality": {
+   "status": "PASS",
+   "errors": [],
+   "distances": {
+    "U1.10 / C1.1": 1.7441,
+    "U1.4 / C3.1": 2.4545,
+    "U1.1 / C6.1": 2.7999,
+    "U1.3 / R1.2": 1.9568,
+    "U1.3 / R2.1": 2.7554
+   },
+   "narrowMm": {
+    "VIN": 2.9,
+    "VOUT": 4.6,
+    "GND": 3.37
+   }
+  },
+  "labels": 17,
+  "cost": 329.818
+ },
+ {
+  "candidate": 1,
+  "attempt": 0,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 12.073,
+   "VOUT": 17.723,
+   "L1": 4.224,
+   "L2": 4.224,
+   "GND": 8.163,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "FAIL",
+  "errors": [],
+  "tracks": 69,
+  "vias": 5,
+  "pads": 39,
+  "nets": 8,
+  "length": 111.684,
+  "lengthByNet": {
+   "VINA": 2.924,
+   "FB": 3.7,
+   "L1": 4.224,
+   "L2": 4.224,
+   "VOUT": 29.051,
+   "VIN": 14.553,
+   "PG": 5.19,
+   "GND": 47.818
+  },
+  "minGap": 0.1524,
+  "quality": {
+   "status": "FAIL",
+   "errors": [
+    [
+     "LENGTH_BUDGET",
+     "VOUT",
+     25.0
+    ],
+    [
+     "LENGTH_BUDGET",
+     "GND",
+     45.0
+    ]
+   ],
+   "distances": {
+    "U1.10 / C1.1": 1.9499,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.8283,
+    "U1.3 / R1.2": 1.9465,
+    "U1.3 / R2.1": 2.6855
+   },
+   "narrowMm": {
+    "VIN": 3.4,
+    "VOUT": 7.563,
+    "GND": 2.89
+   }
+  },
+  "reason": "QUALITY [['LENGTH_BUDGET', 'VOUT', 25.0], ['LENGTH_BUDGET', 'GND', 45.0]]",
+  "overruns": [
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "VOUT",
+    "actualMm": 29.051,
+    "limitMm": 25.0,
+    "overMm": 4.051
+   },
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "GND",
+    "actualMm": 47.818,
+    "limitMm": 45.0,
+    "overMm": 2.818
+   }
+  ]
+ },
+ {
+  "candidate": 1,
+  "attempt": 1,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [
+   "GND",
+   "VOUT"
+  ],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 12.073,
+   "VOUT": 15.425,
+   "L1": 4.224,
+   "L2": 4.224,
+   "GND": 10.118,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "FAIL",
+  "errors": [],
+  "tracks": 67,
+  "vias": 5,
+  "pads": 39,
+  "nets": 8,
+  "length": 107.353,
+  "lengthByNet": {
+   "VINA": 2.924,
+   "FB": 3.7,
+   "L1": 4.224,
+   "L2": 4.224,
+   "VOUT": 27.551,
+   "VIN": 14.553,
+   "PG": 5.19,
+   "GND": 44.987
+  },
+  "minGap": 0.1536,
+  "quality": {
+   "status": "FAIL",
+   "errors": [
+    [
+     "LENGTH_BUDGET",
+     "VOUT",
+     25.0
+    ]
+   ],
+   "distances": {
+    "U1.10 / C1.1": 1.9499,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.8283,
+    "U1.3 / R1.2": 1.9465,
+    "U1.3 / R2.1": 2.6855
+   },
+   "narrowMm": {
+    "VIN": 3.4,
+    "VOUT": 4.5,
+    "GND": 3.111
+   }
+  },
+  "reason": "QUALITY [['LENGTH_BUDGET', 'VOUT', 25.0]]",
+  "overruns": [
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "VOUT",
+    "actualMm": 27.551,
+    "limitMm": 25.0,
+    "overMm": 2.551
+   }
+  ]
+ },
+ {
+  "candidate": 1,
+  "attempt": 2,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [
+   "FB",
+   "GND",
+   "L1",
+   "L2",
+   "PG",
+   "VIN",
+   "VINA",
+   "VOUT"
+  ],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 11.731,
+   "VOUT": 15.425,
+   "L1": 3.1,
+   "L2": 3.1,
+   "GND": 10.118,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "FAIL",
+  "errors": [],
+  "tracks": 65,
+  "vias": 5,
+  "pads": 39,
+  "nets": 8,
+  "length": 103.822,
+  "lengthByNet": {
+   "VINA": 2.683,
+   "FB": 3.1,
+   "L1": 3.241,
+   "L2": 3.241,
+   "VOUT": 27.551,
+   "VIN": 14.07,
+   "PG": 4.949,
+   "GND": 44.987
+  },
+  "minGap": 0.1536,
+  "quality": {
+   "status": "FAIL",
+   "errors": [
+    [
+     "LENGTH_BUDGET",
+     "VOUT",
+     25.0
+    ]
+   ],
+   "distances": {
+    "U1.10 / C1.1": 1.9499,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.8283,
+    "U1.3 / R1.2": 1.9465,
+    "U1.3 / R2.1": 2.6855
+   },
+   "narrowMm": {
+    "VIN": 3.2,
+    "VOUT": 4.5,
+    "GND": 3.411
+   }
+  },
+  "reason": "QUALITY [['LENGTH_BUDGET', 'VOUT', 25.0]]",
+  "overruns": [
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "VOUT",
+    "actualMm": 27.551,
+    "limitMm": 25.0,
+    "overMm": 2.551
+   }
+  ]
+ },
+ {
+  "candidate": 2,
+  "attempt": 0,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 12.704,
+   "VOUT": 16.625,
+   "L1": 4.024,
+   "L2": 4.024,
+   "GND": 10.111,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "FAIL",
+  "errors": [],
+  "tracks": 69,
+  "vias": 6,
+  "pads": 39,
+  "nets": 8,
+  "length": 106.016,
+  "lengthByNet": {
+   "VINA": 2.841,
+   "FB": 3.783,
+   "L1": 4.024,
+   "L2": 4.024,
+   "VOUT": 25.161,
+   "VIN": 14.477,
+   "PG": 6.184,
+   "GND": 45.521
+  },
+  "minGap": 0.16,
+  "quality": {
+   "status": "FAIL",
+   "errors": [
+    [
+     "LENGTH_BUDGET",
+     "VOUT",
+     25.0
+    ],
+    [
+     "LENGTH_BUDGET",
+     "GND",
+     45.0
+    ]
+   ],
+   "distances": {
+    "U1.10 / C1.1": 1.7922,
+    "U1.4 / C3.1": 2.4545,
+    "U1.1 / C6.1": 2.807,
+    "U1.3 / R1.2": 1.9568,
+    "U1.3 / R2.1": 2.7554
+   },
+   "narrowMm": {
+    "VIN": 2.7,
+    "VOUT": 5.6,
+    "GND": 4.297
+   }
+  },
+  "reason": "QUALITY [['LENGTH_BUDGET', 'VOUT', 25.0], ['LENGTH_BUDGET', 'GND', 45.0]]",
+  "overruns": [
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "VOUT",
+    "actualMm": 25.161,
+    "limitMm": 25.0,
+    "overMm": 0.161
+   },
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "GND",
+    "actualMm": 45.521,
+    "limitMm": 45.0,
+    "overMm": 0.521
+   }
+  ]
+ },
+ {
+  "candidate": 2,
+  "attempt": 1,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [
+   "GND",
+   "VOUT"
+  ],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 12.704,
+   "VOUT": 13.421,
+   "L1": 4.024,
+   "L2": 4.024,
+   "GND": 10.028,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "PASS",
+  "errors": [],
+  "tracks": 67,
+  "vias": 6,
+  "pads": 39,
+  "nets": 8,
+  "length": 101.877,
+  "lengthByNet": {
+   "VINA": 2.841,
+   "FB": 3.783,
+   "L1": 4.024,
+   "L2": 4.024,
+   "VOUT": 23.095,
+   "VIN": 14.477,
+   "PG": 6.184,
+   "GND": 43.448
+  },
+  "minGap": 0.1599,
+  "quality": {
+   "status": "PASS",
+   "errors": [],
+   "distances": {
+    "U1.10 / C1.1": 1.7922,
+    "U1.4 / C3.1": 2.4545,
+    "U1.1 / C6.1": 2.807,
+    "U1.3 / R1.2": 1.9568,
+    "U1.3 / R2.1": 2.7554
+   },
+   "narrowMm": {
+    "VIN": 2.7,
+    "VOUT": 4.8,
+    "GND": 3.428
+   }
+  },
+  "labels": 17,
+  "cost": 330.397
+ },
+ {
+  "candidate": 3,
+  "attempt": 0,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 11.873,
+   "VOUT": 15.725,
+   "L1": 4.224,
+   "L2": 4.224,
+   "GND": 7.938,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "FAIL",
+  "errors": [],
+  "tracks": 69,
+  "vias": 5,
+  "pads": 39,
+  "nets": 8,
+  "length": 109.008,
+  "lengthByNet": {
+   "VINA": 2.924,
+   "FB": 3.8,
+   "L1": 4.224,
+   "L2": 4.224,
+   "VOUT": 26.317,
+   "VIN": 14.494,
+   "PG": 6.018,
+   "GND": 47.006
+  },
+  "minGap": 0.16,
+  "quality": {
+   "status": "FAIL",
+   "errors": [
+    [
+     "LENGTH_BUDGET",
+     "VOUT",
+     25.0
+    ],
+    [
+     "LENGTH_BUDGET",
+     "GND",
+     45.0
+    ]
+   ],
+   "distances": {
+    "U1.10 / C1.1": 1.9696,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.807,
+    "U1.3 / R1.2": 2.0965,
+    "U1.3 / R2.1": 2.7962
+   },
+   "narrowMm": {
+    "VIN": 3.3,
+    "VOUT": 5.141,
+    "GND": 4.997
+   }
+  },
+  "reason": "QUALITY [['LENGTH_BUDGET', 'VOUT', 25.0], ['LENGTH_BUDGET', 'GND', 45.0]]",
+  "overruns": [
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "VOUT",
+    "actualMm": 26.317,
+    "limitMm": 25.0,
+    "overMm": 1.317
+   },
+   {
+    "rule": "LENGTH_BUDGET",
+    "net": "GND",
+    "actualMm": 47.006,
+    "limitMm": 45.0,
+    "overMm": 2.006
+   }
+  ]
+ },
+ {
+  "candidate": 3,
+  "attempt": 1,
+  "order": [
+   "VINA",
+   "FB",
+   "L1",
+   "L2",
+   "VOUT",
+   "VIN",
+   "PG",
+   "GND"
+  ],
+  "layout": "input",
+  "stage": "route",
+  "gridStep": 0.1,
+  "innerPadNets": [
+   "GND",
+   "VOUT"
+  ],
+  "searchFromPad": [],
+  "narrowLength": {
+   "VIN": 11.873,
+   "VOUT": 13.936,
+   "L1": 4.224,
+   "L2": 4.224,
+   "GND": 8.446,
+   "VINA": 0,
+   "FB": 0,
+   "PG": 0
+  },
+  "status": "PASS",
+  "errors": [],
+  "tracks": 65,
+  "vias": 5,
+  "pads": 39,
+  "nets": 8,
+  "length": 104.287,
+  "lengthByNet": {
+   "VINA": 2.924,
+   "FB": 3.8,
+   "L1": 4.224,
+   "L2": 4.224,
+   "VOUT": 23.968,
+   "VIN": 14.494,
+   "PG": 6.018,
+   "GND": 44.633
+  },
+  "minGap": 0.1571,
+  "quality": {
+   "status": "PASS",
+   "errors": [],
+   "distances": {
+    "U1.10 / C1.1": 1.9696,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.807,
+    "U1.3 / R1.2": 2.0965,
+    "U1.3 / R2.1": 2.7962
+   },
+   "narrowMm": {
+    "VIN": 3.3,
+    "VOUT": 4.2,
+    "GND": 5.704
+   }
+  },
+  "labels": 17,
+  "cost": 334.489
+ }
+]
