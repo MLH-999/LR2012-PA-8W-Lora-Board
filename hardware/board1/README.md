@@ -1,8 +1,10 @@
-# LR2012 射频功放模块
+# Board1 · LR2012-8W 射频功放模块
 
-[三板总览](../README.md) · [下载 LR2012-PA-Board1.epro2](LR2012-PA-Board1.epro2?raw=true) · [可编辑目录工程](source/) · [复查记录](review.json)
+[三板总览](../README.md) · [设计分工](../README.md#设计分工) · [下载 LR2012-PA-Board1.epro2](LR2012-PA-Board1.epro2?raw=true) · [可编辑目录工程](source/) · [复查记录](review.json)
 
 在 P21 查看 LR2012，再沿 P22、P23 找到功放链路。PCB1 的上下两排半孔与载板上的模块位对应。
+
+## PCB1 · MLH-999 手工布局布线
 
 [![LR2012 射频功放模块 PCB 实际复开画面](pcb.png)](pcb.png)
 
@@ -18,14 +20,14 @@
 
 点击各页可查看原始导出画面，检查引脚和标注细节请打开可编辑源文件。
 
-### P21
+### P21 · LR2012 收发电路 · AI 绘制
 
 [![P21 原理图](P21.png)](P21.png)
 
-### P22
+### P22 · 一级功放 · AI 绘制
 
 [![P22 原理图](P22.png)](P22.png)
 
-### P23
+### P23 · 二级功放 · AI 绘制
 
 [![P23 原理图](P23.png)](P23.png)

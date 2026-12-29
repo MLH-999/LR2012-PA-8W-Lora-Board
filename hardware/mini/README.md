@@ -1,8 +1,10 @@
-# LR2012 MINI · 无外置 PA · Rev B
+# MINI Rev B · LR2012 无外置 PA
 
-[三板总览](../README.md) · [下载 LR2012-MINI-490-CR2450-B.epro2](LR2012-MINI-490-CR2450-B.epro2?raw=true) · [可编辑目录工程](source/) · [复查记录](review.json)
+[三板总览](../README.md) · [设计分工](../README.md#设计分工) · [下载 LR2012-MINI-490-CR2450-B.epro2](LR2012-MINI-490-CR2450-B.epro2?raw=true) · [可编辑目录工程](source/) · [复查记录](review.json)
 
 使用 STM32U031K8U6、LR2012 和纽扣电池座。P1 为主控与电源，P2 为射频部分。此板独立使用，工程内的 Board1、PCB1 属于 MINI。
+
+## PCB1 · AI 布局布线
 
 [![LR2012 MINI · 无外置 PA · Rev B PCB 实际复开画面](pcb.png)](pcb.png)
 
@@ -18,10 +20,10 @@
 
 点击各页可查看原始导出画面，检查引脚和标注细节请打开可编辑源文件。
 
-### P1
+### P1 · 主控与供电 · AI 绘制
 
 [![P1 原理图](P1.png)](P1.png)
 
-### P2
+### P2 · 射频电路 · AI 绘制
 
 [![P2 原理图](P2.png)](P2.png)

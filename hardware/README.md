@@ -4,11 +4,24 @@
 
 Board1 是射频模块，Board2 提供模块安装位、供电和主控。MINI 是独立的纽扣电池方案。点击板图进入对应的原理图和 PCB 页面。
 
-| Board1 · 射频功放模块 | Board2 · 控制与供电载板 | MINI Rev B · 无外置 PA |
+| Board1 · LR2012-8W 射频模块 | Board2 · 控制与供电载板 | MINI Rev B · 无外置 PA |
 |:---:|:---:|:---:|
 | [<img src="board1/pcb.png" width="295" alt="LR2012-PA-Board1 复开图">](board1/README.md) | [<img src="board2/pcb.png" width="295" alt="LR2012-Carrier-Board2 复开图">](board2/README.md) | [<img src="mini/pcb.png" width="295" alt="LR2012-MINI-490-CR2450-B 复开图">](mini/README.md) |
+| 原理图 · AI<br>**PCB · MLH-999 手工绘制** | 原理图 · AI<br>**PCB · AI** | 原理图 · AI<br>**PCB · AI** |
 | 42.3 × 17.4 mm · 83 件 | 50 × 72 mm · 79 件 | 32 × 31 mm · 64 件 |
 | [查看图纸](board1/README.md) · [下载工程](board1/LR2012-PA-Board1.epro2?raw=true) | [查看图纸](board2/README.md) · [下载工程](board2/LR2012-Carrier-Board2.epro2?raw=true) | [查看图纸](mini/README.md) · [下载工程](mini/LR2012-MINI-490-CR2450-B.epro2?raw=true) |
+
+## 设计分工
+
+参赛者 MLH-999 提出应用需求，确定模块与载板的接口、发射按键和状态指示等要求，并为 MINI 指定纽扣电池供电、天线接口和最小 0402 贴片规格。下表按本次公开版本列出绘图分工。
+
+| 板卡 | 原理图绘制 | PCB 布局布线 |
+|---|---|---|
+| [Board1 · LR2012-8W](board1/README.md) | AI 绘制 P21 收发电路、P22 一级功放和 P23 二级功放 | **MLH-999 手工完成 PCB1** |
+| [Board2 · 控制载板](board2/README.md) | AI 绘制 P1 电源、P2 主控和模块接口、P3 按键和指示灯 | AI 完成 PCB2，按 Board1 半孔位置布置模块焊盘 |
+| [MINI Rev B](mini/README.md) | AI 绘制 P1 主控与供电、P2 射频电路 | AI 完成独立工程的 PCB1，并按天线和封装要求改版 |
+
+**如何看开发记录**　[原理图修订](../tests/case3_stage2_pa/progress.md)记录了 AI 对功放连接的修复。[早期 PCB 试排](../tests/case4_pcb_layout/progress.md)使用 42 × 32 mm 板框，记录止于布线前。本次展出的射频模块为 42.3 × 17.4 mm，由参赛者亲自布局布线。AI 还负责拆分工程、导出预览图和复开核对，这些工作单独计入工程整理。
 
 ## 在工程树里找图纸
 
@@ -29,6 +42,8 @@ Board1 是射频模块，Board2 提供模块安装位、供电和主控。MINI �
 | [Board1](board1/review.json) | 3 | 83 | 384 | 213 | 0 | 1 条网表同步提示 |
 | [Board2](board2/review.json) | 3 | 79 | 418 | 155 | 0 | 1 条网表同步提示 |
 | [MINI Rev B](mini/review.json) | 2 | 64 | 346 | 95 | 0 | 0 条 |
+
+Board2 源文件含 418 条 `LINE` 记录，编辑器接口 `pcb_PrimitiveLine.getAll()` 返回 417 条。上表和图纸页统一按源文件计数，两种计数的差异仍待核对。
 
 **复核重点**　Board1、Board2 均报告 `Netlist Error / Import Changes`。将原理图与对应 PCB 的变更预览逐项对照，特别留意手工焊盘与连接器。历史 R22 跑在布线前的设计上，当前数字仅对应此次打开的三份副本。
 

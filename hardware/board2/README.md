@@ -1,12 +1,14 @@
-# 控制与供电载板
+# Board2 · 控制与供电载板
 
-[三板总览](../README.md) · [下载 LR2012-Carrier-Board2.epro2](LR2012-Carrier-Board2.epro2?raw=true) · [可编辑目录工程](source/) · [复查记录](review.json)
+[三板总览](../README.md) · [设计分工](../README.md#设计分工) · [下载 LR2012-Carrier-Board2.epro2](LR2012-Carrier-Board2.epro2?raw=true) · [可编辑目录工程](source/) · [复查记录](review.json)
 
 在 P1 查看供电，P2 查看 STM32F103C8T6 及外围，P3 查看控制信号。在 PCB2 上可见模块安装区、电源接口和按键。
 
+## PCB2 · AI 布局布线
+
 [![控制与供电载板 PCB 实际复开画面](pcb.png)](pcb.png)
 
-**板框约 50 × 72 mm**　·　79 个器件　·　417 条直线段　·　155 个过孔
+**板框约 50 × 72 mm**　·　79 个器件　·　418 条直线段（源文件）　·　155 个过孔
 
 ## 打开与复核
 
@@ -18,14 +20,14 @@
 
 点击各页可查看原始导出画面，检查引脚和标注细节请打开可编辑源文件。
 
-### P1
+### P1 · 供电 · AI 绘制
 
 [![P1 原理图](P1.png)](P1.png)
 
-### P2
+### P2 · 主控与模块接口 · AI 绘制
 
 [![P2 原理图](P2.png)](P2.png)
 
-### P3
+### P3 · 按键与状态指示 · AI 绘制
 
 [![P3 原理图](P3.png)](P3.png)

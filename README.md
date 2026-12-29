@@ -10,11 +10,14 @@
 
 ## 参赛硬件 · 三份可编辑工程
 
-从左到右是 LR2012 射频模块、配套载板和无外置功放的 MINI。点击板图可查看各页原理图，点击「下载工程」可直接获取嘉立创 EDA 专业版文件。
+三块板的 **8 页原理图均由 AI 绘制**。**LR2012-8W 射频模块（Board1）的 PCB 由参赛者 MLH-999 亲自布局布线**。配套载板和 MINI 的 PCB 由 AI 完成。
 
-| Board1 · 射频功放模块 | Board2 · 控制与供电载板 | MINI Rev B · 无外置 PA |
+点击板图可查看各页原理图，点击「下载工程」可获取嘉立创 EDA 专业版文件。[查看分工与版本说明](hardware/README.md#设计分工)
+
+| Board1 · LR2012-8W 射频模块 | Board2 · 控制与供电载板 | MINI Rev B · 无外置 PA |
 |:---:|:---:|:---:|
 | [<img src="hardware/board1/pcb.png" width="295" alt="LR2012-PA-Board1 复开图">](hardware/board1/README.md) | [<img src="hardware/board2/pcb.png" width="295" alt="LR2012-Carrier-Board2 复开图">](hardware/board2/README.md) | [<img src="hardware/mini/pcb.png" width="295" alt="LR2012-MINI-490-CR2450-B 复开图">](hardware/mini/README.md) |
+| 原理图 · AI<br>**PCB · MLH-999 手工绘制** | 原理图 · AI<br>**PCB · AI** | 原理图 · AI<br>**PCB · AI** |
 | 42.3 × 17.4 mm · 83 件 | 50 × 72 mm · 79 件 | 32 × 31 mm · 64 件 |
 | [查看图纸](hardware/board1/README.md) · [下载工程](hardware/board1/LR2012-PA-Board1.epro2?raw=true) | [查看图纸](hardware/board2/README.md) · [下载工程](hardware/board2/LR2012-Carrier-Board2.epro2?raw=true) | [查看图纸](hardware/mini/README.md) · [下载工程](hardware/mini/LR2012-MINI-490-CR2450-B.epro2?raw=true) |
 
@@ -32,7 +35,7 @@
 
 标记来自原始文件名，表示当次任务阶段的记录。不同题目和运行条件下的截图仅供观察设计过程，LR2012 射频板的验收进度见[目标验收表](docs/验收表.md)。
 
-## 先用参赛板跑一次检查
+## 复现 LR2012 历史网表检查
 
 需要 Python 3.10 或更高版本，只用标准库。在仓库根目录执行以下命令。
 
@@ -48,7 +51,7 @@ python tests/verify_lr2012.py
 | 当次 ERC 记录 | 10 条警告，见 [复开记录](eda-work/repair_final_online_reopen.json) |
 | R22 四层 PCB 布线前的独立快照 | 40 条间距、238 条连接、1 条网表错误，见 [原始 DRC](eda-work/case4_r22_drc_four_layers.json) |
 
-预期输出为 `replay = MATCH` 和 `release = BLOCKED`。检查通过表示脚本能重现当时的状态、识别异常。R22 是布线前的历史快照。当前三块板均已提供可编辑的布线工程，见[工程复开与检查](hardware/README.md#复开与检查)。发射功率、通信距离与实物验收仍待补充。
+预期输出为 `replay = MATCH` 和 `release = BLOCKED`。检查通过表示脚本能重现当时的状态、识别异常。R22 记录了 AI 早期布局尝试，参赛者手工布线的 Board1 另见上方图纸。三份公开工程的检查结果见[工程复开与检查](hardware/README.md#复开与检查)。发射功率、通信距离与实物验收仍待补充。
 
 ## 立项目标与本次实现
 
