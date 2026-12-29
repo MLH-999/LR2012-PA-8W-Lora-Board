@@ -6,7 +6,7 @@
 
 本项目把这些问题拆成可重复检查的步骤。模型提出设计或修改建议，CLI 和 Python 脚本核对器件、逐脚连接、固定位置和几何规则，再把成功与失败都保存下来。**这个仓库是参赛入口**，所需源码、样例和验收说明都在本仓库内。通用工具同步维护在 [lceda-ai-schematic-kit](https://github.com/MLH-999/lceda-ai-schematic-kit)。
 
-[中文目标验收表](docs/验收表.md) · [LR2012 历史布局记录](tests/case4_pcb_layout/progress.md) · [原理图可读性检查扩展](tools/eda-overlap-ext/README.md) · [PCB 工具](tools/lceda-r3/README.md)
+[多模型实测总表](#多模型实测与兼容性复验) · [中文目标验收表](docs/验收表.md) · [LR2012 历史布局记录](tests/case4_pcb_layout/progress.md) · [原理图可读性检查扩展](tools/eda-overlap-ext/README.md) · [PCB 工具](tools/lceda-r3/README.md)
 
 ## 参赛硬件 · 三份可编辑工程
 
@@ -25,11 +25,35 @@
 
 ## 多模型实测与兼容性复验
 
-**[先看历史工程与复验结果](acceptance/eda-history/README.md)**　Gemini、DeepSeek、HY、MiMo 和 Qwen 共留下 8 份可核对的工程归档。按各自的工程规则复算，走线和过孔均与保存的编辑器回读相符。另列 Kimi 样板、Step‑5 的人工修正及连续失败记录。
+下表按原始记录展示任务进度。Qwen4-MAX 和 MiMo V2.6 Pro 的耗时由参赛者补充，其余取自截图。各次测试条件和人工介入程度不同。点击模型名看原图，点击核对数据看工程记录。
 
-[![六份电源板走线对照，点开查看逐份验证记录](acceptance/eda-history/routes.png)](acceptance/eda-history/README.md)
+| 模型 | 记录耗时 | 本次结果 | 核对数据 |
+|---|---:|---|---|
+| [**GPT · Astra 6.3**](acceptance/20261229-model-gallery/images/astra-63-pass.png) | 17 分钟 | 完成 · 无 Skill 对照 | [工程记录](acceptance/eda-history/data/gpt.json) |
+| [**Step-5**](acceptance/20261229-model-gallery/images/step5-pass.png) | 52 分钟 | 人工修正后完成 | [工程记录](acceptance/eda-history/data/step5.json) |
+| [**GLM5.3 Flash**](acceptance/20261229-model-gallery/images/glm53-fail.png) | 3 小时 30 分 | 中止 · PCB 未完成 | [单独测试截图](acceptance/20261229-model-gallery/images/glm53-fail.png) |
+| [**Mini M3 Flash**](acceptance/20261229-model-gallery/images/mini-m3-fail.png) | 2 小时 25 分 | 中止 · PCB 未完成 | [工程记录](acceptance/eda-history/data/m31.json) |
+| [Gemini Helium](acceptance/20261229-model-gallery/images/gemini-heilum-pass.png) | 16 分钟 | 完成 · 原理图有警告 | [36 套摆位与试布](acceptance/eda-history/data/history.json) |
+| [DeepSeek V4.1 Flash 1214](acceptance/20261229-model-gallery/images/dsf-1214-pass.png) | 56 分钟 | 完成 · 保留复开修复记录 | [工程记录](acceptance/eda-history/data/deepseek.json) |
+| [HY4.1 Flash](acceptance/20261229-model-gallery/images/hy41-pass.png) | 38 分钟 | 截图标为通过 | [HY 系列记录](acceptance/eda-history/README.md) |
+| [Kimi K3.2 Flash](acceptance/20261229-model-gallery/images/kimi-32-pass.png) | 32 分钟 | 截图标为通过 | [另一次受控实验](acceptance/20261228-kimi-r3/README.md) |
+| [Qwen4-MAX](acceptance/20261229-model-gallery/images/qwen4max-pass.png) | 1 小时 20 分 | 完成 · RC30.1 | [工程记录](acceptance/eda-history/data/qwen.json) |
+| MiMo V2.6 Pro | 2 小时 | 完成 · RC30.2 | [工程记录](acceptance/eda-history/data/mimo.json) |
+| [Mini M4](acceptance/20261229-model-gallery/images/mini-m4-fail.png) | 1 小时 19 分 | 未完成 · 器件仍在板框外 | [现场截图](acceptance/20261229-model-gallery/images/mini-m4-fail.png) |
 
-[17 张原始截图](acceptance/20261229-model-gallery/README.md) · [复验脚本](acceptance/eda-history/verify_history.py) · [按工程查看数据](acceptance/eda-history/data/)
+| GPT · Astra 6.3 | Step-5 | GLM5.3 Flash | Mini M3 Flash |
+|:---:|:---:|:---:|:---:|
+| [<img src="acceptance/20261229-model-gallery/images/astra-63-pass.png" width="204" alt="GPT · Astra 6.3 截图">](acceptance/20261229-model-gallery/images/astra-63-pass.png) | [<img src="acceptance/20261229-model-gallery/images/step5-pass.png" width="204" alt="Step-5 截图">](acceptance/20261229-model-gallery/images/step5-pass.png) | [<img src="acceptance/20261229-model-gallery/images/glm53-fail.png" width="204" alt="GLM5.3 Flash 截图">](acceptance/20261229-model-gallery/images/glm53-fail.png) | [<img src="acceptance/20261229-model-gallery/images/mini-m3-fail.png" width="204" alt="Mini M3 Flash 截图">](acceptance/20261229-model-gallery/images/mini-m3-fail.png) |
+
+**另一次 GLM5.3 Flash 与 HY 的协作**　GLM 完成离线布线，HY 接手编辑器回读和工程归档。[查看分阶段记录](acceptance/eda-history/data/stages.json)。该结果与上表 GLM 单独测试分开统计。
+
+[查看四组原图和分阶段说明](acceptance/eda-history/README.md) · [查看 17 张原始截图](acceptance/20261229-model-gallery/README.md) · [复验脚本](acceptance/eda-history/verify_history.py)
+
+### 电源板走线示例
+
+下图选取六份布线文件展示走线差异。各板按自身板框缩放。其余模型的截图、完成阶段和失败记录见上表。
+
+[![六份电源板走线示意图](acceptance/eda-history/routes.png)](acceptance/eda-history/README.md)
 
 ### 同一块板上的摆位实验
 
@@ -43,18 +67,6 @@
 [查看原始坐标、失败原因与复验命令](acceptance/model-comparison/README.md) · [查看重排前后对照图](acceptance/model-comparison/hy-revision.png) · [下一批统一测试题](acceptance/model-comparison/prompt.txt)
 
 这是历史输出的同版离线复验。原案通过表示工具按模型原坐标完成寻路。工具重排和截图记录单列，不计入模型原案通过数。
-
-### 多模型 EDA 设计截图
-
-本次收录 17 张设计过程截图，其中 9 张标记 PASS、8 张标记 FAIL。下图可对照电源板布线完成时的画面与摆位仍在板框外的情况。点击可查看原图。
-
-| Kimi 3.2 Flash · 原理图与 PCB · PASS | Mini M4 · 器件在板框外 · FAIL |
-|:---:|:---:|
-| [<img src="acceptance/20261229-model-gallery/images/kimi-32-pass.png" width="315" alt="Kimi 电源板原理图与布线截图">](acceptance/20261229-model-gallery/images/kimi-32-pass.png) | [<img src="acceptance/20261229-model-gallery/images/mini-m4-fail.png" width="315" alt="Mini M4 空板框和框外器件">](acceptance/20261229-model-gallery/images/mini-m4-fail.png) |
-
-[查看 17 张原图、用时及失败记录](acceptance/20261229-model-gallery/README.md) · [查看 TPS63020 受控摆位和复开记录](acceptance/20261228-kimi-r3/README.md)
-
-标记来自原始文件名，表示当次任务阶段的记录。不同题目和运行条件下的截图仅供观察设计过程，LR2012 射频板的验收进度见[目标验收表](docs/验收表.md)。
 
 ## 复现 LR2012 历史网表检查
 

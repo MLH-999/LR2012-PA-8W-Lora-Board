@@ -39,6 +39,44 @@ def check_board(doc):
     return metrics
 
 
+def gpt():
+    d = read("gpt")
+    a = d["editor"]
+    pins = {p["ref"]+"."+num: net for p in a["parts"] for num, net, *_ in p["pins"]}
+    expected = {pin: net for net, items in d["schematic"].items() for pin in items}
+    check(d["pcb"] == d["schematic"] and len(d["pcb"]) == 7, "GPT_NETLIST")
+    check(len(a["parts"]) == 13 and pins == expected and len(pins) == 39, "GPT_PINS")
+    check(d["schematicDRC"] == d["pcbDRC"] == a["drc"] == [], "GPT_DRC")
+    check(a["ratState"] == "active" and a["rat"] == d["rat"] ==
+          dict(items=[], hasMore=False, total=0), "GPT_RATS")
+    for key, count in [("lines", 67), ("vias", 23)]:
+        # Editor via diameter fields are rounded to 0.1 mil.
+        rows = list(a[key])
+        check(len(rows) == count, "GPT_COUNT")
+        for item in d["archiveCopper"][key]:
+            def same(row):
+                return (len(item) == len(row) and item[0] == row[0] and
+                        all(abs(x-y) <= (0.05001 if key == "vias" and i >= 3 else 0.00011)
+                            for i, (x,y) in enumerate(zip(item[1:], row[1:]), 1)))
+            idx = next((i for i, row in enumerate(rows) if same(row)), None)
+            check(idx is not None, "GPT_COPPER " + key)
+            rows.pop(idx)
+        check(not rows, "GPT_EXTRA")
+    print("GPT-TPS  | 13 parts, 39 pins, 7 nets, 67 lines, 23 vias MATCH")
+
+
+def glm():
+    events = read("stages")["mixed"]["events"]
+    d = read("hy-revision")
+    check(events[0]["model"] == "glm-5.3-flash" and "OFFLINE_OK" in events[0]["observed"]
+          and str(d["metrics"]["length"]) + " mm" in events[0]["observed"], "GLM_STAGE")
+    check(events[-1]["model"] == "hy4-flash-free" and
+          d["source"]["sha256"][:8] in events[-1]["observed"] and
+          "READBACK_MATCH" in events[-1]["observed"], "HY_STAGE")
+    check_board(d)
+    print("GLM5.3 Flash | GLM offline + HY readback MATCH (mixed job)")
+
+
 def step():
     d = read("step5")
     check(len(d["candidates"]) == 4 and all(sum(map(sum, row["errors"])) == 21
@@ -51,13 +89,15 @@ def step():
 
 
 def failures():
+    m = read("stages")["m3"]
+    check(m["project"] == "M3-1-FLASH" and m["schematic"] == "PASS", "M3_SCHEMATIC")
     cases = read("m31")
     check(len(cases) == 5, "REJECTIONS_MISSING")
     for case in cases:
         r = scan(case["board"], case["board"])
         check(r["status"] == "BLOCKED" and r["ready"] == 0 and
               r["placements"][0]["reason"] == case["reason"], "REJECTION_CHANGED")
-    print("m31      | 5 preflight failures reproduced")
+    print("Mini M3  | 5 preflight failures reproduced")
     hist = read("history")
     g = hist["geminiProcess"]
     check(len(g["runs"]) == 11 and
@@ -103,7 +143,7 @@ def negative():
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--case", choices=(*ARCHIVES, "kimi", "step5", "m31", "all"), default="all")
+    p.add_argument("--case", choices=(*ARCHIVES, "kimi", "step5", "m31", "gpt", "glm", "mini-m3", "all"), default="all")
     case = p.parse_args().case
     files = {f.name: digest(load(f)) for f in DATA.glob("*.json")}
     check(files == load(HERE/"checksums.json"), "DATA_CHANGED")
@@ -117,7 +157,11 @@ def main():
               "+ archive copper MATCH" if key != "kimi" else "(R3)")
     if case in ("step5", "all"):
         step()
-    if case in ("m31", "all"):
+    if case in ("gpt", "all"):
+        gpt()
+    if case in ("glm", "all"):
+        glm()
+    if case in ("m31", "mini-m3", "all"):
         failures()
     if case == "all":
         pictures()

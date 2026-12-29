@@ -1,0 +1,45 @@
+{
+ "m3": {
+  "project": "M3-1-FLASH",
+  "page": "P1",
+  "archiveSHA256": "4b2b787b126014f04e413d9745854399a447d041b80731fea65bbe03697f152a",
+  "gateSHA256": "b1d805d293d6169d6524350de718f7463438db2d75d6ede20afd0aad6368bfe5",
+  "schematic": "PASS",
+  "review": "NO_FINDINGS",
+  "job": "job04-m31flash"
+ },
+ "mixed": {
+  "job": "job02-hy4",
+  "events": [
+   {
+    "at": "2026-12-23T03:03:32",
+    "model": "glm-5.3-flash",
+    "observed": [
+     "layout-07",
+     "111.304 mm",
+     "OFFLINE_OK",
+     "AUDIT_OK"
+    ]
+   },
+   {
+    "at": "2026-12-23T10:07:10",
+    "model": "hy4-flash-free",
+    "observed": [
+     "HY4-TPS-TEST02-20261223.epro2",
+     "cc4f027c",
+     "ARCHIVE_MATCH"
+    ]
+   },
+   {
+    "at": "2026-12-23T10:08:38",
+    "model": "hy4-flash-free",
+    "observed": [
+     "HY4-TPS-TEST02-20261223.epro2",
+     "cc4f027c",
+     "ARCHIVE_MATCH",
+     "READBACK_MATCH"
+    ]
+   }
+  ]
+ }
+}
