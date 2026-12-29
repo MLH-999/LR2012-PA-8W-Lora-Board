@@ -1,0 +1,463 @@
+{
+  "project": "LR2012-PA-Board1.epro2",
+  "board": "Board1",
+  "sheets": [
+    "P21",
+    "P22",
+    "P23"
+  ],
+  "pcb": "PCB1",
+  "documentRecords": {
+    "COMPONENT": 83,
+    "LINE": 384,
+    "VIA": 213,
+    "POUR": 4
+  },
+  "readback": {
+    "components": 83,
+    "lines": 384,
+    "vias": 213,
+    "pours": 4,
+    "ratlines": 0,
+    "drc": {
+      "Import Changes": 1
+    }
+  },
+  "formatValidation": {
+    "P21.esch2": {
+      "error": 130,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 63,
+        "REF_DANGLING": 67,
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          8
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "color",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "underline",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "italic",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "align",
+          1
+        ],
+        [
+          "SCH_PAGE",
+          "REF_DANGLING",
+          "parentId",
+          67
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "color",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "underline",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "italic",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          4
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "align",
+          4
+        ]
+      ]
+    },
+    "P22.esch2": {
+      "error": 23,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 23,
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          8
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "color",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "underline",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "italic",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "align",
+          1
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "strikeout",
+          4
+        ]
+      ]
+    },
+    "P23.esch2": {
+      "error": 20,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 19,
+        "REF_DANGLING": 1,
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          8
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "color",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "underline",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "italic",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "align",
+          1
+        ],
+        [
+          "SCH_PAGE",
+          "REF_DANGLING",
+          "partId",
+          1
+        ]
+      ]
+    },
+    "PCB1.epcb2": {
+      "error": 24,
+      "warning": 4,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 24,
+        "REF_DANGLING": 4,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          8
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "color",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "underline",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "italic",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          1
+        ],
+        [
+          "SYMBOL",
+          "SCHEMA_REQUIRED",
+          "align",
+          1
+        ],
+        [
+          "PCB",
+          "SCHEMA_REQUIRED",
+          "preferenceConfig",
+          1
+        ],
+        [
+          "PCB",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ]
+      ]
+    }
+  },
+  "scope": "Isolated folder copy, as opened. Stored copper. Matching PCB and schematic records except document headers and ELE_PLACEHOLDER. No fabrication release."
+}

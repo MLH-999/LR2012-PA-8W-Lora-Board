@@ -1,0 +1,96 @@
+{
+  "name": "LR2012-MINI-490-CR2450-B",
+  "format": "folder",
+  "archive": false,
+  "cbb_project": 0,
+  "profile": {
+    "boards": {
+      "5ba251bef0227e0d": {
+        "uuid": "5ba251bef0227e0d",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "7baa0893f835fdb2": {
+        "uuid": "7baa0893f835fdb2",
+        "zIndex": null,
+        "source": "",
+        "version": "1798302190381",
+        "updateTime": 1798302190381,
+        "board": "5ba251bef0227e0d",
+        "name": "Schematic1"
+      }
+    },
+    "sheets": {
+      "6ea6981b2395129e": {
+        "uuid": "6ea6981b2395129e",
+        "title": "P1",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798358954151",
+        "updateTime": 1798358954151,
+        "schematic_uuid": "7baa0893f835fdb2"
+      },
+      "131178537233de50": {
+        "uuid": "131178537233de50",
+        "title": "P2",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798358933621",
+        "updateTime": 1798358933621,
+        "schematic_uuid": "7baa0893f835fdb2"
+      }
+    },
+    "pcbs": {
+      "dc756f609209d5e1": {
+        "uuid": "dc756f609209d5e1",
+        "title": "PCB1",
+        "zIndex": null,
+        "source": "",
+        "version": "1798359373119",
+        "updateTime": 1798359373119,
+        "board": "5ba251bef0227e0d",
+        "parent_uuid": ""
+      }
+    },
+    "panels": {
+      "ae3437b5c02fbd78": {
+        "uuid": "ae3437b5c02fbd78",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "default_sheet": "3a64cd1d997d40cb",
+  "config": {
+    "defaultSheet": "3a64cd1d997d40cb",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  },
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "branch_uuid": "",
+  "ticket": 1,
+  "g_ticket": 1
+}

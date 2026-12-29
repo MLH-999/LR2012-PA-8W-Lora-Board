@@ -1,0 +1,10 @@
+*.epro2 binary
+*.png binary
+*.epcb2 -text
+*.esch2 -text
+*.eprj3 -text
+*.ecfg -text
+*.epan2 -text
+*.json text eol=lf
+*.md text eol=lf
+SHA256SUMS text eol=lf

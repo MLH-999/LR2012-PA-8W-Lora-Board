@@ -1,0 +1,288 @@
+{
+  "project": "LR2012-Carrier-Board2.epro2",
+  "board": "Board2",
+  "sheets": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "pcb": "PCB2",
+  "documentRecords": {
+    "COMPONENT": 79,
+    "LINE": 418,
+    "VIA": 155,
+    "POUR": 5
+  },
+  "readback": {
+    "components": 79,
+    "lines": 417,
+    "vias": 155,
+    "pours": 5,
+    "ratlines": 0,
+    "drc": {
+      "Import Changes": 1
+    }
+  },
+  "formatValidation": {
+    "P1.esch2": {
+      "error": 38,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 32,
+        "REF_DANGLING": 5,
+        "LINE_GROUP_DANGLING": 1,
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ],
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "layerBrightness",
+          6
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "color",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "underline",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "italic",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "align",
+          2
+        ],
+        [
+          "SCH_PAGE",
+          "REF_DANGLING",
+          "parentId",
+          5
+        ],
+        [
+          "SCH_PAGE",
+          "LINE_GROUP_DANGLING",
+          "lineGroup",
+          1
+        ]
+      ]
+    },
+    "P2.esch2": {
+      "error": 249,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 249,
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ],
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "layerBrightness",
+          6
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "color",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "underline",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "italic",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "align",
+          20
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "strikeout",
+          19
+        ]
+      ]
+    },
+    "P3.esch2": {
+      "error": 30,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 30,
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ],
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "layerBrightness",
+          6
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "strikeout",
+          20
+        ]
+      ]
+    },
+    "PCB2.epcb2": {
+      "error": 14,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 14,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ],
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "layerBrightness",
+          6
+        ],
+        [
+          "PCB",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ]
+      ]
+    }
+  },
+  "scope": "Isolated folder copy, as opened. Stored copper. Matching PCB and schematic records except document headers and ELE_PLACEHOLDER. No fabrication release."
+}

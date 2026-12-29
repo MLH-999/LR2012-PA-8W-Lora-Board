@@ -8,6 +8,18 @@
 
 [中文目标验收表](docs/验收表.md) · [LR2012 历史布局记录](tests/case4_pcb_layout/progress.md) · [原理图可读性检查扩展](tools/eda-overlap-ext/README.md) · [PCB 工具](tools/lceda-r3/README.md)
 
+## 参赛硬件 · 三份可编辑工程
+
+从左到右是 LR2012 射频模块、配套载板和无外置功放的 MINI。点击板图可查看各页原理图，点击「下载工程」可直接获取嘉立创 EDA 专业版文件。
+
+| Board1 · 射频功放模块 | Board2 · 控制与供电载板 | MINI Rev B · 无外置 PA |
+|:---:|:---:|:---:|
+| [<img src="hardware/board1/pcb.png" width="295" alt="LR2012-PA-Board1 复开图">](hardware/board1/README.md) | [<img src="hardware/board2/pcb.png" width="295" alt="LR2012-Carrier-Board2 复开图">](hardware/board2/README.md) | [<img src="hardware/mini/pcb.png" width="295" alt="LR2012-MINI-490-CR2450-B 复开图">](hardware/mini/README.md) |
+| 42.3 × 17.4 mm · 83 件 | 50 × 72 mm · 79 件 | 32 × 31 mm · 64 件 |
+| [查看图纸](hardware/board1/README.md) · [下载工程](hardware/board1/LR2012-PA-Board1.epro2?raw=true) | [查看图纸](hardware/board2/README.md) · [下载工程](hardware/board2/LR2012-Carrier-Board2.epro2?raw=true) | [查看图纸](hardware/mini/README.md) · [下载工程](hardware/mini/LR2012-MINI-490-CR2450-B.epro2?raw=true) |
+
+三份 PCB 副本在编辑器中复开后均为 0 飞线。Board1 和 Board2 各有 1 条网表同步提示，MINI 的 PCB DRC 为 0。[工程树、检查范围与源码核对方法](hardware/README.md#复开与检查) · [目标验收表](docs/验收表.md)
+
 ## 多模型 EDA 设计截图
 
 本次收录 17 张设计过程截图，其中 9 张标记 PASS、8 张标记 FAIL。下图可对照电源板布线完成时的画面与摆位仍在板框外的情况。点击可查看原图。
@@ -36,13 +48,13 @@ python tests/verify_lr2012.py
 | 当次 ERC 记录 | 10 条警告，见 [复开记录](eda-work/repair_final_online_reopen.json) |
 | R22 四层 PCB 布线前的独立快照 | 40 条间距、238 条连接、1 条网表错误，见 [原始 DRC](eda-work/case4_r22_drc_four_layers.json) |
 
-预期输出为 `replay = MATCH` 和 `release = BLOCKED`。检查通过表示脚本能重现当时的状态、识别异常。R22 是历史快照，不能据此判断更新版 PCB 的状态。**目前没有用本次测试证明 LR2012 板已完成布线、全板 DRC、射频性能或实物验收。**
+预期输出为 `replay = MATCH` 和 `release = BLOCKED`。检查通过表示脚本能重现当时的状态、识别异常。R22 是布线前的历史快照。当前三块板均已提供可编辑的布线工程，见[工程复开与检查](hardware/README.md#复开与检查)。发射功率、通信距离与实物验收仍待补充。
 
 ## 立项目标与本次实现
 
 目标是围绕 Semtech LR2012 和外置 8W PA，支持从产品需求、选型、可编辑设计到增量改版与复验。软件功率分档、默认低功率、接收保护与合规性都需要独立验证。8W 是项目设计目标，未在此次工作中测得。
 
-本次提交增加了 LR2012 原理图回归入口，以及可本地运行的 RC30.2-R3 工具和小板样例。下面 4 项测试用一块 TPS63020 电源板隔离验证算法，在同一规则下比较原案与辅助改版。它们覆盖 PCB 生成、调整和部分制造几何规则。基于一句话完整生成 LR2012 的 `.eprj3`、BOM、制造文件、固件与完整 DFM，仍需按[验收表](docs/验收表.md)逐项交付。
+仓库提供三份可编辑工程、LR2012 原理图回归入口，以及可本地运行的 RC30.2-R3 工具和小板样例。下面 4 项测试用一块 TPS63020 电源板隔离验证算法，在同一规则下比较原案与辅助改版。它们覆盖 PCB 生成、调整和部分制造几何规则。从一句需求自动生成整套 LR2012 工程、BOM 和制造文件的能力，仍需按[验收表](docs/验收表.md)逐项验证。
 
 ## 在 TPS63020 样板上运行 4 个工具案例
 
