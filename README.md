@@ -23,7 +23,15 @@
 
 三份 PCB 副本在编辑器中复开后均为 0 飞线。Board1 和 Board2 各有 1 条网表同步提示，MINI 的 PCB DRC 为 0。[工程树、检查范围与源码核对方法](hardware/README.md#复开与检查) · [目标验收表](docs/验收表.md)
 
-## 多模型兼容性复验
+## 多模型实测与兼容性复验
+
+**[先看历史工程与复验结果](acceptance/eda-history/README.md)**　Gemini、DeepSeek、HY、MiMo 和 Qwen 共留下 8 份可核对的工程归档。按各自的工程规则复算，走线和过孔均与保存的编辑器回读相符。另列 Kimi 样板、Step‑5 的人工修正及连续失败记录。
+
+[![六份电源板走线对照，点开查看逐份验证记录](acceptance/eda-history/routes.png)](acceptance/eda-history/README.md)
+
+[17 张原始截图](acceptance/20261229-model-gallery/README.md) · [复验脚本](acceptance/eda-history/verify_history.py) · [按工程查看数据](acceptance/eda-history/data/)
+
+### 同一块板上的摆位实验
 
 把 Kimi 桌面版与 WorkBuddy 留下的 15 套 TPS63020 摆位放进同一份 RC30.2-R3 工具，锁定连接器和芯片，逐套检查、试布。**两款模型首轮均为 0/3。** 后续反馈不同，下表分别展示每轮结果。
 
