@@ -1,0 +1,37 @@
+{
+ "status": "OFFLINE_OK",
+ "release": "BLOCKED",
+ "baseline": "dc8d7e9f7585d471053c34d1b270a42a0b7abad6e16d79460010d4c073fa0dbe",
+ "inputHash": "ca80ce6c6638ef8eabd72ced2af4d54125c0e2e597bedf396d7adb6a051692f9",
+ "allowed": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "L1",
+  "R1",
+  "R2",
+  "R3"
+ ],
+ "attempts": 4,
+ "limit": 4,
+ "orientBanks": true,
+ "selected": "raw",
+ "raw": {
+  "records": 9,
+  "placements": 3,
+  "preflightRejected": 0,
+  "routeAttempts": 9,
+  "routePassed": 1,
+  "ready": 3,
+  "board": "c4ce9e33ff3e92fef96c1f5c3e432ba61b0f25a323afdb7c2723d4e16afa512a",
+  "winner": [
+   2,
+   2
+  ],
+  "length": 95.726,
+  "vias": 7
+ }
+}

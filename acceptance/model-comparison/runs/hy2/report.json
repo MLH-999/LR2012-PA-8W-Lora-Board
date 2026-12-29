@@ -1,0 +1,90 @@
+{
+ "status": "OFFLINE_OK",
+ "release": "BLOCKED",
+ "baseline": "dc8d7e9f7585d471053c34d1b270a42a0b7abad6e16d79460010d4c073fa0dbe",
+ "inputHash": "11bc59505f7d311cec6ad3fd4f9c274ef09ea8631e0f15410ea3f2b5128bfcc7",
+ "allowed": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "L1",
+  "R1",
+  "R2",
+  "R3"
+ ],
+ "attempts": 4,
+ "limit": 4,
+ "orientBanks": true,
+ "selected": "assisted",
+ "raw": {
+  "records": 9,
+  "placements": 3,
+  "preflightRejected": 0,
+  "routeAttempts": 9,
+  "routePassed": 0,
+  "ready": 3,
+  "board": "918f80f95dc9801877d5bc8fd18eec1c346d5ac099729aebf8eb52701d70d039",
+  "winner": null
+ },
+ "assisted": {
+  "records": 11,
+  "placements": 4,
+  "preflightRejected": 0,
+  "routeAttempts": 11,
+  "routePassed": 1,
+  "ready": 4,
+  "board": "906619d17041fddacd3205016ae2a490fc9aa2754c28e8147501bddf8b7f879a",
+  "winner": [
+   0,
+   1
+  ],
+  "length": 102.711,
+  "vias": 6
+ },
+ "origin": {
+  "seed": 0,
+  "template": "3991771bd5ef1da71e4d29c350bfbfb0a49d4f37c377b9139d2c85e1c7506f81",
+  "replacedGroups": [
+   [
+    "C6"
+   ],
+   [
+    "R1",
+    "R2"
+   ],
+   [
+    "R3"
+   ],
+   [
+    "C3",
+    "C4",
+    "C5"
+   ]
+  ],
+  "moved": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "kept": [
+   "C1",
+   "C2",
+   "L1"
+  ],
+  "keptCenters": [
+   "C1",
+   "C2",
+   "L1"
+  ],
+  "reorientedBank": [],
+  "before": "99208e74ebc02ca2df056a854ef66a644acc5c1c12842a0304aa04aa38a3982d",
+  "after": "ae83538b40dbc2fe776d309630e6f1c095a9b5778d470e41648d9b32ce92c1c2"
+ }
+}

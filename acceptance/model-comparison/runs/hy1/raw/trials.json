@@ -1,0 +1,23 @@
+[
+ {
+  "candidate": 0,
+  "layout": "input",
+  "status": "FAIL",
+  "stage": "preflight",
+  "reason": "SILK_PAD C1 C2.2"
+ },
+ {
+  "candidate": 1,
+  "layout": "input",
+  "status": "FAIL",
+  "stage": "preflight",
+  "reason": "PAD_GAP C1.2 U1.15 0.0500"
+ },
+ {
+  "candidate": 2,
+  "layout": "input",
+  "status": "FAIL",
+  "stage": "preflight",
+  "reason": "PAD_GAP C4.1 C6.2 0.0950"
+ }
+]

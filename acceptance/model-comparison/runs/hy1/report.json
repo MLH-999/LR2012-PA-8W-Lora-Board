@@ -1,0 +1,43 @@
+{
+ "status": "BLOCKED",
+ "release": "BLOCKED",
+ "baseline": "dc8d7e9f7585d471053c34d1b270a42a0b7abad6e16d79460010d4c073fa0dbe",
+ "inputHash": "5b4beb10eaa4102073fc6d6086f74a7efd190fc14e053076003dd44b3d278277",
+ "allowed": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "L1",
+  "R1",
+  "R2",
+  "R3"
+ ],
+ "attempts": 4,
+ "limit": 4,
+ "orientBanks": true,
+ "selected": null,
+ "raw": {
+  "records": 3,
+  "placements": 3,
+  "preflightRejected": 3,
+  "routeAttempts": 0,
+  "routePassed": 0,
+  "ready": 0,
+  "board": "e9c18947a394839e51923eda7bba81e2821b6044f2b7571ae3226ed0785b3783",
+  "winner": null
+ },
+ "assisted": {
+  "records": 13,
+  "placements": 4,
+  "preflightRejected": 0,
+  "routeAttempts": 13,
+  "routePassed": 0,
+  "ready": 4,
+  "board": "d0984292505cadad597972e10ad02e0bd8db1e0b04518658e6e48be948a3c0ab",
+  "winner": null
+ },
+ "reason": "ASSISTED_ROUTING_FAILED"
+}

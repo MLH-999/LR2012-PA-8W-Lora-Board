@@ -1,0 +1,389 @@
+{
+ "status": "READY",
+ "blockers": [],
+ "warnings": [],
+ "ready": 4,
+ "placements": [
+  {
+   "candidate": 0,
+   "kind": "input",
+   "rotationChanges": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       6.918
+      ],
+      "90": [
+       0,
+       7.547
+      ],
+      "180": [
+       1,
+       8.7
+      ],
+      "270": [
+       0,
+       7.547
+      ]
+     }
+    },
+    "R1": {
+     "current": 180,
+     "recommended": 180,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       1,
+       5.528
+      ],
+      "90": [
+       1,
+       5.822
+      ],
+      "180": [
+       0,
+       5.48
+      ],
+      "270": [
+       0,
+       5.564
+      ]
+     }
+    },
+    "R3": {
+     "current": 0,
+     "recommended": 90,
+     "straightCrossing": true,
+     "costs": {
+      "0": [
+       1,
+       7.318
+      ],
+      "90": [
+       0,
+       6.859
+      ],
+      "180": [
+       0,
+       6.86
+      ],
+      "270": [
+       1,
+       7.193
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "distances": {
+    "U1.10 / C1.1": 1.7441,
+    "U1.4 / C3.1": 2.4545,
+    "U1.1 / C6.1": 2.7999,
+    "U1.3 / R1.2": 1.9568,
+    "U1.3 / R2.1": 2.7554
+   },
+   "status": "READY"
+  },
+  {
+   "candidate": 1,
+   "kind": "input",
+   "rotationChanges": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       7.217
+      ],
+      "90": [
+       0,
+       7.818
+      ],
+      "180": [
+       1,
+       8.94
+      ],
+      "270": [
+       0,
+       7.818
+      ]
+     }
+    },
+    "R1": {
+     "current": 180,
+     "recommended": 180,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       1,
+       5.463
+      ],
+      "90": [
+       1,
+       5.78
+      ],
+      "180": [
+       0,
+       5.436
+      ],
+      "270": [
+       0,
+       5.514
+      ]
+     }
+    },
+    "R3": {
+     "current": 0,
+     "recommended": 90,
+     "straightCrossing": true,
+     "costs": {
+      "0": [
+       1,
+       7.318
+      ],
+      "90": [
+       0,
+       6.859
+      ],
+      "180": [
+       0,
+       6.86
+      ],
+      "270": [
+       1,
+       7.193
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "distances": {
+    "U1.10 / C1.1": 1.9499,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.8283,
+    "U1.3 / R1.2": 1.9465,
+    "U1.3 / R2.1": 2.6855
+   },
+   "status": "READY"
+  },
+  {
+   "candidate": 2,
+   "kind": "input",
+   "rotationChanges": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       6.918
+      ],
+      "90": [
+       0,
+       7.547
+      ],
+      "180": [
+       1,
+       8.7
+      ],
+      "270": [
+       0,
+       7.547
+      ]
+     }
+    },
+    "R1": {
+     "current": 180,
+     "recommended": 180,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       1,
+       5.528
+      ],
+      "90": [
+       1,
+       5.822
+      ],
+      "180": [
+       0,
+       5.48
+      ],
+      "270": [
+       0,
+       5.564
+      ]
+     }
+    },
+    "R3": {
+     "current": 0,
+     "recommended": 90,
+     "straightCrossing": true,
+     "costs": {
+      "0": [
+       1,
+       7.318
+      ],
+      "90": [
+       0,
+       6.859
+      ],
+      "180": [
+       0,
+       6.86
+      ],
+      "270": [
+       1,
+       7.193
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "distances": {
+    "U1.10 / C1.1": 1.7922,
+    "U1.4 / C3.1": 2.4545,
+    "U1.1 / C6.1": 2.807,
+    "U1.3 / R1.2": 1.9568,
+    "U1.3 / R2.1": 2.7554
+   },
+   "status": "READY"
+  },
+  {
+   "candidate": 3,
+   "kind": "input",
+   "rotationChanges": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       7.217
+      ],
+      "90": [
+       0,
+       7.818
+      ],
+      "180": [
+       1,
+       8.94
+      ],
+      "270": [
+       0,
+       7.818
+      ]
+     }
+    },
+    "R1": {
+     "current": 180,
+     "recommended": 180,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       1,
+       5.759
+      ],
+      "90": [
+       1,
+       6.061
+      ],
+      "180": [
+       0,
+       5.734
+      ],
+      "270": [
+       0,
+       5.808
+      ]
+     }
+    },
+    "R3": {
+     "current": 0,
+     "recommended": 90,
+     "straightCrossing": true,
+     "costs": {
+      "0": [
+       1,
+       7.318
+      ],
+      "90": [
+       0,
+       6.859
+      ],
+      "180": [
+       0,
+       6.86
+      ],
+      "270": [
+       1,
+       7.193
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "distances": {
+    "U1.10 / C1.1": 1.9696,
+    "U1.4 / C3.1": 2.7202,
+    "U1.1 / C6.1": 2.807,
+    "U1.3 / R1.2": 2.0965,
+    "U1.3 / R2.1": 2.7962
+   },
+   "status": "READY"
+  }
+ ],
+ "release": "BLOCKED"
+}

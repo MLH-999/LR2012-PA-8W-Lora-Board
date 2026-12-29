@@ -1,0 +1,3124 @@
+{
+ "status": "BLOCKED",
+ "blockers": [],
+ "warnings": [],
+ "ready": 0,
+ "placements": [
+  {
+   "candidate": 0,
+   "kind": "input",
+   "rotationChanges": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       5.622
+      ],
+      "90": [
+       0,
+       6.414
+      ],
+      "180": [
+       1,
+       7.71
+      ],
+      "270": [
+       0,
+       6.414
+      ]
+     }
+    },
+    "R1": {
+     "current": 270,
+     "recommended": 270,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       3.947
+      ],
+      "90": [
+       1,
+       4.298
+      ],
+      "180": [
+       1,
+       4.299
+      ],
+      "270": [
+       0,
+       3.918
+      ]
+     }
+    },
+    "R3": {
+     "current": 180,
+     "recommended": 180,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       1,
+       6.596
+      ],
+      "90": [
+       0,
+       5.749
+      ],
+      "180": [
+       0,
+       5.128
+      ],
+      "270": [
+       0,
+       5.76
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "status": "REJECTED",
+   "reason": "SILK_PAD C1 C2.2",
+   "detail": {
+    "count": 51,
+    "conflicts": [
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C1",
+       "C2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.759
+       ],
+       [
+        0,
+        2.959
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "C4"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.544
+       ],
+       [
+        0,
+        -3.744
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.561,
+        0
+       ],
+       [
+        0,
+        0.826
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "C5"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.544
+       ],
+       [
+        0,
+        -3.744
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.561,
+        0
+       ],
+       [
+        0,
+        2.426
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C5",
+       "R1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.461,
+        0
+       ],
+       [
+        0,
+        0.826
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C5",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.561,
+        0
+       ],
+       [
+        0,
+        -1.226
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C6",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.458,
+        0
+       ],
+       [
+        0,
+        0.863
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C6",
+       "R3"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.483,
+        0
+       ],
+       [
+        0,
+        1.638
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "L1",
+       "R1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.379,
+        0
+       ],
+       [
+        0,
+        -1.017
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "L1",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.256
+       ],
+       [
+        4.042,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "R2",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.472,
+        0
+       ],
+       [
+        0,
+        2.146
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "C2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.37
+       ],
+       [
+        -1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "C2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.37
+       ],
+       [
+        1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "U1.10"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.299,
+        0
+       ],
+       [
+        0,
+        0.744
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "U1.11"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.299,
+        0
+       ],
+       [
+        0,
+        -1.045
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "U1.12"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.299,
+        0
+       ],
+       [
+        0,
+        -0.545
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "U1.9"
+      ],
+      "gapMm": 0.05437,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.245
+       ],
+       [
+        0.299,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "C1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.37
+       ],
+       [
+        -1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "C1.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.37
+       ],
+       [
+        1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "U1.11"
+      ],
+      "gapMm": 0.13417,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.145
+       ],
+       [
+        0.299,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "U1.12"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.299,
+        0
+       ],
+       [
+        0,
+        0.644
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "U1.13"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.299,
+        0
+       ],
+       [
+        0,
+        1.145
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "U1.14"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.299,
+        0
+       ],
+       [
+        0,
+        -0.645
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C4.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "R2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.254,
+        0
+       ],
+       [
+        0,
+        0.519
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C3.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C3.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C5.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C5.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "R2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.254,
+        0
+       ],
+       [
+        0,
+        -1.012
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "R2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.254,
+        0
+       ],
+       [
+        0,
+        0.612
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "C4.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "R1.2"
+      ],
+      "gapMm": 0.0262,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.154,
+        0
+       ],
+       [
+        0,
+        0.519
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "R2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.254,
+        0
+       ],
+       [
+        0,
+        -0.919
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "R2.2"
+      ],
+      "gapMm": 0.03351,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.152,
+        0
+       ],
+       [
+        0,
+        0.556
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "R3.1"
+      ],
+      "gapMm": 0.00477,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.176,
+        0
+       ],
+       [
+        0,
+        1.332
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "L1",
+       "R1.1"
+      ],
+      "gapMm": 0.10855,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.072,
+        0
+       ],
+       [
+        0,
+        -0.71
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "L1",
+       "U1.15"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.254
+       ],
+       [
+        3.13,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "C5.1"
+      ],
+      "gapMm": 0.0562,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.124,
+        0
+       ],
+       [
+        0,
+        -0.519
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "U1.4"
+      ],
+      "gapMm": 0.16109,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.019,
+        0
+       ],
+       [
+        0,
+        -0.269
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "U1.5"
+      ],
+      "gapMm": 0.16109,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.019,
+        0
+       ],
+       [
+        0,
+        -0.769
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "U1.6"
+      ],
+      "gapMm": 0.16109,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.019,
+        0
+       ],
+       [
+        0,
+        -1.269
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C3.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.224,
+        0
+       ],
+       [
+        0,
+        -0.519
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.224,
+        0
+       ],
+       [
+        0,
+        -2.119
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C5.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.224,
+        0
+       ],
+       [
+        0,
+        0.919
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C6.2"
+      ],
+      "gapMm": 0.1112,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.069,
+        0
+       ],
+       [
+        0,
+        -0.444
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R3",
+       "C6.2"
+      ],
+      "gapMm": 0.08671,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.094,
+        0
+       ],
+       [
+        0,
+        -1.219
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "U1",
+       "R2.2"
+      ],
+      "gapMm": 0.03335,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.165,
+        0
+       ],
+       [
+        0,
+        -0.332
+       ]
+      ]
+     }
+    ],
+    "quality": [],
+    "distances": {
+     "U1.10 / C1.1": 1.1236,
+     "U1.4 / C3.1": 4.4511,
+     "U1.1 / C6.1": 3.2003,
+     "U1.3 / R1.2": 1.7652,
+     "U1.3 / R2.1": 1.4219
+    }
+   }
+  },
+  {
+   "candidate": 1,
+   "kind": "input",
+   "rotationChanges": [
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       6.021
+      ],
+      "90": [
+       0,
+       6.754
+      ],
+      "180": [
+       1,
+       8.005
+      ],
+      "270": [
+       0,
+       6.754
+      ]
+     }
+    },
+    "R1": {
+     "current": 270,
+     "recommended": 270,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       2.925
+      ],
+      "90": [
+       1,
+       3.586
+      ],
+      "180": [
+       0,
+       3.268
+      ],
+      "270": [
+       0,
+       2.918
+      ]
+     }
+    },
+    "R3": {
+     "current": 0,
+     "recommended": 180,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       7.6
+      ],
+      "90": [
+       0,
+       7.598
+      ],
+      "180": [
+       0,
+       7.517
+      ],
+      "270": [
+       0,
+       7.664
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "status": "REJECTED",
+   "reason": "PAD_GAP C1.2 U1.15 0.0500",
+   "detail": {
+    "count": 46,
+    "conflicts": [
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "C1.2",
+       "U1.15"
+      ],
+      "gapMm": 0.05,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        0.1
+       ],
+       [
+        1.291,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "C3.2",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        1.261
+       ],
+       [
+        1.501,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "C4.2",
+       "C5.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        1.261
+       ],
+       [
+        1.501,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "C6.2",
+       "R2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        0.157
+       ],
+       [
+        -0.582,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "R1.2",
+       "R2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        -0.564
+       ],
+       [
+        1.015,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C1",
+       "C2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.659
+       ],
+       [
+        0,
+        3.059
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C1",
+       "R3"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.713,
+        0
+       ],
+       [
+        0,
+        -1.758
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C1",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.522
+       ],
+       [
+        2.652,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C2",
+       "R3"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.558
+       ],
+       [
+        -0.713,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "C4"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        1.964
+       ],
+       [
+        2.144,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "C6"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.681,
+        0
+       ],
+       [
+        0,
+        -2.261
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "R1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.201,
+        0
+       ],
+       [
+        0,
+        0.986
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.201,
+        0
+       ],
+       [
+        0,
+        2.886
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "C5"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        1.964
+       ],
+       [
+        2.144,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "R1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.201,
+        0
+       ],
+       [
+        0,
+        3.286
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.201,
+        0
+       ],
+       [
+        0,
+        -2.186
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C5",
+       "R1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.201,
+        0
+       ],
+       [
+        0,
+        -1.786
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C6",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.883
+       ],
+       [
+        2.138,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C6",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.222
+       ],
+       [
+        -1.552,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "L1",
+       "U1"
+      ],
+      "gapMm": 0.12481,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.056
+       ],
+       [
+        4.042,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "R1",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -1.207
+       ],
+       [
+        1.658,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "R2",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.472,
+        0
+       ],
+       [
+        0,
+        2.446
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "R3",
+       "U1"
+      ],
+      "gapMm": 0.03472,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.146,
+        0
+       ],
+       [
+        0,
+        0.421
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "C2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.27
+       ],
+       [
+        1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "C2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.27
+       ],
+       [
+        -1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "R3.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.406,
+        0
+       ],
+       [
+        0,
+        -1.452
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "U1.15"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.52
+       ],
+       [
+        1.74,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "C1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.27
+       ],
+       [
+        1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "C1.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.27
+       ],
+       [
+        -1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "R3.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.252
+       ],
+       [
+        -0.406,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        1.627
+       ],
+       [
+        1.837,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C6.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.262,
+        0
+       ],
+       [
+        0,
+        -1.872
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C3.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -1.627
+       ],
+       [
+        1.837,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C5.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        1.627
+       ],
+       [
+        1.837,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "C4.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -1.627
+       ],
+       [
+        1.837,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "C3.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.375,
+        0
+       ],
+       [
+        0,
+        -1.525
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "R2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.576
+       ],
+       [
+        1.832,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "L1",
+       "U1.15"
+      ],
+      "gapMm": 0.12681,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.054
+       ],
+       [
+        3.13,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "R2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.9
+       ],
+       [
+        1.351,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C6.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.494
+       ],
+       [
+        0.919,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C6.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.319,
+        0
+       ],
+       [
+        0,
+        -0.494
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "R1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.9
+       ],
+       [
+        1.351,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R3",
+       "C1.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.294,
+        0
+       ],
+       [
+        0,
+        1.369
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R3",
+       "C2.1"
+      ],
+      "gapMm": 0.0112,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.169
+       ],
+       [
+        0.294,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "U1",
+       "C1.1"
+      ],
+      "gapMm": 0.048,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.132
+       ],
+       [
+        -0.832,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "U1",
+       "R2.2"
+      ],
+      "gapMm": 0.01502,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.165,
+        0
+       ],
+       [
+        0,
+        -0.632
+       ]
+      ]
+     }
+    ],
+    "quality": [],
+    "distances": {
+     "U1.10 / C1.1": 3.2002,
+     "U1.4 / C3.1": 4.4206,
+     "U1.1 / C6.1": 1.5402,
+     "U1.3 / R1.2": 1.3722,
+     "U1.3 / R2.1": 1.3578
+    }
+   }
+  },
+  {
+   "candidate": 2,
+   "kind": "input",
+   "rotationChanges": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "angles": {
+    "L1": {
+     "current": 0,
+     "recommended": 0,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       5.622
+      ],
+      "90": [
+       0,
+       6.414
+      ],
+      "180": [
+       1,
+       7.71
+      ],
+      "270": [
+       0,
+       6.414
+      ]
+     }
+    },
+    "R1": {
+     "current": 0,
+     "recommended": 270,
+     "straightCrossing": false,
+     "costs": {
+      "0": [
+       0,
+       3.512
+      ],
+      "90": [
+       1,
+       3.951
+      ],
+      "180": [
+       1,
+       3.908
+      ],
+      "270": [
+       0,
+       3.487
+      ]
+     }
+    },
+    "R3": {
+     "current": 0,
+     "recommended": 90,
+     "straightCrossing": true,
+     "costs": {
+      "0": [
+       1,
+       7.318
+      ],
+      "90": [
+       0,
+       6.859
+      ],
+      "180": [
+       0,
+       6.86
+      ],
+      "270": [
+       1,
+       7.193
+      ]
+     }
+    }
+   },
+   "advice": [],
+   "status": "REJECTED",
+   "reason": "PAD_GAP C4.1 C6.2 0.0950",
+   "detail": {
+    "count": 51,
+    "conflicts": [
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "C4.1",
+       "C6.2"
+      ],
+      "gapMm": 0.09498,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        -0.056,
+        0
+       ],
+       [
+        0,
+        -0.976
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "C6.1",
+       "U1.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        0.326
+       ],
+       [
+        -0.451,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "R1.2",
+       "R2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0.264,
+        0
+       ],
+       [
+        0,
+        0.815
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "R1.1",
+       "U1.7"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        -0.507,
+        0
+       ],
+       [
+        0,
+        0.507
+       ]
+      ]
+     },
+     {
+      "code": "PAD_GAP",
+      "items": [
+       "R1.1",
+       "U1.6"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.15,
+      "separateSecondMm": [
+       [
+        0,
+        -0.408
+       ],
+       [
+        -0.507,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C1",
+       "C2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.759
+       ],
+       [
+        0,
+        -2.959
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C1",
+       "L1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.359,
+        0
+       ],
+       [
+        0,
+        1.593
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "C4"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.544
+       ],
+       [
+        0,
+        -3.744
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C3",
+       "C6"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.701
+       ],
+       [
+        -0.841,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "C5"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.544
+       ],
+       [
+        0,
+        -3.744
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C4",
+       "C6"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.841,
+        0
+       ],
+       [
+        0,
+        -1.701
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C5",
+       "C6"
+      ],
+      "gapMm": 0.07975,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.101
+       ],
+       [
+        -0.841,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C5",
+       "R1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.601
+       ],
+       [
+        -0.786,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C5",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.401
+       ],
+       [
+        -2.986,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "C6",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        1.322
+       ],
+       [
+        -1.452,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "L1",
+       "R1"
+      ],
+      "gapMm": 0.088,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.092
+       ],
+       [
+        1.203,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "L1",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.256
+       ],
+       [
+        4.042,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "R1",
+       "R2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.907,
+        0
+       ],
+       [
+        0,
+        1.458
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAIR",
+      "items": [
+       "R1",
+       "U1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -1.397,
+        0
+       ],
+       [
+        0,
+        -1.821
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "C2.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.37
+       ],
+       [
+        -1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C1",
+       "C2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.37
+       ],
+       [
+        1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "C1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.37
+       ],
+       [
+        -1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C2",
+       "C1.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.37
+       ],
+       [
+        1.399,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C4.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C3",
+       "C6.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.312
+       ],
+       [
+        -0.422,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C3.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C3.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C5.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C5.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C4",
+       "C6.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.422,
+        0
+       ],
+       [
+        0,
+        -1.312
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "C4.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.237
+       ],
+       [
+        -1.927,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "R1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.294
+       ],
+       [
+        -0.479,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "R2.2"
+      ],
+      "gapMm": 0.08619,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.094
+       ],
+       [
+        2.572,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C5",
+       "R2.1"
+      ],
+      "gapMm": 0.08619,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.094
+       ],
+       [
+        -1.172,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "C3.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.395
+       ],
+       [
+        0.505,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "C4.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.505,
+        0
+       ],
+       [
+        0,
+        1.395
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "U1.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.745
+       ],
+       [
+        -0.9,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "C6",
+       "U1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        0.245
+       ],
+       [
+        -0.9,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "L1",
+       "U1.15"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.254
+       ],
+       [
+        3.13,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "C5.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.294
+       ],
+       [
+        0.449,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "R2.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0.6,
+        0
+       ],
+       [
+        0,
+        1.151
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "U1.5"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.244
+       ],
+       [
+        -0.844,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "U1.7"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.844,
+        0
+       ],
+       [
+        0,
+        0.844
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R1",
+       "U1.6"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.744
+       ],
+       [
+        -0.844,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C5.2"
+      ],
+      "gapMm": 0.08619,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.094
+       ],
+       [
+        0.649,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "C5.1"
+      ],
+      "gapMm": 0.08619,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.094
+       ],
+       [
+        -2.049,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "R2",
+       "R1.2"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        -0.6,
+        0
+       ],
+       [
+        0,
+        -1.151
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "U1",
+       "C6.1"
+      ],
+      "gapMm": 0.0,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        0,
+        -0.932
+       ],
+       [
+        1.034,
+        0
+       ]
+      ]
+     },
+     {
+      "code": "SILK_PAD",
+      "items": [
+       "U1",
+       "R1.1"
+      ],
+      "gapMm": 0.09599,
+      "requiredMm": 0.18,
+      "separateSecondMm": [
+       [
+        1.09,
+        0
+       ],
+       [
+        0,
+        1.514
+       ]
+      ]
+     }
+    ],
+    "quality": [],
+    "distances": {
+     "U1.10 / C1.1": 2.581,
+     "U1.4 / C3.1": 4.4206,
+     "U1.1 / C6.1": 0.6019,
+     "U1.3 / R1.2": 2.6195,
+     "U1.3 / R2.1": 3.2774
+    }
+   }
+  }
+ ],
+ "release": "BLOCKED"
+}
