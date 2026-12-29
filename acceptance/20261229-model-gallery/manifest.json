@@ -1,0 +1,155 @@
+[
+  {
+    "label": "Astra 6.3",
+    "source": "Astra-6.3-DC电路原理图PCB-PASS.png",
+    "file": "images/astra-63-pass.png",
+    "mark": "PASS",
+    "width": 846,
+    "height": 1208,
+    "sha256": "ab389e2a4fa0767a981b64c95c4a5be8c8c16f799de7dfa2619dfe6937bb55b4"
+  },
+  {
+    "label": "DSF 1214",
+    "source": "DSF-4.1-1214-DC原理图PCB-PASS.png",
+    "file": "images/dsf-1214-pass.png",
+    "mark": "PASS",
+    "width": 781,
+    "height": 1055,
+    "sha256": "ebd803cb14af75ccd987688b542d6385cb289a72f360010ad73ffe13327ea5ce"
+  },
+  {
+    "label": "Gemini Heilum",
+    "source": "Gemini-Heilum-电路原理图PCB-PASS.png",
+    "file": "images/gemini-heilum-pass.png",
+    "mark": "PASS",
+    "width": 905,
+    "height": 1234,
+    "sha256": "1f75bb17aa370efbbfc5c736196156183170f80982c399e3d5c84316639fb9f8"
+  },
+  {
+    "label": "HY4.1 Flash",
+    "source": "HY4.1-FALSH-DC电路原理图PCB-PASS.png",
+    "file": "images/hy41-pass.png",
+    "mark": "PASS",
+    "width": 906,
+    "height": 1065,
+    "sha256": "0a1d7241afbc8f64a02be945bd65c552bb89b90f40b057091b3efe8164629a04"
+  },
+  {
+    "label": "Kimi 3.2 Flash",
+    "source": "Kimi-K3.2-FLASH-原理图PCB-PASS.png",
+    "file": "images/kimi-32-pass.png",
+    "mark": "PASS",
+    "width": 816,
+    "height": 1091,
+    "sha256": "a94c6b37ef553135f573b24519a79b851130df03740ac502b30eb37491d1e35a"
+  },
+  {
+    "label": "Qwen4MAX",
+    "source": "Qwen4MAX-DC电路原理图-PCB-PASS.png",
+    "file": "images/qwen4max-pass.png",
+    "mark": "PASS",
+    "width": 1014,
+    "height": 1203,
+    "sha256": "c473b7318482045ddf4814802468bf421943529da455831d66eb5286079f3374"
+  },
+  {
+    "label": "Step5",
+    "source": "Step-5-DC电路原理图PCB-PASS.png",
+    "file": "images/step5-pass.png",
+    "mark": "PASS",
+    "width": 880,
+    "height": 1095,
+    "sha256": "bc03d67071faccd35fd0397405770be32f33c30e1da10f19f82787eb390498da"
+  },
+  {
+    "label": "GLM5.3 Flash",
+    "source": "GLM5.3-FLASH-DC原理图PCB-FAIL.png",
+    "file": "images/glm53-fail.png",
+    "mark": "FAIL",
+    "width": 932,
+    "height": 640,
+    "sha256": "109d4056ae9629163ce85a860755b47a0f86e9b322da7c2e1197acb9cacf56c8"
+  },
+  {
+    "label": "Mini M3 Flash",
+    "source": "Mini-M3-FLASH-DC原理图PCB-FAIL.png",
+    "file": "images/mini-m3-fail.png",
+    "mark": "FAIL",
+    "width": 792,
+    "height": 664,
+    "sha256": "ba8a258b1f333c6f58aea3addf0f580d8c13332769c76b643541256b050f79a1"
+  },
+  {
+    "label": "Mini M4",
+    "source": "Mini-M4-DC原理图PCB-FAIL.png",
+    "file": "images/mini-m4-fail.png",
+    "mark": "FAIL",
+    "width": 964,
+    "height": 1079,
+    "sha256": "2adbf09a22a6177090e528ae0414a4e0c8d1a03d48b32e29b333b06b131ebe9c"
+  },
+  {
+    "label": "555 · Kimi 2.8",
+    "source": "555-Kimi2.8-原理图-FAIL.png",
+    "file": "images/555-kimi28-fail.png",
+    "mark": "FAIL",
+    "width": 818,
+    "height": 327,
+    "sha256": "d2551888e8f8af370f81043234e3df1522ac79f4ee71619c5a25148d8c79a745"
+  },
+  {
+    "label": "555 · M3",
+    "source": "555-M3原理图-FAIL.png",
+    "file": "images/555-m3-fail.png",
+    "mark": "FAIL",
+    "width": 799,
+    "height": 561,
+    "sha256": "2ad5618ed93c74a1b1e47b1f50de5461a646f21f49a5937abee5395d1f0bfcd8"
+  },
+  {
+    "label": "多路 DC",
+    "source": "多DC电路原理图-FAIL.png",
+    "file": "images/multi-dc-fail.png",
+    "mark": "FAIL",
+    "width": 755,
+    "height": 445,
+    "sha256": "450cc9511fa10dab7600edf0e08109957f137220027df1c49cc8f18b34953e37"
+  },
+  {
+    "label": "STM32F103",
+    "source": "STM32F103原理图-FAIL.png",
+    "file": "images/f103-fail.png",
+    "mark": "FAIL",
+    "width": 591,
+    "height": 360,
+    "sha256": "9362e8ec0322b4c1db5f7bca443ec01b9c1b5db85f309a17666416728d0c27cc"
+  },
+  {
+    "label": "STM32F407VET6",
+    "source": "STM32F407VET6原理图-PASS.png",
+    "file": "images/f407-schematic-pass.png",
+    "mark": "PASS",
+    "width": 799,
+    "height": 500,
+    "sha256": "606466c5a3add1b8647b19539532d66c3cd1b4639d44977b14ca8c00c85209d7"
+  },
+  {
+    "label": "STM32F407VET6",
+    "source": "STM32F407VET6-FAIL.png",
+    "file": "images/f407-other-fail.png",
+    "mark": "FAIL",
+    "width": 744,
+    "height": 578,
+    "sha256": "7aa5e0282e03cd2105177443d33a995d377be88c559c979a974b5edeebad0dee"
+  },
+  {
+    "label": "TPS62933F",
+    "source": "TPS62933F原理图-PASS.png",
+    "file": "images/tps62933f-pass.png",
+    "mark": "PASS",
+    "width": 658,
+    "height": 300,
+    "sha256": "2c5c93270ded3426684bc7c07119ffe770b0177bc7a7abb90cb60efda548ea88"
+  }
+]

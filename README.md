@@ -8,6 +8,18 @@
 
 [中文目标验收表](docs/验收表.md) · [LR2012 历史布局记录](tests/case4_pcb_layout/progress.md) · [原理图可读性检查扩展](tools/eda-overlap-ext/README.md) · [PCB 工具](tools/lceda-r3/README.md)
 
+## 多模型 EDA 设计截图
+
+本次收录 17 张设计过程截图，其中 9 张标记 PASS、8 张标记 FAIL。下图可对照电源板布线完成时的画面与摆位仍在板框外的情况。点击可查看原图。
+
+| Kimi 3.2 Flash · 原理图与 PCB · PASS | Mini M4 · 器件在板框外 · FAIL |
+|:---:|:---:|
+| [<img src="acceptance/20261229-model-gallery/images/kimi-32-pass.png" width="315" alt="Kimi 电源板原理图与布线截图">](acceptance/20261229-model-gallery/images/kimi-32-pass.png) | [<img src="acceptance/20261229-model-gallery/images/mini-m4-fail.png" width="315" alt="Mini M4 空板框和框外器件">](acceptance/20261229-model-gallery/images/mini-m4-fail.png) |
+
+[查看 17 张原图、用时及失败记录](acceptance/20261229-model-gallery/README.md) · [查看 TPS63020 受控摆位和复开记录](acceptance/20261228-kimi-r3/README.md)
+
+标记来自原始文件名，表示当次任务阶段的记录。不同题目和运行条件下的截图仅供观察设计过程，LR2012 射频板的验收进度见[目标验收表](docs/验收表.md)。
+
 ## 先用参赛板跑一次检查
 
 需要 Python 3.10 或更高版本，只用标准库。在仓库根目录执行以下命令。
