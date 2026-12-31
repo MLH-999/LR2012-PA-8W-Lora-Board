@@ -138,4 +138,4 @@ python tools/lceda-r3/verify.py recover --out output/recover-01
 - 2026-12-14 保存 LR2012 原理图与布局阶段记录，补充图面检查工具。
 - 2026-12-28 按报名信息校正为工具生态赛道，引入 R3 公开源码、模型原始坐标、LR2012 回归脚本和可运行的小板案例。
 
-[初版设计方案与历史说明](https://github.com/MLH-999/LR2012-PA-8W-Lora-Board/blob/1239c626300b7823dca7d5627c58b75fa0606be7/README.md)用于追溯。当前状态以本页及验收表为准。
+[初版设计方案与历史说明](https://github.com/MLH-999/LR2012-PA-8W-Lora-Board/blob/e6dd0ea5c8d4562d2513b0e68ab7e7d94121a665/README.md)用于追溯。当前状态以本页及验收表为准。

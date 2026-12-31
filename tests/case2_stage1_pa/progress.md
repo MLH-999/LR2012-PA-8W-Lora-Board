@@ -101,7 +101,7 @@
 - PA 输入匹配按 HTL7G06S009P 规格书重画；PA_EN 增加 4.7µF/1nF/100pF；C11=470pF 接 VR_PA 对地；电容容值显示完整；2301P 栅极 100K 支路未改。
 - 两页已在线保存并关闭重开验证；ERC error=0，网表检查通过。
 - 证据：`docs/p21_state_k31pro.png`、`docs/p22_state_k31pro.png`、`eda-work/p21p22_k8_online_reopened.net`、`eda-work/k8_online_reopen_verify_result.json`。
-- GitHub commit：`94fe442c557157453680d34e7805f7805b19a952`。
+- GitHub commit：`60214a0076263e5e454ee81e64e9d95647e0b0f3`。
 
 ## R5：VBAT/VPAX 电源断线修复（2026-12-12）
 
@@ -115,7 +115,7 @@
 
 ## 本轮提交
 
-- R1～R3 已提交并推送：`d7df1a31328ea8ef14d396176804f2d2f84f16d2`。
+- R1～R3 已提交并推送：`1f7c624065293e538abd10c63f589db580016835`。
 - R4 仅提交 VPAX 修正、快速检查证据、最终截图和本进度记录；不暂存 `eda-work/eda_local.py`，不纳入无关历史临时文件。
 - R4 提交信息：`K3.1-Pro修正VPAX：补FB3磁珠并将两侧电容改为2.2uF`。
 - R5 仅提交本轮 `eda-work/power_audit_*` 修复脚本、网表、审计结果和截图，以及本进度记录；不纳入其它无关文件。
