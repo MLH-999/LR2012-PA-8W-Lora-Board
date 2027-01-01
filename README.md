@@ -10,18 +10,18 @@
 
 ## 参赛硬件 · 三份可编辑工程
 
-三块板的 **8 页原理图均由 AI 绘制**。**LR2012-8W 射频模块（Board1）的 PCB 由参赛者 MLH-999 亲自布局布线**。配套载板和 MINI 的 PCB 由 AI 完成。
+三块板的 **9 页原理图均由 AI 绘制**。**LR2012-8W 射频模块（Board1）的 PCB 由参赛者 MLH-999 亲自布局布线**。配套载板和 MINI 的 PCB 由 AI 完成。
 
 点击板图可查看各页原理图，点击「下载工程」可获取嘉立创 EDA 专业版文件。[查看分工与版本说明](hardware/README.md#设计分工)
 
-| Board1 · LR2012-8W 射频模块 | Board2 · 控制与供电载板 | MINI Rev B · 无外置 PA |
+| Board1 · LR2012-8W 射频模块 | Board2 · 3S 单电池发射载板 | MINI Rev B · 无外置 PA |
 |:---:|:---:|:---:|
 | [<img src="hardware/board1/pcb.png" width="295" alt="LR2012-PA-Board1 复开图">](hardware/board1/README.md) | [<img src="hardware/board2/pcb.png" width="295" alt="LR2012-Carrier-Board2 复开图">](hardware/board2/README.md) | [<img src="hardware/mini/pcb.png" width="295" alt="LR2012-MINI-490-CR2450-B 复开图">](hardware/mini/README.md) |
 | 原理图 · AI<br>**PCB · MLH-999 手工绘制** | 原理图 · AI<br>**PCB · AI** | 原理图 · AI<br>**PCB · AI** |
-| 42.3 × 17.4 mm · 83 件 | 50 × 72 mm · 79 件 | 32 × 31 mm · 64 件 |
+| 42.3 × 17.4 mm · 83 件 | 53 × 100 mm · 116 件 | 32 × 31 mm · 64 件 |
 | [查看图纸](hardware/board1/README.md) · [下载工程](hardware/board1/LR2012-PA-Board1.epro2?raw=true) | [查看图纸](hardware/board2/README.md) · [下载工程](hardware/board2/LR2012-Carrier-Board2.epro2?raw=true) | [查看图纸](hardware/mini/README.md) · [下载工程](hardware/mini/LR2012-MINI-490-CR2450-B.epro2?raw=true) |
 
-三份 PCB 副本在编辑器中复开后均为 0 飞线。Board1 和 Board2 各有 1 条网表同步提示，MINI 的 PCB DRC 为 0。[工程树、检查范围与源码核对方法](hardware/README.md#复开与检查) · [目标验收表](docs/验收表.md)
+三份 PCB 副本在编辑器中复开后均为 0 飞线。Board1 有 1 条网表同步提示，Board2 和 MINI 的 PCB DRC 均为 0。新版 [Board2](hardware/board2/README.md) 由 3S 电池供电，Type-C 仅用于充电，打样前仍需核对 DFM 和电池保护。[工程树、检查范围与源码核对方法](hardware/README.md#复开与检查) · [目标验收表](docs/验收表.md)
 
 ## 多模型实测与兼容性复验
 

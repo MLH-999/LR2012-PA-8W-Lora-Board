@@ -10,7 +10,7 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1] / "hardware"
 TARGETS = {
     "board1": ("Board1", "PCB1", ["P21", "P22", "P23"]),
-    "board2": ("Board2", "PCB2", ["P1", "P2", "P3"]),
+    "board2": ("Board2", "PCB2", ["P1", "P2", "P3", "P4"]),
     "mini": ("Board1", "PCB1", ["P1", "P2"]),
 }
 

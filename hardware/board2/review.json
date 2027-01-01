@@ -4,35 +4,76 @@
   "sheets": [
     "P1",
     "P2",
-    "P3"
+    "P3",
+    "P4"
   ],
   "pcb": "PCB2",
   "documentRecords": {
-    "COMPONENT": 79,
-    "LINE": 418,
-    "VIA": 155,
+    "COMPONENT": 116,
+    "LINE": 613,
+    "VIA": 207,
     "POUR": 5
   },
   "readback": {
-    "components": 79,
-    "lines": 417,
-    "vias": 155,
+    "components": 116,
+    "lines": 612,
+    "vias": 207,
     "pours": 5,
     "ratlines": 0,
-    "drc": {
-      "Import Changes": 1
+    "drc": {}
+  },
+  "schematic": {
+    "errors": 0,
+    "warnings": {
+      "NETOBJECTONGRID": 32,
+      "ATTRMATCHCODE": 1
     }
   },
+  "pins": {
+    "logicalPins": 355,
+    "physicalPads": 385,
+    "individualModulePads": 27,
+    "schematicAndPcbNetlistMatchOriginal": true
+  },
   "formatValidation": {
-    "P1.esch2": {
-      "error": 38,
-      "warning": 1,
+    "PCB2.epcb2": {
+      "error": 14,
+      "warning": 4,
       "info": 1,
       "byCode": {
-        "SCHEMA_REQUIRED": 32,
+        "SCHEMA_REQUIRED": 14,
+        "REF_DANGLING": 4,
+        "REF_UNVERIFIABLE": 1
+      },
+      "errorDetails": [
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ],
+        [
+          "FOOTPRINT",
+          "SCHEMA_REQUIRED",
+          "layerBrightness",
+          6
+        ],
+        [
+          "PCB",
+          "SCHEMA_REQUIRED",
+          "display",
+          4
+        ]
+      ]
+    },
+    "P1.esch2": {
+      "error": 49,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "SCHEMA_REQUIRED": 43,
         "REF_DANGLING": 5,
         "LINE_GROUP_DANGLING": 1,
-        "COMPANION_MISSING": 1,
         "REF_UNVERIFIABLE": 1
       },
       "errorDetails": [
@@ -52,67 +93,67 @@
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "keyVisible",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "valueVisible",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "rotation",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "color",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "fillColor",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "fontFamily",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "fontSize",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "underline",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "italic",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "fontWeight",
-          2
+          3
         ],
         [
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "align",
-          2
+          3
         ],
         [
           "SCH_PAGE",
@@ -130,11 +171,10 @@
     },
     "P2.esch2": {
       "error": 249,
-      "warning": 1,
+      "warning": 0,
       "info": 1,
       "byCode": {
         "SCHEMA_REQUIRED": 249,
-        "COMPANION_MISSING": 1,
         "REF_UNVERIFIABLE": 1
       },
       "errorDetails": [
@@ -225,12 +265,11 @@
       ]
     },
     "P3.esch2": {
-      "error": 30,
-      "warning": 1,
+      "error": 32,
+      "warning": 0,
       "info": 1,
       "byCode": {
-        "SCHEMA_REQUIRED": 30,
-        "COMPANION_MISSING": 1,
+        "SCHEMA_REQUIRED": 32,
         "REF_UNVERIFIABLE": 1
       },
       "errorDetails": [
@@ -250,16 +289,16 @@
           "SCH_PAGE",
           "SCHEMA_REQUIRED",
           "strikeout",
-          20
+          22
         ]
       ]
     },
-    "PCB2.epcb2": {
-      "error": 14,
+    "P4.esch2": {
+      "error": 110,
       "warning": 0,
       "info": 1,
       "byCode": {
-        "SCHEMA_REQUIRED": 14,
+        "SCHEMA_REQUIRED": 110,
         "REF_UNVERIFIABLE": 1
       },
       "errorDetails": [
@@ -276,13 +315,90 @@
           6
         ],
         [
-          "PCB",
+          "SCH_PAGE",
           "SCHEMA_REQUIRED",
-          "display",
-          4
+          "strikeout",
+          12
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "keyVisible",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "valueVisible",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "rotation",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "color",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fillColor",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontFamily",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontSize",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "underline",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "italic",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "fontWeight",
+          8
+        ],
+        [
+          "SCH_PAGE",
+          "SCHEMA_REQUIRED",
+          "align",
+          8
         ]
       ]
     }
   },
-  "scope": "Isolated folder copy, as opened. Stored copper. Matching PCB and schematic records except document headers and ELE_PLACEHOLDER. No fabrication release."
+  "scope": "LCEDA Pro 4.1.128. Isolated folder copy. Stored copper. PCB and four schematic pages match the original archive and editor re-export except for document headers and ELE_PLACEHOLDER. No fabrication release.",
+  "archiveReview": {
+    "legacyP1NetAttribute": "12V_IN without parent primitive. Absent from active netlists.",
+    "legacyLine": {
+      "id": "11d1ca9dba93202b",
+      "net": "PTT_N",
+      "lengthMil": 0.0275,
+      "scope": "Source compared with original editor line IDs. CAM unresolved."
+    }
+  },
+  "release": "BLOCKED",
+  "sha256": "eacc29f4c5ab746edb7affed4f6a42bf66d0b528cb029f1a7ee48c6e9233f9ce"
 }
